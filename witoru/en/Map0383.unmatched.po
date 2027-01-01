@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 382, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 395, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 408, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 421, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 434, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 447, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 460, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 473, Pos (20,25)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 8, Pos (11,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 24, Pos (11,29)
+#. Choice (2 options, embedded in a message)
+#. ID 3, Page 1, Line 8, Pos (10,29)
+#. Choice (2 options, embedded in a message)
+#. ID 3, Page 1, Line 24, Pos (10,29)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 8, Pos (12,29)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 24, Pos (12,29)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>Yes\n"
+"\\>No"
+msgstr ""
+
+#. ID 2, Page 1, Line 6, Pos (11,29)
+#. Contains choice at line 3 (2 options)
+#. ID 2, Page 1, Line 22, Pos (11,29)
+#. Contains choice at line 3 (2 options)
+#. ID 3, Page 1, Line 6, Pos (10,29)
+#. Contains choice at line 3 (2 options)
+#. ID 3, Page 1, Line 22, Pos (10,29)
+#. Contains choice at line 3 (2 options)
+#. ID 4, Page 1, Line 6, Pos (12,29)
+#. Contains choice at line 3 (2 options)
+#. ID 4, Page 1, Line 22, Pos (12,29)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>                  \\_\\C[4]** WARNING **\\C[0]\n"
+"\\> Ticket(s) you are holding will be gone. Proceed?"
+msgstr ""
+

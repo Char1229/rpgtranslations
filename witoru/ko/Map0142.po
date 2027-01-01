@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Page 1, Line 11, Pos (10,8)
+msgid ""
+"\\$\\> 　お賽銭はいくらにしますか？(※0円でキャンセル)\n"
+""
+msgstr ""
+"\\$\\>    세전을 얼마나 바치겠습니까? (0엔으로 캔슬)\n"
+""
+
+#. ID 8, Page 1, Line 23, Pos (10,8)
+#. Contains choice at line 2 (3 options)
+msgid "\\>『\\C[1]\\V[60]円\\C[0]』で大丈夫ですか？"
+msgstr "\\>[\\C[1]\\V[60]엔\\C[0]]을 바쳐도 되겠습니까?"
+
+#. ID 8, Page 1, Line 24, Pos (10,8)
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 1, Line 22, Pos (29,0)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"　はい\n"
+"　やりなおす\n"
+"　やっぱりやめる"
+msgstr ""
+
+#. ID 8, Page 1, Line 42, Pos (10,8)
+#. ID 17, Page 1, Line 39, Pos (29,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　 \\C[4]所持金が足りません！"
+msgstr ""
+
+#. ID 8, Page 1, Line 61, Pos (10,8)
+#. ID 17, Page 1, Line 57, Pos (29,0)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 8, Page 1, Line 107, Pos (10,8)
+msgid ""
+"\\>　　四号\n"
+"\n"
+"…\\.\\.…\\.\\.…\\.うっ…!!\\.\\.\n"
+"\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                \\C[4]돈이 모자랍니다!"
+
+#. ID 10, Page 1, Line 4, Pos (16,14)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"柄杓だ！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"국자다!"
+
+#. ID 10, Page 1, Line 10, Pos (16,14)
+#. Contains choice at line 2 (2 options)
+msgid "\\>　　　　　　　　　 清めますか？"
+msgstr "\\>            몸과 마음을 맑게 할까?"
+
+#. ID 10, Page 1, Line 11, Pos (16,14)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"네\n"
+"아니오"
+
+#. ID 10, Page 1, Line 21, Pos (16,14)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　　　 \\C[6]全回復した！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                \\C[6]모두 회복되었다!"
+
+#. ID 17, Page 1, Line 10, Pos (29,0)
+msgid ""
+"\\$ 　お賽銭はいくらにしますか？(※0円でキャンセル)\n"
+""
+msgstr ""
+"\\$ �궓涎멚궼궋궘귞궸궢귏궥궔갎(겍0�궳긌긿깛긜깑)\n"
+""
+
+#. ID 17, Page 1, Line 21, Pos (29,0)
+#. Contains choice at line 2 (3 options)
+msgid "\\$『\\C[1]\\V[60]円\\C[0]』で大丈夫ですか？"
+msgstr "\\$걑\\C[1]\\V[60]�\\C[0]걒궳묈뤶븎궳궥궔갎"
+

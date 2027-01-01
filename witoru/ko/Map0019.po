@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 55, Page 1, Line 3, Pos (12,11)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 非常口\n"
+"そこの君！１００円くれたらヒントをやるよ？"
+msgstr ""
+"\\>     비상구\n"
+"거기 너! 100불 주면 힌트를 가르쳐주는데, 줄 거야?"
+
+#. ID 55, Page 1, Line 5, Pos (12,11)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"いいよ\n"
+"やだ"
+msgstr ""
+"좋아\n"
+"싫어"
+
+#. ID 55, Page 1, Line 8, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"１００円も持ってないのかい！"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"100불도 없는 거냐!"
+
+#. ID 55, Page 1, Line 11, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"お先真っ暗だねぇ～"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"앞날이 '캄캄'하구만!"
+
+#. ID 55, Page 1, Line 21, Pos (12,11)
+msgid "\\$\\|\\^"
+msgstr "\\$\\|\\^"
+
+#. ID 55, Page 1, Line 23, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"確かに、いただいたよ。"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"돈은 확실히 잘 받았어."
+
+#. ID 55, Page 1, Line 26, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"とりあえず、この世界の入り口の扉から\n"
+"右手法を使って探索してみよう。"
+msgstr ""
+"\\>     비상구\n"
+"우선, 이 세계 입구(문)에서\n"
+"'우수법'을 사용해 탐색해보는 거야."
+
+#. ID 55, Page 1, Line 29, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"右手法を知らない人は調べてみよう！"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"우수법이 뭔지 모르는 사람은 직접 알아보도록!"
+
+#. ID 55, Page 1, Line 32, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"だが、左手法はだめだぞ！絶対！得しないぞ！"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"절대! 좌수법은 쓰지마! 도움 될 거 전혀 없어!"
+
+#. ID 55, Page 2, Line 3, Pos (12,11)
+#. ID 55, Page 3, Line 3, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"明るかったら俺の存在意義ないよね。"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"밝아졌으니까, 내 존재 가치는 이제 없어."
+
+#. ID 55, Page 2, Line 6, Pos (12,11)
+#. ID 55, Page 3, Line 6, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"まあ、がんばって。"
+msgstr ""
+"\\>     비상구\n"
+"\n"
+"그럼, 한 번 잘해보라고."
+

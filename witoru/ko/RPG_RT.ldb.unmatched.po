@@ -1,0 +1,217 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1
+#. ID 8
+#. ID 9
+#. ID 11
+#. ID 12
+msgctxt "actors.name"
+msgid "4호"
+msgstr ""
+
+#. ID 1
+#. ID 2
+#. ID 6
+#. ID 11
+#. ID 12
+msgctxt "actors.title"
+msgid "화염소년"
+msgstr ""
+
+#. ID 1
+#. ID 6
+msgctxt "actors.skill_name"
+msgid "빾돸뢱(S)"
+msgstr ""
+
+#. ID 2
+msgctxt "actors.name"
+msgid "4호  "
+msgstr ""
+
+#. ID 6
+msgctxt "actors.name"
+msgid "베타테스터N4"
+msgstr ""
+
+#. ID 13
+msgctxt "skills.name"
+msgid "- F4 -"
+msgstr ""
+
+#. ID 17
+msgctxt "skills.description"
+msgid "잠시동안 상대방의 움직임을 멈추게 한다. [흑백]"
+msgstr ""
+
+#. ID 23
+msgctxt "skills.name"
+msgid "기관단총-무차별난사-"
+msgstr ""
+
+#. ID 27
+msgctxt "skills.name"
+msgid "기관단총 -난사-"
+msgstr ""
+
+#. ID 37
+msgctxt "skills.name"
+msgid "뮤직 체인지"
+msgstr ""
+
+#. ID 38
+msgctxt "skills.name"
+msgid "뮤직 체인지(X)"
+msgstr ""
+
+#. ID 40
+msgctxt "skills.name"
+msgid "검은 모래 폭풍"
+msgstr ""
+
+#. ID 41
+msgctxt "skills.name"
+msgid "검은 모래 폭풍-사용"
+msgstr ""
+
+#. ID 49
+msgctxt "skills.name"
+msgid "F4"
+msgstr ""
+
+#. ID 63
+msgctxt "skills.description"
+msgid "잠시동안 상대방의 움직임을 멈추게 한다. [백흑]"
+msgstr ""
+
+#. ID 6
+#. ID 103
+#. ID 113
+#. ID 144
+#. ID 179
+#. ID 183
+#. ID 187
+#. ID 193
+#. ID 247
+#. ID 251
+#. ID 262
+#. ID 281
+#. ID 301
+msgctxt "items.name"
+msgid "--------------------"
+msgstr ""
+
+#. ID 34
+msgctxt "items.description"
+msgid "[변환 기술]문어가 된다. 뿅뿅거린다."
+msgstr ""
+
+#. ID 49
+#. ID 90
+msgctxt "items.description"
+msgid "[변환 기술]천연수가 된다. 물과 하나가 되면 가속."
+msgstr ""
+
+#. ID 85
+msgctxt "items.description"
+msgid "[변환 기술]문어로 변한다. 뿅뿅거린다."
+msgstr ""
+
+#. ID 100
+#. ID 250
+msgctxt "items.name"
+msgid "그림자"
+msgstr ""
+
+#. ID 101
+msgctxt "items.name"
+msgid "24_친구의 우정"
+msgstr ""
+
+#. ID 108
+#. ID 109
+#. ID 110
+#. ID 111
+msgctxt "items.description"
+msgid "힘을 지니고 있을 것 같은 구슬. 예쁘게 생겼다."
+msgstr ""
+
+#. ID 186
+msgctxt "items.name"
+msgid "24_친구 사이의 유대"
+msgstr ""
+
+#. ID 248
+msgctxt "items.name"
+msgid "그림자(Re)"
+msgstr ""
+
+#. ID 302
+msgctxt "items.name"
+msgid "철판"
+msgstr ""
+
+#. ID 302
+msgctxt "items.description"
+msgid "철로 만들어진 판때기. 나중에 뭐로 만들어지려나."
+msgstr ""
+
+#. ID 303
+msgctxt "items.name"
+msgid "이노펠스 광석"
+msgstr ""
+
+#. ID 303
+msgctxt "items.description"
+msgid "작렬하는 화염을 연상케 하는 광석. 화염의 힘을 보유"
+msgstr ""
+
+#. ID 7
+msgctxt "enemies.name"
+msgid "다크 4호"
+msgstr ""
+
+#. ID 11
+msgctxt "enemies.name"
+msgid "가면의 주인"
+msgstr ""
+
+#. ID 20
+msgctxt "enemies.name"
+msgid "가면의 주인[H]"
+msgstr ""
+
+#. ID 27
+msgctxt "enemies.name"
+msgid "어둠의 다크4호"
+msgstr ""
+
+#. ID 24
+msgctxt "states.name"
+msgid "???"
+msgstr ""
+
+msgctxt "terms.battle_start"
+msgid "적이 접근해왔다!"
+msgstr ""
+
+msgctxt "terms.shop_sell_select2"
+msgid "\"뭘 팔 건데?\""
+msgstr ""
+
+msgctxt "terms.shop_sell_number2"
+msgid "\"어느 수량만큼 팔고 싶은데?\""
+msgstr ""
+
+msgctxt "terms.shop_sold2"
+msgid "\"고마워!\""
+msgstr ""
+

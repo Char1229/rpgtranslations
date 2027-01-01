@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 32, Pos (1,0)
+#. ID 3, Page 1, Line 42, Pos (1,0)
+#. ID 3, Page 2, Line 29, Pos (1,0)
+#. ID 3, Page 2, Line 39, Pos (1,0)
+msgid ""
+"\\>      재그 아저씨\n"
+"\n"
+"상금은 \\C[5]\\V[148]불\\C[0]일세. 분발하게나."
+msgstr ""
+
+#. ID 3, Page 1, Line 49, Pos (1,0)
+#. ID 3, Page 1, Line 59, Pos (1,0)
+#. ID 3, Page 2, Line 46, Pos (1,0)
+#. ID 3, Page 2, Line 56, Pos (1,0)
+msgid ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 꽤 하는구만."
+msgstr ""
+

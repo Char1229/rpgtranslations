@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 10, Pos (9,36)
+msgid ""
+"\n"
+"あれ、ここまで来れちゃった？対策したのにね。\n"
+"残念だけど、まだエフのかけらは取れないんだ。\n"
+"取れるタイミングになってからまた来てね！"
+msgstr ""
+"\n"
+"Huh? HOW DID YOU GET HERE? Unfortunately for you, \n"
+"you can't possess Fragment of F now.\n"
+"Come back again when you are able to get this!"
+
+#. ID 1, Page 1, Line 14, Pos (9,36)
+msgid ""
+"\n"
+"ちなみに、取れるタイミングは目の前にいる\n"
+"ダーク４号がいなくなってからだよ！じゃあね！"
+msgstr ""
+"\n"
+"For your guidance, that moment is really near.\n"
+"You can obtain it when Dark No.4 is gone!\n"
+"Smell ya later!"
+
+#. ID 1, Page 3, Line 14, Pos (9,36)
+msgid ""
+"\\S[2]\\>　　　　　　 \\<\\C[2]エフの欠片\\C[0]を手に入れた！\\.\n"
+"\n"
+"　何か凄く力を感じる欠片。\\.\\C[2]『Ｆ』\\C[0]の形をしている。"
+msgstr ""
+"\\S[2]\\>     \\_You obtained one of the \\C[2]Fragments of F\\C[0]!\n"
+"\\<\\.\n"
+"    A fragment that bears a devastating power.\\.\n"
+"          It maintains its \\C[2]F\\C[0]-like shape."
+
+#. ID 6, Page 1, Line 12, Pos (9,24)
+#. ID 6, Page 2, Line 12, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　 　　　　　　ここは、エフの間…。"
+msgstr ""
+"\\S[2]\n"
+"             This is the Space of F..."
+
+#. ID 6, Page 1, Line 14, Pos (9,24)
+#. ID 6, Page 2, Line 14, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　　 　\\C[2]『エフのかけら』\\C[0]を知っているか？"
+msgstr ""
+"\\S[2]\n"
+"       \\C[2]Fragments of F\\C[0] are keys for breaking\n"
+" a seal of devastating \"skill\" which are scattered\n"
+"          in four pieces on your \"world\"."
+
+#. ID 6, Page 1, Line 16, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　\\C[2]『エフのかけら』\\C[0]はオマエの世界に散らばった\n"
+"　強力な技の封印を解く鍵となる石版の４つの欠片だ。"
+msgstr ""
+"\\S[2]\n"
+"    Do you know what those \\C[2]Fragments of F\\C[0] are?"
+
+#. ID 6, Page 1, Line 19, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　それを\\C[2]３つ\\C[0]集めたら、またここに来るといい…。\n"
+"　　　　　 　　さればヒントを与えよう。"
+msgstr ""
+
+#. ID 6, Page 1, Line 22, Pos (9,24)
+#. ID 6, Page 2, Line 124, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+" 　　自力で\\C[2]４つ\\C[0]集めてきても、もちろんよいぞ…。"
+msgstr ""
+"\\S[2]\n"
+" If you collect \\C[2]three of them\\C[0], come back later...\n"
+"              I'll provide you hints."
+
+#. ID 6, Page 1, Line 24, Pos (9,24)
+#. ID 6, Page 2, Line 126, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+" 　　　　　　　　　それでは…。"
+msgstr ""
+"\\S[2]\n"
+"    You can also try to collect \\C[2]four fragments\\C[0]\n"
+"                all by yourself..."
+
+#. ID 6, Page 2, Line 16, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　\\C[2]『エフのかけら』\\C[0]はオマエの世界に散らばった\n"
+"　 　　封印を解く鍵となる石版の４つの欠片だ。"
+msgstr ""
+"\\S[2]\n"
+"     Do you know what those \\C[2]Fragments of F\\C[0] is?"
+
+#. ID 6, Page 2, Line 20, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　　　　　　　　 ――おお…！"
+msgstr ""
+"\\S[2]\n"
+"                    ...Ohh...!"
+
+#. ID 6, Page 2, Line 22, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　どうやら、全て集まっているようだな……………！"
+msgstr ""
+"\\S[2]\n"
+"   It seems you've collected all of them......!"
+
+#. ID 6, Page 2, Line 24, Pos (9,24)
+msgid ""
+"\\S[1]\n"
+"\\>　　　　　　　\\<早速、封印を解くぞ！！"
+msgstr ""
+"\\S[1]\n"
+"\\>        \\<I shall break the seal right away!!"
+
+#. ID 6, Page 2, Line 79, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+" 　　　　　　これが\\C[2]『Ｆ４の石版』\\C[0]だ。\n"
+" これで、最強の技\\C[2]『Ｆ４』\\C[0]の封印を解くことができる。"
+msgstr ""
+"\\S[2]\n"
+"              This is the \\C[2]Slate of F\\C[0].\n"
+"By possessing it,seal of \\C[2]F4\\C[0] has finally taken off."
+
+#. ID 6, Page 2, Line 82, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"  しかし、最強の技であると同時にとても危険な技だ。\n"
+" 　　　 そのため、今まで封印されていたのだ。"
+msgstr ""
+"\\S[2]\n"
+" This skill had been sealed because it is the most\n"
+"    powerful and dangerous skill in this world."
+
+#. ID 6, Page 2, Line 85, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+" 　…だが、今のオマエなら十分使いこなせるだろう。"
+msgstr ""
+"\\S[2]\n"
+"         You could use this skill for now."
+
+#. ID 6, Page 2, Line 87, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+" 　　　　　 さぁ…手にして行くんだ。\n"
+" 　お前を待ってる奴が、きっとどこかに居るぞ…！"
+msgstr ""
+"\\S[2]\n"
+"            Now, go on. There's someone\n"
+"      who is waiting for you in somewhere...!"
+
+#. ID 6, Page 2, Line 93, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　　　どうやら、３つ集まったようだな…。\n"
+"　　　　 最後の１つの在り処を教えよう…。"
+msgstr ""
+"\\S[2]\n"
+" It seems you've collected three of them so far...\n"
+"    I'll teach you where the last of them is..."
+
+#. ID 6, Page 2, Line 97, Pos (9,24)
+msgid ""
+"\\S[2]\\C[2]\n"
+"　『瀕死の白蛇見ゆ岩橋を渡り、真実を見よ――。』"
+msgstr ""
+"\\S[2]\\C[2]\n"
+"        Confront with the truth by passing\n"
+"       a stone bridge at White Snake Shoal."
+
+#. ID 6, Page 2, Line 102, Pos (9,24)
+msgid ""
+"\\S[2]\\C[2]\n"
+"　 　　　　 『背後に真実を見よ――。』"
+msgstr ""
+"\\S[2]\\C[2]\n"
+"          Confront with the truth behind."
+
+#. ID 6, Page 2, Line 107, Pos (9,24)
+msgid ""
+"\\S[2]\\C[2]\n"
+"　 『月の山にてタコと合流し、真実を見よ――。』"
+msgstr ""
+"\\S[2]\\C[2]\n"
+"        Confront with the truth by meeting\n"
+"           Octopus at Moonview Mountain."
+
+#. ID 6, Page 2, Line 112, Pos (9,24)
+msgid ""
+"\\S[2]\\C[2]\n"
+"　『偉大なる三角遺跡を探索し、真実を見よ――。』"
+msgstr ""
+"\\S[2]\\C[2]\n"
+"     Confront with the truth by investigating\n"
+"               great triangle ruins."
+
+#. ID 6, Page 2, Line 116, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　　　　　　　――健闘を祈るぞ。\n"
+" 　　　　　　　　　それでは…。"
+msgstr ""
+"\\S[2]\n"
+"                    Good luck.\n"
+"                   Well then..."
+
+#. ID 6, Page 2, Line 121, Pos (9,24)
+msgid ""
+"\\S[2]\n"
+"　　それを\\C[2]３つ\\C[0]集めたら、またここに来るといい…。\n"
+"　　　　　  されば最後のヒントを与えよう。"
+msgstr ""
+
+#. ID 10, Page 2, Line 14, Pos (9,18)
+msgid ""
+"\\S[2]\\>　　　　　　 \\<\\C[2]エフの石版\\C[0]を手に入れた！\\.\n"
+"\n"
+" この世界の最強の技である\\C[2]『Ｆ４』\\C[0]の封印を解く石板。"
+msgstr ""
+"\\S[2]\\>           You possessed the \\C[2]Slate of F\\C[0]!\\.\\<\n"
+"\n"
+"          A slate that breaks the seal of\n"
+"          the most powerful skill, \\C[2]\"F4\"\\C[0]."
+
+#. ID 10, Page 2, Line 19, Pos (9,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 　 \\<更に、最大APが32上昇した！"
+msgstr ""
+"\n"
+"\n"
+"\\>      \\<Plus, max AP has been increased by 32!"
+

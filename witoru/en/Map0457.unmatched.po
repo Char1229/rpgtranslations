@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 758, Pos (15,3)
+#. ID 5, Page 1, Line 805, Pos (15,3)
+#. ID 5, Page 1, Line 851, Pos (15,3)
+#. ID 5, Page 1, Line 908, Pos (15,3)
+#. ID 5, Page 1, Line 965, Pos (15,3)
+msgid ""
+"\\>    A Igamme\n"
+"\n"
+"Hey, THAT'S THE MAXIMUM AMOUNT!\n"
+"ARE YOU SERIOUS?"
+msgstr ""
+

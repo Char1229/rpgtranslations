@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 3, Pos (9,5)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…お！なにか入ってた！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"앗, 뭔가가 들어있다!"
+
+#. ID 4, Page 1, Line 11, Pos (9,5)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　\\<謎の手紙を手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>            \\<수수께끼의 편지를 얻었다!"
+

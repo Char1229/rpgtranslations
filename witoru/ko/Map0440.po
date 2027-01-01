@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 6, Page 1, Line 9, Pos (33,22)
+msgid ""
+"\\> 　カラスマン\n"
+"\n"
+"カ～♪"
+msgstr ""
+"\\>      크로맨\n"
+"\n"
+"까악~"
+
+#. ID 6, Page 2, Line 5, Pos (33,22)
+#. ID 6, Page 3, Line 5, Pos (33,22)
+msgid ""
+"\\> 　カラスマン\n"
+"\n"
+"カ～！？"
+msgstr ""
+"\\>      크로맨\n"
+"\n"
+"까~?!"
+
+#. ID 7, Page 1, Line 9, Pos (14,22)
+#. ID 7, Page 1, Line 18, Pos (14,22)
+msgid ""
+"\n"
+"\n"
+"シャ～～ッシャッシャ！"
+msgstr ""
+"\n"
+"\n"
+"샤~~앗샷샤!"
+
+#. ID 7, Page 1, Line 14, Pos (14,22)
+msgid ""
+"\n"
+"\n"
+"みんなシャド～"
+msgstr ""
+"\n"
+"\n"
+"모두 샤드~"
+
+#. ID 7, Page 1, Line 23, Pos (14,22)
+msgid ""
+"\n"
+"\n"
+"オレは邪道～"
+msgstr ""
+"\n"
+"\n"
+"나는 섀도~"
+

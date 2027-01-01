@@ -1,0 +1,149 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 64, Pos (6,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Kay\n"
+"Nay"
+msgstr ""
+
+#. ID 5, Page 1, Line 104, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 139, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Yeah\n"
+"Nah"
+msgstr ""
+
+#. ID 5, Page 1, Line 113, Pos (13,9)
+#. ID 5, Page 1, Line 148, Pos (13,9)
+msgid ""
+"\\>     Spear\n"
+"\n"
+"\\>\\C[1]<Current collection: \\V[411]KaYen>\n"
+"\\C[0]Thank you so much!"
+msgstr ""
+
+#. ID 6, Page 1, Line 30, Pos (13,6)
+#. ID 6, Page 3, Line 23, Pos (13,6)
+msgid ""
+"\\>     Squid\n"
+"\n"
+"Well, then!"
+msgstr ""
+
+#. ID 6, Page 2, Line 23, Pos (13,6)
+#. ID 6, Page 4, Line 18, Pos (13,6)
+msgid ""
+"\\>     Squid\n"
+"\n"
+"See you next time!\n"
+"We are waiting your patronage!"
+msgstr ""
+
+#. ID 7, Page 1, Line 15, Pos (9,5)
+#. ID 7, Page 2, Line 15, Pos (9,5)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>      \\_B.O.S.S. company song is now playing...\n"
+"\\|\\|\\|\\|\\|\\|\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 24, Pos (9,5)
+#. ID 7, Page 2, Line 24, Pos (9,5)
+msgid ""
+"\\S[13]\n"
+"\\>\n"
+"\\>           \\<B.O.S.S. \\.co.\\S[10] is  \\S[12]so \\S[10]amazing\\.\n"
+"\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 33, Pos (9,5)
+#. ID 7, Page 2, Line 33, Pos (9,5)
+msgid ""
+"\\S[13]\n"
+"\\>\n"
+"\\>        \\<B.O.S.S. \\.co.\\S[10] is\\S[7]  top-notch company\n"
+" \\S[6]    \\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 42, Pos (9,5)
+#. ID 7, Page 2, Line 42, Pos (9,5)
+msgid ""
+"\\>\\S[7]\n"
+"\\>\n"
+"\\>                \\<This\\S[3]\\. is a is a city\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 45, Pos (9,5)
+#. ID 7, Page 2, Line 45, Pos (9,5)
+msgid ""
+"\\>\\S[3]\n"
+"\\>\n"
+"\\>             \\<where your head will spin\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 48, Pos (9,5)
+#. ID 7, Page 2, Line 48, Pos (9,5)
+msgid ""
+"\\>\\S[3]\n"
+"\\>\n"
+"\\>               \\<and \\S[8]lose your sanity\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 56, Pos (9,5)
+msgid ""
+"\\S[3]\n"
+"\\>\n"
+"\\>      \\<Tyoko \\S[10]City \\S[5]is going to rise\\S[7] once again\n"
+"\\|\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 65, Pos (9,5)
+msgid ""
+"\\S[5]\n"
+"\\>\n"
+"    We support revival of Tyoko City and street\n"
+"\\|\\|\\|\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 71, Pos (9,5)
+msgid ""
+"\\S[2]\n"
+"\\>\n"
+"    \\_Rise again, Tyoko City! - B.O.S.S. Company"
+msgstr ""
+
+#. ID 7, Page 2, Line 56, Pos (9,5)
+msgid ""
+"\\S[3]\n"
+"\\>\n"
+"\\>      \\<Tyoko \\S[10]City's \\S[7] life goes on once again\n"
+"\\|\\.\\^"
+msgstr ""
+
+#. ID 7, Page 2, Line 65, Pos (9,5)
+msgid ""
+"\\S[5]\n"
+"\\>\n"
+"     We are a company who revived Tyoko City.\n"
+"\\|\\|\\|\\^"
+msgstr ""
+
+#. ID 7, Page 2, Line 71, Pos (9,5)
+msgid ""
+"\\S[2]\n"
+"\\>\n"
+"    Rise and shine, Tyoko City! - B.O.S.S. Co."
+msgstr ""
+

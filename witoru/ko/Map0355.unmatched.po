@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 64, Pos (6,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"오케이\n"
+"다시 생각"
+msgstr ""
+
+#. ID 5, Page 1, Line 53, Pos (13,9)
+#. ID 5, Page 1, Line 178, Pos (13,9)
+msgid ""
+"\\>     스피어\n"
+"\n"
+"그러면, B.O.S.S.사와 도쿄 시티 거리를\n"
+"잘 부탁드려요!"
+msgstr ""
+
+#. ID 5, Page 1, Line 103, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 133, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"네\n"
+"아니오"
+msgstr ""
+
+#. ID 6, Page 1, Line 25, Pos (13,6)
+msgid ""
+"\\>     오징어\n"
+"\n"
+"새로 들어온 \\C[3]검은 오징어\\C[0]는\n"
+"하는 일을 잘 모르겠으니 직접 물어봐요."
+msgstr ""
+
+#. ID 6, Page 2, Line 22, Pos (13,6)
+#. ID 6, Page 4, Line 18, Pos (13,6)
+msgid ""
+"\\>     오징어\n"
+"\n"
+"그럼 다음에! 이후로도 잘 부탁해요!"
+msgstr ""
+
+#. ID 6, Page 3, Line 19, Pos (13,6)
+msgid ""
+"\\>     오징어\n"
+"\n"
+"새로 들어온 \\C[3]검은 오징어\\C[0]는\n"
+"하는 일을 잘 모르겠어서 직접 물어봐요."
+msgstr ""
+
+#. ID 7, Page 1, Line 15, Pos (9,5)
+#. ID 7, Page 2, Line 15, Pos (9,5)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>       B.O.S.S.사의 CM음악이 나오고 있다...\n"
+"\\|\\|\\|\\|\\|\\|\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 24, Pos (9,5)
+#. ID 7, Page 2, Line 24, Pos (9,5)
+msgid ""
+"\\S[16]\n"
+"\\>\n"
+"\\>             \\<B.O.S.S.\\.사\\S[17]는  \\S[18]굉\\S[10]장하네\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 32, Pos (9,5)
+#. ID 7, Page 2, Line 32, Pos (9,5)
+msgid ""
+"\\S[16]\n"
+"\\>\n"
+"\\>            \\<B.O.S.S.\\.사\\S[19]는  \\S[6]너무 \\S[9]훌륭해\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 40, Pos (9,5)
+#. ID 7, Page 2, Line 40, Pos (9,5)
+msgid ""
+"\\>\\S[19]\n"
+"\\>\n"
+"\\>       \\<머리\\S[3]\\.가 정말 돌\\.아\\.버리는\\. \\S[10]바로 이 도시    \\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 48, Pos (9,5)
+msgid ""
+"\\S[3]\n"
+"\\>\n"
+"\\>           \\<도쿄 \\S[15]시\\S[3]티여\\. 다\\.시\\. 살\\.아나거\\.라\\|\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 56, Pos (9,5)
+msgid ""
+"\\S[5]\n"
+"\\>\n"
+"       우리는 도쿄 시티의 부흥을 응원합니다.\n"
+"\\|\\|\\|\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 62, Pos (9,5)
+#. ID 7, Page 2, Line 62, Pos (9,5)
+msgid ""
+"\\S[2]\n"
+"\\>\n"
+"       도쿄 시티여 날아오르라! \\.-B.O.S.S. 사"
+msgstr ""
+
+#. ID 7, Page 2, Line 48, Pos (9,5)
+msgid ""
+"\\S[3]\n"
+"\\>\n"
+"\\>           \\<도쿄 \\S[15]시\\S[3]티는\\. 다\\.시\\. 살\\.아나간\\.다\\|\\.\\^"
+msgstr ""
+
+#. ID 7, Page 2, Line 56, Pos (9,5)
+msgid ""
+"\\S[5]\n"
+"\\>\n"
+"   우리는 도쿄 시티의 부흥을 일으킨 회사입니다.\n"
+"\\|\\|\\|\\^"
+msgstr ""
+

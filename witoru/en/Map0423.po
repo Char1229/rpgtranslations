@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 2, Line 3, Pos (8,5)
+#. ID 2, Page 3, Line 2, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"ヨッ！やってるカイ～？\n"
+"ここァ～イカの飛行場だべ。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Yo! Wanna try~?\n"
+"Here is~ Squid Flying FiEELd."
+
+#. ID 2, Page 2, Line 6, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"名物『イカッとび』たぁここのことじゃ～！\n"
+"お前さんもイカになれたらええね～？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"'Squid Flying' attraction, here is~\n"
+"Would you want to become a Squid like me?"
+
+#. ID 2, Page 3, Line 5, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"アンタ白いねぇ～！まぶしいねぇ～！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"You are so white~! It's so bright~!"
+
+#. ID 2, Page 3, Line 8, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"そこの出っ張りから飛び立って、\n"
+"名物『イカッとび』楽しんでいってくんろ～。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Just step forward and stand still.\n"
+"Now you can enjoy 'Squid Flying' attraction~"
+
+#. ID 7, Page 1, Line 3, Pos (10,5)
+#. ID 7, Page 2, Line 2, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ここはイカの飛行場だ。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Here's Squid Flying Field."
+
+#. ID 7, Page 1, Line 6, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"ああ、お前もイカだったら、素晴らしい\n"
+"『イカッとび』を楽しめるんだけどなぁ…。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Ah, if you were Squid as well just like me,\n"
+"you would be able to enjoy 'Squid Flying'..."
+
+#. ID 7, Page 2, Line 5, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"お前もイカなら、人生に一度は\n"
+"『イカッとび』を楽しんでおくのがおすすめだ。"
+msgstr ""
+"\\>     Squid\n"
+"Since you are Squid as well, how about \n"
+"enjoying yourself on 'Squid Flying' play \n"
+"at one point in your life?"
+
+#. ID 7, Page 2, Line 8, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"…そこの出っ張りから飛び立つんだ、さぁ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Just stand on there and that's it.\n"
+"Give it a try!"
+

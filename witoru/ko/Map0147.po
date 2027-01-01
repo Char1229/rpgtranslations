@@ -1,0 +1,169 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 130, Page 1, Line 5, Pos (54,10)
+#. ID 150, Page 1, Line 5, Pos (71,12)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　 　 ～　只今開店準備中　～"
+msgstr ""
+"\n"
+"\n"
+"                 ~ 오픈 준비중 ~"
+
+#. ID 131, Page 1, Line 4, Pos (95,13)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"来歓迎～　此処食勧中華街～"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"내빈객  환영~  여기는  먹차이나 거리~"
+
+#. ID 153, Page 1, Line 5, Pos (113,11)
+msgid ""
+"\\>　　 カーン\n"
+"\n"
+"Zzz... \\C[3](うまいよ)"
+msgstr ""
+"\\>       칸\n"
+"\n"
+"Zzz... \\C[3](맛있어)"
+
+#. ID 153, Page 1, Line 8, Pos (113,11)
+msgid ""
+"\\>　　 カーン\n"
+"\n"
+"Zzz... \\C[3](ねむいよ)"
+msgstr ""
+"\\>       칸\n"
+"\n"
+"Zzz... \\C[3](졸려)"
+
+#. ID 157, Page 1, Line 4, Pos (54,14)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ツイニ　開店シタヨ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"드디어  개점했어"
+
+#. ID 157, Page 1, Line 8, Pos (54,14)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ミンナ　開店セールニ　ツラレテキタヨ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"모두  개점 세일을  기다리고 있었어"
+
+#. ID 157, Page 1, Line 12, Pos (54,14)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"オカゲデ　コンナニ　大行列"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"그 떄문에  이렇게  북새통"
+
+#. ID 157, Page 1, Line 16, Pos (54,14)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"チナミニ　移動販売モ　アルミタイダヨ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"참고로  이동 판매상도  생긴 거 같아"
+
+#. ID 157, Page 1, Line 19, Pos (54,14)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"探シテミテネ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"한번  찾아봐"
+
+#. ID 158, Page 1, Line 3, Pos (57,11)
+#. ID 159, Page 1, Line 3, Pos (51,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"さあさあ遂に開店したよ～！寄った寄った～！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"자, 드디어 오픈~! 드루와 드루와~!"
+
+#. ID 158, Page 1, Line 6, Pos (57,11)
+#. ID 159, Page 1, Line 6, Pos (51,11)
+msgid ""
+"\\>　　　イカ\n"
+"今ならなんと、あの伝説のグルメ！\n"
+"ブルーをまとうゲソポテトがたったの８０焔～！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"지금이라면 바로 그 전설적인 음식! 블루를 뿌린\n"
+"오징어다리 감자가, 세상에! 단돈 80불!"
+
+#. ID 158, Page 1, Line 9, Pos (57,11)
+#. ID 159, Page 1, Line 9, Pos (51,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"さぁ～寄った寄った～！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"자~ 드루와 드루와~!"
+
+#. ID 158, Page 2, Line 3, Pos (57,11)
+#. ID 159, Page 2, Line 3, Pos (51,11)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"レアなものいっぱいデパート！遂に開店！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"레어 아이템 디파트먼트! 마침내 오픈!"
+
+#. ID 158, Page 2, Line 6, Pos (57,11)
+#. ID 159, Page 2, Line 6, Pos (51,11)
+msgid ""
+"\\>　　クロイカ\n"
+"今なら我らが大好きＢ級グルメ！\n"
+"ブルーをまとうゲソポテトがたったの８０焔！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"지금이라면 우리가 정말 좋아하는 B급 음식!\n"
+"블루를 뿌린 오징어다리 감자가 단돈 80불!"
+
+#. ID 158, Page 2, Line 9, Pos (57,11)
+#. ID 159, Page 2, Line 9, Pos (51,11)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"みんなおいでね！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"모두 찾아와 줘!"
+

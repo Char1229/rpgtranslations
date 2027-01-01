@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 2, Line 3, Pos (14,21)
+#. ID 18, Page 3, Line 3, Pos (14,21)
+msgid ""
+"\\> Swordern Squid\n"
+"\n"
+"Welcome to Squid Research Gr\\^"
+msgstr ""
+
+#. ID 18, Page 2, Line 9, Pos (14,21)
+#. ID 18, Page 3, Line 9, Pos (14,21)
+msgid ""
+"\\> Swordern Squid\n"
+"\n"
+"Did some Squids let this creature \n"
+"enter this place?"
+msgstr ""
+

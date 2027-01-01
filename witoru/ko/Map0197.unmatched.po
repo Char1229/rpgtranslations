@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 3, Line 19, Pos (1,0)
+#. ID 2, Page 4, Line 4, Pos (1,0)
+#. ID 2, Page 5, Line 4, Pos (1,0)
+msgid ""
+"\\>\\C[4]\n"
+"\\>$n이 세이브 데이터는 현 버전과 호환되지 않습니다!$n\n"
+"\\>     \\C[0]  타이틀 화면으로 돌아갑니다!!!!"
+msgstr ""
+
+#. ID 2, Page 3, Line 38, Pos (1,0)
+msgid ""
+"\\>\\C[2]\n"
+"\\>  $p 이 세이브 파일에 Alpha판의 데이터가 들어있습니다 $p\n"
+"\\>         이 세이브 데이터는 호환되지 않습니다"
+msgstr ""
+
+#. ID 2, Page 3, Line 41, Pos (1,0)
+msgid ""
+"\\>\\C[0]\n"
+"\\> 그래도, 마침 실행은 하셨으니, 아침 공기라도 쐬시지요.\n"
+"\\>\\C[3]          (결정키를 눌러서 종료)"
+msgstr ""
+

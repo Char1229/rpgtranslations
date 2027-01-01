@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 4, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　 　　\\<――ここは\\.\\.\\C[1]\"アルゴンの隠し部屋\"\\C[0]…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>        \\<----여기는 \\.\\.\\C[1]\"아르곤의 숨겨진 방\"\\C[0]..."
+
+#. ID 3, Page 1, Line 6, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　　　　　\\<ああ、\\.\\.なんという天才…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>                 \\<아, \\.\\.이런 천재가..."
+
+#. ID 3, Page 1, Line 8, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　 \\<そんな貴方には\\C[6]特別な景品\\C[0]を与えよう…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>    \\<이런 당신에겐 \\C[6]특별한 경품\\C[0]을 주겠습니다..."
+
+#. ID 3, Page 1, Line 10, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　 　\\<――別の答えの先で待っているぞ…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\> ---\\<저는 다른 정답의 끝에서 기다리고 있겠습니다..."
+

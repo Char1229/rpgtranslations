@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 4, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"心の目で見ろ！"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"마음의 눈으로 봐!"
+
+#. ID 5, Page 1, Line 7, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"真実とは違うものが見えるかも知れない！"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"진실과 다른 것이 보일지도 모르지!"
+
+#. ID 5, Page 1, Line 10, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"存在しないものも見えるかもしれない！"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"존재하지 않는 것이 보일지도 모르지!"
+
+#. ID 5, Page 1, Line 13, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"さらに、未来が見えるかもしれない…"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"게다가 미래도 보일지도 모르지..."
+
+#. ID 5, Page 1, Line 16, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"だから！\\!心の目で見ろ！"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"그러니! \\!마음의 눈으로 봐!"
+

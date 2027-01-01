@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 33, Pos (0,0)
+msgid ""
+"\n"
+" 　　 こうして、四号達はダーク４号に勝利した。"
+msgstr ""
+"\n"
+"Thus, Yongou and his companion defeated Dark No.4."
+
+#. ID 1, Page 1, Line 35, Pos (0,0)
+msgid ""
+"\n"
+"　　 その夜はたんとごちそうを食べたことだろう。"
+msgstr ""
+"\n"
+"   They surely had a sumptuous feast that night."
+
+#. ID 1, Page 1, Line 37, Pos (0,0)
+msgid ""
+"\n"
+" 　　 四号は、その後もぐうたら過ごしていった。"
+msgstr ""
+"\n"
+"  Since then, Yongou has been doing well by being\n"
+"   a lazy person, just like he's being himself."
+
+#. ID 1, Page 1, Line 43, Pos (0,0)
+msgid ""
+"\n"
+"\\> 　　　　　　　 \\<\\S[3]そして、数ヶ月後…。"
+msgstr ""
+"\n"
+"\\>            \\<\\S[3]And, several days later..."
+

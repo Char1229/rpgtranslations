@@ -1,0 +1,185 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 41, Page 1, Line 4, Pos (3,7)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"遠い海の島にいるっぽいですねー。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"It seems it's on that floating island\n"
+"far out at sea-"
+
+#. ID 41, Page 1, Line 9, Pos (3,7)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"あれ、もしかして聞こえてた？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Huh? Did you hear what I said?"
+
+#. ID 42, Page 1, Line 5, Pos (9,9)
+#. ID 42, Page 2, Line 4, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ようこそ！調査隊本部へ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Welqome the research group HQ!"
+
+#. ID 42, Page 1, Line 8, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ここでは、この世界における様々な調査を行っている。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"We are investigating various thing from\n"
+"this world on here."
+
+#. ID 42, Page 1, Line 11, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"そして！今、我らが最も尽力している調査…！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"AND! We are fully committed to...!"
+
+#. ID 42, Page 1, Line 14, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"それは、自然神カハロハカの保護である！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"A operation called \"Protection nature deity\n"
+"[Qa-Ha-Ro-Ha-Qa]\"!"
+
+#. ID 42, Page 1, Line 17, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"しかし！これ以上はまだ…秘密だ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"BUT! More than that is... confidential!"
+
+#. ID 42, Page 2, Line 7, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"って白いの！！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Wait, you are a white one!"
+
+#. ID 42, Page 2, Line 10, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺達はお前達の邪魔をしようとしているわけではない！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"We don't mean to interrupt you!"
+
+#. ID 42, Page 2, Line 13, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"カハロハカは、保護されるべきなのである！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Qa-Ha-Ro-Ha-Qa must be protected!"
+
+#. ID 42, Page 2, Line 16, Pos (9,9)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…くっ…負けるものか！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...Urq... We qan't lose!"
+
+#. ID 43, Page 1, Line 5, Pos (15,11)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"昔は緑色だったんですねー"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"It was green back then-"
+
+#. ID 43, Page 1, Line 10, Pos (15,11)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…聞いたな？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...You heard that."
+
+#. ID 48, Page 1, Line 4, Pos (14,6)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"破壊神とかいう不名誉な名前が…！？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"What a dishonorable name like \n"
+"The Destroyer...?!"
+
+#. ID 48, Page 1, Line 9, Pos (14,6)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"お、おまえ…！聞いてたな！？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Y, you...! You heard that, right?!"
+
+#. ID 50, Page 1, Line 4, Pos (4,12)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"なに、武器を持っているだと…？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"What? Is that holding a weapon...?"
+
+#. ID 50, Page 1, Line 9, Pos (4,12)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…これ、大丈夫だと思うか？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...This, do you think it is a good idea?"
+

@@ -1,0 +1,463 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 105, Page 1, Line 3, Pos (24,37)
+#. ID 106, Page 1, Line 3, Pos (25,37)
+#. ID 107, Page 1, Line 3, Pos (25,36)
+#. ID 108, Page 1, Line 3, Pos (25,35)
+#. ID 109, Page 1, Line 3, Pos (24,35)
+#. ID 110, Page 1, Line 3, Pos (23,35)
+#. ID 111, Page 1, Line 3, Pos (23,36)
+#. ID 112, Page 1, Line 3, Pos (23,37)
+msgid ""
+"\\> 　 　　　　　　 ― ひょっとこ ―\n"
+"\n"
+"\\>かまどの火を竹筒で吹いている「火男」の表情の面。"
+msgstr ""
+
+#. ID 105, Page 1, Line 6, Pos (24,37)
+#. ID 106, Page 1, Line 6, Pos (25,37)
+#. ID 107, Page 1, Line 6, Pos (25,36)
+#. ID 108, Page 1, Line 6, Pos (25,35)
+#. ID 109, Page 1, Line 6, Pos (24,35)
+#. ID 110, Page 1, Line 6, Pos (23,35)
+#. ID 111, Page 1, Line 6, Pos (23,36)
+#. ID 112, Page 1, Line 6, Pos (23,37)
+msgid ""
+"\\> 　 　　　　　　 ― ひょっとこ ―\n"
+"\n"
+"\\>名前はその「火男」から訛っで生まれた説がある。"
+msgstr ""
+
+#. ID 105, Page 1, Line 9, Pos (24,37)
+#. ID 106, Page 1, Line 9, Pos (25,37)
+#. ID 107, Page 1, Line 9, Pos (25,36)
+#. ID 108, Page 1, Line 9, Pos (25,35)
+#. ID 109, Page 1, Line 9, Pos (24,35)
+#. ID 110, Page 1, Line 9, Pos (23,35)
+#. ID 111, Page 1, Line 9, Pos (23,36)
+#. ID 112, Page 1, Line 9, Pos (23,37)
+msgid ""
+"\\> 　 　　　　　　 ― ひょっとこ ―\n"
+"\n"
+"\\>縁起がいいものとされ、「おかめ」と対になっている。"
+msgstr ""
+
+#. ID 113, Page 1, Line 1, Pos (17,33)
+#. ID 114, Page 1, Line 1, Pos (17,32)
+#. ID 116, Page 1, Line 1, Pos (17,31)
+#. ID 117, Page 1, Line 1, Pos (16,31)
+#. ID 118, Page 1, Line 1, Pos (15,31)
+#. ID 119, Page 1, Line 1, Pos (15,32)
+#. ID 120, Page 1, Line 1, Pos (15,33)
+msgid ""
+"― おかめ・おたふく ―\n"
+"丸顔で頬が丸く豊かに張り出している女性の面\n"
+"呼ばれの由来にはいろいろな説がある。"
+msgstr ""
+
+#. ID 113, Page 1, Line 6, Pos (17,33)
+#. ID 114, Page 1, Line 6, Pos (17,32)
+#. ID 115, Page 1, Line 3, Pos (16,33)
+#. ID 116, Page 1, Line 6, Pos (17,31)
+#. ID 117, Page 1, Line 6, Pos (16,31)
+#. ID 118, Page 1, Line 6, Pos (15,31)
+#. ID 119, Page 1, Line 6, Pos (15,32)
+#. ID 120, Page 1, Line 6, Pos (15,33)
+msgid ""
+"\\>　　　　　　　― おかめ(おたふく) ―\n"
+"\n"
+"\\>愛嬌のある、ふくよかな女性の面。"
+msgstr ""
+
+#. ID 113, Page 1, Line 9, Pos (17,33)
+#. ID 114, Page 1, Line 9, Pos (17,32)
+#. ID 115, Page 1, Line 6, Pos (16,33)
+#. ID 116, Page 1, Line 9, Pos (17,31)
+#. ID 117, Page 1, Line 9, Pos (16,31)
+#. ID 118, Page 1, Line 9, Pos (15,31)
+#. ID 119, Page 1, Line 9, Pos (15,32)
+#. ID 120, Page 1, Line 9, Pos (15,33)
+msgid ""
+"\\>　　　　　　　― おかめ(おたふく) ―\n"
+"\n"
+"\\>他にも名前があり、由来も様々である。"
+msgstr ""
+
+#. ID 113, Page 1, Line 12, Pos (17,33)
+#. ID 114, Page 1, Line 12, Pos (17,32)
+#. ID 115, Page 1, Line 9, Pos (16,33)
+#. ID 116, Page 1, Line 12, Pos (17,31)
+#. ID 117, Page 1, Line 12, Pos (16,31)
+#. ID 118, Page 1, Line 12, Pos (15,31)
+#. ID 119, Page 1, Line 12, Pos (15,32)
+#. ID 120, Page 1, Line 12, Pos (15,33)
+msgid ""
+"\\>　　　　　　　― おかめ(おたふく) ―\n"
+"\n"
+"\\>縁起がよく、「ひょっとこ」と対になっている。"
+msgstr ""
+
+#. ID 121, Page 1, Line 3, Pos (32,33)
+#. ID 122, Page 1, Line 3, Pos (31,33)
+#. ID 123, Page 1, Line 3, Pos (31,32)
+#. ID 124, Page 1, Line 3, Pos (31,31)
+#. ID 125, Page 1, Line 3, Pos (32,31)
+#. ID 126, Page 1, Line 3, Pos (33,31)
+#. ID 127, Page 1, Line 3, Pos (33,32)
+#. ID 128, Page 1, Line 3, Pos (33,33)
+msgid ""
+"\\> 　 　　　　　　　 ― オワタ ―\n"
+"\n"
+"\\>＼(^o^)／という形で使われ、本来は万歳を表す顔の面。"
+msgstr ""
+
+#. ID 121, Page 1, Line 6, Pos (32,33)
+#. ID 122, Page 1, Line 6, Pos (31,33)
+#. ID 123, Page 1, Line 6, Pos (31,32)
+#. ID 124, Page 1, Line 6, Pos (31,31)
+#. ID 125, Page 1, Line 6, Pos (32,31)
+#. ID 126, Page 1, Line 6, Pos (33,31)
+#. ID 127, Page 1, Line 6, Pos (33,32)
+#. ID 128, Page 1, Line 6, Pos (33,33)
+msgid ""
+"\\> 　 　　　　　　　 ― オワタ ―\n"
+"\n"
+"\\>今では悲観的な意味でオワってしまった時に使われる。"
+msgstr ""
+
+#. ID 121, Page 1, Line 9, Pos (32,33)
+#. ID 122, Page 1, Line 9, Pos (31,33)
+#. ID 123, Page 1, Line 9, Pos (31,32)
+#. ID 124, Page 1, Line 9, Pos (31,31)
+#. ID 125, Page 1, Line 9, Pos (32,31)
+#. ID 126, Page 1, Line 9, Pos (33,31)
+#. ID 127, Page 1, Line 9, Pos (33,32)
+#. ID 128, Page 1, Line 9, Pos (33,33)
+msgid ""
+"\\> 　 　　　　　　　 ― オワタ ―\n"
+"\n"
+"\\>例文：人生ｵﾜﾀ＼(^o^)／　こんな感じである。"
+msgstr ""
+
+#. ID 129, Page 1, Line 3, Pos (36,25)
+#. ID 130, Page 1, Line 3, Pos (35,25)
+#. ID 131, Page 1, Line 3, Pos (35,24)
+#. ID 132, Page 1, Line 3, Pos (35,23)
+#. ID 133, Page 1, Line 3, Pos (36,23)
+#. ID 134, Page 1, Line 3, Pos (37,23)
+#. ID 135, Page 1, Line 3, Pos (37,24)
+#. ID 136, Page 1, Line 3, Pos (37,25)
+msgid ""
+"\\> 　 　　　　　― つるニハ○○ムし ―\n"
+"\n"
+"\\>文字で描かれた老人のような顔の面。"
+msgstr ""
+
+#. ID 129, Page 1, Line 6, Pos (36,25)
+#. ID 130, Page 1, Line 6, Pos (35,25)
+#. ID 131, Page 1, Line 6, Pos (35,24)
+#. ID 132, Page 1, Line 6, Pos (35,23)
+#. ID 133, Page 1, Line 6, Pos (36,23)
+#. ID 134, Page 1, Line 6, Pos (37,23)
+#. ID 135, Page 1, Line 6, Pos (37,24)
+#. ID 136, Page 1, Line 6, Pos (37,25)
+msgid ""
+"\\> 　 　　　　　― つるニハ○○ムし ―\n"
+"\n"
+"\\>文字絵という文字遊びの中の一種である。"
+msgstr ""
+
+#. ID 129, Page 1, Line 9, Pos (36,25)
+#. ID 130, Page 1, Line 9, Pos (35,25)
+#. ID 131, Page 1, Line 9, Pos (35,24)
+#. ID 132, Page 1, Line 9, Pos (35,23)
+#. ID 133, Page 1, Line 9, Pos (36,23)
+#. ID 134, Page 1, Line 9, Pos (37,23)
+#. ID 135, Page 1, Line 9, Pos (37,24)
+#. ID 136, Page 1, Line 9, Pos (37,25)
+msgid ""
+"\\> 　 　　　　　― つるニハ○○ムし ―\n"
+"\n"
+"\\>他には「へのへのもへじ」というものがある。"
+msgstr ""
+
+#. ID 129, Page 2, Line 3, Pos (36,25)
+#. ID 130, Page 2, Line 3, Pos (35,25)
+#. ID 131, Page 2, Line 3, Pos (35,24)
+#. ID 132, Page 2, Line 3, Pos (35,23)
+#. ID 133, Page 2, Line 3, Pos (36,23)
+#. ID 134, Page 2, Line 3, Pos (37,23)
+#. ID 135, Page 2, Line 3, Pos (37,24)
+#. ID 136, Page 2, Line 3, Pos (37,25)
+msgid ""
+"\\> 　 　　　　 　― へのへのもへじ ―\n"
+"\n"
+"\\>文字で描かれた不思議な趣の顔の面。"
+msgstr ""
+
+#. ID 129, Page 2, Line 6, Pos (36,25)
+#. ID 130, Page 2, Line 6, Pos (35,25)
+#. ID 131, Page 2, Line 6, Pos (35,24)
+#. ID 132, Page 2, Line 6, Pos (35,23)
+#. ID 133, Page 2, Line 6, Pos (36,23)
+#. ID 134, Page 2, Line 6, Pos (37,23)
+#. ID 135, Page 2, Line 6, Pos (37,24)
+#. ID 136, Page 2, Line 6, Pos (37,25)
+msgid ""
+"\\> 　 　　　　 　― へのへのもへじ ―\n"
+"\n"
+"\\>文字絵という文字遊びの中の一種である。"
+msgstr ""
+
+#. ID 129, Page 2, Line 9, Pos (36,25)
+#. ID 130, Page 2, Line 9, Pos (35,25)
+#. ID 131, Page 2, Line 9, Pos (35,24)
+#. ID 132, Page 2, Line 9, Pos (35,23)
+#. ID 133, Page 2, Line 9, Pos (36,23)
+#. ID 134, Page 2, Line 9, Pos (37,23)
+#. ID 135, Page 2, Line 9, Pos (37,24)
+#. ID 136, Page 2, Line 9, Pos (37,25)
+msgid ""
+"\\> 　 　　　　 　― へのへのもへじ ―\n"
+"\n"
+"\\>他には「つるニハ○○ムし」というものがある。"
+msgstr ""
+
+#. ID 137, Page 1, Line 3, Pos (24,13)
+#. ID 138, Page 1, Line 3, Pos (23,13)
+#. ID 139, Page 1, Line 3, Pos (23,12)
+#. ID 140, Page 1, Line 3, Pos (23,11)
+#. ID 141, Page 1, Line 3, Pos (24,11)
+#. ID 142, Page 1, Line 3, Pos (25,12)
+#. ID 143, Page 1, Line 3, Pos (25,13)
+#. ID 144, Page 1, Line 3, Pos (25,11)
+msgid ""
+"\\> 　 　　　　　　 　　 ― 顔 ―\n"
+"\n"
+"\\>顔の面である。"
+msgstr ""
+
+#. ID 137, Page 1, Line 6, Pos (24,13)
+#. ID 138, Page 1, Line 6, Pos (23,13)
+#. ID 139, Page 1, Line 6, Pos (23,12)
+#. ID 140, Page 1, Line 6, Pos (23,11)
+#. ID 141, Page 1, Line 6, Pos (24,11)
+#. ID 142, Page 1, Line 6, Pos (25,12)
+#. ID 143, Page 1, Line 6, Pos (25,13)
+#. ID 144, Page 1, Line 6, Pos (25,11)
+msgid ""
+"\\> 　 　　　　　　 　　 ― 顔 ―\n"
+"\n"
+"\\>分かる人には分かる、「顔」です。"
+msgstr ""
+
+#. ID 137, Page 1, Line 9, Pos (24,13)
+#. ID 138, Page 1, Line 9, Pos (23,13)
+#. ID 139, Page 1, Line 9, Pos (23,12)
+#. ID 140, Page 1, Line 9, Pos (23,11)
+#. ID 141, Page 1, Line 9, Pos (24,11)
+#. ID 142, Page 1, Line 9, Pos (25,12)
+#. ID 143, Page 1, Line 9, Pos (25,13)
+#. ID 144, Page 1, Line 9, Pos (25,11)
+msgid ""
+"\\> 　 　　　　　　 　　 ― 顔 ―\n"
+"\n"
+"\\>ほら、こうしている間に、あなたの顔も…。"
+msgstr ""
+
+#. ID 145, Page 1, Line 3, Pos (16,17)
+#. ID 146, Page 1, Line 3, Pos (17,17)
+#. ID 147, Page 1, Line 3, Pos (17,16)
+#. ID 148, Page 1, Line 3, Pos (17,15)
+#. ID 149, Page 1, Line 3, Pos (16,15)
+#. ID 150, Page 1, Line 3, Pos (15,15)
+#. ID 151, Page 1, Line 3, Pos (15,16)
+#. ID 152, Page 1, Line 3, Pos (15,17)
+msgid ""
+"\\> 　 　　　　　　 ― 顰(しかみ) ―\n"
+"\n"
+"\\>鬼の形相をした、おどろおどろしい面。"
+msgstr ""
+
+#. ID 145, Page 1, Line 6, Pos (16,17)
+#. ID 146, Page 1, Line 6, Pos (17,17)
+#. ID 147, Page 1, Line 6, Pos (17,16)
+#. ID 148, Page 1, Line 6, Pos (17,15)
+#. ID 149, Page 1, Line 6, Pos (16,15)
+#. ID 150, Page 1, Line 6, Pos (15,15)
+#. ID 151, Page 1, Line 6, Pos (15,16)
+#. ID 152, Page 1, Line 6, Pos (15,17)
+msgid ""
+"\\> 　 　　　　　　 ― 顰(しかみ) ―\n"
+"\n"
+"\\>そもそも、暴威をふるう鬼の面そのものである。"
+msgstr ""
+
+#. ID 145, Page 1, Line 9, Pos (16,17)
+#. ID 146, Page 1, Line 9, Pos (17,17)
+#. ID 147, Page 1, Line 9, Pos (17,16)
+#. ID 148, Page 1, Line 9, Pos (17,15)
+#. ID 149, Page 1, Line 9, Pos (16,15)
+#. ID 150, Page 1, Line 9, Pos (15,15)
+#. ID 151, Page 1, Line 9, Pos (15,16)
+#. ID 152, Page 1, Line 9, Pos (15,17)
+msgid ""
+"\\> 　 　　　　　　 ― 顰(しかみ) ―\n"
+"\n"
+"\\>まさにしかめっ面。それ以上の表情にも見えるが…。"
+msgstr ""
+
+#. ID 153, Page 1, Line 3, Pos (32,17)
+#. ID 154, Page 1, Line 3, Pos (33,17)
+#. ID 155, Page 1, Line 3, Pos (33,16)
+#. ID 156, Page 1, Line 3, Pos (33,15)
+#. ID 157, Page 1, Line 3, Pos (32,15)
+#. ID 158, Page 1, Line 3, Pos (31,15)
+#. ID 159, Page 1, Line 3, Pos (31,16)
+#. ID 160, Page 1, Line 3, Pos (31,17)
+msgid ""
+"\\> 　 　　　　　　 　― 大泣き ―\n"
+"\n"
+"\\>エモーショナルな趣のある、大泣きしている人の面。"
+msgstr ""
+
+#. ID 153, Page 1, Line 6, Pos (32,17)
+#. ID 154, Page 1, Line 6, Pos (33,17)
+#. ID 155, Page 1, Line 6, Pos (33,16)
+#. ID 156, Page 1, Line 6, Pos (33,15)
+#. ID 157, Page 1, Line 6, Pos (32,15)
+#. ID 158, Page 1, Line 6, Pos (31,15)
+#. ID 159, Page 1, Line 6, Pos (31,16)
+#. ID 160, Page 1, Line 6, Pos (31,17)
+msgid ""
+"\\> 　 　　　　　　 　― 大泣き ―\n"
+"\n"
+"\\>何が悲しくて、彼はここまで大泣きしているのか？"
+msgstr ""
+
+#. ID 153, Page 1, Line 9, Pos (32,17)
+#. ID 154, Page 1, Line 9, Pos (33,17)
+#. ID 155, Page 1, Line 9, Pos (33,16)
+#. ID 156, Page 1, Line 9, Pos (33,15)
+#. ID 157, Page 1, Line 9, Pos (32,15)
+#. ID 158, Page 1, Line 9, Pos (31,15)
+#. ID 159, Page 1, Line 9, Pos (31,16)
+#. ID 160, Page 1, Line 9, Pos (31,17)
+msgid ""
+"\\> 　 　　　　　　 　― 大泣き ―\n"
+"\n"
+"\\>いや、本当は泣いていないのかも…？"
+msgstr ""
+
+#. ID 153, Page 2, Line 3, Pos (32,17)
+msgid ""
+"\\> 　 　　　　　　― 素晴らしい顔 ―\n"
+"\n"
+"\\>とある「素晴らしい顔」を真似している人の面。"
+msgstr ""
+
+#. ID 153, Page 2, Line 6, Pos (32,17)
+msgid ""
+"\\> 　 　　　　　　― 素晴らしい顔 ―\n"
+"\n"
+"\\>なんか単純に変な表情になってしまっている。"
+msgstr ""
+
+#. ID 153, Page 2, Line 9, Pos (32,17)
+msgid ""
+"\\> 　 　　　　　　― 素晴らしい顔 ―\n"
+"\n"
+"\\>この顔について気になった人は調べてみよう！"
+msgstr ""
+
+#. ID 161, Page 1, Line 3, Pos (12,25)
+#. ID 162, Page 1, Line 3, Pos (13,25)
+#. ID 163, Page 1, Line 3, Pos (13,24)
+#. ID 164, Page 1, Line 3, Pos (13,23)
+#. ID 165, Page 1, Line 3, Pos (12,23)
+#. ID 166, Page 1, Line 3, Pos (11,23)
+#. ID 167, Page 1, Line 3, Pos (11,24)
+#. ID 168, Page 1, Line 3, Pos (11,25)
+msgid ""
+"\\> 　 　　　　　　 ― てんてけ丸 ―\n"
+"\n"
+"\\>みんな大好き！伝説の「てんてけ丸」の顔の面だよ！"
+msgstr ""
+
+#. ID 161, Page 1, Line 6, Pos (12,25)
+#. ID 162, Page 1, Line 6, Pos (13,25)
+#. ID 163, Page 1, Line 6, Pos (13,24)
+#. ID 164, Page 1, Line 6, Pos (13,23)
+#. ID 165, Page 1, Line 6, Pos (12,23)
+#. ID 166, Page 1, Line 6, Pos (11,23)
+#. ID 167, Page 1, Line 6, Pos (11,24)
+#. ID 168, Page 1, Line 6, Pos (11,25)
+msgid ""
+"\\> 　 　　　　　　 ― てんてけ丸 ―\n"
+"\n"
+"\\>マイナー過ぎて誰も知らないし、ネットでも見かけない！"
+msgstr ""
+
+#. ID 161, Page 1, Line 9, Pos (12,25)
+#. ID 162, Page 1, Line 9, Pos (13,25)
+#. ID 163, Page 1, Line 9, Pos (13,24)
+#. ID 164, Page 1, Line 9, Pos (13,23)
+#. ID 165, Page 1, Line 9, Pos (12,23)
+#. ID 166, Page 1, Line 9, Pos (11,23)
+#. ID 167, Page 1, Line 9, Pos (11,24)
+#. ID 168, Page 1, Line 9, Pos (11,25)
+msgid ""
+"\\> 　 　　　　　　 ― てんてけ丸 ―\n"
+"\n"
+"\\>というか、そもそもそんなもの無い。"
+msgstr ""
+
+#. ID 169, Page 1, Line 3, Pos (25,43)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"祭りじゃ祭りじゃぁぁぁ！！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"축제다!! 축제야아아아!!"
+
+#. ID 169, Page 1, Line 6, Pos (25,43)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"色々なおめんを見ていきなされぇ～！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"여러 가면도 살펴보고 가셔~!"
+
+#. ID 169, Page 1, Line 9, Pos (25,43)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"俺たち自信作の、巨大な御面でお祭り騒ぎじゃ～！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"우리가 자랑스러워 하는, 거대 가면\n"
+"축제 소동이니~!"
+
+#. ID 169, Page 1, Line 12, Pos (25,43)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"踊れ～ェ！踊れぇ～ィ！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"춤춰라아~! 춤추자아!"
+

@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 7, Pos (30,16)
+#. Contains choice at line 3 (2 options)
+#. ID 1, Page 1, Line 23, Pos (30,16)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>                  \\_\\C[4]** WARNING **\\C[0]\n"
+"\\> Ticket(s) you are holding will be gone. Proceed?"
+msgstr ""
+
+#. ID 1, Page 1, Line 9, Pos (30,16)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 25, Pos (30,16)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 382, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 395, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 408, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 421, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 434, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 447, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 460, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+#. ID 14, Page 1, Line 473, Pos (28,4)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>Yes\n"
+"\\>No"
+msgstr ""
+

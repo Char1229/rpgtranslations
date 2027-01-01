@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 7, Page 1, Line 3, Pos (11,8)
+msgid ""
+"\\>　　　四号\n"
+"ここから飛び下りれば外に出れそうだ！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"여기서 뛰어내리면 아래층까지 \n"
+"갈 수 있겠는데?"
+
+#. ID 7, Page 1, Line 8, Pos (11,8)
+#. Contains choice at line 2 (3 options)
+msgid "飛び降りる?"
+msgstr "뛰어내릴까?"
+
+#. ID 7, Page 1, Line 9, Pos (11,8)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"イエス\n"
+"ノー\n"
+"どうせ死ぬからやめる"
+msgstr ""
+"예스\n"
+"노\n"
+"뛰어내리면 죽으니까 관두자"
+
+#. ID 7, Page 1, Line 28, Pos (11,8)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"出れた……！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"빠져나왔다..."
+
+#. ID 7, Page 1, Line 41, Pos (11,8)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ギャーーオ！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"끄아악!!"
+
+#. ID 7, Page 1, Line 44, Pos (11,8)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"足がーーー!\\.足がぁぁぁーーーーー!!!"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"다리가! \\.다리가아아아아아!!!"
+
+#. ID 7, Page 1, Line 58, Pos (11,8)
+msgid ""
+"\\>　　　四号\n"
+"死ぬわけねーだろ！\\!\n"
+"ここ２階だぞ！"
+msgstr ""
+"\\>      4호\n"
+"죽을 리가 없잖아!\\!\n"
+"여긴 2층이라고!"
+

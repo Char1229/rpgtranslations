@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 33, Pos (1,0)
+#. ID 3, Page 1, Line 44, Pos (1,0)
+#. ID 3, Page 1, Line 55, Pos (1,0)
+#. ID 3, Page 1, Line 67, Pos (1,0)
+#. ID 3, Page 2, Line 29, Pos (1,0)
+#. ID 3, Page 2, Line 40, Pos (1,0)
+#. ID 3, Page 2, Line 51, Pos (1,0)
+#. ID 3, Page 2, Line 63, Pos (1,0)
+msgid ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"Final prize is \\C[5]\\V[148]KaYen\\C[0]. \n"
+"Try harder."
+msgstr ""
+
+#. ID 3, Page 1, Line 91, Pos (1,0)
+#. ID 3, Page 1, Line 103, Pos (1,0)
+#. ID 3, Page 1, Line 115, Pos (1,0)
+#. ID 3, Page 1, Line 127, Pos (1,0)
+#. ID 3, Page 1, Line 140, Pos (1,0)
+#. ID 3, Page 1, Line 153, Pos (1,0)
+#. ID 3, Page 1, Line 166, Pos (1,0)
+#. ID 3, Page 1, Line 179, Pos (1,0)
+#. ID 3, Page 1, Line 192, Pos (1,0)
+#. ID 3, Page 2, Line 87, Pos (1,0)
+#. ID 3, Page 2, Line 99, Pos (1,0)
+#. ID 3, Page 2, Line 111, Pos (1,0)
+#. ID 3, Page 2, Line 123, Pos (1,0)
+#. ID 3, Page 2, Line 136, Pos (1,0)
+#. ID 3, Page 2, Line 149, Pos (1,0)
+#. ID 3, Page 2, Line 162, Pos (1,0)
+#. ID 3, Page 2, Line 175, Pos (1,0)
+#. ID 3, Page 2, Line 188, Pos (1,0)
+msgid ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"Final prize is \\C[5]\\V[148]KaYen\\C[0]. \n"
+"Great job."
+msgstr ""
+
+#. ID 3, Page 1, Line 162, Pos (1,0)
+#. ID 3, Page 2, Line 158, Pos (1,0)
+msgid ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"\\C[2]\\V[122] times\\C[0]!\n"
+"Oooh, you are a god of shield...!"
+msgstr ""
+
+#. ID 3, Page 1, Line 175, Pos (1,0)
+#. ID 3, Page 2, Line 171, Pos (1,0)
+msgid ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"\\C[2]\\V[122] times\\C[0]! I don't have \n"
+"much to say at this point...!"
+msgstr ""
+
+#. ID 3, Page 1, Line 188, Pos (1,0)
+#. ID 3, Page 2, Line 184, Pos (1,0)
+msgid ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"\\C[2]\\V[122] times\\C[0] or more!\n"
+"I... I will consider this as 10M..."
+msgstr ""
+
+#. ID 3, Page 1, Line 206, Pos (1,0)
+#. ID 3, Page 2, Line 202, Pos (1,0)
+msgid "\\$\\.\\.\\.\\^"
+msgstr ""
+

@@ -1,0 +1,829 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 2, Line 3, Pos (10,10)
+#. ID 5, Page 3, Line 3, Pos (10,10)
+msgid ""
+"\\>　 　？？？\n"
+"\n"
+"どもう私は"
+msgstr ""
+"\\>          Sha\n"
+"\n"
+"Sha"
+
+#. ID 5, Page 2, Line 8, Pos (10,10)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[2]ギャーです"
+msgstr ""
+"\\>         ? ? ?\n"
+"\n"
+"Hello I'm"
+
+#. ID 5, Page 2, Line 13, Pos (10,10)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"\\S[3]ギョーです"
+msgstr ""
+"\\>          Gya\n"
+"\n"
+"Gya"
+
+#. ID 5, Page 2, Line 18, Pos (10,10)
+#. ID 5, Page 3, Line 18, Pos (10,10)
+msgid ""
+"\\>　　 ピョー\n"
+"\n"
+"ピョーです"
+msgstr ""
+
+#. ID 5, Page 2, Line 23, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[4]シャーです"
+msgstr ""
+"\\>          Gyo\n"
+"\n"
+"Gyo"
+
+#. ID 5, Page 2, Line 28, Pos (10,10)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[3]ギャー\\^"
+msgstr ""
+"\\>          Pyo\n"
+"\n"
+"Pyo"
+
+#. ID 5, Page 2, Line 33, Pos (10,10)
+msgid ""
+"\\> ギャー・ギョー\n"
+"\n"
+"\\S[3]\\>ギャー・\\<ギョー\\^"
+msgstr ""
+"\\>          Gya\n"
+"\n"
+"\\S[2]Gya\\^"
+
+#. ID 5, Page 2, Line 38, Pos (10,10)
+msgid ""
+"\\>ギャー･Ｇ･ピョー\n"
+"\n"
+"\\S[3]\\>ギャー・ギョー・\\<ピョー\\^"
+msgstr ""
+"\\>        Gya Gyo\n"
+"\n"
+"\\S[2]\\>Gya\\< Gyo\\^"
+
+#. ID 5, Page 2, Line 43, Pos (10,10)
+msgid ""
+"\\>　  G.G.P.S.\n"
+"\n"
+"\\S[3]\\>ギャー・ギョー・ピョー・\\<シャー\\^"
+msgstr ""
+"\\>       Gya G Pyo\n"
+"\n"
+"\\S[2]\\>Gya Gyo\\< Pyo\\^"
+
+#. ID 5, Page 2, Line 48, Pos (10,10)
+msgid ""
+"\\>　  ＧＧＰＳ\n"
+"\n"
+"\\S[3]\\>ギャー・ギョー・ピョー・シャー\\<です！"
+msgstr ""
+"\\>       \\_G.G.P.S.\n"
+"\n"
+"\\S[2]\\>Gya Gyo Pyo\\< Sha\\^"
+
+#. ID 5, Page 2, Line 53, Pos (10,10)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[2]名前が長くて"
+msgstr ""
+"\\>          GGPS\n"
+"\n"
+"\\S[2]\\>Gya Gyo Pho Sha\\<!"
+
+#. ID 5, Page 2, Line 58, Pos (10,10)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"\\S[3]ごんめさない！"
+msgstr ""
+"\\>          Pyo\n"
+"\n"
+"Sorry for"
+
+#. ID 5, Page 2, Line 63, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[4]・・・・？"
+msgstr ""
+"\\>          Gyo\n"
+"\n"
+"having such a long name!"
+
+#. ID 5, Page 2, Line 68, Pos (10,10)
+msgid ""
+"\\>　　 ピョー\n"
+"\n"
+"\\S[3]すいまんせ！"
+msgstr ""
+"\\>          Sha\n"
+"\n"
+"...?"
+
+#. ID 5, Page 2, Line 73, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[3]にんほごへなたで・・・・"
+msgstr ""
+"\\>          Pyo\n"
+"\n"
+"Sry"
+
+#. ID 5, Page 2, Line 78, Pos (10,10)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"\\S[3]ほとんにすまんせん！"
+msgstr ""
+"\\>          Sha\n"
+"\n"
+"4 not gud at speaking"
+
+#. ID 5, Page 2, Line 83, Pos (10,10)
+msgid ""
+"\\>　 　シャー\n"
+"\n"
+"\\S[3]ではきまえす！"
+msgstr ""
+"\\>          Gyo\n"
+"\n"
+"I'm really sorry!"
+
+#. ID 5, Page 3, Line 8, Pos (10,10)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"ギャーです"
+msgstr ""
+"\\>         ? ? ?\n"
+"\n"
+"Thank you"
+
+#. ID 5, Page 3, Line 13, Pos (10,10)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"ギョーです"
+msgstr ""
+"\\>         Gyani\n"
+"\n"
+"I am a man"
+
+#. ID 5, Page 3, Line 23, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"シャーです"
+msgstr ""
+"\\>         Goyou\n"
+"\n"
+"I am Goyou"
+
+#. ID 5, Page 3, Line 28, Pos (10,10)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[2]ギャー\\^"
+msgstr ""
+"\\>         Inpyo\n"
+"\n"
+"This is Inpyo"
+
+#. ID 5, Page 3, Line 33, Pos (10,10)
+msgid ""
+"\\> ギャー・ギョー\n"
+"\n"
+"\\S[2]\\>ギャー・\\<ギョー\\^"
+msgstr ""
+"\\>         Gyani\n"
+"\n"
+"Gya \\^"
+
+#. ID 5, Page 3, Line 38, Pos (10,10)
+msgid ""
+"\\>ギャー･Ｇ･ピョー\n"
+"\n"
+"\\S[2]\\>ギャー・ギョー・\\<ピョー\\^"
+msgstr ""
+"\\>        Gya Gyo\n"
+"\n"
+"\\>Gya \\<Gyo \\^"
+
+#. ID 5, Page 3, Line 43, Pos (10,10)
+msgid ""
+"\\>　  G.G.P.S.\n"
+"\n"
+"\\S[2]\\>ギャー・ギョー・ピョー・\\<シャー\\^"
+msgstr ""
+"\\>       \\_G.G. Pyo\n"
+"\n"
+"\\>Gya Gyo \\<Pyo\\^"
+
+#. ID 5, Page 3, Line 48, Pos (10,10)
+msgid ""
+"\\>　  ＧＧＰＳ\n"
+"\n"
+"\\S[2]\\>ギャー・ギョー・ピョー・シャー\\<です！"
+msgstr ""
+"\\>       \\_G.G.P.S.\n"
+"\n"
+"\\>Gya Gyo Pyo\\<sha\\^"
+
+#. ID 5, Page 3, Line 53, Pos (10,10)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"名前が長くて"
+msgstr ""
+"\\>          GGPS\n"
+"\n"
+"\\>Gya Gyo Pyo\\< Sha"
+
+#. ID 5, Page 3, Line 58, Pos (10,10)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"ごんめさない！"
+msgstr ""
+"\\>         Gyani\n"
+"\n"
+"Sorry for"
+
+#. ID 5, Page 3, Line 63, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"・・・・？"
+msgstr ""
+"\\>         Goyou\n"
+"\n"
+"Having such a long name"
+
+#. ID 5, Page 3, Line 68, Pos (10,10)
+msgid ""
+"\\>　　 ピョー\n"
+"\n"
+"すいまんせ！"
+msgstr ""
+"\\>          Sha\n"
+"\n"
+"\\S[4]...?"
+
+#. ID 5, Page 3, Line 73, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"にんほごへなたで・・・・"
+msgstr ""
+"\\>         Inpyo\n"
+"\n"
+"Sorry"
+
+#. ID 5, Page 3, Line 78, Pos (10,10)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"ほとんにすまんせん！"
+msgstr ""
+"\\>          Sha\n"
+"\n"
+"I lack of linguistic ability..."
+
+#. ID 5, Page 3, Line 83, Pos (10,10)
+msgid ""
+"\\>　 　シャー\n"
+"\n"
+"ではきまえす！"
+msgstr ""
+"\\>         Goyou\n"
+"\n"
+"So sorry!"
+
+#. ID 5, Page 4, Line 4, Pos (10,10)
+msgid ""
+"\\>　 　　　？？？\n"
+"\n"
+"どもう私は"
+msgstr "Hello, I am"
+
+#. ID 5, Page 4, Line 9, Pos (10,10)
+msgid ""
+"\\>　　　　 ギャー\n"
+"\n"
+"ギャーです"
+msgstr "Gya"
+
+#. ID 5, Page 4, Line 14, Pos (10,10)
+msgid ""
+"\\>　　 　　ギョー\n"
+"\n"
+"ギョーです"
+msgstr "Gyo"
+
+#. ID 5, Page 4, Line 19, Pos (10,10)
+msgid ""
+"\\>　　　　 ピョー\n"
+"\n"
+"ピョーです"
+msgstr "Pyo"
+
+#. ID 5, Page 4, Line 24, Pos (10,10)
+msgid ""
+"\\>　　　　 シャー\n"
+"\n"
+"シャーです"
+msgstr "Sha"
+
+#. ID 5, Page 4, Line 29, Pos (10,10)
+msgid ""
+"\\>　　　　 ギャー\n"
+"\n"
+"\\S[2]ギャー\\^"
+msgstr "Gya Gyo Pyo Sha!"
+
+#. ID 5, Page 4, Line 34, Pos (10,10)
+msgid ""
+"\\> 　　ギャー・ギョー\n"
+"\n"
+"\\S[2]\\>ギャー・\\<ギョー\\^"
+msgstr "Sorry for having such a"
+
+#. ID 5, Page 4, Line 39, Pos (10,10)
+msgid ""
+"\\>　　ギャー･Ｇ･ピョー\n"
+"\n"
+"\\S[2]\\>ギャー・ギョー・\\<ピョー\\^"
+msgstr "Long name!"
+
+#. ID 5, Page 4, Line 44, Pos (10,10)
+msgid ""
+"\\>　　　  G.G.P.S.\n"
+"\n"
+"\\S[2]\\>ギャー・ギョー・ピョー・\\<シャー\\^"
+msgstr "....?"
+
+#. ID 5, Page 4, Line 49, Pos (10,10)
+msgid ""
+"\\>　　　  ＧＧＰＳ\n"
+"\n"
+"\\S[2]\\>ギャー・ギョー・ピョー・シャー\\<です！"
+msgstr "Oh, sorry!"
+
+#. ID 5, Page 4, Line 54, Pos (10,10)
+msgid ""
+"\\>　　　　 ピョー\n"
+"\n"
+"名前が長くて"
+msgstr "I'm gonna leave!"
+
+#. ID 5, Page 4, Line 59, Pos (10,10)
+msgid ""
+"\\>　　　　 ギョー\n"
+"\n"
+"ごんめさない！"
+msgstr ""
+
+#. ID 5, Page 4, Line 64, Pos (10,10)
+msgid ""
+"\\>　　　　 シャー\n"
+"\n"
+"・・・・？"
+msgstr ""
+
+#. ID 5, Page 4, Line 69, Pos (10,10)
+msgid ""
+"\\>　　 　　ピョー\n"
+"\n"
+"すいまんせ！"
+msgstr ""
+
+#. ID 5, Page 4, Line 74, Pos (10,10)
+msgid ""
+"\\>　　　　 シャー\n"
+"\n"
+"にんほごへなたで・・・・"
+msgstr ""
+
+#. ID 5, Page 4, Line 79, Pos (10,10)
+msgid ""
+"\\>　　　　 ギョー\n"
+"\n"
+"ほとんにすまんせん！"
+msgstr ""
+
+#. ID 5, Page 4, Line 84, Pos (10,10)
+msgid ""
+"\\>　 　　　ピョー\n"
+"\n"
+"ではきまえす！"
+msgstr ""
+
+#. ID 5, Page 5, Line 3, Pos (10,10)
+msgid ""
+"\\>　 　？？？\n"
+"\n"
+"ありがとう"
+msgstr ""
+
+#. ID 5, Page 5, Line 8, Pos (10,10)
+msgid ""
+"\\>　　 \\_Gyaに\n"
+"\n"
+"\\S[2]私は男です"
+msgstr ""
+
+#. ID 5, Page 5, Line 13, Pos (10,10)
+msgid ""
+"\\>　　  五葉\n"
+"\n"
+"\\S[3]私は五葉です"
+msgstr ""
+
+#. ID 5, Page 5, Line 18, Pos (10,10)
+msgid ""
+"\\>　　インピョ\n"
+"\n"
+"これはピョです"
+msgstr ""
+
+#. ID 5, Page 5, Line 23, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[4]シャー"
+msgstr ""
+
+#. ID 5, Page 5, Line 28, Pos (10,10)
+msgid ""
+"\\>　　 \\_Gyaに\n"
+"\n"
+"\\S[3]Gya \\^"
+msgstr ""
+
+#. ID 5, Page 5, Line 33, Pos (10,10)
+msgid ""
+"\\>  ギャー・ギョ\n"
+"\n"
+"\\S[3]\\>Gya \\<Gyo \\^"
+msgstr ""
+
+#. ID 5, Page 5, Line 38, Pos (10,10)
+msgid ""
+"\\>　　G.G. Pyo\n"
+"\n"
+"\\S[3]\\>Gya Gyo \\<Pyo\\^"
+msgstr ""
+
+#. ID 5, Page 5, Line 43, Pos (10,10)
+msgid ""
+"\\>　  G.G.P.S.\n"
+"\n"
+"\\S[3]\\>Gya Gyo Pyo\\<sha\\^"
+msgstr ""
+
+#. ID 5, Page 5, Line 48, Pos (10,10)
+msgid ""
+"\\>　  　GGPS\n"
+"\n"
+"\\S[3]\\>Gya Gyo Pyosha\\<です"
+msgstr ""
+
+#. ID 5, Page 5, Line 53, Pos (10,10)
+msgid ""
+"\\>　　 \\_Gyaに\n"
+"\n"
+"\\S[2]名前が長い"
+msgstr ""
+
+#. ID 5, Page 5, Line 58, Pos (10,10)
+msgid ""
+"\\>　　  五葉\n"
+"\n"
+"\\S[3]ごめんなさい"
+msgstr ""
+
+#. ID 5, Page 5, Line 63, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[4]...？"
+msgstr ""
+
+#. ID 5, Page 5, Line 68, Pos (10,10)
+msgid ""
+"\\>　　インピョ\n"
+"\n"
+"\\S[3]ごめんなさい"
+msgstr ""
+
+#. ID 5, Page 5, Line 73, Pos (10,10)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[3]私は日本語が苦手です..."
+msgstr ""
+
+#. ID 5, Page 5, Line 78, Pos (10,10)
+msgid ""
+"\\>　　  五葉\n"
+"\n"
+"\\S[3]本当にごめんなさい！"
+msgstr ""
+
+#. ID 5, Page 5, Line 83, Pos (10,10)
+msgid ""
+"\\>　 　シャー\n"
+"\n"
+"\\S[3]その後、それは消えます！"
+msgstr ""
+
+#. ID 5, Page 6, Line 3, Pos (10,10)
+msgid ""
+"\\>　 　　　？？？\n"
+"\n"
+"ありがとう"
+msgstr ""
+
+#. ID 5, Page 6, Line 8, Pos (10,10)
+msgid ""
+"\\>　　　　 \\_Gyaに\n"
+"\n"
+"私は男です"
+msgstr ""
+
+#. ID 5, Page 6, Line 13, Pos (10,10)
+msgid ""
+"\\>　　　　  五葉\n"
+"\n"
+"私は五葉です"
+msgstr ""
+
+#. ID 5, Page 6, Line 18, Pos (10,10)
+msgid ""
+"\\>　　　　インピョ\n"
+"\n"
+"これはピョです"
+msgstr ""
+
+#. ID 5, Page 6, Line 23, Pos (10,10)
+msgid ""
+"\\>　　　　 シャー\n"
+"\n"
+"シャー"
+msgstr ""
+
+#. ID 5, Page 6, Line 28, Pos (10,10)
+msgid ""
+"\\>　　 　　\\_Gyaに\n"
+"\n"
+"\\S[2]Gya \\^"
+msgstr ""
+
+#. ID 5, Page 6, Line 33, Pos (10,10)
+msgid ""
+"\\>  　　ギャー・ギョ\n"
+"\n"
+"\\S[2]\\>Gya \\<Gyo \\^"
+msgstr ""
+
+#. ID 5, Page 6, Line 38, Pos (10,10)
+msgid ""
+"\\>　　　　G.G. Pyo\n"
+"\n"
+"\\S[2]\\>Gya Gyo \\<Pyo\\^"
+msgstr ""
+
+#. ID 5, Page 6, Line 43, Pos (10,10)
+msgid ""
+"\\>　 　　 G.G.P.S.\n"
+"\n"
+"\\S[2]\\>Gya Gyo Pyo\\<sha\\^"
+msgstr ""
+
+#. ID 5, Page 6, Line 48, Pos (10,10)
+msgid ""
+"\\>　  　　　GGPS\n"
+"\n"
+"\\S[2]\\>Gya Gyo Pyosha\\<です"
+msgstr ""
+
+#. ID 5, Page 6, Line 53, Pos (10,10)
+msgid ""
+"\\>　　　　インピョ\n"
+"\n"
+"名前が長い"
+msgstr ""
+
+#. ID 5, Page 6, Line 58, Pos (10,10)
+msgid ""
+"\\>　　 　　 五葉\n"
+"\n"
+"ごめんなさい"
+msgstr ""
+
+#. ID 5, Page 6, Line 63, Pos (10,10)
+msgid ""
+"\\>　　　　 シャー\n"
+"\n"
+"...？"
+msgstr ""
+
+#. ID 5, Page 6, Line 68, Pos (10,10)
+msgid ""
+"\\>　　　　インピョ\n"
+"\n"
+"ごめんなさい"
+msgstr ""
+
+#. ID 5, Page 6, Line 73, Pos (10,10)
+msgid ""
+"\\>　　　　 シャー\n"
+"\n"
+"私は日本語が苦手です..."
+msgstr ""
+
+#. ID 5, Page 6, Line 78, Pos (10,10)
+msgid ""
+"\\>　　 　　 五葉\n"
+"\n"
+"本当にごめんなさい！"
+msgstr ""
+
+#. ID 5, Page 6, Line 83, Pos (10,10)
+msgid ""
+"\\>　　　　インピョ\n"
+"\n"
+"その後、それは消えます！"
+msgstr ""
+
+#. ID 5, Page 7, Line 1, Pos (10,10)
+msgid "どもう私は"
+msgstr ""
+
+#. ID 5, Page 7, Line 2, Pos (10,10)
+msgid "ギャーです"
+msgstr ""
+
+#. ID 5, Page 7, Line 3, Pos (10,10)
+msgid "ギョーです"
+msgstr ""
+
+#. ID 5, Page 7, Line 4, Pos (10,10)
+msgid "ピョーです"
+msgstr ""
+
+#. ID 5, Page 7, Line 5, Pos (10,10)
+msgid "シャーです"
+msgstr ""
+
+#. ID 5, Page 7, Line 6, Pos (10,10)
+msgid "ギャー・ギョー・ピョー・シャーです！"
+msgstr ""
+
+#. ID 5, Page 7, Line 7, Pos (10,10)
+msgid "名前が長くて"
+msgstr ""
+
+#. ID 5, Page 7, Line 8, Pos (10,10)
+msgid "ごんめさない！"
+msgstr ""
+
+#. ID 5, Page 7, Line 9, Pos (10,10)
+msgid "・・・・？"
+msgstr ""
+
+#. ID 5, Page 7, Line 10, Pos (10,10)
+msgid "すいまんせ！"
+msgstr ""
+
+#. ID 5, Page 7, Line 11, Pos (10,10)
+msgid "にんほごへなたで・・・・"
+msgstr ""
+
+#. ID 5, Page 7, Line 12, Pos (10,10)
+msgid "ほとんにすまんせん！"
+msgstr ""
+
+#. ID 5, Page 7, Line 13, Pos (10,10)
+msgid "ではきまえす！"
+msgstr ""
+
+#. ID 9, Page 1, Line 4, Pos (16,20)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"僕の名前はイン・スノッド・セクト！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"My name is In Snod Sect!"
+
+#. ID 9, Page 1, Line 7, Pos (16,20)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"スノッドって呼んでくれたら嬉しいな！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"Just call me Snoddy!"
+
+#. ID 9, Page 2, Line 1, Pos (16,20)
+msgid "僕の名前はイン・セクト！"
+msgstr ""
+"My name is Insect!\n"
+"The real name is Insnoctsect!\n"
+"You can call me 'Snoct'!"
+
+#. ID 9, Page 2, Line 2, Pos (16,20)
+msgid "ホントの名前はイン・スノッド・セクト！"
+msgstr ""
+
+#. ID 9, Page 2, Line 3, Pos (16,20)
+msgid "スノッドって呼んでね！"
+msgstr ""
+
+#. ID 21, Page 1, Line 4, Pos (7,16)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"…ああ、ドラ・ム・カーンさ。"
+msgstr ""
+"\\>     \\_Cann\n"
+"\n"
+"...Ah. Dru M. Caan."
+
+#. ID 21, Page 1, Line 7, Pos (7,16)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"…ほっといてくれる？すごく眠いんだ。"
+msgstr ""
+"\\>     \\_Cann\n"
+"\n"
+"...Can you leave me alone? I'm sleepy."
+
+#. ID 21, Page 2, Line 2, Pos (7,16)
+msgid "…ああ、ドラ・ム・カーンでーすえ。"
+msgstr "...Ah. Dru M. Caan."
+
+#. ID 21, Page 2, Line 3, Pos (7,16)
+msgid "…ほっといてくれ。"
+msgstr "...Can you leave me alone? I'm sleepy."
+
+#. ID 22, Page 1, Line 4, Pos (23,12)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"よう、俺の名前はア・イガンメだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Oh, my name is A Igamme."
+
+#. ID 22, Page 1, Line 7, Pos (23,12)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"夢ン中でもよろしくな？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Is he having a fun time?"
+
+#. ID 22, Page 2, Line 1, Pos (23,12)
+msgid "俺の名前はア・イガンメだ。"
+msgstr "My name is A Igamme."
+
+#. ID 22, Page 2, Line 2, Pos (23,12)
+msgid "ワケあって目は一つなんだ。よろしくな？"
+msgstr "I have ocellus only. Good to see you."
+

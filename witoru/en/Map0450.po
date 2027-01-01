@@ -1,0 +1,178 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 1, Line 3, Pos (23,9)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"受付は右のイカです。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"For information about this facility,\n"
+"ask to right Squid, instead."
+
+#. ID 2, Page 1, Line 6, Pos (23,9)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"あくまで、イカンバンなのです。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"I'm just a sign, in all respects."
+
+#. ID 3, Page 1, Line 3, Pos (26,9)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ようこそ、マイカホテルへ。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Welcome to Sky Sqraper Hotel."
+
+#. ID 3, Page 1, Line 6, Pos (26,9)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　イカ\n"
+"一泊400焔です。泊まりますか？"
+msgstr ""
+"\\>     Squid\n"
+"The hotel costs 400 KaYens per night."
+
+#. ID 3, Page 1, Line 8, Pos (26,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>Check in\n"
+"\\>Nevermind"
+
+#. ID 3, Page 1, Line 15, Pos (26,9)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 3, Page 1, Line 19, Pos (26,9)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"1名様、405号室ご案内でーす！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"You may enter to room 405, sir."
+
+#. ID 3, Page 1, Line 31, Pos (26,9)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"お金が足りないですね…。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Your financial situation\n"
+"hinders using the hotel..."
+
+#. ID 10, Page 1, Line 3, Pos (18,14)
+#. ID 10, Page 2, Line 3, Pos (18,14)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"『ブルーをまとうゲソポテト』って知ってるか？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Have you ever heard Blue Crusted Tentacle Potato?"
+
+#. ID 10, Page 1, Line 6, Pos (18,14)
+#. ID 10, Page 2, Line 6, Pos (18,14)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"めちゃくちゃ美味しいみたいだぜ？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Doesn't it look tasty?"
+
+#. ID 10, Page 2, Line 9, Pos (18,14)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"しかも1Fで移動販売してるみたいだぜ？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It seems that we got a door-to-door salesman\n"
+"who sells that food on 1st floor of this building."
+
+#. ID 10, Page 2, Line 12, Pos (18,14)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"最高かよ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"That's great!"
+
+#. ID 11, Page 1, Line 3, Pos (30,20)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ここで寝ると、なんかすごい夢を見るんだよなぁ…"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It seems I have something awesome dreams\n"
+"everytime I sleep in this hotel."
+
+#. ID 11, Page 1, Line 6, Pos (30,20)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"毎回なんだ、しかしなんでだろなぁ…"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Every single time. Why does that?"
+
+#. ID 15, Page 1, Line 3, Pos (5,11)
+#. ID 15, Page 1, Line 13, Pos (5,11)
+msgid ""
+"\\>　　ステイカ\n"
+"\n"
+"クックックック…"
+msgstr ""
+
+#. ID 15, Page 1, Line 6, Pos (5,11)
+msgid ""
+"\\>　　ステイカ\n"
+"\n"
+"ホテルに泊まるイカのこと…\n"
+"なんて呼ぶか知ってるカイ…？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Hehehe..."
+
+#. ID 15, Page 1, Line 10, Pos (5,11)
+msgid ""
+"\\>　　ステイカ\n"
+"\n"
+"ホテルイカ(英:Lodginidae)だぜ…"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Do you know what you call a squid who\n"
+"heads home with a speed of thunderbolt?"
+

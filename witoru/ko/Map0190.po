@@ -1,0 +1,124 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"ひまだねー"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"한산하군."
+
+#. ID 5, Page 1, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"たのしいこと　ないかなー"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"재미있는 거, 뭐 없으려나."
+
+#. ID 5, Page 2, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"やっぱり　ひまだねー"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"역시 한산하네."
+
+#. ID 5, Page 2, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"もっとたのしいこと　ないかなー"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"더 신나는 거, 뭐 없으려나."
+
+#. ID 5, Page 3, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"これが　たたみしーるど…！！"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"이것이, 바로 다다미 실드...!"
+
+#. ID 5, Page 3, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"かっこいい！！！"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"멋있어!!!"
+
+#. ID 5, Page 4, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"どうせきみには　おらをきれないだよ"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"어쩌피 넌 날 밸 수 없겠지."
+
+#. ID 5, Page 5, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"おら　ぶーしゃんぺい"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"난 부샹베이."
+
+#. ID 5, Page 5, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"ゆるくいこうねー"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"좋아, 느긋하게 가는 거야!"
+
+#. ID 5, Page 6, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"…ハァ～"
+msgstr ""
+
+#. ID 5, Page 6, Line 8, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"このいえ　なにもなさすぎだ"
+msgstr ""
+"\\>    부샹베이\n"
+"\n"
+"이 집은 너무 심하게 비어있잖아."
+
+#. ID 5, Page 6, Line 12, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"ハァ～…"
+msgstr ""
+

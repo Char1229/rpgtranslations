@@ -1,0 +1,551 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 23, Pos (18,1)
+#. ID 66, Page 1, Line 19, Pos (1,1)
+msgid ""
+"\\>      \\C[4]???\\C[0]\n"
+"\n"
+"? ? ? ? ?"
+msgstr ""
+
+#. ID 3, Page 1, Line 101, Pos (18,1)
+#. ID 66, Page 1, Line 76, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Have at you!\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 132, Pos (18,1)
+#. ID 66, Page 1, Line 98, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Destroy...! \\.I'll take everything from \n"
+"you until there's nothing left...!\\.\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 138, Pos (18,1)
+#. ID 66, Page 1, Line 104, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Have at you!!\\.\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 154, Pos (18,1)
+#. ID 66, Page 1, Line 112, Pos (1,1)
+msgid ""
+"\\>      ???\n"
+"Waaaaaait a sec!!!\n"
+"I'm on the scene from Shadow Mountain\n"
+"once more!"
+msgstr ""
+
+#. ID 3, Page 1, Line 181, Pos (18,1)
+#. ID 66, Page 1, Line 135, Pos (1,1)
+msgid ""
+"\\>    Kagerou\n"
+"You are just beating a dead horse!!\n"
+"Do you still cling to eliminating\n"
+"Yongou?"
+msgstr ""
+
+#. ID 3, Page 1, Line 211, Pos (18,1)
+#. ID 66, Page 1, Line 149, Pos (1,1)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"\\S[5]We'd better incinerate\n"
+"a pile of scrap metal, am I right...?"
+msgstr ""
+
+#. ID 3, Page 1, Line 265, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"\\C[3](Hmm...! I guess I don't have\n"
+"any options but fight against him!)"
+msgstr ""
+
+#. ID 3, Page 1, Line 271, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"...\\. ... \\.Well then,\n"
+"if that's so, ey?"
+msgstr ""
+
+#. ID 3, Page 1, Line 275, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Yeah, everyone, stay calm first!"
+msgstr ""
+
+#. ID 3, Page 1, Line 278, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"We could not solve anything with\n"
+"this kind of atmosphere!"
+msgstr ""
+
+#. ID 3, Page 1, Line 291, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Anyway... That's it..."
+msgstr ""
+
+#. ID 3, Page 1, Line 294, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"No matter how hard I think, I can't \n"
+"come to a conclusion but challenge you!"
+msgstr ""
+
+#. ID 3, Page 1, Line 298, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Oh, definitely!"
+msgstr ""
+
+#. ID 3, Page 1, Line 301, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Artificial human, weapon, gun..."
+msgstr ""
+
+#. ID 3, Page 1, Line 304, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"revealing his dark side for stabbing\n"
+"me in the back and whatever it is..."
+msgstr ""
+
+#. ID 3, Page 1, Line 308, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"This must be a fate of Kaen Boy,\n"
+"at any rate!"
+msgstr ""
+
+#. ID 3, Page 1, Line 312, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"No matter what challenge I face,\n"
+"everything will be alright!"
+msgstr ""
+
+#. ID 3, Page 1, Line 316, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"All I have to do is having sunshine in\n"
+"my heart and bearing it!"
+msgstr ""
+
+#. ID 3, Page 1, Line 320, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"...Then,"
+msgstr ""
+
+#. ID 3, Page 1, Line 323, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"Hey, red dude! I haven't introduced \n"
+"myself! If you ask me, I'm the true\n"
+"Kaen Boy of Kaen Viliage!"
+msgstr ""
+
+#. ID 3, Page 1, Line 329, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Forth generation of Kaen Families,\n"
+"Kaen Yongou!"
+msgstr ""
+
+#. ID 3, Page 1, Line 333, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"There's no opponent I can't defeat!"
+msgstr ""
+
+#. ID 3, Page 1, Line 336, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"Therefore, in any event,\n"
+"you will be fallen into my hands!"
+msgstr ""
+
+#. ID 3, Page 1, Line 343, Pos (18,1)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"Impressive! It was the most excellent\n"
+"quote I've ever heard since we met!"
+msgstr ""
+
+#. ID 3, Page 1, Line 348, Pos (18,1)
+msgid ""
+"\\>    Kagerou\n"
+"Hey there pile of scrap metal and\n"
+"binocular mirror! We'll make you\n"
+"grovel in the dust to us!"
+msgstr ""
+
+#. ID 3, Page 1, Line 355, Pos (18,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Ahaha, that's funny!!"
+msgstr ""
+
+#. ID 3, Page 1, Line 358, Pos (18,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"It'll be the best and last showdown!"
+msgstr ""
+
+#. ID 3, Page 1, Line 364, Pos (18,1)
+#. ID 66, Page 1, Line 225, Pos (1,1)
+msgid ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"F I G H T  M E !  \\.F I G H T  M E !\\."
+msgstr ""
+
+#. ID 3, Page 1, Line 367, Pos (18,1)
+msgid ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"J U S T  B E  E L I M I N A T E D !\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 373, Pos (18,1)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Well, Shall we start?"
+msgstr ""
+
+#. ID 3, Page 1, Line 380, Pos (18,1)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"Yeah!"
+msgstr ""
+
+#. ID 3, Page 1, Line 395, Pos (18,1)
+#. Contains choice at line 2 (3 options)
+#. ID 5, Page 1, Line 8, Pos (0,0)
+#. Contains choice at line 2 (3 options)
+msgid "A battle will begin. Are you prepared?"
+msgstr ""
+
+#. ID 3, Page 1, Line 396, Pos (18,1)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Yes\n"
+"No\n"
+"Skip the battle"
+msgstr ""
+
+#. ID 3, Page 1, Line 418, Pos (18,1)
+#. ID 5, Page 1, Line 408, Pos (0,0)
+#. ID 5, Page 1, Line 598, Pos (0,0)
+#. ID 66, Page 2, Line 20, Pos (1,1)
+msgid ""
+"\n"
+"    In that case, let's head back to the room."
+msgstr ""
+
+#. ID 5, Page 1, Line 9, Pos (0,0)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Yes\n"
+"No\n"
+"Skip the fight"
+msgstr ""
+
+#. ID 5, Page 1, Line 557, Pos (0,0)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"Hey, Yongou, why don't we take this \n"
+"chance to run for our lives?"
+msgstr ""
+
+#. ID 5, Page 1, Line 562, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"No, this is just a big picture\n"
+"of our ultimate destiny...!"
+msgstr ""
+
+#. ID 5, Page 1, Line 567, Pos (0,0)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"WHAAAAAAAT~~~~~!!!!!!"
+msgstr ""
+
+#. ID 5, Page 1, Line 577, Pos (0,0)
+msgid ""
+"\n"
+"And the next day, Yongou and his house\n"
+"were completely vanished without a \n"
+"single trace..."
+msgstr ""
+
+#. ID 66, Page 1, Line 22, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"I'm gonna make myself crystal clear.\n"
+"My name is \\C[4]Dark No.4-Type.4\\C[0]."
+msgstr ""
+
+#. ID 66, Page 1, Line 32, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+" Hee hee, Dark Pttf... Type.4 AHAHAHA!"
+msgstr ""
+
+#. ID 66, Page 1, Line 35, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"...Even if you say somethin' \n"
+"like that, you know. \n"
+"You've been tailing me in my dream."
+msgstr ""
+
+#. ID 66, Page 1, Line 39, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"What the hell are you? A stalker?"
+msgstr ""
+
+#. ID 66, Page 1, Line 46, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I was NOT born to be such a thing\n"
+"just in order to do something \n"
+"like that!"
+msgstr ""
+
+#. ID 66, Page 1, Line 52, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"I'll... eliminate you...!!"
+msgstr ""
+
+#. ID 66, Page 1, Line 57, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I'm an \\C[4]artificial human\\C[0] who \n"
+"was designed in order to \n"
+"make you cease to exist!"
+msgstr ""
+
+#. ID 66, Page 1, Line 64, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"HEY! Even for Kaen Viliage, Aren't you \n"
+"supposed to know what you should do\n"
+"and what you shouldn't?"
+msgstr ""
+
+#. ID 66, Page 1, Line 68, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"...Anyway, did I do somethin' wro\\.\\^"
+msgstr ""
+
+#. ID 66, Page 1, Line 82, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"JUSTWAITASECNOW!\n"
+"Put that gun down first and talk!\n"
+"Where did you get that gun, anyway?!"
+msgstr ""
+
+#. ID 66, Page 1, Line 86, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"Definitely!\\. Definitely I've been being \n"
+"a lazy guy for the past few years; \n"
+"however, that's about all!"
+msgstr ""
+
+#. ID 66, Page 1, Line 94, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...I can't bear the sight of you...\\.\\.\\^"
+msgstr ""
+
+#. ID 66, Page 1, Line 124, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"A Shadow...\\^"
+msgstr ""
+
+#. ID 66, Page 1, Line 127, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Ka... Kagerou?!"
+msgstr ""
+
+#. ID 66, Page 1, Line 139, Pos (1,1)
+msgid ""
+"\\>    Kagerou\n"
+"You've lulled us into a false \n"
+"sense of security and after \n"
+"such a long time..."
+msgstr ""
+
+#. ID 66, Page 1, Line 143, Pos (1,1)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"you just tried to stab us\n"
+"in the back, huh?"
+msgstr ""
+
+#. ID 66, Page 1, Line 160, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Now I'm NOT a pile of \n"
+"scrap metal anymore!!!"
+msgstr ""
+
+#. ID 66, Page 1, Line 164, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I've even improved my ultimate weapon,\n"
+"\\C[6]Mirrier\\C[0] and it has evolved\n"
+"better than before!"
+msgstr ""
+
+#. ID 66, Page 1, Line 171, Pos (1,1)
+msgid ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"I  \\.M U S T  \\.D E F E A T  \n"
+"\\.N o .  4 !"
+msgstr ""
+
+#. ID 66, Page 1, Line 175, Pos (1,1)
+#. ID 66, Page 1, Line 228, Pos (1,1)
+msgid ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"J U S T  B E  E L I M I N A T E D !        \\^"
+msgstr ""
+
+#. ID 66, Page 1, Line 182, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"...\\. ...\\. Guys, stay calm now!"
+msgstr ""
+
+#. ID 66, Page 1, Line 186, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"No matter how hard I think, I couldn't \n"
+"come to a conclusion but fight you!"
+msgstr ""
+
+#. ID 66, Page 1, Line 190, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"...Well then,"
+msgstr ""
+
+#. ID 66, Page 1, Line 195, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"I'm forth generation of Kaen Families,\n"
+"Kaen Yongou!"
+msgstr ""
+
+#. ID 66, Page 1, Line 199, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"No matter what challenge I face,\n"
+"everything will be alright!"
+msgstr ""
+
+#. ID 66, Page 1, Line 203, Pos (1,1)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"All I have to do is to have sunshine\n"
+"in my heart and endure!"
+msgstr ""
+
+#. ID 66, Page 1, Line 211, Pos (1,1)
+msgid ""
+"\\>    Kagerou\n"
+"\n"
+"I'll make you grovel in the dust \n"
+"to my companion!"
+msgstr ""
+
+#. ID 66, Page 1, Line 218, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Ahaha, that's funny!!\n"
+"It will be the best and last showdown!"
+msgstr ""
+
+#. ID 66, Page 2, Line 7, Pos (1,1)
+#. Choice (2 options)
+msgid ""
+"Challenge him\n"
+"Do not challenge him"
+msgstr ""
+
+#. ID 66, Page 2, Line 13, Pos (1,1)
+msgid ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...Yeah, okay then.\n"
+"You'd better to be prepared next time."
+msgstr ""
+

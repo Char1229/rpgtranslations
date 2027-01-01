@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 1, Line 3, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[4]\n"
+"やあぁ　\\.ボクだよぉ　\\.謎マンだよぉ"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[4]\n"
+"Heey \\.It's mee, \\.Mystery Maan."
+
+#. ID 9, Page 1, Line 6, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[4]\n"
+"ボクはぁ　\\.この世界をぉ"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[4]\n"
+"I wiill \\."
+
+#. ID 9, Page 1, Line 58, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[4]\n"
+"したいんだぁ……！"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[4]\n"
+"This woorld...!"
+
+#. ID 9, Page 1, Line 62, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[6]\n"
+"……………\\S[4]ふーん？"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[6]\n"
+"........\\S[4]Huh?"
+
+#. ID 9, Page 1, Line 66, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[4]しかしオメーよォ？\\.　どう見てもよォ？ \\.\n"
+"カラフルじゃないよなァ？"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[4]But yoou... \\.Obvioussly? \\.\n"
+"You haven't changed colorful, Riight?"
+
+#. ID 9, Page 1, Line 69, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[4]カラフルじゃないヤツがァ \\.\n"
+"…ボクに話しかけるんじゃないよぉ？"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[4]Anyone who isn't coloorized \\.\n"
+"...don't even try to talk me agaain."
+
+#. ID 9, Page 1, Line 72, Pos (3,8)
+msgid ""
+"\\> 　　謎マン\n"
+"\\S[6]……\\S[4]こんどからぁ　\\.気をつけてねぇ \\.\n"
+"カラフルになってぇ　\\.また来てねぇ"
+msgstr ""
+"\\>  Mystery Man\n"
+"\\S[6]...... \\S[4]I'll let you \\.off the hoook.\\.\n"
+"Visit me later \\.if you want to be \n"
+"coloorized."
+

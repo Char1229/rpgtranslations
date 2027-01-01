@@ -1,0 +1,863 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 6, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"ようよう、クロイカだぜ。コイン券って知ってるか？"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"Hey, I'm Black Squid. Do you know\n"
+"anything about Coin Ticket?"
+
+#. ID 3, Page 1, Line 9, Pos (6,6)
+#. ID 3, Page 1, Line 231, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"凄い価値があるみたいで復興のために回収してるんだぜ。"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"Since it has a very high value,\n"
+"we are currently collecting those\n"
+"for reviving this street."
+
+#. ID 3, Page 1, Line 12, Pos (6,6)
+#. ID 3, Page 1, Line 234, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"…だが、それだけじゃ面白くない！"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"...But, if that's what it's all about,\n"
+"it ain't no fun!"
+
+#. ID 3, Page 1, Line 15, Pos (6,6)
+#. ID 3, Page 1, Line 237, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"きっと、だーれも持ってきてくれない！"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"Nobody will give us the ticket!"
+
+#. ID 3, Page 1, Line 18, Pos (6,6)
+#. ID 3, Page 1, Line 240, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"だから、ちょっとした遊びができるようにしたぜ！"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"So, we made those something... more entertaining!"
+
+#. ID 3, Page 1, Line 21, Pos (6,6)
+#. ID 3, Page 1, Line 243, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"コイン券一枚につき、抽選ができるんだ。"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"One draw for each Coin Tickets."
+
+#. ID 3, Page 1, Line 24, Pos (6,6)
+#. ID 3, Page 1, Line 246, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"なんとハズレ無し！しかも全部現金で交換してやるぜ。"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"No losing ticket! With 100% cash!"
+
+#. ID 3, Page 1, Line 27, Pos (6,6)
+#. ID 3, Page 1, Line 249, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"確率に関しては、そこの壁の紙を見てくれ。"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"Check 'Odds Table' on there for more info."
+
+#. ID 3, Page 1, Line 30, Pos (6,6)
+#. ID 3, Page 1, Line 252, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"ちなみに、持てるお金の上限は999999焔だ。"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"Note that the maximum amount of\n"
+"money you can carry is 999999KaYens."
+
+#. ID 3, Page 1, Line 33, Pos (6,6)
+#. ID 3, Page 1, Line 255, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"それ以上は不思議な力で消滅するから気をつけろよ？"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"If you try to have more than that,\n"
+"those extra money will be disappeared\n"
+"by mysterious force, so remember what I said!"
+
+#. ID 3, Page 1, Line 36, Pos (6,6)
+#. ID 3, Page 1, Line 258, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"じゃ、よろしくー！"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"Then, good luck!"
+
+#. ID 3, Page 1, Line 43, Pos (6,6)
+#. Contains choice at line 2 (3 options)
+msgid "\\>クロイカだぜ。どうした？"
+msgstr "Hey, I'm Black Squid. What do you want?"
+
+#. ID 3, Page 1, Line 44, Pos (6,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>コイン券で抽選する\n"
+"\\>説明を聞く\n"
+"\\>やめる"
+msgstr ""
+"\\>Exchange Coin Ticket with cash\n"
+"\\>Can you explain how it works?\n"
+"\\>Nevermind"
+
+#. ID 3, Page 1, Line 53, Pos (6,6)
+#. Contains choice at line 2 (3 options)
+msgid "\\>コイン券で抽選するぜ！　\\C[1]所持数:\\V[148]\\C[0]"
+msgstr "\\>I'll exchange those with money!\\C[1] left:\\V[148]\\C[0]"
+
+#. ID 3, Page 1, Line 54, Pos (6,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>使う\n"
+"\\>連続で使う(Xで途中キャンセル)\n"
+"\\>やめる"
+msgstr ""
+"\\>Draw\n"
+"\\>Consecutive draw(X to cancel)\n"
+"\\>Nevermind"
+
+#. ID 3, Page 1, Line 75, Pos (6,6)
+#. ID 3, Page 1, Line 87, Pos (6,6)
+msgid "コイン券がないよ！"
+msgstr "You don't have any Coin Tickets!"
+
+#. ID 3, Page 1, Line 217, Pos (6,6)
+msgid ""
+"\\$\\>8等:\\V[402]回　／　7等:\\V[403]回　／　6等:\\V[404]回\n"
+"\\>5等:\\V[405]回　／　4等:\\V[406]回　／　3等:\\V[407]回\n"
+"\\>2等:\\V[408]回　／　1等:\\V[409]回　／　0等:\\V[410]回\n"
+"\\>　　　　　　　　　　　　　　　　　　\\C[6]合計:\\V[226]焔"
+msgstr ""
+"\\$\\>8th: \\V[402], 7th: \\V[403], 6th: \\V[404]\n"
+"\\>5th: \\V[405], 4th: \\V[406], 3rd: \\V[407]\n"
+"\\>2nd: \\V[408], 1st: \\V[409] 0th: \\V[410]\n"
+"\\>\\C[6]Total prize: \\V[226]KaYens"
+
+#. ID 3, Page 1, Line 228, Pos (6,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"コイン券って知ってるか？"
+msgstr ""
+"\\>  \\_Black Squid\n"
+"\n"
+"Do you know anything about Coin Ticket?"
+
+#. ID 4, Page 1, Line 8, Pos (6,9)
+msgid ""
+"\\>　　　タコ\n"
+"\n"
+"てやんで～い！今日は\\C[5]買取価格1.5倍デー\\C[0]だ～～！"
+msgstr ""
+"\\>    \\_Octopus\n"
+"\n"
+"Is today a special day or somethin'?\n"
+"It's \\C[5]purchase price dupe\\C[0] day!"
+
+#. ID 4, Page 1, Line 14, Pos (6,9)
+msgid ""
+"\\>　　　タコ\n"
+"\n"
+"なんと今日は\\C[4]買取価格2倍デー\\C[0]だァ！ウヒョ～～！！！"
+msgstr ""
+"\\>    \\_Octopus\n"
+"\n"
+"Today's \\C[4]purchase price dupe\\C[0] day! Yee~~!!"
+
+#. ID 4, Page 1, Line 19, Pos (6,9)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　タコ\n"
+"いろんなゴミをまとめて買い取るよ！"
+msgstr ""
+"\\>    \\_Octopus\n"
+"I'll purchasin' ya all rubbish!"
+
+#. ID 4, Page 1, Line 21, Pos (6,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"買い取ってもらう\n"
+"やめとく"
+msgstr ""
+"Sell every trash I got\n"
+"Nevermind"
+
+#. ID 4, Page 1, Line 53, Pos (6,9)
+msgid ""
+"\\>　　　タコ\n"
+"\n"
+"ゴミが１つもないよ！"
+msgstr ""
+"\\>    \\_Octopus\n"
+"\n"
+"Yer don' havit, aren't ya!"
+
+#. ID 4, Page 1, Line 61, Pos (6,9)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　タコ\n"
+"なら全部で\\C[1]\\V[147]焔\\C[0]だよ！いいかな？"
+msgstr ""
+"\\>    \\_Octopus\n"
+"All of them will be \\C[1]\\V[147]KaYens\\C[0], aight?"
+
+#. ID 4, Page 1, Line 63, Pos (6,9)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 85, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 114, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+
+#. ID 4, Page 1, Line 74, Pos (6,9)
+#. ID 5, Page 1, Line 92, Pos (13,9)
+#. ID 5, Page 1, Line 121, Pos (13,9)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 4, Page 1, Line 76, Pos (6,9)
+msgid ""
+"\\>　　　タコ\n"
+"\n"
+"まいどー！"
+msgstr ""
+"\\>    \\_Octopus\n"
+"\n"
+"See ya next time!"
+
+#. ID 5, Page 1, Line 6, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"こちらクロタイヤ社、ついに目標額を達成しました！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"B.O.S.S. Company, has finally reached\n"
+"donation goal!"
+
+#. ID 5, Page 1, Line 9, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"みんなありがとー！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Thank you, everyone!"
+
+#. ID 5, Page 1, Line 12, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"一応、イカ社長のお話も聞いておいてね！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"There will be an address by the president, Squid.\n"
+"Please listen to our president before you leave!"
+
+#. ID 5, Page 1, Line 23, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"やっと僕にも仕事が来たー！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"I finally have a job to do!"
+
+#. ID 5, Page 1, Line 26, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"長かった…！やっと…雑用から昇格した…！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"That was too long... At last... I left my post\n"
+"as mundane work...!"
+
+#. ID 5, Page 1, Line 29, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"おっと、失礼！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Oops, excuse me!"
+
+#. ID 5, Page 1, Line 32, Pos (13,9)
+#. ID 5, Page 1, Line 139, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"クロタイヤ社は東狂都復興のために募金をしてるよ！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Currently B.O.S.S. Company has begun\n"
+"fundrasing for reviving Tyoko City street!"
+
+#. ID 5, Page 1, Line 35, Pos (13,9)
+#. ID 5, Page 1, Line 142, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"目標額はなんと\\C[1]100000焔\\C[0]！みんながんばろうね！"
+msgstr ""
+"\\>     Spear\n"
+"Keep in mind that a portion of the proceeds from\n"
+"selling garbage and drawing Coin Tickets will be\n"
+"donated to B.O.S.S. Company automatically!"
+
+#. ID 5, Page 1, Line 38, Pos (13,9)
+#. ID 5, Page 1, Line 145, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"ちなみに、ゴミ回収や抽選でも一部寄付されるよ！"
+msgstr ""
+"\\>     Spear\n"
+"Garbage Bag : 2 KaYens\n"
+"Fragment Brick: 5 KaYens\n"
+"Unknown Components: 20 KaYens"
+
+#. ID 5, Page 1, Line 41, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"ゴミ袋は2焔、がれきは5焔、何かの部品は20焔。"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Its goal is \\C[1]100000 KaYens\\C[0]!\n"
+"It's all hands on deck!"
+
+#. ID 5, Page 1, Line 44, Pos (13,9)
+#. ID 5, Page 1, Line 151, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"抽選では１回で一律20焔の寄付になるよ！"
+msgstr ""
+"\\>     Spear\n"
+"We will receive a portion of the proceeds\n"
+"from drawing Coin Tickets, 20 KaYens each.\n"
+"Note that it does not come off from your profit!"
+
+#. ID 5, Page 1, Line 47, Pos (13,9)
+#. ID 5, Page 1, Line 154, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"それでは、クロタイヤ社と東狂都をよろしくね！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Then, give us a lot of support!"
+
+#. ID 5, Page 1, Line 55, Pos (13,9)
+#. Contains choice at line 2 (3 options)
+msgid "\\>\\$なにか御用かな？"
+msgstr "\\>\\$May I ask what you're here for?"
+
+#. ID 5, Page 1, Line 56, Pos (13,9)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>募金する\n"
+"\\>説明を聞く\n"
+"\\>やめておく"
+msgstr ""
+"\\>Do donation\n"
+"\\>Listen to an explanation\n"
+"\\>Nevermind"
+
+#. ID 5, Page 1, Line 60, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"あれ、お金がないね…。でも大丈夫！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Huh, not enough money... But, don't worry!"
+
+#. ID 5, Page 1, Line 63, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"ゴミ拾いも立派な貢献だよ！頑張ろうね！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Any profits from selling trash will be\n"
+"contributed to the fundraiding of our company!"
+
+#. ID 5, Page 1, Line 72, Pos (13,9)
+msgid ""
+"\\>\\$東狂都復興のための寄付をお願いします！\n"
+"\\>\\C[1]（現在の募金額:\\V[411]焔）\\C[3]\n"
+"\\>※0入力でキャンセルできます\\C[0]"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Of course, even if the company purchase yours,\n"
+"you can get your own profits as well!"
+
+#. ID 5, Page 1, Line 83, Pos (13,9)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　ヤリ\n"
+"寄付額は\\C[1]\\V[412]焔\\C[0]ってことでいいかな？"
+msgstr ""
+"\\>     Spear\n"
+"Your donation is \\C[1]\\V[412]KaYen(s)\\C[0]. Confirm?"
+
+#. ID 5, Page 1, Line 94, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\\>\\C[1]（現在の募金額:\\V[411]焔）\n"
+"\\C[0]ありがとね！"
+msgstr ""
+"\\>\\$Give us support for reviving Tyoko City street!\n"
+"\\>\\C[1]<Current collection: \\V[411]KaYen(s)>\\C[3]\n"
+"\\>*Input '0' to cancel.\\C[0]"
+
+#. ID 5, Page 1, Line 109, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"あれ？所持金より多く入力してるね…。"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Huh? Your offerings surpasses total amount of\n"
+"your holdings..."
+
+#. ID 5, Page 1, Line 112, Pos (13,9)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　ヤリ\n"
+"じゃあ、最大の\\C[1]\\V[412]焔\\C[0]ってことでいいかな？"
+msgstr ""
+"\\>     Spear\n"
+"\\C[1]\\V[412]KaYen\\C[0] will be donated. Confirm?"
+
+#. ID 5, Page 1, Line 123, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"ありがとね！\\>\\C[1]（現在の募金額:\\V[411]焔）"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Instead, we'll assume that you want to\n"
+"donate maximum amount of money you have."
+
+#. ID 5, Page 1, Line 148, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"ゴミ袋は2焔、がれきは6焔、何かの部品は10焔。"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"...Oh, that means..."
+
+#. ID 5, Page 1, Line 166, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"…ってことは…？"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"WE DID IT! We managed to reach our goal~!"
+
+#. ID 5, Page 1, Line 169, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"やったー！目標額達成だよ～！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Its goal is \\C[1]100000 KaYens\\C[0]!\n"
+"We will need all hands on deck for it!"
+
+#. ID 5, Page 1, Line 172, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"明日には復興が終わってるはずだから、まっててね！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"The street will be full of activity tomorrow,\n"
+"so see you later!"
+
+#. ID 5, Page 2, Line 2, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"あーあ、また仕事なくなっちゃったよー。"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Ah... Now I have no job to do."
+
+#. ID 5, Page 2, Line 5, Pos (13,9)
+msgid ""
+"\\>　　　ヤリ\n"
+"\n"
+"…まあ、いいか！"
+msgstr ""
+"\\>     Spear\n"
+"\n"
+"Oh well!"
+
+#. ID 6, Page 1, Line 3, Pos (13,6)
+#. ID 6, Page 2, Line 3, Pos (13,6)
+#. ID 6, Page 3, Line 3, Pos (13,6)
+#. ID 6, Page 4, Line 4, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"えーと…ここはクロタイヤ社！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Uh... Here is B.O.S.S. Company!"
+
+#. ID 6, Page 1, Line 6, Pos (13,6)
+#. ID 6, Page 3, Line 6, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"クロイカ、タコ、イカ、ヤリ、でクロタイヤ社です！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"P!nbs...                      \\^"
+
+#. ID 6, Page 1, Line 9, Pos (13,6)
+#. ID 6, Page 3, Line 9, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ここの会社では主にゴミの回収をしています。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"I mean, B.O.S.S. Company consists of \n"
+"Black Squid, Octopus, Spear and me, Squid!"
+
+#. ID 6, Page 1, Line 12, Pos (13,6)
+#. ID 6, Page 3, Line 12, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"不要なゴミをお持ちでしたら、\\C[4]タコ\\C[0]までどうぞ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"The company's main business is refuse collection!"
+
+#. ID 6, Page 1, Line 15, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"…あと！街を復興するための募金もよろしくね～"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"...Oh, right! Please consider donation\n"
+"for reviving this street~"
+
+#. ID 6, Page 1, Line 18, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"募金は\\C[6]ヤリ\\C[0]までどうぞ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"For donation, please contact \\C[6]Spear\\C[0]!"
+
+#. ID 6, Page 1, Line 21, Pos (13,6)
+#. ID 6, Page 3, Line 15, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"新入りの\\C[3]クロイカ\\C[0]はよくわからんから、直接聞いてね。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Leave unnecessary waste to \\C[4]Octopus\\C[0]!"
+
+#. ID 6, Page 1, Line 24, Pos (13,6)
+#. ID 6, Page 3, Line 18, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"そんじゃ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"I don't exactly know what \\C[3]Black Squid\\C[0]'s job,\n"
+"so you can ask them for details."
+
+#. ID 6, Page 2, Line 6, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"どうやら、募金が目標額を達成したみたいだ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It seems we have achieved target fundraising!"
+
+#. ID 6, Page 2, Line 9, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ありがとう！これでまたヤリを雑ｙ…\\^"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Thank you! Now we can give Spear lots of chore\\^"
+
+#. ID 6, Page 2, Line 12, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"\\>ありがとう！これで\\<この東狂街を復興できる！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"\\>Thank you! Now we can\\< revive\n"
+"this street from your donation!"
+
+#. ID 6, Page 2, Line 15, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"そうだな…明日ぐらいには復興が終わってるはずだ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"So... The street will be lively with...\n"
+"lots of things tomorrow!"
+
+#. ID 6, Page 2, Line 18, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"もちろん、今後ともボランティアは続けていくぞ。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Indeed, voluntary service is still going on."
+
+#. ID 6, Page 2, Line 21, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"そんじゃ！これからもよろしく！"
+msgstr ""
+
+#. ID 6, Page 4, Line 7, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"あ～！君はクロタイヤ社に募金してくれた少年！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Ah, you are the boy who donated to our company!"
+
+#. ID 6, Page 4, Line 10, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"そういえば、ウチの前によくいるカラスが\n"
+"君に渡してほしそうにレコードを持っていたんだ。"
+msgstr ""
+"\\>     Squid\n"
+"Come to think of it, it seems a crow who's \n"
+"frequently to be seen near my house \n"
+"wants to give this record to you."
+
+#. ID 6, Page 4, Line 13, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"『お前悪いやつじゃなさそうだな』って\n"
+"言いたそうだったよ。奴にも感情はあったんだな…。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"They said \"You are not a bad guy, I suppose\".\n"
+"Even they must have emotions..."
+
+#. ID 6, Page 4, Line 16, Pos (13,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"そんじゃ！今後ともよろしく！"
+msgstr ""
+"\\>                \\_Theme of Krow Man\n"
+"\n"
+"\\> A music that you can listen using a music player\n"
+"\\>                  on real world."
+
+#. ID 6, Page 4, Line 23, Pos (13,6)
+msgid ""
+"\\>　　　　　　　　カラスマンのテーマ\n"
+"\n"
+"\\>　現実の音楽プレイヤーで聴く事ができる音楽データ。"
+msgstr ""
+
+#. ID 7, Page 1, Line 15, Pos (9,5)
+#. ID 7, Page 2, Line 15, Pos (9,5)
+#. ID 8, Page 1, Line 15, Pos (10,5)
+#. ID 8, Page 2, Line 15, Pos (10,5)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　 　 クロタイヤ社のCMが流れている…\n"
+"\\|\\|\\|\\|\\|\\|\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 24, Pos (9,5)
+#. ID 7, Page 2, Line 24, Pos (9,5)
+#. ID 8, Page 1, Line 24, Pos (10,5)
+#. ID 8, Page 2, Line 24, Pos (10,5)
+msgid ""
+"\\S[15]\n"
+"\\>\n"
+"\\>　　　 　　　 \\<クロタイヤ\\.は　すっごい\\S[8]ぞ\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 32, Pos (9,5)
+#. ID 7, Page 2, Line 32, Pos (9,5)
+#. ID 8, Page 1, Line 32, Pos (10,5)
+#. ID 8, Page 2, Line 32, Pos (10,5)
+msgid ""
+"\\S[14]\n"
+"\\>\n"
+"\\>　　　 　　　 \\<クロタイヤ\\.は　すごすぎ\\S[8]る\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 40, Pos (9,5)
+#. ID 7, Page 2, Line 40, Pos (9,5)
+#. ID 8, Page 1, Line 40, Pos (10,5)
+#. ID 8, Page 2, Line 40, Pos (10,5)
+msgid ""
+"\\>\\S[15]\n"
+"\\>\n"
+"\\>　　　 　　　　　 \\<頭\\.\\.\\.の狂\\.ったこの\\S[16]都\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 48, Pos (9,5)
+#. ID 8, Page 1, Line 48, Pos (10,5)
+msgid ""
+"\\S[15]\n"
+"\\>\n"
+"\\>　　　 　　　　 \\<東狂\\.都\\>よ　\\<よみがえれ\\|\\.\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 56, Pos (9,5)
+#. ID 8, Page 1, Line 56, Pos (10,5)
+msgid ""
+"\\S[5]\n"
+"\\>\n"
+"　　 私達は、東狂都の復興しか応援していません。\n"
+"\\|\\|\\|\\^"
+msgstr ""
+
+#. ID 7, Page 1, Line 62, Pos (9,5)
+#. ID 8, Page 1, Line 62, Pos (10,5)
+msgid ""
+"\\S[2]\n"
+"\\>\n"
+" 　　　　東狂都にはばたけ！　\\.クロタイヤ社"
+msgstr ""
+
+#. ID 7, Page 2, Line 48, Pos (9,5)
+#. ID 8, Page 2, Line 48, Pos (10,5)
+msgid ""
+"\\S[15]\n"
+"\\>\n"
+"\\>　　　 　　　　 \\<東狂\\.都\\>は　\\<よみがえる\\|\\.\\^"
+msgstr ""
+
+#. ID 7, Page 2, Line 56, Pos (9,5)
+#. ID 8, Page 2, Line 56, Pos (10,5)
+msgid ""
+"\\S[5]\n"
+"\\>\n"
+"　　 私達は、東狂都の復興を成し遂げた会社です。\n"
+"\\|\\|\\|\\^"
+msgstr ""
+
+#. ID 7, Page 2, Line 62, Pos (9,5)
+#. ID 8, Page 2, Line 62, Pos (10,5)
+msgid ""
+"\\S[2]\n"
+"\\>\n"
+" 　　　　東狂都でかがやけ！　\\.クロタイヤ社"
+msgstr ""
+

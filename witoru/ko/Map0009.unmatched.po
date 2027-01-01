@@ -1,0 +1,240 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 2, Pos (26,1)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"네\n"
+"아니요"
+msgstr ""
+
+#. ID 5, Page 1, Line 1, Pos (37,27)
+#. Choice (2 options)
+#. ID 213, Page 1, Line 2, Pos (38,22)
+#. Choice (2 options, embedded in a message)
+#. ID 214, Page 1, Line 3, Pos (38,62)
+#. Choice (2 options, embedded in a message)
+#. ID 215, Page 1, Line 3, Pos (40,62)
+#. Choice (2 options, embedded in a message)
+#. ID 216, Page 1, Line 3, Pos (42,62)
+#. Choice (2 options, embedded in a message)
+#. ID 217, Page 1, Line 3, Pos (44,62)
+#. Choice (2 options, embedded in a message)
+#. ID 218, Page 1, Line 3, Pos (38,60)
+#. Choice (2 options, embedded in a message)
+#. ID 219, Page 1, Line 3, Pos (40,60)
+#. Choice (2 options, embedded in a message)
+#. ID 220, Page 1, Line 3, Pos (42,60)
+#. Choice (2 options, embedded in a message)
+#. ID 221, Page 1, Line 3, Pos (44,60)
+#. Choice (2 options, embedded in a message)
+#. ID 222, Page 1, Line 3, Pos (38,58)
+#. Choice (2 options, embedded in a message)
+#. ID 223, Page 1, Line 3, Pos (38,56)
+#. Choice (2 options, embedded in a message)
+#. ID 224, Page 1, Line 3, Pos (40,56)
+#. Choice (2 options, embedded in a message)
+#. ID 225, Page 1, Line 3, Pos (42,56)
+#. Choice (2 options, embedded in a message)
+#. ID 226, Page 1, Line 3, Pos (38,54)
+#. Choice (2 options, embedded in a message)
+#. ID 227, Page 1, Line 3, Pos (40,54)
+#. Choice (2 options, embedded in a message)
+#. ID 228, Page 1, Line 3, Pos (42,54)
+#. Choice (2 options, embedded in a message)
+#. ID 229, Page 1, Line 3, Pos (40,58)
+#. Choice (2 options, embedded in a message)
+#. ID 230, Page 1, Line 3, Pos (42,58)
+#. Choice (2 options, embedded in a message)
+#. ID 231, Page 1, Line 3, Pos (44,58)
+#. Choice (2 options, embedded in a message)
+#. ID 232, Page 1, Line 3, Pos (44,54)
+#. Choice (2 options, embedded in a message)
+#. ID 233, Page 1, Line 3, Pos (44,56)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"네\n"
+"아니오"
+msgstr ""
+
+#. ID 17, Page 2, Line 10, Pos (25,10)
+msgid "으음? 없는 건가?"
+msgstr ""
+
+#. ID 32, Page 1, Line 8, Pos (13,13)
+msgid "아, 그렇습니까."
+msgstr ""
+
+#. ID 32, Page 1, Line 9, Pos (13,13)
+msgid "여기서 번역자의 전언이 들어왔습니다."
+msgstr ""
+
+#. ID 32, Page 1, Line 10, Pos (13,13)
+msgid ""
+"\\C[2]\n"
+"\"귀차니즘으로 인해 작업을 하지 않아서\n"
+"크래시 방지를 위해 해당 이벤트를 삭제했어.\n"
+"용서해줘어!\" \\C[0]"
+msgstr ""
+
+#. ID 32, Page 1, Line 14, Pos (13,13)
+msgid "따라서, 당신의 요청은 기각되었음을 선포합니다."
+msgstr ""
+
+#. ID 160, Page 1, Line 3, Pos (19,56)
+#. Choice (2 options, embedded in a message)
+#. ID 161, Page 1, Line 3, Pos (21,56)
+#. Choice (2 options, embedded in a message)
+#. ID 162, Page 1, Line 3, Pos (23,56)
+#. Choice (2 options, embedded in a message)
+#. ID 163, Page 1, Line 4, Pos (25,56)
+#. Choice (2 options)
+#. ID 164, Page 1, Line 3, Pos (27,56)
+#. Choice (2 options, embedded in a message)
+#. ID 165, Page 1, Line 4, Pos (29,56)
+#. Choice (2 options)
+#. ID 166, Page 1, Line 3, Pos (19,58)
+#. Choice (2 options, embedded in a message)
+#. ID 167, Page 1, Line 5, Pos (21,58)
+#. Choice (2 options)
+#. ID 168, Page 1, Line 3, Pos (23,58)
+#. Choice (2 options, embedded in a message)
+#. ID 169, Page 1, Line 5, Pos (25,58)
+#. Choice (2 options)
+#. ID 170, Page 1, Line 4, Pos (27,58)
+#. Choice (2 options)
+#. ID 171, Page 1, Line 3, Pos (29,58)
+#. Choice (2 options, embedded in a message)
+#. ID 172, Page 1, Line 4, Pos (19,60)
+#. Choice (2 options)
+#. ID 188, Page 1, Line 3, Pos (21,60)
+#. Choice (2 options, embedded in a message)
+#. ID 189, Page 1, Line 4, Pos (23,60)
+#. Choice (2 options)
+#. ID 190, Page 1, Line 4, Pos (25,60)
+#. Choice (2 options)
+#. ID 191, Page 1, Line 4, Pos (27,60)
+#. Choice (2 options)
+#. ID 192, Page 1, Line 4, Pos (29,60)
+#. Choice (2 options)
+#. ID 193, Page 1, Line 3, Pos (19,62)
+#. Choice (2 options, embedded in a message)
+#. ID 194, Page 1, Line 4, Pos (21,62)
+#. Choice (2 options)
+#. ID 195, Page 1, Line 5, Pos (29,62)
+#. Choice (2 options)
+#. ID 196, Page 1, Line 4, Pos (31,62)
+#. Choice (2 options)
+msgid ""
+"가지고 있을래\n"
+"가지고 있지 않을래"
+msgstr ""
+
+#. ID 163, Page 1, Line 1, Pos (25,56)
+msgid ""
+"04_흑백 (1-Bit)은 정지 변환 기술.\n"
+"지금까지와 달리 흑백 계열 세계에서만\n"
+"사용 가능한 것은 적절한 조치."
+msgstr ""
+
+#. ID 165, Page 1, Line 1, Pos (29,56)
+msgid ""
+"06_투명 (Vision)은 소멸 변환 기술.\n"
+"실체는 있는지, 아니면 정말 사라져 있는지는\n"
+"확실히 문제이긴 하네요."
+msgstr ""
+
+#. ID 167, Page 1, Line 1, Pos (21,58)
+msgid ""
+"08_다다미 실드(Tatami Shield)는 \n"
+"방어 변환 기술.      !!기능 구현!! \n"
+"이제 이걸로 필요 없는 변환 기술이라고\n"
+"말할 수는 없겠지!"
+msgstr ""
+
+#. ID 169, Page 1, Line 1, Pos (25,58)
+msgid ""
+"10_스피어(Spear)는 신속 변환 기술.\n"
+"전국의 스피어 팬들이 간절히 바란\n"
+"변환 기술로의 승격!\n"
+"떠들썩하게 만드는 이 성능!"
+msgstr ""
+
+#. ID 170, Page 1, Line 1, Pos (27,58)
+msgid ""
+"11_오징어(Squid)는 유영 변환 기술.\n"
+"오징어는 좋아. 오징어는 귀여워.\n"
+"세상은 오징어가 살아있어."
+msgstr ""
+
+#. ID 172, Page 1, Line 1, Pos (19,60)
+msgid ""
+"13_뮤직 플레이어(Music Player)는\n"
+"음악 변환 기술. 음악 계열의 변환 기술이\n"
+"2개인데, 이건 어떠신지."
+msgstr ""
+
+#. ID 189, Page 1, Line 1, Pos (23,60)
+msgid ""
+"15_매연(Black Smoke)은 오염 변환 기술.\n"
+"강우 변환 기술에 딱 맞는 게 있었는데\n"
+"뭔가 잘 안물렸단 말이지."
+msgstr ""
+
+#. ID 190, Page 1, Line 1, Pos (25,60)
+msgid ""
+"16_TV-VCR은 기록 변환 기술.\n"
+"사실 이벤트 위치도 전부 저장하고 싶었지만,\n"
+"그런 건 무리잖아요."
+msgstr ""
+
+#. ID 191, Page 1, Line 1, Pos (27,60)
+msgid ""
+"17_석화(Petrification)은 석상 변환 기술.\n"
+"다시 나열해보니, 상태 변화 계열의\n"
+"변환 기술이 꽤 많네."
+msgstr ""
+
+#. ID 192, Page 1, Line 1, Pos (29,60)
+msgid ""
+"18_빙결(Freezing)은 동결 변환 기술.\n"
+"딱딱해지는데도 태연하게 걸을 수 있는\n"
+"4호는 역시 초인인가."
+msgstr ""
+
+#. ID 194, Page 1, Line 1, Pos (21,62)
+msgid ""
+"20_가면(Noh-Mask)는 변화 변환 기술.\n"
+"예전과는 비교가 안 될 정도로 \n"
+"도트 그래픽이 향상되었다."
+msgstr ""
+
+#. ID 195, Page 1, Line 1, Pos (29,62)
+msgid ""
+"24_그림자(Shadow)는 카게로 변환 기술.\n"
+"이번에 그림자 세계 이외의 공간에서\n"
+"전혀 사용할 수 없게 된 건 사실\n"
+"버부분은 대그입니다. ...사실 의도된 거에요."
+msgstr ""
+
+#. ID 196, Page 1, Line 1, Pos (31,62)
+msgid ""
+"닫기(Quit)은 강제 종료 \\C[1]권한\\C[0].\n"
+"\\C[2]변환 기술이 아니기\\C[0] 떄문에,\n"
+"가지고 있지 않아도 클리어 가능."
+msgstr ""
+
+#. ID 210, Page 1, Line 4, Pos (44,22)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"해줘\n"
+"하지 말아줘"
+msgstr ""
+

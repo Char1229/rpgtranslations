@@ -1,0 +1,212 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 110, Page 1, Line 4, Pos (23,35)
+msgid ""
+"\\>                   - Hyottoko -\n"
+"\n"
+"\\>        \\_A face of person who blows a fire\n"
+"\\>         with a bamboo tube at a caldron."
+msgstr ""
+
+#. ID 110, Page 1, Line 8, Pos (23,35)
+msgid ""
+"\\>                   - Hyottoko -\n"
+"\n"
+"\\>         \\_There is a theory that its term\n"
+"\\>       was originated from ($W$X/Hyottoko)."
+msgstr ""
+
+#. ID 110, Page 1, Line 12, Pos (23,35)
+msgid ""
+"\\>                   - Hyottoko -\n"
+"\n"
+"\\>  \\_This face is also treated as 'great fortune',\n"
+"\\>       \\_so it pairs with 'Okame' sometimes."
+msgstr ""
+
+#. ID 118, Page 1, Line 2, Pos (15,31)
+msgid ""
+"[Info]\n"
+"- Okame/Otahuku - \"A word for calling a woman \n"
+"who has a round face so she might \n"
+"also have puffy face\" is a major hypothesis."
+msgstr ""
+
+#. ID 118, Page 1, Line 8, Pos (15,31)
+msgid ""
+"\\>                \\_- Okame/Otahuku -\n"
+"\n"
+"\\>       \\_Plump and adorable face of a woman."
+msgstr ""
+
+#. ID 118, Page 1, Line 11, Pos (15,31)
+msgid ""
+"\\>                \\_- Okame/Otahuku -\n"
+"\n"
+"\\>      There also have lots of hypothesis for\n"
+"\\>        \\_explaining an origin of its term."
+msgstr ""
+
+#. ID 118, Page 1, Line 15, Pos (15,31)
+msgid ""
+"\\>                \\_- Okame/Otahuku -\n"
+"\n"
+"\\>  \\_This face is also treated as 'great fortune',\n"
+"\\>      so it pairs with 'Hyottoko' sometimes."
+msgstr ""
+
+#. ID 124, Page 1, Line 4, Pos (31,31)
+msgid ""
+"\\>                    \\_- Owata -\n"
+"\n"
+"\\>       It was used as a form of $Y(^o^)$Z .\n"
+"\\>Originally its face expression was used for hurrah"
+msgstr ""
+
+#. ID 124, Page 1, Line 8, Pos (31,31)
+msgid ""
+"\\>                    \\_- Owata -\n"
+"\n"
+"\\>      \\_Now, its usuage has been changed into\n"
+"\\>           \\_\"When I screwed something\"."
+msgstr ""
+
+#. ID 124, Page 1, Line 12, Pos (31,31)
+msgid ""
+"\\>                    \\_- Owata -\n"
+"\n"
+"\\>For instance: MY LIFE IS SCREWED $Y(^o^)$Z"
+msgstr ""
+
+#. ID 132, Page 1, Line 4, Pos (35,23)
+msgid ""
+"\\>             - Tsurunihatentenmushi -\n"
+"\n"
+"\\>A picture of old man's face using some characters."
+msgstr ""
+
+#. ID 132, Page 1, Line 7, Pos (35,23)
+#. ID 132, Page 2, Line 7, Pos (35,23)
+msgid ""
+"\\>             - Tsurunihatentenmushi -\n"
+"\n"
+"\\> \\_It's a type of game called 'Character Picture'."
+msgstr ""
+
+#. ID 132, Page 1, Line 10, Pos (35,23)
+msgid ""
+"\\>             - Tsurunihatentenmushi -\n"
+"\n"
+"\\>    Another example of it is 'Henohenomoheji'."
+msgstr ""
+
+#. ID 132, Page 2, Line 4, Pos (35,23)
+msgid ""
+"\\>                - Henohenomoheji -\n"
+"\n"
+"\\>  A picture of weird face using some characters."
+msgstr ""
+
+#. ID 132, Page 2, Line 10, Pos (35,23)
+msgid ""
+"\\>             - Tsurunihatentenmushi -\n"
+"\n"
+"\\> Another example of it is 'Tsurunihatentenmushi'."
+msgstr ""
+
+#. ID 140, Page 1, Line 4, Pos (23,11)
+msgid ""
+"\\>                     \\_- Kao -\n"
+"\n"
+"\\>  A facial expression showing a shape of \"Face\"."
+msgstr ""
+
+#. ID 140, Page 1, Line 7, Pos (23,11)
+msgid ""
+"\\>                     \\_- Kao -\n"
+"\n"
+"\\>  \\_The \"Face\" that people might know what it is."
+msgstr ""
+
+#. ID 140, Page 1, Line 10, Pos (23,11)
+msgid ""
+"\\>                     \\_- Kao -\n"
+"\n"
+"\\>      Look, even now, your face resembles..."
+msgstr ""
+
+#. ID 150, Page 1, Line 4, Pos (15,15)
+msgid ""
+"\\>                   \\_- Shikami -\n"
+"\n"
+"\\>     A horrifying mask that resembles an Oni."
+msgstr ""
+
+#. ID 150, Page 1, Line 7, Pos (15,15)
+msgid ""
+"\\>                   \\_- Shikami -\n"
+"\n"
+"\\>     In fact, Oni's mask rears its ugly head."
+msgstr ""
+
+#. ID 150, Page 1, Line 10, Pos (15,15)
+msgid ""
+"\\>                   \\_- Shikami -\n"
+"\n"
+"\\>        \\_Definitely this facial expression\n"
+"\\>     \\_looks more then just 'frowning' face..."
+msgstr ""
+
+#. ID 158, Page 1, Line 4, Pos (31,15)
+msgid ""
+"\\>                    - Oonaki -\n"
+"\\>   \\_A face which was all choked up with emotion\n"
+"\\>  that represents someone crying their eyes out,\n"
+"\\>       so you could sense the old feelings."
+msgstr ""
+
+#. ID 158, Page 1, Line 8, Pos (31,15)
+msgid ""
+"\\>                    - Oonaki -\n"
+"\n"
+"\\>     What reason did they cry coming in here?"
+msgstr ""
+
+#. ID 158, Page 1, Line 11, Pos (31,15)
+msgid ""
+"\\>                    - Oonaki -\n"
+"\n"
+"\\>      \\_No, maybe they are not crying at all."
+msgstr ""
+
+#. ID 166, Page 1, Line 4, Pos (11,23)
+msgid ""
+"\\>                 \\_- Dentekemaru -\n"
+"\n"
+"\\>        \\_This face is everyone's favorite!\n"
+"\\>         A legendary face, \"Dentekemaru\"!"
+msgstr ""
+
+#. ID 166, Page 1, Line 8, Pos (11,23)
+msgid ""
+"\\>                 \\_- Dentekemaru -\n"
+"\n"
+"\\>      Since this is so obscure, you won't be\n"
+"\\>  \\_able to find any information about this face!"
+msgstr ""
+
+#. ID 166, Page 1, Line 12, Pos (11,23)
+msgid ""
+"\\>                 \\_- Dentekemaru -\n"
+"\n"
+"\\>   ...Well, there is no such thing, that's why."
+msgstr ""
+

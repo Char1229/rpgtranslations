@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 7, Page 1, Line 3, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"やァやァ、ボクはゴカッ君だもん。"
+msgstr ""
+"\\>     오각맨\n"
+"\n"
+"야야, 나는 오각맨인걸."
+
+#. ID 7, Page 1, Line 6, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"シショーのロッカ君様がついにやったもん。"
+msgstr ""
+"\\>     오각맨\n"
+"\n"
+"내 스승이신 육각맨님이 드디어 해냈는걸."
+
+#. ID 7, Page 1, Line 9, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"長年の夢、ドリームパークが完成したんだもん。"
+msgstr ""
+"\\>     오각맨\n"
+"\n"
+"오랜 꿈이었던, 꿈 공원이 완성되었는걸."
+
+#. ID 7, Page 1, Line 12, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"ホント、すごいもん。"
+msgstr ""
+"\\>     오각맨\n"
+"\n"
+"정말, 굉장한걸."
+
+#. ID 8, Page 1, Line 4, Pos (11,20)
+msgid ""
+"\\>　　　　シンボルキャラクター：ゆめふくろう\n"
+"\n"
+"\\>　　　夢福郎。またの名を【夢の哲学者】と呼ぶ。"
+msgstr ""
+"\\>             심볼 캐릭터: 꿈 올빼미\n"
+"\n"
+"\\> 꿈의 철학자, 다른 이름으로[몽복랑]이라고 불린다."
+
+#. ID 8, Page 1, Line 9, Pos (11,20)
+msgid ""
+"\n"
+"\n"
+"\\>　　　『この世界を遠くから観察することだ。』"
+msgstr ""
+"\n"
+"\n"
+"\\>        \"이 세상을 멀리서 지켜볼 것이다.\""
+
+#. ID 9, Page 1, Line 3, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"電車が開通して、ドリームパークも完成した！"
+msgstr ""
+"\\>     육각맨\n"
+"\n"
+"전철이 개통된 것과 동시에 드림파크도 완성!"
+
+#. ID 9, Page 1, Line 6, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"今まで応援ありがとうね！"
+msgstr ""
+"\\>     육각맨\n"
+"\n"
+"지금까지 응원해줘서 고마워!"
+
+#. ID 9, Page 1, Line 9, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"ちなみに、電車代がそのまま入場料になったよ。"
+msgstr ""
+"\\>     육각맨\n"
+"\n"
+"참고로, 전철 이용료는 \n"
+"그대로 입장료로 사용되었지."
+
+#. ID 9, Page 1, Line 12, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"だから好きなだけタダで楽しんでいってね！"
+msgstr ""
+"\\>     육각맨\n"
+"\n"
+"그러니 원하는 만큼 무료로 즐기고 가!"
+

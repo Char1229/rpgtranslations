@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 1, Line 368, Pos (0,0)
+msgid ""
+"\\>      4호\n"
+"\n"
+"그렇게 나오시겠다 이거지..."
+msgstr ""
+
+#. ID 18, Page 1, Line 374, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"\\C[3](위기감이라는 게 결여되어 있는 건가...)"
+msgstr ""
+
+#. ID 18, Page 1, Line 447, Pos (0,0)
+#. ID 18, Page 3, Line 402, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"왜 그러지? 너의 힘은 고작 이정도였냐?"
+msgstr ""
+
+#. ID 18, Page 1, Line 450, Pos (0,0)
+#. ID 18, Page 3, Line 405, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"최강의 기술이라고 자부했던\n"
+"\\C[2]\"F4\"\\C[0]는 어디로 갔고?"
+msgstr ""
+
+#. ID 18, Page 1, Line 454, Pos (0,0)
+#. ID 18, Page 3, Line 409, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"...뭐, 됐다. 졌는데 이제 와서\n"
+"뭘 해도 넌 이미 늦은 거다."
+msgstr ""
+
+#. ID 18, Page 2, Line 131, Pos (0,0)
+msgid ""
+"\\>      4호\n"
+"\n"
+"역시 D4의 편지에 적혀있던 그 실패작이잖아!"
+msgstr ""
+
+#. ID 18, Page 2, Line 143, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"\"나랑 싸워야하는 이유는 게임이니까!\"\n"
+"라고."
+msgstr ""
+
+#. ID 18, Page 2, Line 150, Pos (0,0)
+msgid ""
+"\\>      4호\n"
+"\n"
+"틀렸어! \\.\\.나는 위험한 꿈을 꾸고 있으니까!"
+msgstr ""
+
+#. ID 18, Page 2, Line 190, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"싸우겠다면, 진심으로 싸워주마!!"
+msgstr ""
+
+#. ID 18, Page 2, Line 193, Pos (0,0)
+msgid ""
+"\\>     위토루\n"
+"\n"
+"내가 실패작이 아님을 증명해 보이겠다!"
+msgstr ""
+
+#. ID 18, Page 3, Line 131, Pos (0,0)
+msgid ""
+"\\>      4호\n"
+"\n"
+"역시 D4의 편지에 적혀있던 \n"
+"그 실패작이잖아!"
+msgstr ""
+
+#. ID 18, Page 3, Line 151, Pos (0,0)
+msgid ""
+"\\>      4호\n"
+"\n"
+"틀렸어! \\.\\.\n"
+"나는 위험한 꿈을 꾸고 있으니까!"
+msgstr ""
+
+#. ID 20, Page 1, Line 36, Pos (0,1)
+#. ChangeHeroTitle (Actor 1)
+msgctxt "actors.title"
+msgid "    소년"
+msgstr ""
+

@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 6, Page 1, Line 4, Pos (12,11)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 2, Line 4, Pos (12,11)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　  影朗\n"
+"一緒に行こうよ！"
+msgstr ""
+"\\>    Kagerou\n"
+"Let's go together!"
+
+#. ID 6, Page 1, Line 6, Pos (12,11)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 2, Line 6, Pos (12,11)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"行く\n"
+"行かない"
+msgstr ""
+"Explores with Kagerou\n"
+"Explores without Kagerou"
+
+#. ID 6, Page 1, Line 8, Pos (12,11)
+#. ID 6, Page 2, Line 8, Pos (12,11)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"ゴーゴゴー！"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"Go go go!"
+
+#. ID 8, Page 1, Line 4, Pos (7,10)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　御面の主\n"
+"ワシもついていくぞい。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"I'll accompany you."
+
+#. ID 8, Page 1, Line 6, Pos (7,10)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"連れて行く\n"
+"連れて行かない"
+msgstr ""
+"Affirmative\n"
+"Negatory"
+
+#. ID 8, Page 1, Line 8, Pos (7,10)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"早くヤツの元へいくぞい！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Let's go where he is! Make haste!"
+

@@ -1,0 +1,163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 1, Line 4, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ココハ　火焔駅ダヨ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"여기는 화염역이야"
+
+#. ID 9, Page 1, Line 7, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"デモ　デンシャ　来ナイ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"하지만 지하철이 오지 않아"
+
+#. ID 9, Page 1, Line 10, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ヒトモ　来ナイ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"사람도 오지 않아"
+
+#. ID 9, Page 1, Line 13, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ダカラ　開放サレテルヨ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"아무나 개통해줬으면"
+
+#. ID 9, Page 1, Line 16, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"デモ　イツカ　デンシャ　来ルカモ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"그렇지만 언젠가 지하철 오지 않을까"
+
+#. ID 9, Page 1, Line 19, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"アクマデ　噂ダケドネ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"어디까지나 소문일 뿐"
+
+#. ID 10, Page 1, Line 3, Pos (26,8)
+#. ID 13, Page 1, Line 3, Pos (23,7)
+#. ID 14, Page 1, Line 3, Pos (25,11)
+#. ID 15, Page 1, Line 3, Pos (22,10)
+msgid "ヤーイヤーイ"
+msgstr "와- 와-"
+
+#. ID 10, Page 2, Line 3, Pos (26,8)
+msgid "ウソー！　アリエナイ！"
+msgstr "거짓말! 이럴리 없어!"
+
+#. ID 10, Page 2, Line 9, Pos (26,8)
+msgid "カレーライスウミニオチタ！"
+msgstr "카레라이스를 바다에 쏟아 버렸어!"
+
+#. ID 11, Page 1, Line 3, Pos (11,10)
+msgid "イイネ　ココ"
+msgstr "좋네 여기"
+
+#. ID 11, Page 1, Line 5, Pos (11,10)
+#. ID 11, Page 2, Line 8, Pos (11,10)
+msgid "ココナッツ！"
+msgstr "코코넛!"
+
+#. ID 11, Page 2, Line 2, Pos (11,10)
+msgid "オオッ！ニンゲンノクセニ！"
+msgstr "오오, 인간 주제에!"
+
+#. ID 11, Page 2, Line 4, Pos (11,10)
+msgid "デジタルカラーダ！　スゴイ!"
+msgstr "디지털 컬러네! 굉장하다!"
+
+#. ID 11, Page 2, Line 6, Pos (11,10)
+msgid "アト　ヤッパココ　イイネ"
+msgstr "역시 좋네 여기"
+
+#. ID 12, Page 1, Line 3, Pos (16,8)
+#. ID 12, Page 2, Line 2, Pos (16,8)
+msgid "ココ　オレタチ　ノ　スミカ"
+msgstr "여긴 우리의 거처"
+
+#. ID 12, Page 1, Line 5, Pos (16,8)
+msgid "アマリ　チカズカナイデ　クレ"
+msgstr "너무 가까이 붙어 있지 말아줘"
+
+#. ID 12, Page 2, Line 4, Pos (16,8)
+msgid "キミ　イロガニテルネ"
+msgstr "너 색이 우리와 닮았네"
+
+#. ID 12, Page 2, Line 6, Pos (16,8)
+msgid "イロイロハナシシテッテクレ！"
+msgstr "여러가지 이야기 해주라!"
+
+#. ID 13, Page 2, Line 3, Pos (23,7)
+msgid "ドッカーン！"
+msgstr "펑!"
+
+#. ID 13, Page 2, Line 4, Pos (23,7)
+msgid "・・・。"
+msgstr "..."
+
+#. ID 13, Page 2, Line 7, Pos (23,7)
+msgid "デチューーン！"
+msgstr "피슝!"
+
+#. ID 14, Page 2, Line 3, Pos (25,11)
+msgid ""
+"デンザラシュナコトガ　\n"
+"タクサンアルダロー"
+msgstr ""
+"일어나기 어려운 일이\n"
+"많이 일어나잖아"
+
+#. ID 14, Page 2, Line 6, Pos (25,11)
+msgid "シカタナイ！　ダッテ"
+msgstr "어쩔 수 없었잖아! 라고 해도"
+
+#. ID 14, Page 2, Line 8, Pos (25,11)
+msgid "ニンゲンダモノ"
+msgstr "인간이 감당해야 할 일인 것을"
+
+#. ID 15, Page 2, Line 3, Pos (22,10)
+msgid "アノサ　ソウイエバ　ソバ"
+msgstr "저기 그러고 보니 옆에"
+
+#. ID 15, Page 2, Line 5, Pos (22,10)
+msgid "ソバ・・・　ソバ・・・"
+msgstr ""
+
+#. ID 15, Page 2, Line 7, Pos (22,10)
+msgid "ンバ・・・　ンバ・・・"
+msgstr ""
+

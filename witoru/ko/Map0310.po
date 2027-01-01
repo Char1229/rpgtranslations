@@ -1,0 +1,94 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Page 1, Line 6, Pos (46,48)
+#. ID 8, Page 2, Line 5, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"街の最北端、北城路(ホウジョウロ)へようこそ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"그렇다곤 해도, 지금 이곳은 함석으로 된 거리야."
+
+#. ID 8, Page 1, Line 9, Pos (46,48)
+#. ID 8, Page 2, Line 8, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"とはいっても、今じゃここはトタン街だ。"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"또 다른 이름으로는 패배\\C[2]\"$a$b\"\\C[0]거리\n"
+"라고 부른다고! 하하하!"
+
+#. ID 8, Page 1, Line 12, Pos (46,48)
+#. ID 8, Page 2, Line 11, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"またの名を敗\\C[2]\"北\"\\C[0]街ってな！ハハハ！"
+msgstr ""
+
+#. ID 8, Page 1, Line 15, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"でもネオンサインは光ったままだ！最高だぜ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"거리 최북단, 타쿠룽(다크룡)의 \n"
+"박싱루(북성로)에 어서와!"
+
+#. ID 8, Page 1, Line 18, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"まあ、奥の階段の先のほうが活気付いてるかもな？"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"그렇지만, 네온사인만큼은 \n"
+"빛난 상태로 있어! 최고네!"
+
+#. ID 8, Page 2, Line 14, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"って、ああ！！白いイカ！！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"거리 최북단, 타쿠룽(다크룡)의 \n"
+"베이청루(북성로)에 어서와!"
+
+#. ID 8, Page 2, Line 17, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺たちは…！敗北者にはならないぞ…！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"아!! 흰 오징어잖아!!"
+
+#. ID 9, Page 1, Line 4, Pos (40,14)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"階段の先は陀Ｑ市街(ダーＱシティ)だ。気をつけろよ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"이 계단 앞은 타쿠시도우(다크 시티)다. 조심해."
+

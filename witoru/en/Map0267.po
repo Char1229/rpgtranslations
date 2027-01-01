@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 1, Pos (0,0)
+msgid ""
+"ちょっと原因不明のバグが多いです\n"
+"すみません"
+msgstr ""
+"Á»Ã³·³ ¿øÀÎÀ» ¾Ë ¼ö ¾ø´Â ¹ö±×°¡ ¸¹¾Æ¿ä.\n"
+"¹Ì¾ÈÇØ¿ä"
+
+#. ID 1, Page 1, Line 4, Pos (0,0)
+#. Choice (3 options)
+msgid ""
+"はじめから\n"
+"つづきから\n"
+"おわる"
+msgstr ""
+"½ÃÀÛ\n"
+"°è¼Ó\n"
+"Á¾·á"
+
+#. ID 1, Page 1, Line 9, Pos (0,0)
+msgid ""
+"---注意---\n"
+"一応主人公は4号にしておきます\n"
+"すみません！"
+msgstr ""
+"---ÁÖÀÇ---\n"
+"ÀÏ´Ü ÁÖÀÎ°ø ÀÌ¸§Àº 4È£·Î ÇÏ°Ú½À´Ï´Ù.\n"
+"ÁË¼ÛÇÕ´Ï´Ù!"
+
+#. ID 1, Page 1, Line 12, Pos (0,0)
+#. Contains choice at line 2 (2 options)
+msgid "ＢＧＭを選んでください"
+msgstr "BGMÀ» °ñ¶óÁÖ¼¼¿ä"
+
+#. ID 1, Page 1, Line 13, Pos (0,0)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"オリジナル\n"
+"アレンジ"
+msgstr ""
+"¿À¸®Áö³Î\n"
+"¾î·¹ÀÎÁö"
+
+#. ID 1, Page 1, Line 16, Pos (0,0)
+msgid ""
+"オリジナルを選びましたね～\n"
+"元のままのＢＧＭもいいね～"
+msgstr ""
+"¿À¸®Áö³ÎÀ» ¼±ÅÃÇÏ¼Ì³×¿ä~\n"
+"¿øº» BGMµµ ÁÁ³×¿ä~"
+
+#. ID 1, Page 1, Line 18, Pos (0,0)
+#. ID 1, Page 1, Line 27, Pos (0,0)
+msgid "では　レッツゴー！"
+msgstr "±×·³, ·¹Ã÷°í!"
+
+#. ID 1, Page 1, Line 25, Pos (0,0)
+msgid ""
+"アレンジを選びましたね～\n"
+"ドラムがすごいよこれ～"
+msgstr ""
+"¾î·¹ÀÎÁö¸¦ °í¸£¼Ì³×¿ä~\n"
+"µå·³ÀÌ ¾ÆÁÖ ³¡³»Áà¿ä ÀÌ°Å~"
+
+#. ID 1, Page 1, Line 35, Pos (0,0)
+msgid ""
+"つづきからはうぃとるのタイトル画面で行ってください\n"
+"さまよい日記のセーブはうぃとるのｾｰﾌﾞﾃﾞｰﾀとなります\n"
+"うぃとるのｾｰﾌﾞﾃﾞｰﾀと別のところでセーブして\n"
+"うぃとるのタイトルで続きからやってください"
+msgstr ""
+"´ÙÀ½ºÎÅÍ´Â À§Åä·ç Å¸ÀÌÆ² È­¸é¿¡¼­ ÇØÁÖ¼¼¿ä.\n"
+"¹æ¶û ÀÏ±âÀÇ ¼¼ÀÌºê´Â À§Åä·çÀÇ ¼¼ÀÌºê µ¥ÀÌÅÍ¿Í\n"
+"¿¬µ¿µË´Ï´Ù. À§Åä·ç ¼¼ÀÌºê µ¥ÀÌÅÍ¿Í º°°³ÀÇ\n"
+"¼¼ÀÌºê¸¦ ÇØÁÖ½Ã°í, À§Åä·ç È­¸é¿¡¼­ ºÒ·¯¿À¼¼¿ä."
+

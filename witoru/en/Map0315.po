@@ -1,0 +1,285 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 6, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ここ、大勾路(ダイコウロ)には劇場があるんだ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Here, Daai Ngau Lou(Dai Kou Road) of DarQowloon\n"
+"has a theater!"
+
+#. ID 5, Page 1, Line 9, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"あそこは最高にクールな場所だぜ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"This is the best place!"
+
+#. ID 5, Page 1, Line 12, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"でも、大掛かりな準備をしてて最近はやってないがな。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"But, recently, there is no scheduled show\n"
+"due to a large-sqale qonstruqtion."
+
+#. ID 5, Page 2, Line 5, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"げぇっ！？シロイカ！？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Eh?! A white Squid?!"
+
+#. ID 5, Page 2, Line 8, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ここ、大勾路(ダイコウロ)には劇場がある。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Here, Daai Ngau Lou(Dai Kou Road) of DarQowloon\n"
+"has a theater."
+
+#. ID 5, Page 2, Line 11, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"でも、今じゃ全く開演していない。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"But, right now, it's not yet open\n"
+"to the publiq."
+
+#. ID 5, Page 2, Line 14, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"娯楽を失った今、お前達には頭が上がらない…。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"There's nothing to enjoy for now, so\n"
+"I ain't got face to you..."
+
+#. ID 5, Page 2, Line 17, Pos (8,13)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"みんな、動画を楽しんでくれてるぜ。ありがとな…！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Meantime, please enjoy videos instead.\n"
+"Thanq you...!"
+
+#. ID 15, Page 1, Line 4, Pos (31,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"俺、この劇場でズッコケるのが夢なんだ…"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"You know, My dream is to \n"
+"maqe people laugh in the theater."
+
+#. ID 15, Page 1, Line 7, Pos (31,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"皆に、笑ってほしくてな…　ハハハ…"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"I want everyone to smile... Ahaha..."
+
+#. ID 18, Page 1, Line 4, Pos (23,29)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"オウオウオウ～？　世界一立派な劇場だぜ～？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Ohoho~?\n"
+"It's the greatest theater in the world~"
+
+#. ID 18, Page 1, Line 7, Pos (23,29)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"収容人数は２５０人くらいだぜ～？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Up to 250 people qan enter~"
+
+#. ID 18, Page 1, Line 10, Pos (23,29)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"…これって、少なイカ…？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"...Wasn't it good enough...?"
+
+#. ID 19, Page 1, Line 4, Pos (49,39)
+#. ID 19, Page 2, Line 6, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"劇場が機能してないせいで、みんな南に逃げちまった。"
+msgstr ""
+"\\>     P!nbs\n"
+"Since this theater is under qontruction,\n"
+"everyone just ran away here, then\n"
+"headed to the southern street. "
+
+#. ID 19, Page 1, Line 7, Pos (49,39)
+#. ID 19, Page 2, Line 9, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"今日も娯楽を求めて、みんな電脳室に入り浸りか…。"
+msgstr ""
+
+#. ID 19, Page 1, Line 10, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"あのイカれた劇はもう生で見れないのか…？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Even today, all of those guys are just\n"
+"qonfined to PC Cafe to seek entertainment..."
+
+#. ID 19, Page 1, Line 15, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"そんなのヤダー！　ヤダイカー！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Can't I even see Squid Theater\n"
+"for the rest of my life...?"
+
+#. ID 19, Page 2, Line 3, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"よう…シロイカ。きいてくれよ～！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Hey, white Squid. Listen~!"
+
+#. ID 19, Page 2, Line 12, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"でも、そのおかげでシロイカ達の楽しい動画が見れる！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"At any rate, because of the incident, they\n"
+"all watched white Squid's funny videos!"
+
+#. ID 19, Page 2, Line 17, Pos (49,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"シロイカ様、バンザーイ！！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Master white Squid, Hurrah!!"
+
+#. ID 20, Page 1, Line 6, Pos (11,25)
+#. ID 20, Page 2, Line 5, Pos (11,25)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"俺たちは、大王になるぞー！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"We, become a giant!"
+
+#. ID 20, Page 1, Line 9, Pos (11,25)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"…ああ、イカは娯楽がないと腐っちまうのさ。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Ah, a squid without entertainment \n"
+"will be rotten."
+
+#. ID 20, Page 1, Line 12, Pos (11,25)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"そのためにこの陀Ｑ龍地下街は生まれたんだ。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"That's the reason why DarQowloon\n"
+"underground passage was made."
+
+#. ID 20, Page 1, Line 15, Pos (11,25)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"すごいだろ？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Isn't it great?"
+
+#. ID 20, Page 2, Line 8, Pos (11,25)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"って、シロイカ！！どうしてここにいるんだ！？"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Wait, white Squid!\n"
+"How did you end up here?!"
+
+#. ID 20, Page 2, Line 11, Pos (11,25)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"よく来れたな！すごいな！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Thanks for coming! You are amazing!"
+

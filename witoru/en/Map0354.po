@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 1, Line 13, Pos (0,0)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"ああ…！また帰ってきちまったよこんな所！！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Hah... WE RETURNED TO THIS FREAQIN' PLACE AGAIN!!"
+
+#. ID 9, Page 1, Line 18, Pos (0,0)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"俺様の心もボートも汚れるじゃないか！…チクショー！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"My boat and even my heart is getting dirty! Dang!"
+

@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 1, Line 14, Pos (17,17)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Let's do this\n"
+"Nah"
+msgstr ""
+
+#. ID 7, Page 1, Line 17, Pos (14,14)
+#. Choice (2 options)
+msgid ""
+"Let's do this.\n"
+"Nah"
+msgstr ""
+
+#. ID 7, Page 1, Line 19, Pos (14,14)
+msgid ""
+"\\>      Gya?\n"
+"\n"
+"Press the X key to give up! Good luck!"
+msgstr ""
+
+#. ID 10, Page 4, Line 7, Pos (0,1)
+#. ID 14, Page 1, Line 7, Pos (3,0)
+msgid ""
+"\\>      \\_Gya\n"
+"\n"
+"Stop doing indescribable action!"
+msgstr ""
+
+#. ID 14, Page 2, Line 7, Pos (3,0)
+msgid ""
+"\\>       Gya\n"
+"\n"
+"Stop doing indescribable action!"
+msgstr ""
+

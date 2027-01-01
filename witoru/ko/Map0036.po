@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 4, Pos (10,6)
+msgid ""
+"\\>　ぐるぐる看板\n"
+"\\S[5]私は空を飛びたかった。\\.\n"
+"でももう叶いません。"
+msgstr ""
+"\\> 회전하는 간판\n"
+"\\S[5]전 하늘을 날고 싶었지만\\.\n"
+"이젠 더 이상 할 수 없습니다."
+
+#. ID 3, Page 1, Line 7, Pos (10,6)
+msgid ""
+"\\>　ぐるぐる看板\n"
+"\\S[5]私は天へ昇ります。\\.\n"
+"仕方ないのです・・・。"
+msgstr ""
+"\\> 회전하는 간판\n"
+"\\S[5]저는 하늘에서 비행하고 싶었지만\\.\n"
+"할 수 없었습니다..."
+
+#. ID 3, Page 1, Line 10, Pos (10,6)
+msgid ""
+"\\>　ぐるぐる看板\n"
+"\n"
+"　　　\\.\\S[8]それでは、\\.さようなら・・・。\\|\\|\\^"
+msgstr ""
+"\\> 회전하는 간판\n"
+"\n"
+"          \\.\\S[8]그럼, \\.안녕히...\\|\\|\\^"
+

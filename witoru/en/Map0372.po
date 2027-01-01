@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 36, Page 1, Line 3, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　この解らない世の中、非常に恐ろしいものです。"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+"       \\_This unknown world is really scary."
+
+#. ID 36, Page 1, Line 6, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　　 それでも常に、夢の中ではあなたの味方。"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+" \\_But, inside of dream, I am always on your side."
+
+#. ID 36, Page 2, Line 3, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+" 　部屋を駆け出したが、どこまで行っても同じ風景。"
+msgstr ""
+"\\>\\C[1]\n"
+"         \"Even if I step out of the room, \n"
+"      \\_the surroundings are always the same.\""
+
+#. ID 36, Page 2, Line 6, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+" どうして世界はこんなにも、殺伐としてしまったのか。"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+"            \\_How harsh is this world."
+
+#. ID 36, Page 3, Line 3, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　しかし、ここでは何もかもが違うから大丈夫だ。"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+" \\_But, at least in here, everything is different."
+
+#. ID 36, Page 3, Line 6, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　　怖がる事はない、新しい世界へ飛び出そう！"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+"\\_Don't be afraid. step ahead to a brand new world!"
+
+#. ID 36, Page 4, Line 3, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　 東西南北天地四時、そこに一体何が有るのか？"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+" \\_East/West/South/North, Sky/Ground and all time.\n"
+"          \\_What lies beyond the horizon?"
+
+#. ID 36, Page 4, Line 6, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　　　 　それは総て、あなたの想像次第。"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+"       \\_The answer is completely up to you."
+
+#. ID 36, Page 4, Line 9, Pos (6,7)
+msgid ""
+"\\>\\C[1]\n"
+"\n"
+"　　　　だって、これはぜんぶ夢なんですから！"
+msgstr ""
+"\\>\\C[1]\n"
+"\n"
+"   Because, everything on here is just a dream!"
+

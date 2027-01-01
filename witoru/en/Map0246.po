@@ -1,0 +1,439 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 5, Pos (9,7)
+#. ID 1, Page 2, Line 5, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"マイカ楼へようこそ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Welcome to Squid Sky Sqraper!"
+
+#. ID 1, Page 1, Line 8, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"…とは言ったものの、まだこの塔は未完成なのだ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"...Although I said somethin' like that, however,\n"
+"this building is in an unfinished state still!"
+
+#. ID 1, Page 1, Line 13, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"『しかぁし！それではイカーん！』"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"[Hey! Are you gonna become complacent about it?]"
+
+#. ID 1, Page 1, Line 16, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"…と、上がうるさくてな…"
+msgstr ""
+"\\> Swordern Squid\n"
+"That was what their nibs were talking about,\n"
+"so we prepared an exhibition."
+
+#. ID 1, Page 1, Line 19, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"一応展示場はできたらしい。"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"That's all we've prepared so far, though...\n"
+"Please drop in by all means!"
+
+#. ID 1, Page 1, Line 22, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"これっぽっちだが、是非見ていってくれ！"
+msgstr ""
+
+#. ID 1, Page 1, Line 25, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"歴史的価値があるものもあるらしいぞ？"
+msgstr ""
+
+#. ID 1, Page 2, Line 8, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"見よ！この偉大なるマイカベーター！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Witness this pure greatness of Squid Sky Sqraper!"
+
+#. ID 1, Page 2, Line 11, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"このエレベーターはこの塔の全てにアクセスできる！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"With this elevator, now you can go to every\n"
+"floor in the building!"
+
+#. ID 1, Page 2, Line 14, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"俺的には、展示場がおすすめだ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Personally, I recommend visiting exhibition."
+
+#. ID 1, Page 2, Line 17, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"歴史的価値があるものもあるらしいぞ…？"
+msgstr ""
+
+#. ID 1, Page 3, Line 5, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"マイカ楼へようこs\\^"
+msgstr ""
+
+#. ID 1, Page 3, Line 8, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"ってタコ！！！！！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"...Wait, YOU ARE AN OCTOPUS!!!!"
+
+#. ID 1, Page 3, Line 11, Pos (9,7)
+#. ID 1, Page 4, Line 11, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"何だ！？迷い込んできてしまったのか！？"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Welcome to Squid Sk\\^"
+
+#. ID 1, Page 3, Line 14, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"ああ…なんてかわいそうなタコなんだ…"
+msgstr ""
+
+#. ID 1, Page 3, Line 17, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"わかった、入れてやろう！…今回だけだからな！\n"
+"\\C[3](どうせタコだから覚えてられないだろうし)"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Fine, then. I'll let you pass! Only this time!\n"
+"\\C[3](Octopus won't be able to remember this anyway)"
+
+#. ID 1, Page 4, Line 5, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"マイカ楼へようk\\^"
+msgstr ""
+
+#. ID 1, Page 4, Line 8, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"おっと！\\.ヤリか！！！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"...Wait, YOU ARE A SPEAR!!!!"
+
+#. ID 1, Page 4, Line 14, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"ああ…なんて哀れなヤリなんだ…"
+msgstr ""
+
+#. ID 1, Page 4, Line 17, Pos (9,7)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"わかった、入れてやろう！…今回だけだからな！\n"
+"\\C[3](どうせヤリだしまともに見られないだろうし)"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Fine, then. I'll let you pass! Only this time!\n"
+"\\C[3](Spear won't be able to remember this anyway)"
+
+#. ID 3, Page 1, Line 3, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカ族も腐ったもんだねー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Our Squids are just everywhere now!"
+
+#. ID 3, Page 1, Line 6, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"世界一高い塔を建てようなんてねー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"I did not believe they somehow built \n"
+"the highest building at first!"
+
+#. ID 3, Page 1, Line 9, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"って思って外、見てみたんですよー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"So I went outside to make sure it is right!"
+
+#. ID 3, Page 1, Line 12, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ガチで世界一高い塔じゃなイカーい！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It IS the hightest one for real!"
+
+#. ID 3, Page 1, Line 15, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカしてんねぇー！"
+msgstr ""
+
+#. ID 3, Page 2, Line 3, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカ族もでっかくなったもんだねー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Our Squids has outgrown its past!"
+
+#. ID 3, Page 2, Line 6, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"世界一高いエレベーターを作ろうなんてねー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"I did not believe they somehow built \n"
+"the tallest elevator at first!"
+
+#. ID 3, Page 2, Line 9, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"って思って実際に、乗ってみたんですよー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"So I took its elevator to make sure it is right!"
+
+#. ID 3, Page 2, Line 12, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ガチで世界一高いエレベータじゃなイカーい！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It IS the tallest one for real!"
+
+#. ID 3, Page 2, Line 15, Pos (4,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカれてんねぇー！"
+msgstr ""
+
+#. ID 4, Page 1, Line 3, Pos (15,9)
+#. ID 4, Page 1, Line 12, Pos (15,9)
+msgid ""
+"\\>　　バカイカ\n"
+"\n"
+"クックックック…"
+msgstr ""
+
+#. ID 4, Page 1, Line 6, Pos (15,9)
+msgid ""
+"\\>　　バカイカ\n"
+"バカなイカのこと…\n"
+"なんて呼ぶか知ってるカイ…？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Hee hee hee..."
+
+#. ID 4, Page 1, Line 9, Pos (15,9)
+msgid ""
+"\\>　　バカイカ\n"
+"\n"
+"バカライカ(英:Squpid)だぜ…"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Do you know what you call 'stupid Squid'?"
+
+#. ID 6, Page 1, Line 5, Pos (14,6)
+#. ID 6, Page 1, Line 51, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"さぁ～来ました！世にも奇妙な美味しい食べ物！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It's now here! Peculiar and tasty food that\n"
+"is very hard to experience in this world!"
+
+#. ID 6, Page 1, Line 8, Pos (14,6)
+#. ID 6, Page 1, Line 54, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"今ならなんと、あの伝説の食べ物！\n"
+"ブルーをまとうゲソポテトがたったの８０焔～！"
+msgstr ""
+"\\>     Squid\n"
+"If you buy it right now, you can purchase\n"
+"the legendary food, Blue Crusted Tentacle Potato \n"
+"just for... oh egads! ONLY 80 KAYENS!"
+
+#. ID 6, Page 1, Line 11, Pos (14,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　イカ\\$\n"
+"買っていくカイ？"
+msgstr ""
+"\\>     Squid\\$\n"
+"Wanna buy it?"
+
+#. ID 6, Page 1, Line 13, Pos (14,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"買う\n"
+"買わない"
+msgstr ""
+"Yeah.\n"
+"Nah."
+
+#. ID 6, Page 1, Line 20, Pos (14,6)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 6, Page 1, Line 24, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"熱々のうちに食べてね～！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Eat it while it's warm!"
+
+#. ID 6, Page 1, Line 27, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"もちろん、冷めても美味しいよ～！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Even the food gets cold, it's still tasty~!"
+
+#. ID 6, Page 1, Line 34, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"おーっと！なんてアンラッキーボーイ…！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Oops! What an unlucky boy...!"
+
+#. ID 6, Page 1, Line 37, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"お金が足りない！…とても残念です！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It seems you are a little bit short of money!\n"
+"It's unfortunate!"
+
+#. ID 6, Page 1, Line 44, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"そうですか～　残念です～"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Come back later if you are hungry~"
+
+#. ID 6, Page 1, Line 57, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"大好評につき、売り切れました～！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"It's now sold out because of your lots of\n"
+"patronage just like flame!"
+
+#. ID 6, Page 1, Line 60, Pos (14,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"みんなありがとう！それではまた今度～"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Thanks everyone~ See you next time~!"
+

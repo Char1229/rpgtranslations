@@ -1,0 +1,588 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 6, Page 1, Line 3, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"ワタクシ、改造屋ネ。\\.\n"
+"改造できそうなものがあったらよろしくネ。"
+msgstr ""
+"\\>    개조상인\n"
+"나는 개조상인.\\.\n"
+"개조할 만한 것이 있으면 여기에 가져와 줘."
+
+#. ID 6, Page 1, Line 11, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"オー、ドラムを持ってるネ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"오, 드럼을 가지고 있네!"
+
+#. ID 6, Page 1, Line 14, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 1, Line 37, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"改造するのかネ？"
+msgstr ""
+"\\>    개조상인\n"
+"개조할까?"
+
+#. ID 6, Page 1, Line 16, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 1, Line 39, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 2, Line 46, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 3, Line 56, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 3, Line 134, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 3, Line 210, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 4, Line 17, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"네\n"
+"아니오"
+
+#. ID 6, Page 1, Line 21, Pos (10,8)
+#. ID 6, Page 1, Line 56, Pos (10,8)
+#. ID 6, Page 1, Line 91, Pos (10,8)
+#. ID 6, Page 2, Line 94, Pos (10,8)
+#. ID 6, Page 2, Line 112, Pos (10,8)
+#. ID 6, Page 3, Line 260, Pos (10,8)
+#. ID 6, Page 4, Line 66, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"そうなのネ、また来てネ～！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"그렇구만, 나중에 또 와!"
+
+#. ID 6, Page 1, Line 34, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"オー、ジェットを持ってるネ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"오, 제트를 가지고 있네!"
+
+#. ID 6, Page 1, Line 66, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"オー、改造できるものを持ってるネ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"오, 개조할 만한 것들을 가지고 있네!"
+
+#. ID 6, Page 1, Line 69, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"どっちを改造するのかネ？(キャンセルはXかEsc)"
+msgstr ""
+"\\>    개조상인\n"
+"뭘 개조하길 원하나?(Esc나 X키를 눌러서 취소)"
+
+#. ID 6, Page 1, Line 71, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ジェット\n"
+"ドラム"
+msgstr ""
+"제트\n"
+"드럼"
+
+#. ID 6, Page 2, Line 4, Pos (10,8)
+#. ID 6, Page 4, Line 4, Pos (10,8)
+#. ID 6, Page 5, Line 4, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"わかったのネ、ジェット改造ネ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"알겠어, 제트를 개조하길 원하는 구나!"
+
+#. ID 6, Page 2, Line 7, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"今なら、ブースト機能を追加することが出来るネ。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"지금부터 '부스터' 기능을 추가할 예정이야."
+
+#. ID 6, Page 2, Line 10, Pos (10,8)
+#. ID 6, Page 2, Line 105, Pos (10,8)
+#. ID 6, Page 4, Line 59, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"SHIFTキー長押しでチャージが出来るようになるネ。\\.\n"
+"そしたらキーを離すとブーストが出来るヨ。\n"
+"溜めた分移動速度が早くなってくれるネ！！"
+msgstr ""
+"\\>    개조상인\n"
+"Shift키를 길게 눌러서 충전이 가능해.\\.\n"
+"그 상태에서 키를 떼면 누른 시간에 비례해서 부스트\n"
+"할 수 있어. 그 만큼 이동속도가 향상되지!"
+
+#. ID 6, Page 2, Line 14, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"ソウ！移動がとても快適になるヨ～！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"그래! 아주 쾌적한 이동을 할 수 있게 되는 거지!"
+
+#. ID 6, Page 2, Line 18, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 3, Line 13, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"それじゃ、やってみるかネ？(キャンセルはXかEsc)\\$"
+msgstr ""
+"\\>    개조상인\n"
+"그럼, 개조할까?(Esc나 X키를 눌러서 취소)\\$"
+
+#. ID 6, Page 2, Line 20, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ブースト機能を搭載する(5000焔)\n"
+"説明を聞く"
+msgstr ""
+"'부스터' 기능 탑재(5000불)\n"
+"설명을 듣는다"
+
+#. ID 6, Page 2, Line 23, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"…ただ、一つ気をつけてほしいことが有るのネ。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"그렇지만, 한 가지 주의해야 할 게 있어."
+
+#. ID 6, Page 2, Line 26, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\\C[2]暴発したり負荷がすごかったり\\C[0]すると危ないヨ！\n"
+"\\C[4]デリケートで非公式でマッドな改造だからネ"
+msgstr ""
+"\\>    개조상인\n"
+"\\C[2]오발, 혹은 과부하가 걸리면 \\C[0]위험해!\n"
+"\\C[4]델리케이트하고 논 오피셜하며 매드한\n"
+"개조를 하는 거니까."
+
+#. ID 6, Page 2, Line 29, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"だから、なんかおかしいと思ったら\n"
+"ちゃんとすぐに元に戻しに来てネ！\n"
+"\\C[6]全額ちゃんと返金する\\C[0]からネ。"
+msgstr ""
+"\\>    개조상인\n"
+"그러니까, 뭔가 낌새가 이상하다 싶으면\n"
+"바로 원래 상태로 되돌려놓아야 해.\n"
+"\\C[6]100% 환불\\C[0]해줄테니까."
+
+#. ID 6, Page 2, Line 33, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"結局、\\C[2]使うことがなかったとしても\\C[0]だヨ？\n"
+"そのままにしておいて\\C[4]取り返しのつかないこと\n"
+"\\C[0]になっても、ワタクシ知らないヨ！！！"
+msgstr ""
+"\\>    개조상인\n"
+"설령, \\C[2]쓸 일이 없었다고 \\C[0]해도 말이지.\n"
+"문제가 있는데도 그냥 둬서 \\C[4]돌이킬 수 없는 일\\C[0]이 \n"
+"벌어져도 난 모른다!"
+
+#. ID 6, Page 2, Line 37, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"簡潔にまとめるネ。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"지금까지 말한 걸 정리하면:"
+
+#. ID 6, Page 2, Line 40, Pos (10,8)
+msgid ""
+"\\>　　 契約書\n"
+"\\>・もし不具合が起きたら必ず元に戻しに来る事\n"
+"\\>・その際に全額ちゃんと返金します\n"
+"\\>・元に戻さない事で何があっても保証しません"
+msgstr ""
+"\\>    개조상인\n"
+"\\>-상태가 불량해지면 반드시 원래대로 돌려놓을 것.\n"
+"\\>-그 땐, 100% 환불 보장.\n"
+"\\>-되돌리지 않은 것으로 발생한 모든 일엔 책임 안 짐."
+
+#. ID 6, Page 2, Line 44, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"…ちゃんと、同意できますかネ…？"
+msgstr ""
+"\\>    개조상인\n"
+"...제대로 숙지하고 동의한 거지?"
+
+#. ID 6, Page 2, Line 48, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"絶対だからネ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"확실히 동의 한 거다?"
+
+#. ID 6, Page 2, Line 53, Pos (10,8)
+#. ID 6, Page 3, Line 63, Pos (10,8)
+#. ID 6, Page 3, Line 139, Pos (10,8)
+#. ID 6, Page 3, Line 215, Pos (10,8)
+msgid ""
+"\\>\\$　　 改造屋\n"
+"\n"
+"それじゃ、早速取り掛かるのネ。"
+msgstr ""
+"\\>\\$    개조상인\n"
+"\n"
+"그럼, 바로 작업을 시작해볼까."
+
+#. ID 6, Page 2, Line 83, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"フウ、終わったのネ！\n"
+"これでブーストが使えるようになったヨ。"
+msgstr ""
+"\\>\\$    개조상인\n"
+"후, 완성이야!\n"
+"이제 부스터 기능을 사용할 수 있어."
+
+#. ID 6, Page 2, Line 86, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"何かあったらちゃんと戻しに来てネ！"
+msgstr ""
+"\\>\\$    개조상인\n"
+"\n"
+"무슨 일이 생기면 바로 되돌려 줄테니 오라고!"
+
+#. ID 6, Page 2, Line 89, Pos (10,8)
+#. ID 6, Page 4, Line 50, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"じャ、がんばてネ～！"
+msgstr ""
+"\\>\\$    개조상인\n"
+"\n"
+"그럼, 힘내!"
+
+#. ID 6, Page 3, Line 4, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"わかったのネ、ドラム改造ネ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"알겠어, 드럼을 개조하길 원하는 구나!"
+
+#. ID 6, Page 3, Line 7, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"ドラムの音色を変更することが出来るネ。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"드럼에서 나는 소리를 바꿀 예정이야."
+
+#. ID 6, Page 3, Line 10, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"音が変わると、とってもユカイだヨ～。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"소리가 바뀌면 더욱 엔터테이닝해지지~"
+
+#. ID 6, Page 3, Line 15, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"音色を変更する(200焔)\n"
+"やめる"
+msgstr ""
+"드럼음을 변경(200불)\n"
+"안 할래."
+
+#. ID 6, Page 3, Line 17, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"今なら音色が三種類あるヨ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"지금은 세 가지 드럼음 패키지가 준비되었어!"
+
+#. ID 6, Page 3, Line 22, Pos (10,8)
+#. Choice (4 options)
+msgid ""
+"いつものドラム\n"
+"シンセドラム\n"
+"ＦＭドラム\n"
+"やめる"
+msgstr ""
+"그냥 드럼음 패키지\n"
+"신디사이저 드럼음 패키지\n"
+"FM 드럼음 패키지\n"
+"안 할래."
+
+#. ID 6, Page 3, Line 26, Pos (10,8)
+#. ID 6, Page 3, Line 104, Pos (10,8)
+#. ID 6, Page 3, Line 180, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"アレ？すでにその音色みたいだネ。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"어라? 지금 고른 드럼음은 이미 그 드럼에 있는\n"
+"소리와 똑같은 건데?"
+
+#. ID 6, Page 3, Line 36, Pos (10,8)
+#. ID 6, Page 3, Line 114, Pos (10,8)
+#. ID 6, Page 3, Line 190, Pos (10,8)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　　♪　バスドラム　♪\\<\\|\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                $e 베이스 드럼 $e\\<\\|\\^"
+
+#. ID 6, Page 3, Line 40, Pos (10,8)
+#. ID 6, Page 3, Line 118, Pos (10,8)
+#. ID 6, Page 3, Line 194, Pos (10,8)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　　♪　ハイハット　♪\\<\\|\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                   $e 하이햇 $e\\<\\|\\^"
+
+#. ID 6, Page 3, Line 44, Pos (10,8)
+#. ID 6, Page 3, Line 122, Pos (10,8)
+#. ID 6, Page 3, Line 198, Pos (10,8)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　　　♪　スネア　♪\\<\\|\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                $e 스네어 드럼 $e\\<\\|\\^"
+
+#. ID 6, Page 3, Line 48, Pos (10,8)
+#. ID 6, Page 3, Line 126, Pos (10,8)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　 　♪　シンバル　♪\\<\\|\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                   $e 심벌즈 $e\\<\\|\\^"
+
+#. ID 6, Page 3, Line 54, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 3, Line 132, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 3, Line 208, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"これでいいのかネ？"
+msgstr ""
+"\\>    개조상인\n"
+"이걸로 할래?"
+
+#. ID 6, Page 3, Line 89, Pos (10,8)
+#. ID 6, Page 3, Line 165, Pos (10,8)
+#. ID 6, Page 3, Line 241, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"フウ、終わったのネ！\n"
+"これで音色が変わったヨ。"
+msgstr ""
+"\\>    개조상인\n"
+"후, 완성이야!\n"
+"이제 드럼음이 바뀌었어."
+
+#. ID 6, Page 3, Line 92, Pos (10,8)
+#. ID 6, Page 3, Line 168, Pos (10,8)
+#. ID 6, Page 3, Line 244, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"じャ、楽しんでネ～！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"그럼, 즐겨줘!"
+
+#. ID 6, Page 3, Line 202, Pos (10,8)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　 　♪　カウベル　♪\\<\\|\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                   $e 카우벨 $e\\<\\|\\^"
+
+#. ID 6, Page 4, Line 7, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"君のジェットは改造済みだネ。"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"너의 제트는 이미 개조된 상태야."
+
+#. ID 6, Page 4, Line 11, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"何をするのかネ？(キャンセルはXかEsc)\\$"
+msgstr ""
+"\\>    개조상인\n"
+"뭘 할래?(Esc나 X키를 눌러서 취소)\\$"
+
+#. ID 6, Page 4, Line 13, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ブースト機能を解除する\n"
+"ブーストについて説明を聞く"
+msgstr ""
+"부스터 기능을 해제\n"
+"부스터 기능에 대한 설명을 듣는다"
+
+#. ID 6, Page 4, Line 15, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 改造屋\n"
+"…わかったのネ。本当に解除するのネ？"
+msgstr ""
+"\\>    개조상인\n"
+"알겠어, 정말로 해제할 거지?"
+
+#. ID 6, Page 4, Line 43, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"フウ、終わったのネ！\n"
+"これでブーストはもう使えないヨ。"
+msgstr ""
+"\\>\\$    개조상인\n"
+"후, 완성이야!\n"
+"이제 부스터 기능을 사용할 수 없어."
+
+#. ID 6, Page 4, Line 47, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\\$\n"
+"\n"
+"ちゃんと5000焔も返金したヨ！"
+msgstr ""
+"\\>\\$    개조상인\n"
+"\n"
+"5000불도 재대로 돌려줬어!"
+
+#. ID 6, Page 5, Line 7, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"君のジェットは改造済みだネ…ってアレ！？"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"너의 제트는 이미 개조된 상...어라?!"
+
+#. ID 6, Page 5, Line 17, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"\\C[4]この改造は何なのネ～～～～！？"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"\\C[4]이런 개조는 대체 뭐야아아아아아?!"
+
+#. ID 6, Page 5, Line 26, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"\\C[4]ゴメンだけど、もうワタシはもう知らないヨ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"\\C[4]미안하지만, 이제 나도 모른닷!"
+
+#. ID 6, Page 5, Line 34, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"\\C[4]返金保証もなかったことにしてもらうヨ！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"\\C[4]환불 보증도 없는 걸로 알아!"
+
+#. ID 6, Page 5, Line 42, Pos (10,8)
+msgid ""
+"\\>　　 改造屋\n"
+"\n"
+"\\C[4]サッサ、分かったらあっち行ったネ～～～！！"
+msgstr ""
+"\\>    개조상인\n"
+"\n"
+"\\C[4]빨리빨리, 알았으면 저쪽으로 가세욧~!"
+

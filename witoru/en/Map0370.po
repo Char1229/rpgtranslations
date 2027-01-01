@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 2, Line 3, Pos (9,10)
+msgid ""
+"\\> 　 　　　　　　 　 ― 夢男 ―\n"
+"\n"
+"\\>現実世界には決して存在しない顔の面である。"
+msgstr ""
+"\\>                    \\_- Mudan -\n"
+"\n"
+"\\>    \\_A face that does not exist in this world."
+
+#. ID 2, Page 2, Line 6, Pos (9,10)
+msgid ""
+"\\> 　 　　　　　　 　 ― 夢男 ―\n"
+"\n"
+"\\>しかし、沢山の人が見たことの有る顔である。"
+msgstr ""
+"\\>                    \\_- Mudan -\n"
+"\n"
+"\\>   But, this face is well known to many people."
+
+#. ID 2, Page 2, Line 9, Pos (9,10)
+msgid ""
+"\\> 　 　　　　　　 　 ― 夢男 ―\n"
+"\n"
+"\\>何故なのかは完全には明らかになっていない。"
+msgstr ""
+"\\>                    \\_- Mudan -\n"
+"\n"
+"\\>    The reason for the recognition of the face\n"
+"\\>                \\_is still unknown."
+

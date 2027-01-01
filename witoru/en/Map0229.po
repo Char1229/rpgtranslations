@@ -1,0 +1,419 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 4, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"どうも！ギャーです。"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Hello. I'm Gya."
+
+#. ID 1, Page 1, Line 7, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"ここでは僕たちGIDA兄弟と遊べるよ！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Here is \"Dodge with GIDA Bros.\"!"
+
+#. ID 1, Page 1, Line 10, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"遊び方はかんたん！避けるだけ！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"The rule is simple!\n"
+"Just 'dodge' us!"
+
+#. ID 1, Page 1, Line 13, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"ぜひためしてみてね！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Just try it out!"
+
+#. ID 1, Page 1, Line 16, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"ちなみに、速度が変化しない変化術なら\n"
+"持ち込みOKだよ！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"It's okay to apply Transformation Arts\n"
+"that don't change your usual speed!"
+
+#. ID 1, Page 1, Line 19, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"でも、途中で変更はできないからね。"
+msgstr ""
+"\\>      \\_Gya\n"
+"But, please note that you can NOT\n"
+"change a Trans. Art that you already\n"
+"applied once you begin!"
+
+#. ID 1, Page 1, Line 22, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"さいごに\\.\n"
+"リタイアしたかったりやめたくなったら\n"
+"Xキーを押してみてね！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Last but not least,\\.\n"
+"Press X if you want to give up!"
+
+#. ID 1, Page 1, Line 26, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"それじゃ、まってるよ！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Then, I'll be waiting you on there!"
+
+#. ID 2, Page 1, Line 3, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"イン・スノッド・セクトだよ！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"I am In Snod Sect!"
+
+#. ID 2, Page 1, Line 6, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"ステージ１はクリアしてくれたかな？"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"You did beat Stage 1, didn't you?"
+
+#. ID 2, Page 1, Line 9, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"まあ、してなくてもいいけどね。"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"It's okay you haven't done it yet."
+
+#. ID 2, Page 1, Line 12, Pos (17,17)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　  スノッド\n"
+"レベル２、やってみる？"
+msgstr ""
+"\\>     Snoddy\n"
+"Stage 2, wanna try it out?"
+
+#. ID 2, Page 1, Line 14, Pos (17,17)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 1, Line 14, Pos (14,14)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"やる\n"
+"やらない"
+msgstr ""
+
+#. ID 2, Page 1, Line 16, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"リタイアはXキーだよ。がんばってね！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"Press X to give up! Good luck!"
+
+#. ID 3, Page 1, Line 3, Pos (14,20)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"俺かい？ドラ・ム・カーンさ…"
+msgstr ""
+"\\>     \\_Cann\n"
+"\n"
+"Me? I'm Dru M. Caan."
+
+#. ID 3, Page 1, Line 6, Pos (14,20)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"ここ？まだないよ。"
+msgstr ""
+"\\>     \\_Cann\n"
+"\n"
+"Is this course finished? Not yet."
+
+#. ID 3, Page 1, Line 9, Pos (14,20)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"眠いんだ、そっとしてくれ…"
+msgstr ""
+"\\>     \\_Cann\n"
+"\n"
+"Can you just stand still? I'm sleepy."
+
+#. ID 4, Page 1, Line 3, Pos (11,17)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"よう、俺はア・イガンメだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Oh, my name is A Igamme."
+
+#. ID 4, Page 1, Line 6, Pos (11,17)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"残念だが、まだこの難易度は調整中だ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Unfortunately, I am still adjusting\n"
+"difficulty of this course."
+
+#. ID 4, Page 1, Line 9, Pos (11,17)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"だから、またいつか来てみてくれよ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"So, please visit me later someday."
+
+#. ID 7, Page 1, Line 3, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"よこうそ！GIDAパークへ！"
+msgstr ""
+"\\>      Gya?\n"
+"\n"
+"Welcome to GIDA Park!"
+
+#. ID 7, Page 1, Line 6, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"僕達を避てけゴールを目指そう！"
+msgstr ""
+"\\>      Gya?\n"
+"\n"
+"Your main goal is reaching the final\n"
+"point while you dodge us!"
+
+#. ID 7, Page 1, Line 9, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"クリアるすとちょっしとたご褒美も！"
+msgstr ""
+"\\>      Gya?\n"
+"\n"
+"You will be rewarded\n"
+"as you beat the course!"
+
+#. ID 7, Page 1, Line 12, Pos (14,14)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　  ギャー？\n"
+"さあさあ！やってるみかい？"
+msgstr ""
+
+#. ID 7, Page 1, Line 16, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"リイタアはXキー！がんばっねて！"
+msgstr ""
+"\\>      Gya?\n"
+"\n"
+"So, why don't you give it a try?"
+
+#. ID 8, Page 2, Line 5, Pos (12,9)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"クリアおでめとう！すきてな景品だよ！"
+msgstr ""
+"\\>      Gya?\n"
+"\n"
+"Congrats for beating the course!\n"
+"Here's the prize that everyone likes!"
+
+#. ID 8, Page 2, Line 14, Pos (12,9)
+msgid ""
+"\\>　　　～　ミニゲーム\\C[2]\"NIFU\"\\C[0]の隠しコマンド　～\n"
+"\\>　　　　　　　　 タイトル画面で\n"
+"\\>　↑　↑　↓　↓　Shift　Shift　Shift　Shift　Ｚ\n"
+"\\>　　\\C[3]（※ミニゲーム選択画面からも確認できます）"
+msgstr ""
+"\\>     ~~HIDDEN COMMAND OF MINIGAME \\C[2]\"NIFU\"\\C[0]~~\n"
+"\\>            On NIFU title screen, press\n"
+"\\>     Up Up Down Down Shift Shift Shift Shift Z\n"
+"\\>\\C[3]  (*You can check the command on select screen.)"
+
+#. ID 8, Page 2, Line 25, Pos (12,9)
+msgid ""
+"\\>\n"
+"\\>　　　　　　　　500円手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>               \\_Obtained 500 KaYens!               "
+
+#. ID 8, Page 2, Line 33, Pos (12,9)
+msgid ""
+"\\>\n"
+"\\>　　　　　　　　100円手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>               \\_Obtained 100 KaYens!               "
+
+#. ID 8, Page 2, Line 42, Pos (12,9)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"またあそびにてきね！"
+msgstr ""
+"\\>      Gya?\n"
+"\n"
+"Come back and play later!"
+
+#. ID 8, Page 3, Line 5, Pos (12,9)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"クリアおめでとう！素敵な商品だよ！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"Congrats for completing the course!\n"
+"Here's a prize you like!"
+
+#. ID 8, Page 3, Line 14, Pos (12,9)
+msgid ""
+"\\>\\$\n"
+"\\>　　　　　　　　200円手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>               \\_Obtained 200 KaYens!               "
+
+#. ID 8, Page 3, Line 23, Pos (12,9)
+msgid ""
+"\\>\\$\n"
+"\\>　　　　　　　　5000円手に入れた!"
+msgstr ""
+"\\>\n"
+"\\>               Obtained 5000 KaYens!               "
+
+#. ID 8, Page 3, Line 31, Pos (12,9)
+msgid ""
+"\\>\\$\n"
+"\\>　　　　　　　　1000円手に入れた!"
+msgstr ""
+"\\>\n"
+"\\>               Obtained 1000 KaYens!               "
+
+#. ID 8, Page 3, Line 41, Pos (12,9)
+msgid ""
+"\\>　  スノッド\n"
+"ちなみに、アーツを使わずクリアすると\n"
+"景品が豪華になるよ！"
+msgstr ""
+"\\>     Snoddy\n"
+"Note that beating the course\n"
+"without using any Transformation Arts\n"
+"will make your reward much bigger!"
+
+#. ID 8, Page 3, Line 46, Pos (12,9)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"またやってね！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"Come back again!"
+
+#. ID 9, Page 1, Line 8, Pos (1,0)
+#. ID 9, Page 2, Line 8, Pos (1,0)
+#. ID 9, Page 3, Line 8, Pos (1,0)
+#. ID 9, Page 4, Line 8, Pos (1,0)
+#. ID 9, Page 5, Line 8, Pos (1,0)
+#. ID 9, Page 6, Line 8, Pos (1,0)
+#. ID 9, Page 7, Line 8, Pos (1,0)
+#. ID 9, Page 8, Line 8, Pos (1,0)
+#. ID 10, Page 2, Line 7, Pos (0,1)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"速度が変わる変化術は解除してね！"
+msgstr ""
+"\\>      \\_Gya\n"
+"Please refrain from using \n"
+"Transformation Arts \n"
+"that changes your usual speed!"
+
+#. ID 10, Page 3, Line 7, Pos (0,1)
+#. ID 11, Page 1, Line 7, Pos (2,0)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"武器は危ないからしまってね！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Weapon is a dangerous thing, \n"
+"so don't use it!"
+
+#. ID 10, Page 4, Line 7, Pos (0,1)
+#. ID 14, Page 1, Line 7, Pos (3,0)
+#. ID 14, Page 2, Line 7, Pos (3,0)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"わけわからない行動はやめてね！"
+msgstr ""
+
+#. ID 10, Page 5, Line 7, Pos (0,1)
+#. ID 13, Page 1, Line 7, Pos (4,0)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"無駄な抵抗はやめてね"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Your resistance is futile."
+

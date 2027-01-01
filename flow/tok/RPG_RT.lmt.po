@@ -1,0 +1,1119 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2
+msgid "はじめて"
+msgstr "‚Í‚¶‚ß‚Ä"
+
+#. ID 3
+msgid "自室"
+msgstr "Ž©Žº"
+
+#. ID 4
+msgid "デバッグルーム"
+msgstr "ƒfƒoƒbƒOƒ‹[ƒ€"
+
+#. ID 5
+msgid "フロウ"
+msgstr "ƒtƒƒE"
+
+#. ID 6
+msgid "エントランス"
+msgstr "ƒGƒ“ƒgƒ‰ƒ“ƒX"
+
+#. ID 7
+msgid "マイルーム"
+msgstr "ƒ}ƒCƒ‹[ƒ€"
+
+#. ID 8
+msgid "ベランダf"
+msgstr "ƒxƒ‰ƒ“ƒ_f"
+
+#. ID 9
+msgid "音楽"
+msgstr "‰¹Šy"
+
+#. ID 10
+msgid "植物"
+msgstr "A•¨"
+
+#. ID 11
+msgid "外"
+msgstr "ŠO"
+
+#. ID 12
+msgid "電柱"
+msgstr "“d’Œ"
+
+#. ID 13
+msgid "奇形"
+msgstr "ŠïŒ`"
+
+#. ID 14
+msgid "つなぎタイル"
+msgstr "‚Â‚È‚¬ƒ^ƒCƒ‹"
+
+#. ID 15
+msgid "つなぎタイル2"
+msgstr "‚Â‚È‚¬ƒ^ƒCƒ‹2"
+
+#. ID 16
+msgid "繋ぎ階段"
+msgstr "Œq‚¬ŠK’i"
+
+#. ID 17
+msgid "アパート"
+msgstr "ƒAƒp[ƒg"
+
+#. ID 18
+#. ID 144
+#. ID 222
+msgid "笑顔"
+msgstr "ÎŠç"
+
+#. ID 19
+msgid "笑顔２"
+msgstr "ÎŠç‚Q"
+
+#. ID 20
+msgid "笑顔３"
+msgstr "ÎŠç‚R"
+
+#. ID 21
+msgid "学校エントランス"
+msgstr "ŠwZƒGƒ“ƒgƒ‰ƒ“ƒX"
+
+#. ID 22
+msgid "つなぎ海岸"
+msgstr "‚Â‚È‚¬ŠCŠÝ"
+
+#. ID 23
+msgid "海底世界"
+msgstr "ŠC’ê¢ŠE"
+
+#. ID 24
+msgid "ミニゲーム"
+msgstr "ƒ~ƒjƒQ[ƒ€"
+
+#. ID 25
+msgid "海低広場"
+msgstr "ŠC’áLê"
+
+#. ID 26
+msgid "海底砂漠"
+msgstr "ŠC’ê»”™"
+
+#. ID 27
+msgid "海底都市"
+msgstr "ŠC’ê“sŽs"
+
+#. ID 28
+msgid "ＴＶ"
+msgstr "‚s‚u"
+
+#. ID 29
+#. ID 97
+msgid "オレンジ"
+msgstr "ƒIƒŒƒ“ƒW"
+
+#. ID 30
+msgid "room1"
+msgstr "room1"
+
+#. ID 31
+msgid "入り口"
+msgstr "“ü‚èŒû"
+
+#. ID 32
+msgid "room2"
+msgstr "room2"
+
+#. ID 33
+msgid "room3"
+msgstr "room3"
+
+#. ID 34
+#. ID 39
+msgid "room4"
+msgstr "room4"
+
+#. ID 35
+msgid "room5"
+msgstr "room5"
+
+#. ID 36
+msgid "room6"
+msgstr "room6"
+
+#. ID 37
+msgid "room7"
+msgstr "room7"
+
+#. ID 38
+msgid "room8"
+msgstr "room8"
+
+#. ID 40
+#. ID 55
+#. ID 248
+msgid "廊下"
+msgstr "˜L‰º"
+
+#. ID 41
+#. ID 42
+#. ID 95
+msgid "階段"
+msgstr "ŠK’i"
+
+#. ID 43
+#. ID 249
+msgid "部屋2"
+msgstr "•”‰®2"
+
+#. ID 44
+#. ID 96
+msgid "目"
+msgstr "–Ú"
+
+#. ID 45
+#. ID 65
+msgid "屋上階段"
+msgstr "‰®ãŠK’i"
+
+#. ID 46
+#. ID 56
+#. ID 212
+msgid "屋上"
+msgstr "‰®ã"
+
+#. ID 47
+msgid "回路"
+msgstr "‰ñ˜H"
+
+#. ID 48
+msgid "白い部屋"
+msgstr "”’‚¢•”‰®"
+
+#. ID 49
+msgid "白い十字路"
+msgstr "”’‚¢\\Žš˜H"
+
+#. ID 50
+msgid "白い十字路2"
+msgstr "”’‚¢\\Žš˜H2"
+
+#. ID 51
+msgid "白い十字路3"
+msgstr "”’‚¢\\Žš˜H3"
+
+#. ID 52
+msgid "回路血液通路↑"
+msgstr "‰ñ˜HŒŒ‰t’Ê˜Hª"
+
+#. ID 53
+msgid "回路寝室"
+msgstr "‰ñ˜HQŽº"
+
+#. ID 54
+msgid "裏アパート"
+msgstr "— ƒAƒp[ƒg"
+
+#. ID 57
+msgid "血液"
+msgstr "ŒŒ‰t"
+
+#. ID 58
+msgid "?、0"
+msgstr "?A0"
+
+#. ID 59
+msgid "?、1"
+msgstr "?A1"
+
+#. ID 60
+msgid "うで"
+msgstr "‚¤‚Å"
+
+#. ID 61
+msgid "電気"
+msgstr "“d‹C"
+
+#. ID 62
+msgid "電気青"
+msgstr "“d‹CÂ"
+
+#. ID 63
+msgid "海底回路"
+msgstr "ŠC’ê‰ñ˜H"
+
+#. ID 64
+msgid "水牢入り口"
+msgstr "…˜S“ü‚èŒû"
+
+#. ID 66
+msgid "足跡"
+msgstr "‘«Õ"
+
+#. ID 67
+msgid "混雑足跡"
+msgstr "¬ŽG‘«Õ"
+
+#. ID 68
+msgid "オレンジ回路"
+msgstr "ƒIƒŒƒ“ƒW‰ñ˜H"
+
+#. ID 69
+msgid "弾幕"
+msgstr "’e–‹"
+
+#. ID 70
+msgid "海底エレベータ"
+msgstr "ŠC’êƒGƒŒƒx[ƒ^"
+
+#. ID 71
+msgid "雲"
+msgstr "‰_"
+
+#. ID 72
+msgid "umi"
+msgstr "umi"
+
+#. ID 73
+msgid "?、2"
+msgstr "?A2"
+
+#. ID 74
+msgid "雲２"
+msgstr "‰_‚Q"
+
+#. ID 75
+msgid "FC魔女"
+msgstr "FC–‚—"
+
+#. ID 76
+msgid "砂嵐"
+msgstr "»—’"
+
+#. ID 77
+msgid "魔女の家"
+msgstr "–‚—‚Ì‰Æ"
+
+#. ID 78
+msgid "umi2"
+msgstr "umi2"
+
+#. ID 79
+msgid "umiheya"
+msgstr "umiheya"
+
+#. ID 80
+msgid "umi3"
+msgstr "umi3"
+
+#. ID 81
+msgid "?、3"
+msgstr "?A3"
+
+#. ID 82
+msgid "オレンジ回路２"
+msgstr "ƒIƒŒƒ“ƒW‰ñ˜H‚Q"
+
+#. ID 83
+msgid "内"
+msgstr "“à"
+
+#. ID 84
+msgid "学校地下"
+msgstr "ŠwZ’n‰º"
+
+#. ID 85
+msgid "沼地植物"
+msgstr "À’nA•¨"
+
+#. ID 86
+msgid "オレンジ回路出口"
+msgstr "ƒIƒŒƒ“ƒW‰ñ˜HoŒû"
+
+#. ID 87
+msgid "内部"
+msgstr "“à•”"
+
+#. ID 88
+msgid "花"
+msgstr "‰Ô"
+
+#. ID 89
+msgid "虹"
+msgstr "“ø"
+
+#. ID 90
+msgid "虹2"
+msgstr "“ø2"
+
+#. ID 91
+msgid "虹3"
+msgstr "“ø3"
+
+#. ID 92
+msgid "虹4"
+msgstr "“ø4"
+
+#. ID 93
+msgid "虹の丘"
+msgstr "“ø‚Ì‹u"
+
+#. ID 94
+msgid "?、4"
+msgstr "?A4"
+
+#. ID 98
+msgid "?、5"
+msgstr "?A5"
+
+#. ID 99
+msgid "オレンジ2"
+msgstr "ƒIƒŒƒ“ƒW2"
+
+#. ID 100
+msgid "オレンジ3"
+msgstr "ƒIƒŒƒ“ƒW3"
+
+#. ID 101
+msgid "体内a"
+msgstr "‘Ì“àa"
+
+#. ID 102
+msgid "体内b"
+msgstr "‘Ì“àb"
+
+#. ID 103
+msgid "体内c"
+msgstr "‘Ì“àc"
+
+#. ID 104
+msgid "体内?"
+msgstr "‘Ì“à?"
+
+#. ID 105
+msgid "ほうき飛行"
+msgstr "‚Ù‚¤‚«”òs"
+
+#. ID 106
+msgid "ベランダ"
+msgstr "ƒxƒ‰ƒ“ƒ_"
+
+#. ID 107
+msgid "ブルーホール"
+msgstr "ƒuƒ‹[ƒz[ƒ‹"
+
+#. ID 108
+msgid "裏足跡"
+msgstr "— ‘«Õ"
+
+#. ID 109
+msgid "下水道"
+msgstr "‰º…“¹"
+
+#. ID 110
+msgid "下水道b"
+msgstr "‰º…“¹b"
+
+#. ID 111
+msgid "下水道c"
+msgstr "‰º…“¹c"
+
+#. ID 112
+msgid "下水道d"
+msgstr "‰º…“¹d"
+
+#. ID 113
+#. ID 146
+#. ID 241
+msgid "鬼"
+msgstr "‹S"
+
+#. ID 114
+msgid "植物回路"
+msgstr "A•¨‰ñ˜H"
+
+#. ID 115
+msgid "植物回路2"
+msgstr "A•¨‰ñ˜H2"
+
+#. ID 116
+#. ID 191
+msgid "植物部屋"
+msgstr "A•¨•”‰®"
+
+#. ID 117
+msgid "植物深部"
+msgstr "A•¨[•”"
+
+#. ID 118
+msgid "触手･植物"
+msgstr "GŽè¥A•¨"
+
+#. ID 119
+msgid "触手行き"
+msgstr "GŽès‚«"
+
+#. ID 120
+msgid "植物回路最深部"
+msgstr "A•¨‰ñ˜HÅ[•”"
+
+#. ID 121
+msgid "廃水"
+msgstr "”p…"
+
+#. ID 122
+msgid "血液2"
+msgstr "ŒŒ‰t2"
+
+#. ID 123
+msgid "廃水湖"
+msgstr "”p…ŒÎ"
+
+#. ID 124
+msgid "パイプの中"
+msgstr "ƒpƒCƒv‚Ì’†"
+
+#. ID 125
+msgid "つなぎ"
+msgstr "‚Â‚È‚¬"
+
+#. ID 126
+msgid "微生物"
+msgstr "”÷¶•¨"
+
+#. ID 127
+msgid "微生物　表"
+msgstr "”÷¶•¨@•\\"
+
+#. ID 128
+msgid "微生物 裏"
+msgstr "”÷¶•¨ — "
+
+#. ID 129
+#. ID 175
+#. ID 201
+#. ID 260
+msgid "通路"
+msgstr "’Ê˜H"
+
+#. ID 130
+msgid "同盟"
+msgstr "“¯–¿"
+
+#. ID 131
+msgid "小部屋"
+msgstr "¬•”‰®"
+
+#. ID 132
+msgid "花子"
+msgstr "‰ÔŽq"
+
+#. ID 133
+msgid "同盟2"
+msgstr "“¯–¿2"
+
+#. ID 134
+#. ID 242
+msgid "掃除"
+msgstr "‘|œ"
+
+#. ID 135
+msgid "掃除2"
+msgstr "‘|œ2"
+
+#. ID 136
+msgid "水深"
+msgstr "…["
+
+#. ID 137
+msgid "悲愴"
+msgstr "”ßœÆ"
+
+#. ID 138
+msgid "嘔吐"
+msgstr "šq“f"
+
+#. ID 139
+msgid "血、膿、錆"
+msgstr "ŒŒA”^AŽK"
+
+#. ID 140
+msgid "おいかけっこ2"
+msgstr "‚¨‚¢‚©‚¯‚Á‚±2"
+
+#. ID 141
+msgid "鬼子"
+msgstr "‹SŽq"
+
+#. ID 142
+msgid "体内e"
+msgstr "‘Ì“àe"
+
+#. ID 143
+msgid "胎内迷宮"
+msgstr "‘Ù“à–À‹{"
+
+#. ID 145
+msgid "笑顔2"
+msgstr "ÎŠç2"
+
+#. ID 147
+#. ID 216
+msgid "鬼2"
+msgstr "‹S2"
+
+#. ID 148
+#. ID 221
+msgid "無垢"
+msgstr "–³C"
+
+#. ID 149
+msgid "無垢2"
+msgstr "–³C2"
+
+#. ID 150
+msgid "無垢3"
+msgstr "–³C3"
+
+#. ID 151
+msgid "水牢"
+msgstr "…˜S"
+
+#. ID 152
+msgid "水牢閉じ込め"
+msgstr "…˜S•Â‚¶ž‚ß"
+
+#. ID 153
+msgid "末路"
+msgstr "––˜H"
+
+#. ID 154
+msgid "地獄"
+msgstr "’n–"
+
+#. ID 155
+msgid "sugars hole"
+msgstr "sugars hole"
+
+#. ID 156
+msgid "下水道e"
+msgstr "‰º…“¹e"
+
+#. ID 157
+msgid "サイケデリック街港"
+msgstr "ƒTƒCƒPƒfƒŠƒbƒNŠX`"
+
+#. ID 158
+msgid "虹5"
+msgstr "“ø5"
+
+#. ID 159
+msgid "虹6"
+msgstr "“ø6"
+
+#. ID 160
+msgid "虹5?"
+msgstr "“ø5?"
+
+#. ID 161
+msgid "通り"
+msgstr "’Ê‚è"
+
+#. ID 162
+msgid "路地"
+msgstr "˜H’n"
+
+#. ID 163
+msgid "サイケデリック街"
+msgstr "ƒTƒCƒPƒfƒŠƒbƒNŠX"
+
+#. ID 164
+msgid "花畑"
+msgstr "‰Ô”¨"
+
+#. ID 165
+msgid "サイケデリック屋上"
+msgstr "ƒTƒCƒPƒfƒŠƒbƒN‰®ã"
+
+#. ID 166
+msgid "始末"
+msgstr "Žn––"
+
+#. ID 167
+msgid "ホール"
+msgstr "ƒz[ƒ‹"
+
+#. ID 168
+msgid "ゴミ"
+msgstr "ƒSƒ~"
+
+#. ID 169
+msgid "病院"
+msgstr "•a‰@"
+
+#. ID 170
+msgid "病院２"
+msgstr "•a‰@‚Q"
+
+#. ID 171
+msgid "手術"
+msgstr "Žèp"
+
+#. ID 172
+msgid "モルグ"
+msgstr "ƒ‚ƒ‹ƒO"
+
+#. ID 173
+msgid "医者"
+msgstr "ˆãŽÒ"
+
+#. ID 174
+msgid "悲愴2"
+msgstr "”ßœÆ2"
+
+#. ID 176
+msgid "雪"
+msgstr "á"
+
+#. ID 177
+msgid "中1"
+msgstr "’†1"
+
+#. ID 178
+msgid "中2"
+msgstr "’†2"
+
+#. ID 179
+msgid "中3"
+msgstr "’†3"
+
+#. ID 180
+msgid "中4"
+msgstr "’†4"
+
+#. ID 181
+msgid "廃棄場所"
+msgstr "”pŠüêŠ"
+
+#. ID 182
+msgid "オレンジ地下通路"
+msgstr "ƒIƒŒƒ“ƒW’n‰º’Ê˜H"
+
+#. ID 183
+msgid "おいかけっこ1"
+msgstr "‚¨‚¢‚©‚¯‚Á‚±1"
+
+#. ID 184
+msgid "裏病棟入り口"
+msgstr "— •a““ü‚èŒû"
+
+#. ID 185
+msgid "fc"
+msgstr "fc"
+
+#. ID 186
+msgid "植物煙突"
+msgstr "A•¨‰Œ“Ë"
+
+#. ID 187
+msgid "幻想地帯"
+msgstr "Œ¶‘z’n‘Ñ"
+
+#. ID 188
+msgid "幻想階段"
+msgstr "Œ¶‘zŠK’i"
+
+#. ID 189
+msgid "幻想廊下"
+msgstr "Œ¶‘z˜L‰º"
+
+#. ID 190
+msgid "幻想廊下2"
+msgstr "Œ¶‘z˜L‰º2"
+
+#. ID 192
+msgid "裏病棟過去"
+msgstr "— •a“‰ß‹Ž"
+
+#. ID 193
+msgid "幻想植物"
+msgstr "Œ¶‘zA•¨"
+
+#. ID 194
+msgid "幻想植物2"
+msgstr "Œ¶‘zA•¨2"
+
+#. ID 195
+msgid "幻想回路"
+msgstr "Œ¶‘z‰ñ˜H"
+
+#. ID 196
+msgid "裏病棟"
+msgstr "— •a“"
+
+#. ID 197
+msgid "幻想回路2"
+msgstr "Œ¶‘z‰ñ˜H2"
+
+#. ID 198
+msgid "空室"
+msgstr "‹óŽº"
+
+#. ID 199
+msgid "落日"
+msgstr "—Ž“ú"
+
+#. ID 200
+msgid "エレベーター"
+msgstr "ƒGƒŒƒx[ƒ^["
+
+#. ID 202
+#. ID 273
+msgid "道"
+msgstr "“¹"
+
+#. ID 203
+msgid "錆"
+msgstr "ŽK"
+
+#. ID 204
+msgid "妊婦"
+msgstr "”D•w"
+
+#. ID 205
+msgid "パレード・病棟"
+msgstr "ƒpƒŒ[ƒhE•a“"
+
+#. ID 206
+msgid "青通路"
+msgstr "Â’Ê˜H"
+
+#. ID 207
+msgid "学校"
+msgstr "ŠwZ"
+
+#. ID 208
+msgid "学校1F"
+msgstr "ŠwZ1F"
+
+#. ID 209
+msgid "学校裏エントランス"
+msgstr "ŠwZ— ƒGƒ“ƒgƒ‰ƒ“ƒX"
+
+#. ID 210
+msgid "学校2F"
+msgstr "ŠwZ2F"
+
+#. ID 211
+msgid "学校最深部"
+msgstr "ŠwZÅ[•”"
+
+#. ID 213
+msgid "隣人"
+msgstr "—×l"
+
+#. ID 214
+msgid "家"
+msgstr "‰Æ"
+
+#. ID 215
+msgid "兄妹"
+msgstr "ŒZ–…"
+
+#. ID 217
+msgid "鬼3"
+msgstr "‹S3"
+
+#. ID 218
+msgid "おいかけっこ3"
+msgstr "‚¨‚¢‚©‚¯‚Á‚±3"
+
+#. ID 219
+msgid "おいかけっこ4"
+msgstr "‚¨‚¢‚©‚¯‚Á‚±4"
+
+#. ID 220
+msgid "学校裏深部"
+msgstr "ŠwZ— [•”"
+
+#. ID 223
+msgid "マイルーム　錆"
+msgstr "ƒ}ƒCƒ‹[ƒ€@ŽK"
+
+#. ID 224
+msgid "ベランダf　錆"
+msgstr "ƒxƒ‰ƒ“ƒ_f@ŽK"
+
+#. ID 225
+msgid "rust2"
+msgstr "rust2"
+
+#. ID 226
+msgid "エレベーターrust"
+msgstr "ƒGƒŒƒx[ƒ^[rust"
+
+#. ID 227
+msgid "rust"
+msgstr "rust"
+
+#. ID 228
+msgid "井戸"
+msgstr "ˆäŒË"
+
+#. ID 229
+msgid "小道"
+msgstr "¬“¹"
+
+#. ID 230
+msgid "機械民族"
+msgstr "‹@ŠB–¯‘°"
+
+#. ID 231
+msgid "ワープ"
+msgstr "ƒ[ƒv"
+
+#. ID 232
+msgid "地下"
+msgstr "’n‰º"
+
+#. ID 233
+msgid "地下2"
+msgstr "’n‰º2"
+
+#. ID 234
+msgid "地下３"
+msgstr "’n‰º‚R"
+
+#. ID 235
+msgid "地下４"
+msgstr "’n‰º‚S"
+
+#. ID 236
+msgid "？"
+msgstr "H"
+
+#. ID 237
+msgid "rust4"
+msgstr "rust4"
+
+#. ID 238
+msgid "rust5"
+msgstr "rust5"
+
+#. ID 239
+msgid "rust3"
+msgstr "rust3"
+
+#. ID 240
+msgid "sweet sugar"
+msgstr "sweet sugar"
+
+#. ID 243
+msgid "ED"
+msgstr "ED"
+
+#. ID 244
+msgid "病室"
+msgstr "•aŽº"
+
+#. ID 245
+msgid "昔話"
+msgstr "Ì˜b"
+
+#. ID 246
+msgid "お手洗い"
+msgstr "‚¨Žèô‚¢"
+
+#. ID 247
+#. ID 284
+msgid "部屋"
+msgstr "•”‰®"
+
+#. ID 250
+msgid "部屋3"
+msgstr "•”‰®3"
+
+#. ID 251
+msgid "部屋4"
+msgstr "•”‰®4"
+
+#. ID 252
+msgid "おなご"
+msgstr "‚¨‚È‚²"
+
+#. ID 253
+msgid "病室2"
+msgstr "•aŽº2"
+
+#. ID 254
+msgid "病室3"
+msgstr "•aŽº3"
+
+#. ID 255
+msgid "病室4"
+msgstr "•aŽº4"
+
+#. ID 256
+msgid "MAP0255"
+msgstr "MAP0255"
+
+#. ID 257
+msgid "青地下通路"
+msgstr "Â’n‰º’Ê˜H"
+
+#. ID 258
+#. ID 262
+msgid "バグ"
+msgstr "ƒoƒO"
+
+#. ID 259
+msgid "祭壇"
+msgstr "Õ’d"
+
+#. ID 261
+msgid "焚き火"
+msgstr "•°‚«‰Î"
+
+#. ID 263
+msgid "deadhole"
+msgstr "deadhole"
+
+#. ID 264
+msgid "倉庫"
+msgstr "‘qŒÉ"
+
+#. ID 265
+msgid "倉庫2"
+msgstr "‘qŒÉ2"
+
+#. ID 266
+msgid "sugar float days"
+msgstr "sugar float days"
+
+#. ID 267
+msgid "扉"
+msgstr "”à"
+
+#. ID 268
+msgid "侵食"
+msgstr "NH"
+
+#. ID 269
+msgid "海底集落"
+msgstr "ŠC’êW—Ž"
+
+#. ID 270
+msgid "hole in girl"
+msgstr "hole in girl"
+
+#. ID 271
+msgid "vomitgirl"
+msgstr "vomitgirl"
+
+#. ID 272
+msgid "hill"
+msgstr "hill"
+
+#. ID 274
+msgid "街1"
+msgstr "ŠX1"
+
+#. ID 275
+msgid "街2"
+msgstr "ŠX2"
+
+#. ID 276
+msgid "街3"
+msgstr "ŠX3"
+
+#. ID 277
+msgid "街4"
+msgstr "ŠX4"
+
+#. ID 278
+msgid "街5"
+msgstr "ŠX5"
+
+#. ID 279
+msgid "迷路"
+msgstr "–À˜H"
+
+#. ID 280
+msgid "集落へ"
+msgstr "W—Ž‚Ö"
+
+#. ID 281
+msgid "MAP0280"
+msgstr "MAP0280"
+
+#. ID 282
+msgid "集落つなぎ"
+msgstr "W—Ž‚Â‚È‚¬"
+
+#. ID 283
+msgid "オキガエ"
+msgstr "ƒIƒLƒKƒG"
+
+#. ID 285
+msgid "?、6"
+msgstr "?A6"
+
+#. ID 286
+msgid "MAP0285"
+msgstr "MAP0285"
+
+#. ID 287
+msgid "処理"
+msgstr "ˆ—"
+
+#. ID 288
+msgid "触手通路"
+msgstr "GŽè’Ê˜H"
+
+#. ID 289
+msgid "黒フード"
+msgstr "•ƒt[ƒh"
+
+#. ID 290
+msgid "梯子"
+msgstr "’òŽq"
+
+#. ID 291
+msgid "退廃"
+msgstr "‘Þ”p"
+
+#. ID 292
+msgid "退廃アパート"
+msgstr "‘Þ”pƒAƒp[ƒg"
+
+#. ID 293
+msgid "退廃廊下"
+msgstr "‘Þ”p˜L‰º"
+
+#. ID 294
+msgid "0"
+msgstr "0"
+
+#. ID 295
+msgid "1"
+msgstr "1"
+
+#. ID 296
+msgid "3"
+msgstr "3"
+
+#. ID 297
+msgid "2"
+msgstr "2"
+

@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Page 1, Line 4, Pos (11,32)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こっちの方はどこも店なんてやっちゃいねえよ。"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"이쪽은 어딜 봐도 가계같은 건 없어."
+
+#. ID 8, Page 1, Line 7, Pos (11,32)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"さながら、ネオンサインの墓場ってとこだな！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"마치, 네온사인의 무덤같은 곳이네!"
+
+#. ID 8, Page 1, Line 10, Pos (11,32)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"てかめっちゃ綺麗！ハッハッハ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"그런데 너무 예쁘구만! 하하핫!"
+

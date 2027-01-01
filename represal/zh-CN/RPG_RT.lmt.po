@@ -1,0 +1,242 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2
+msgid "001 TextRoom"
+msgstr "001 TextRoom"
+
+#. ID 3
+msgid "002 BDROOM"
+msgstr "002 BDROOM"
+
+#. ID 4
+msgid "003 WHATEVER"
+msgstr "003 WHATEVER"
+
+#. ID 5
+msgid "004 ????"
+msgstr "004 ????"
+
+#. ID 6
+msgid "005 BDROOMd"
+msgstr "005 BDROOMd"
+
+#. ID 7
+msgid "006 D1234"
+msgstr "006 D1234"
+
+#. ID 8
+msgid "007 EYE"
+msgstr "007 EYE"
+
+#. ID 9
+msgid "008 SHARP"
+msgstr "008 SHARP"
+
+#. ID 10
+msgid "009 PARK"
+msgstr "009 PARK"
+
+#. ID 11
+msgid "010 ERROR?"
+msgstr "010 ERROR?"
+
+#. ID 12
+msgid "011 PARK FLOWER"
+msgstr "011 PARK FLOWER"
+
+#. ID 13
+msgid "012 FLOWER SKY"
+msgstr "012 FLOWER SKY"
+
+#. ID 14
+msgid "013 FLOWER SKY2"
+msgstr "013 FLOWER SKY2"
+
+#. ID 15
+msgid "014 FLOWER SKY3"
+msgstr "014 FLOWER SKY3"
+
+#. ID 16
+msgid "015 FLOWER SKYY"
+msgstr "015 FLOWER SKYY"
+
+#. ID 17
+msgid "016 FLOWER SKYYY"
+msgstr "016 FLOWER SKYYY"
+
+#. ID 18
+msgid "017 START"
+msgstr "017 START"
+
+#. ID 19
+msgid "018 INWINDOW"
+msgstr "018 INWINDOW"
+
+#. ID 20
+msgid "019 IND1234"
+msgstr "019 IND1234"
+
+#. ID 21
+msgid "020 GARBAGE"
+msgstr "020 GARBAGE"
+
+#. ID 22
+msgid "021 BLACK"
+msgstr "021 BLACK"
+
+#. ID 23
+msgid "022 BG2"
+msgstr "022 BG2"
+
+#. ID 24
+msgid "023 HURT"
+msgstr "023 HURT"
+
+#. ID 25
+msgid "024 STREET"
+msgstr "024 STREET"
+
+#. ID 26
+msgid "025 PAPPER"
+msgstr "025 PAPPER"
+
+#. ID 27
+msgid "026 PAPERAAAA"
+msgstr "026 PAPERAAAA"
+
+#. ID 28
+msgid "027 SEA"
+msgstr "027 SEA"
+
+#. ID 29
+msgid "028 MAKEING"
+msgstr "028 MAKEING"
+
+#. ID 30
+msgid "029 END"
+msgstr "029 END"
+
+#. ID 31
+msgid "030 END 0"
+msgstr "030 END 0"
+
+#. ID 32
+msgid "031 D1234?"
+msgstr "031 D1234?"
+
+#. ID 33
+msgid "033 DABCD"
+msgstr "033 DABCD"
+
+#. ID 34
+msgid "033 ROUR"
+msgstr "033 ROUR"
+
+#. ID 35
+msgid "034 XWX"
+msgstr "034 XWX"
+
+#. ID 36
+msgid "035 LAKE"
+msgstr "035 LAKE"
+
+#. ID 37
+msgid "036 DRAW"
+msgstr "036 DRAW"
+
+#. ID 38
+msgid "037 BDROOM"
+msgstr "037 BDROOM"
+
+#. ID 39
+msgid "038 WHATEVER"
+msgstr "038 WHATEVER"
+
+#. ID 40
+msgid "039 END 1"
+msgstr "039 END 1"
+
+#. ID 41
+msgid "040 2023"
+msgstr "040 2023"
+
+#. ID 42
+msgid "042 REF"
+msgstr "042 REF"
+
+#. ID 43
+msgid "047 2004"
+msgstr "047 2004"
+
+#. ID 44
+msgid "MAP0049"
+msgstr "MAP0049"
+
+#. ID 45
+msgid "051 2007"
+msgstr "051 2007"
+
+#. ID 46
+msgid "052 2009"
+msgstr "052 2009"
+
+#. ID 47
+msgid "053 2010"
+msgstr "053 2010"
+
+#. ID 48
+msgid "054 2011"
+msgstr "054 2011"
+
+#. ID 49
+msgid "055 2012"
+msgstr "055 2012"
+
+#. ID 50
+msgid "056 2013"
+msgstr "056 2013"
+
+#. ID 51
+msgid "057 2014"
+msgstr "057 2014"
+
+#. ID 52
+msgid "058 2015"
+msgstr "058 2015"
+
+#. ID 53
+msgid "059 2016"
+msgstr "059 2016"
+
+#. ID 54
+msgid "060 2017"
+msgstr "060 2017"
+
+#. ID 55
+msgid "061 2018"
+msgstr "061 2018"
+
+#. ID 56
+msgid "063 2019"
+msgstr "063 2019"
+
+#. ID 57
+msgid "064 2020"
+msgstr "064 2020"
+
+#. ID 58
+msgid "065 2021"
+msgstr "065 2021"
+
+#. ID 59
+msgid "066 2022"
+msgstr "066 2022"
+

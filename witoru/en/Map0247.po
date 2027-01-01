@@ -1,0 +1,585 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 6, Page 1, Line 2, Pos (11,9)
+msgid ""
+"\\>　　　イカ\n"
+"すごいなあ～\n"
+"でも、コレで全部じゃないんだってよ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"That's amazing~\n"
+"But still, is that all they've got?"
+
+#. ID 6, Page 1, Line 5, Pos (11,9)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"てか無料で見せてくれるとか神イカ？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Looking on the bright side, I can see this \n"
+"exhibition at no cost! That's great!"
+
+#. ID 7, Page 1, Line 2, Pos (22,11)
+msgid ""
+"\n"
+"　　　　　　　　　　　準備中…\n"
+"　 気が向いたらまた来てね！　by.DJマーイッカー"
+msgstr ""
+"\n"
+"               Preparing exhibits...\n"
+"   Please visit anytime you want! -By DJ SQREWID"
+
+#. ID 7, Page 2, Line 2, Pos (22,11)
+msgid ""
+"　　　ＤＪマーイッカーのおとくなけいじばん！\n"
+"\n"
+"　　　　　 　　ドラムはシフトが命！\n"
+"　　　　　 押しっぱで使えば楽しイカ～♪"
+msgstr ""
+"             \\_DJ SQREWID's Odd Board!\n"
+"\n"
+"   As for Drum, Shift key is the essence of it!\n"
+"     Press the key and enjoy sounds it makes~"
+
+#. ID 8, Page 1, Line 4, Pos (6,19)
+msgid ""
+"\n"
+"\\>　　　　　　　　\\C[4]！　極秘情報　！\n"
+"\\>　　　　　　　\\C[5]カハロハカの破壊伝説"
+msgstr ""
+"\n"
+"           \\C[4]! Confidential Information !\n"
+"       \\C[5]Destruction legend of Ka-Ha-Ro-Ha-Ka"
+
+#. ID 8, Page 1, Line 7, Pos (6,19)
+msgid ""
+"\n"
+"カハロハカという破壊神が\n"
+"地球を破壊するという変な話がある"
+msgstr ""
+"\n"
+"There's a strange rumor that The Destroyer named\n"
+"Ka-Ha-Ro-Ha-Ka will destroy the Earth."
+
+#. ID 8, Page 1, Line 10, Pos (6,19)
+msgid ""
+"\n"
+"いにしえより伝わりし謎の話である。\n"
+"その出典となる画像をご覧いただこう。"
+msgstr ""
+"\n"
+"The story has been passed on through generations.\n"
+"Let's see its appearance based on its source."
+
+#. ID 8, Page 1, Line 17, Pos (6,19)
+msgid ""
+"\n"
+"どうやらこれが、カハロハカらしい。\n"
+"すごく頭と身体がアンバランスな生命体だ。"
+msgstr ""
+"\n"
+"This is what Ka-Ha-Ro-Ha-Ka looks like.\n"
+"It's a creature which has wrong body proportions."
+
+#. ID 8, Page 1, Line 22, Pos (6,19)
+msgid ""
+"\n"
+"しかし、今まで詳しくわかっていなかったが\n"
+"最近、どうやら目撃者がいたという情報を得た。"
+msgstr ""
+"There had been no further details until recently,\n"
+"however, we received information that someone\n"
+"witnessed the creature."
+
+#. ID 8, Page 1, Line 25, Pos (6,19)
+msgid ""
+"\n"
+"そうなったら、我らイカ達は、カハロハカについて\n"
+"調査をしていく必要しかないのである！"
+msgstr ""
+"\n"
+"Since it has come to this,\n"
+"we must investigate Ka-Ha-Ro-Ha-Ka!"
+
+#. ID 8, Page 1, Line 28, Pos (6,19)
+msgid ""
+"\n"
+"この世界最大の都市であるデジタルシティを拠点に\n"
+"今日より、カハロハカ捕獲作戦を開始するのだ！"
+msgstr ""
+"Starting in the largest city in this world,\n"
+"Digital City, we'll launch Operation C.D.K.!\n"
+"(Capture Destroyer Ka-Ha-Ro-Ha-Ka) "
+
+#. ID 8, Page 1, Line 31, Pos (6,19)
+msgid ""
+"\n"
+"さあ、待っていろ！破壊神カハロハカ！\n"
+"お前の地球破壊活動もこれで終わりだ！"
+msgstr ""
+"\n"
+"Say your prayers, The Destroyer Ka-Ha-Ro-Ha-Ka!\n"
+"You and your act of destruction are history!"
+
+#. ID 9, Page 1, Line 4, Pos (6,11)
+msgid ""
+"\n"
+"タコヤリイカの秘密"
+msgstr ""
+"\n"
+"A secret of OctopusSpearSquid"
+
+#. ID 9, Page 1, Line 6, Pos (6,11)
+msgid ""
+"\n"
+"TYIけんきゅう学会のイカガク博士は\n"
+"タコヤリイカについて偉大な発見をしたのだ！"
+msgstr ""
+"\n"
+"Dr. Squience from OSS research academy found \n"
+"a great discovery of OctopusSpearSquid!"
+
+#. ID 9, Page 1, Line 9, Pos (6,11)
+msgid ""
+"まず、英語にしてみよう。\\!\n"
+"タコはOctopus\n"
+"ヤリはSpear\n"
+"イカはSquid　だ"
+msgstr ""
+"First, it consists of three parts;\\!\n"
+"Octopus\n"
+"Spear\n"
+"Squid."
+
+#. ID 9, Page 1, Line 13, Pos (6,11)
+msgid ""
+"それを並び替えてみよう。\\!\n"
+"Spear\n"
+"Octopus\n"
+"Squid"
+msgstr ""
+"By changing its order,\\!\n"
+"Spear\n"
+"Octopus\n"
+"Squid"
+
+#. ID 9, Page 1, Line 17, Pos (6,11)
+msgid ""
+"頭文字を見てほしい。\\!\n"
+"\"Ｓ\" pear\n"
+"\"Ｏ\" ctopus\n"
+"\"Ｓ\" quid"
+msgstr ""
+"As you highlight the first letter of the word,\\!\n"
+"\"S\" pear\n"
+"\"O\" ctopus\n"
+"\"S\" quid"
+
+#. ID 9, Page 1, Line 21, Pos (6,11)
+msgid ""
+"\n"
+"見事なＳＯＳ信号だ。"
+msgstr ""
+"\n"
+"It's an exact SOS signal."
+
+#. ID 9, Page 1, Line 23, Pos (6,11)
+msgid ""
+"\n"
+"それについて、イカガク博士はこう語った。"
+msgstr ""
+"\n"
+"With regard to the discovery, here's what\n"
+"Dr. Squience said:"
+
+#. ID 9, Page 1, Line 29, Pos (6,11)
+msgid ""
+"\n"
+"　 \\S[5]『我らは、\\C[6]地球を助けてＳＯＳ\\C[0]と発信している』"
+msgstr ""
+"\n"
+"   \\S[5]We are \\C[0]Sending SOS signal \\C[6]to save the Earth."
+
+#. ID 9, Page 1, Line 34, Pos (6,11)
+msgid ""
+"\n"
+"地球温暖化が進む今…\n"
+"私達にできる事はないのだろうか…？"
+msgstr ""
+"\n"
+"Global Warming is still going on...\n"
+"What is it that we can take action on the issue?"
+
+#. ID 10, Page 1, Line 7, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　　 心には　何かがある…"
+msgstr ""
+"\n"
+"      There's something inside of my mind..."
+
+#. ID 10, Page 1, Line 9, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　　　こう　何ていうか…"
+msgstr ""
+"\n"
+"           How should I say about that..."
+
+#. ID 10, Page 1, Line 11, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　　　とても…　熱くて…"
+msgstr ""
+"\n"
+"                    Very warm... "
+
+#. ID 10, Page 1, Line 13, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　　　　 何ていうか…"
+msgstr ""
+"\n"
+"                    dazzling..."
+
+#. ID 10, Page 1, Line 15, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　　　　　眩しくて…"
+msgstr ""
+"\n"
+"                  something red..."
+
+#. ID 10, Page 1, Line 17, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　 何か　宇宙にありそうな…"
+msgstr ""
+"\n"
+"              that may be in space..."
+
+#. ID 10, Page 1, Line 19, Pos (8,11)
+msgid ""
+"\n"
+"　　　　　　 　　真っ赤な何かが…"
+msgstr ""
+
+#. ID 11, Page 1, Line 2, Pos (20,11)
+#. ID 12, Page 1, Line 2, Pos (22,19)
+#. ID 13, Page 1, Line 2, Pos (20,19)
+#. ID 14, Page 1, Line 2, Pos (18,19)
+msgid ""
+"\n"
+"　　　　　　　　　　　準備中…"
+msgstr ""
+"\n"
+"               Preparing exhibits..."
+
+#. ID 15, Page 1, Line 4, Pos (8,19)
+msgid ""
+"\n"
+"\\>　　　　　　　　　\\C[4]！　極秘情報　！\n"
+"\\>　　　　　　　 \\C[5]カロウジテ師匠の陰謀"
+msgstr ""
+"\n"
+"           \\C[4]! Confidential Information !\n"
+"          \\C[5]A conspiracy of Master Barelie"
+
+#. ID 15, Page 1, Line 7, Pos (8,19)
+msgid ""
+"\n"
+"カロウジテ師匠という世界的に偉大なる師匠が\n"
+"地球を温暖化にしているのではという変な噂がある"
+msgstr ""
+"There is a rumor that 'Master Barelie', one of the\n"
+"most famous teachers in the world is causing\n"
+"Global Warming."
+
+#. ID 15, Page 1, Line 10, Pos (8,19)
+msgid ""
+"\n"
+"その出典となる画像をご覧いただこう。\n"
+"我らには少々ショッキングかもしれません…。"
+msgstr ""
+"\n"
+"Let's see its appearance based on its source.\n"
+"It may be a shocking image for us..."
+
+#. ID 15, Page 1, Line 17, Pos (8,19)
+msgid ""
+"\n"
+"なんということでしょう"
+msgstr ""
+"\n"
+"What is going on?"
+
+#. ID 15, Page 1, Line 19, Pos (8,19)
+msgid ""
+"\n"
+"カロウジテ師匠ご自慢のサイエンスパワーが\n"
+"地球に降り注いでるではありませんか！"
+msgstr ""
+"\n"
+"Their boasting Science Power is directly radiating\n"
+"toward the Earth!"
+
+#. ID 15, Page 1, Line 24, Pos (8,19)
+msgid ""
+"\n"
+"しかし、よく見てみると我らの知っている\n"
+"カロウジテ師匠とは見た目がかなり違うのです。"
+msgstr ""
+"\n"
+"But, as we take a closer look, they look quite\n"
+"different than what we knew."
+
+#. ID 15, Page 1, Line 27, Pos (8,19)
+msgid ""
+"\n"
+"この噂が流れて以来、誰も見たことがないそうです。\n"
+"一体、何が起こっているのでしょうか…？"
+msgstr ""
+"\n"
+"After the rumor has been widespread, nobody\n"
+"could see them again. What is happening to us?"
+
+#. ID 16, Page 1, Line 2, Pos (10,19)
+msgid ""
+"\n"
+"　　　　　　　　\\C[4]！　極秘情報　！\n"
+"　　　　　　　\\C[5]ラッキーシティ\\^"
+msgstr ""
+" \n"
+"           \\C[4]! Confidential Information !\n"
+"                  \\C[5]The Lucky City\\^"
+
+#. ID 16, Page 2, Line 1, Pos (10,19)
+msgid ""
+"\n"
+"…壊れてしまっている。"
+msgstr ""
+"\n"
+"...It's broken."
+
+#. ID 17, Page 1, Line 2, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"まったく、急ぎすぎでは？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Really, wasn't it so improvised?"
+
+#. ID 17, Page 1, Line 5, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカの威厳が、腐ってしまいそうだ。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Our dignity, it has been starting to go rotten."
+
+#. ID 17, Page 1, Line 8, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカだし、大王であるべきなのにな。"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Squids, of course, we should've been entitled\n"
+"'Architeuthis'."
+
+#. ID 17, Page 1, Line 11, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカの時代もオワリイカな～"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"The era of the Squid may be drawing to a close~"
+
+#. ID 17, Page 1, Line 14, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"そんなのイカーん！ヤダイカー！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Are we going to be okay with this? \n"
+"Of course not!"
+
+#. ID 17, Page 2, Line 2, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"まったく、偉大すぎでは？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Really, haven't we became so great?"
+
+#. ID 17, Page 2, Line 5, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカの威厳が、もっとあがりそうだな！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"Our dignity, it has been starting to overflow!"
+
+#. ID 17, Page 2, Line 8, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカだし、このまま大王にでもなるのかな！？"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"We are Squids, but now we finally become\n"
+"\"Architeuthis dux\"?!"
+
+#. ID 17, Page 2, Line 11, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イカの時代がハジマリ！カラマリ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"The era of the Squid now begins! It twines around!"
+
+#. ID 17, Page 2, Line 14, Pos (16,22)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"アイ・キャン・フラーイ！"
+msgstr ""
+"\\>     Squid\n"
+"\n"
+"I can fly!"
+
+#. ID 18, Page 1, Line 4, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"マイカ楼の展示場へようこそ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Welcome to Squid Sky Sqraper Exhibition!"
+
+#. ID 18, Page 1, Line 7, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"まあ、これっぽっちだが\n"
+"是非見ていってくれ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"That's all we've prepared so far, though.\n"
+"Would you come over and take a look?"
+
+#. ID 18, Page 1, Line 10, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"歴史的価値があるものもあるらしいぞ？"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"We even prepared the exhibition which\n"
+"has historical value, eh?"
+
+#. ID 18, Page 2, Line 4, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"マイカ楼の展示場へようこs\\^"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"...Wait, YOU ARE AN OCTOPUS!!!!"
+
+#. ID 18, Page 2, Line 7, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"ってタコ！！！！！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"What is that about? Did some Squids\n"
+"let this creature allow to go their way?"
+
+#. ID 18, Page 2, Line 10, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"なんだ、タコの侵入が許されてしまったのか！？"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"\\S[2]Well... Take your time, ohoho..."
+
+#. ID 18, Page 2, Line 13, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"\\S[2]…まあ、ゆっくりしてけよ。トホホ…。"
+msgstr ""
+
+#. ID 18, Page 3, Line 4, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"マイカ楼の展示場へようk\\^"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Oh, YOU ARE A SPEAR!!!!"
+
+#. ID 18, Page 3, Line 7, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"おっと！\\.ヤリ！？！？"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Did some Squids let this creature \n"
+"enter this place?"
+
+#. ID 18, Page 3, Line 10, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"まさか、ヤリの侵入を許してしまったのか！？"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"\\S[2]Well... Be careful of walls, ohoho..."
+
+#. ID 18, Page 3, Line 13, Pos (16,8)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"\\S[2]…まあ、壁に気をつけるんだな。トホホ…。"
+msgstr ""
+

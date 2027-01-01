@@ -1,0 +1,434 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Page 1, Line 6, Pos (41,25)
+#. ID 8, Page 2, Line 5, Pos (41,25)
+#. ID 8, Page 3, Line 5, Pos (41,25)
+#. ID 8, Page 4, Line 6, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺達はダークケンサキイカ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Our name is Dark Swordern Squid!"
+
+#. ID 8, Page 1, Line 9, Pos (41,25)
+#. ID 8, Page 2, Line 8, Pos (41,25)
+#. ID 8, Page 3, Line 8, Pos (41,25)
+#. ID 8, Page 4, Line 9, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"いや…違う！暗い剣！即ち、クラーケン様だ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Wait... That's wrong! Dark sword!\n"
+"In other words, we are master Qraqen!"
+
+#. ID 8, Page 1, Line 12, Pos (41,25)
+#. ID 8, Page 2, Line 11, Pos (41,25)
+#. ID 8, Page 3, Line 11, Pos (41,25)
+#. ID 8, Page 4, Line 12, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺達は、今日よりイカの文明を超える！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"As of today, we shall surpass\n"
+"Squids' civilization!"
+
+#. ID 8, Page 1, Line 15, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"全員震えろ！ハッハッハ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Fear me! Ahaha!"
+
+#. ID 8, Page 2, Line 14, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ハッ！お前は白い方のイカ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...Hah! You are a white one!"
+
+#. ID 8, Page 2, Line 17, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"すまない！この話は秘密にしておいてくれないか！？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Sorry! Qan you qeep this as our seqret?"
+
+#. ID 8, Page 2, Line 21, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"イ　カ　だ　け　に　！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"O U R  S Q U I D S '  S E Q R E T !"
+
+#. ID 8, Page 3, Line 14, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ハッ！お前は青いヤツ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...Hah! You are a blue Spear!"
+
+#. ID 8, Page 3, Line 17, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"なんか凄そうな遺跡なんて建てやがって！\n"
+"お前たちなんかには負けないぞ…！"
+msgstr ""
+"\\>     Qraqen\n"
+"We've heard that you guys qonstructed\n"
+"some sorta ruins! \n"
+"We shall not fall behind...!"
+
+#. ID 8, Page 4, Line 15, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ハッ！お前は赤いヤツ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...Hah! You are a red Octopus!"
+
+#. ID 8, Page 4, Line 18, Pos (41,25)
+msgid ""
+"\\>　 クラーケン\n"
+"こんなとこにいたら鮮度が落ちる！\n"
+"俺達のことは良いから早く帰りな！"
+msgstr ""
+"\\>     Qraqen\n"
+"Your existance makes us lose freshness!\n"
+"Our freshness index is bigger than you\n"
+"so sqram!"
+
+#. ID 14, Page 1, Line 6, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ダーＱシティご自慢の海さ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Hahaha!"
+
+#. ID 14, Page 1, Line 9, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ああ…この広大な海の向こうには！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Ah... Beyond the sea, there is!"
+
+#. ID 14, Page 1, Line 12, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺たちも見たことのない伝説があるのさ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"something legendary that no one \n"
+"has ever seen before!"
+
+#. ID 14, Page 1, Line 15, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ハッハッハ！"
+msgstr ""
+
+#. ID 14, Page 2, Line 5, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ダークシティご自慢の海さ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Just failu... I mean, natural phenomenon!"
+
+#. ID 14, Page 2, Line 8, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ああああ！お前は白い方のイカぁー！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"...Ah! You are a white Squid!"
+
+#. ID 14, Page 2, Line 11, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こ…この黒いのは何かって…？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Wha... What is these blacq things, you say...?"
+
+#. ID 14, Page 2, Line 14, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"べ…別に、汚染しているわけじゃないんだぞ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"T... These are not some qinda\n"
+"dirty stuffs or something!"
+
+#. ID 14, Page 2, Line 17, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ちょっとした失敗…いや、自然現象だ！！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"So it's fine! So, please don't bother~"
+
+#. ID 14, Page 2, Line 20, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"だから大丈夫だ！ささ、気にしない～♪"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Hahaha... \\C[3](I'm sorry...)"
+
+#. ID 14, Page 2, Line 23, Pos (83,55)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ハッハッハ…　\\C[3](ごめんなさい…）"
+msgstr ""
+
+#. ID 16, Page 1, Line 3, Pos (23,10)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"クロイカの木ってなんだよ…"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"What is this 'P!nbs Forest'..."
+
+#. ID 16, Page 1, Line 6, Pos (23,10)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"クロイカの木ってどうなってんだよ…"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Where is that 'P!nbs Forest'..."
+
+#. ID 16, Page 1, Line 9, Pos (23,10)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"怖いわァ！クロイカの木！怖いわァ！！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"It's scary! P!nbs Forest! I'm scared!!"
+
+#. ID 21, Page 1, Line 4, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"…よう、俺様はクランクってんだ。"
+msgstr ""
+
+#. ID 21, Page 1, Line 7, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"この自慢のボートの番をしてるんだぜ。"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"I protect this boat I'm proud of."
+
+#. ID 21, Page 1, Line 10, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"今なら孤島まで乗せていってやるよ。"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"I can take you to Gu Dao(Solitary Island) for now."
+
+#. ID 21, Page 1, Line 13, Pos (25,51)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　舟守クランク\n"
+"どうだ？５００焔でひとっ飛びしていくか？"
+msgstr ""
+
+#. ID 21, Page 1, Line 15, Pos (25,51)
+#. Choice (2 options, embedded in a message)
+#. ID 21, Page 2, Line 9, Pos (25,51)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"乗る\n"
+"乗らない"
+msgstr ""
+"Take a ride\n"
+"Nah"
+
+#. ID 21, Page 1, Line 23, Pos (25,51)
+#. ID 21, Page 2, Line 16, Pos (25,51)
+msgid "\\$\\.\\.\\.\\^"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"...Hey, I'm Qaptain Qrank."
+
+#. ID 21, Page 1, Line 26, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"よーし、そうと決まればすぐ出発だ！"
+msgstr ""
+
+#. ID 21, Page 1, Line 49, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"お金がないなら乗せられないな…。"
+msgstr ""
+
+#. ID 21, Page 1, Line 52, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"すまない！イチオウこれも商売なんだ…。"
+msgstr ""
+
+#. ID 21, Page 1, Line 59, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"おう、そうかい。また来いよ！"
+msgstr ""
+
+#. ID 21, Page 2, Line 4, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"…よう！クランクだ。"
+msgstr ""
+
+#. ID 21, Page 2, Line 7, Pos (25,51)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　舟守クランク\n"
+"５００焔で孤島までひとっ飛びしていくか？"
+msgstr ""
+
+#. ID 21, Page 2, Line 19, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"よし、じゃあ出発だ！"
+msgstr ""
+
+#. ID 21, Page 2, Line 41, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"すまない！お金がないと乗せられないんだ…。"
+msgstr ""
+
+#. ID 21, Page 2, Line 44, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"オマエとの仲ならタダで乗せてやりたいぜ…トホホ…。"
+msgstr ""
+
+#. ID 21, Page 2, Line 51, Pos (25,51)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"そうか、また来いよ！"
+msgstr ""
+
+#. ID 22, Page 2, Line 10, Pos (31,49)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"また来てしまった、ダーＱシティ…。"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Here we are again, DarQ City..."
+
+#. ID 22, Page 2, Line 13, Pos (31,49)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"孤島に帰りなったら、気軽に話しかけてくれよな！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"If you wanna go bacq to Gudao,\n"
+"talk to me later!"
+
+#. ID 22, Page 2, Line 16, Pos (31,49)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"なんてな！はっはっは…"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Aight dude! Hahaha!"
+
+#. ID 53, Page 1, Line 4, Pos (12,15)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"左にあるのは陀Ｑ龍(ダーＱロン)地下街の入口だぜ。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"There's DarQowloon Underground Street\n"
+"on the left side."
+

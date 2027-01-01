@@ -1,0 +1,899 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 7, Page 1, Line 9, Pos (12,6)
+#. ID 7, Page 2, Line 4, Pos (12,6)
+#. ID 7, Page 3, Line 4, Pos (12,6)
+#. ID 7, Page 4, Line 4, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Salutation."
+msgstr ""
+
+#. ID 7, Page 1, Line 12, Pos (12,6)
+#. ID 7, Page 2, Line 7, Pos (12,6)
+#. ID 7, Page 3, Line 7, Pos (12,6)
+#. ID 7, Page 4, Line 7, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"I am Ko-omote."
+msgstr ""
+
+#. ID 7, Page 1, Line 32, Pos (12,6)
+#. ID 7, Page 2, Line 15, Pos (12,6)
+#. ID 7, Page 3, Line 15, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"We are \"Mask Family\". We are \n"
+"around at this shaded central forest."
+msgstr ""
+
+#. ID 7, Page 1, Line 93, Pos (12,6)
+#. ID 7, Page 2, Line 49, Pos (12,6)
+#. ID 7, Page 4, Line 66, Pos (12,6)
+#. ID 7, Page 4, Line 282, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"I see."
+msgstr ""
+
+#. ID 7, Page 1, Line 102, Pos (12,6)
+#. ID 7, Page 2, Line 58, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"The most important thing is\n"
+"\\C[1]\"Transformation Arts\"\\C[0]."
+msgstr ""
+
+#. ID 7, Page 1, Line 110, Pos (12,6)
+#. ID 7, Page 2, Line 62, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Collecting them as much as possible\n"
+"may be a key of waking a true\n"
+"\"Lord of Mask\"."
+msgstr ""
+
+#. ID 7, Page 1, Line 115, Pos (12,6)
+#. ID 7, Page 2, Line 67, Pos (12,6)
+#. ID 7, Page 3, Line 38, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Meanwhile, all I can do for you is\n"
+"how you can use them appropriately and\n"
+"how many Transformation Arts left,"
+msgstr ""
+
+#. ID 7, Page 1, Line 119, Pos (12,6)
+#. ID 7, Page 2, Line 71, Pos (12,6)
+#. ID 7, Page 3, Line 42, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"those are what I can teach you."
+msgstr ""
+
+#. ID 7, Page 1, Line 149, Pos (12,6)
+#. ID 7, Page 2, Line 129, Pos (12,6)
+#. ID 7, Page 3, Line 72, Pos (12,6)
+#. ID 7, Page 4, Line 759, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Oh! Thank you..."
+msgstr ""
+
+#. ID 7, Page 1, Line 169, Pos (12,6)
+#. ID 7, Page 2, Line 149, Pos (12,6)
+#. ID 7, Page 3, Line 92, Pos (12,6)
+#. ID 7, Page 4, Line 779, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Did you expect something like this?"
+msgstr ""
+
+#. ID 7, Page 1, Line 195, Pos (12,6)
+#. ID 7, Page 2, Line 175, Pos (12,6)
+#. ID 7, Page 3, Line 118, Pos (12,6)
+#. ID 7, Page 4, Line 805, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Oh my!"
+msgstr ""
+
+#. ID 7, Page 1, Line 199, Pos (12,6)
+#. ID 7, Page 2, Line 179, Pos (12,6)
+#. ID 7, Page 3, Line 122, Pos (12,6)
+#. ID 7, Page 4, Line 809, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You have became even more polite\n"
+"than before...!"
+msgstr ""
+
+#. ID 7, Page 1, Line 206, Pos (12,6)
+msgid ""
+"\\>     Yongou\n"
+"Is that so...?\n"
+"\\C[3](I mean, I haven't \n"
+"seen you before...)"
+msgstr ""
+
+#. ID 7, Page 2, Line 123, Pos (12,6)
+#. ID 7, Page 3, Line 66, Pos (12,6)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"You look very beautiful!"
+msgstr ""
+
+#. ID 7, Page 2, Line 134, Pos (12,6)
+#. ID 7, Page 3, Line 77, Pos (12,6)
+#. ID 7, Page 4, Line 764, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Oh, haven't we talked about\n"
+"something like this before?"
+msgstr ""
+
+#. ID 7, Page 2, Line 141, Pos (12,6)
+#. ID 7, Page 3, Line 84, Pos (12,6)
+#. ID 7, Page 4, Line 771, Pos (12,6)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"We did...?\n"
+"\\C[3](I mean, I haven't seen you before...)"
+msgstr ""
+
+#. ID 7, Page 2, Line 155, Pos (12,6)
+#. ID 7, Page 3, Line 98, Pos (12,6)
+#. ID 7, Page 4, Line 785, Pos (12,6)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"\\C[3](She is definetely a mask but seems \n"
+"she can change her expression)"
+msgstr ""
+
+#. ID 7, Page 2, Line 167, Pos (12,6)
+#. ID 7, Page 3, Line 110, Pos (12,6)
+#. ID 7, Page 4, Line 797, Pos (12,6)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"No, it's fine.\n"
+"Sorry to interrupt."
+msgstr ""
+
+#. ID 7, Page 2, Line 186, Pos (12,6)
+#. ID 7, Page 3, Line 129, Pos (12,6)
+#. ID 7, Page 4, Line 816, Pos (12,6)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Is that so...?\n"
+"\\C[3](I mean, I haven't seen you before...)"
+msgstr ""
+
+#. ID 7, Page 4, Line 12, Pos (12,6)
+#. Contains choice at line 2 (3 options)
+msgid "May I ask what you're here for?"
+msgstr ""
+
+#. ID 7, Page 4, Line 13, Pos (12,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>Tell me about this Trans. Arts\n"
+"\\>How many Trans. Arts left\n"
+"\\>You are beautiful!"
+msgstr ""
+
+#. ID 7, Page 4, Line 61, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 4, Line 277, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>    Ko-omote\n"
+"Want to hear about a story behind it?"
+msgstr ""
+
+#. ID 7, Page 4, Line 63, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 4, Line 279, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Yes\n"
+"No"
+msgstr ""
+
+#. ID 7, Page 4, Line 86, Pos (12,6)
+#. ID 7, Page 4, Line 297, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Sometimes it would be better \n"
+"for you that you didn't know."
+msgstr ""
+
+#. ID 7, Page 4, Line 156, Pos (12,6)
+#. ID 7, Page 4, Line 188, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Anyway, it would be clear\n"
+"as you use it..."
+msgstr ""
+
+#. ID 7, Page 4, Line 169, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Cyber Transformation Art]\n"
+"- Digital -."
+msgstr ""
+
+#. ID 7, Page 4, Line 174, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"You have already experienced enough,\n"
+"though. Screen changes like digital\n"
+"style so you can see what you couldn't."
+msgstr ""
+
+#. ID 7, Page 4, Line 179, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Moreover, it seems there's a function\n"
+"that it can visualize \n"
+"some various hints."
+msgstr ""
+
+#. ID 7, Page 4, Line 183, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"But, hint indicator like \"?\" means\n"
+"undetermined data that you can't\n"
+"access in this world."
+msgstr ""
+
+#. ID 7, Page 4, Line 201, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Vanish Transformation Art]\n"
+"- Vision -."
+msgstr ""
+
+#. ID 7, Page 4, Line 206, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"You have already experienced enough,\n"
+"though. Your body became completely\n"
+"invisible as you use it."
+msgstr ""
+
+#. ID 7, Page 4, Line 211, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"In normal circumstances, you can\n"
+"trick other's eyes. It's because\n"
+"this makes you completely invisible."
+msgstr ""
+
+#. ID 7, Page 4, Line 216, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"However, there are some troublesome\n"
+"entities who does not work at all..."
+msgstr ""
+
+#. ID 7, Page 4, Line 221, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"In that case, you may need to find\n"
+"another weak points."
+msgstr ""
+
+#. ID 7, Page 4, Line 234, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Luminescence Transformation Art]\n"
+"- Moonlight -."
+msgstr ""
+
+#. ID 7, Page 4, Line 239, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You have already experienced enough,\n"
+"though. Your body become luminescent."
+msgstr ""
+
+#. ID 7, Page 4, Line 244, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You can even change your color\n"
+"of light, but that's it."
+msgstr ""
+
+#. ID 7, Page 4, Line 257, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Defence Transformation Art]\n"
+"- Tatami Shield -."
+msgstr ""
+
+#. ID 7, Page 4, Line 262, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You have already experienced enough,\n"
+"though. You can push one adversary."
+msgstr ""
+
+#. ID 7, Page 4, Line 267, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"But note that it does not work for\n"
+"entities who do not have\n"
+"any physical properties..."
+msgstr ""
+
+#. ID 7, Page 4, Line 272, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Nonetheless, there's a place\n"
+"that you can use this function\n"
+"as much as possible."
+msgstr ""
+
+#. ID 7, Page 4, Line 286, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"You may contact with him already, but\n"
+"there's a dangerous person who \n"
+"praises upon himself for appearance."
+msgstr ""
+
+#. ID 7, Page 4, Line 291, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"If you meet him, something\n"
+"may happen. Personally\n"
+"I don't recommend, though..."
+msgstr ""
+
+#. ID 7, Page 4, Line 312, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Leap Transformation Art]\n"
+"- Octopus -."
+msgstr ""
+
+#. ID 7, Page 4, Line 317, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You can completely change your\n"
+"appearance to Octopus."
+msgstr ""
+
+#. ID 7, Page 4, Line 322, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"It's a Trans. Art where you can jump\n"
+"to a higher place, \n"
+"or leap over a long gap."
+msgstr ""
+
+#. ID 7, Page 4, Line 326, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"If there's something at a place\n"
+"that is quite hard to reach,\n"
+"how about taking the initiative."
+msgstr ""
+
+#. ID 7, Page 4, Line 339, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Hyper Speed Transformation Art]\n"
+"- Speer -."
+msgstr ""
+
+#. ID 7, Page 4, Line 344, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You can completely change your\n"
+"appearance to Spear."
+msgstr ""
+
+#. ID 7, Page 4, Line 349, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Its distinctive feature is that\n"
+"as it heads to left side of its body,\n"
+"it runs extremely fast."
+msgstr ""
+
+#. ID 7, Page 4, Line 354, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Contrariwise, as it heads to right\n"
+"side of its body, it goes ridiculously\n"
+"slow that even a snail would laugh."
+msgstr ""
+
+#. ID 7, Page 4, Line 359, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"But Spear itself is quite awkward,\n"
+"so you may experience weird\n"
+"movement..."
+msgstr ""
+
+#. ID 7, Page 4, Line 364, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"In that case, please forgive yourself\n"
+"as being cute on screen...!"
+msgstr ""
+
+#. ID 7, Page 4, Line 377, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Swim Transformation Art]\n"
+"- Squid -."
+msgstr ""
+
+#. ID 7, Page 4, Line 382, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You can completely change your\n"
+"appearance to Squid."
+msgstr ""
+
+#. ID 7, Page 4, Line 387, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"It's already fast on air."
+msgstr ""
+
+#. ID 7, Page 4, Line 390, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Squid really shines below, or\n"
+"above the water."
+msgstr ""
+
+#. ID 7, Page 4, Line 395, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"It can even accelerates enough\n"
+"to overcome current of water."
+msgstr ""
+
+#. ID 7, Page 4, Line 400, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Judging by its functionalities,\n"
+"Squid is the best choice as\n"
+"you explore near the water."
+msgstr ""
+
+#. ID 7, Page 4, Line 413, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Mysterious Transformation Art]\n"
+"- 0.00 -."
+msgstr ""
+
+#. ID 7, Page 4, Line 418, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"To be honest, I don't even know\n"
+"what it does."
+msgstr ""
+
+#. ID 7, Page 4, Line 423, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"But, I can tell you sure that\n"
+"I feel a sense of incompatibility..."
+msgstr ""
+
+#. ID 7, Page 4, Line 436, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Play Transformation Art]\n"
+"- Music Player -."
+msgstr ""
+
+#. ID 7, Page 4, Line 441, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"You can play various sounds\n"
+"with a music player.\n"
+"Enough said. That's just it."
+msgstr ""
+
+#. ID 7, Page 4, Line 454, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Liquid Transformation Art]\n"
+"- Natural Water -."
+msgstr ""
+
+#. ID 7, Page 4, Line 458, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"As you can see, you can become\n"
+"natural water. You can even change\n"
+"your physical properties as liquid."
+msgstr ""
+
+#. ID 7, Page 4, Line 462, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"It seems there are some places\n"
+"that can be only accessible\n"
+"when you become liquid."
+msgstr ""
+
+#. ID 7, Page 4, Line 467, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Use this Trans. Art on places that\n"
+"water can get into \n"
+"the soil or something."
+msgstr ""
+
+#. ID 7, Page 4, Line 480, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Darkness Transformation Art]\n"
+"- Smoke -."
+msgstr ""
+
+#. ID 7, Page 4, Line 485, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"As you can see, you can become\n"
+"smoke. Because of that, it makes\n"
+"the sky rain."
+msgstr ""
+
+#. ID 7, Page 4, Line 490, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"...I hope it would just be it..."
+msgstr ""
+
+#. ID 7, Page 4, Line 502, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Record Transformation Art]\n"
+"- TV-VCR -."
+msgstr ""
+
+#. ID 7, Page 4, Line 507, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"It may be restricted at certain \n"
+"situation, however..."
+msgstr ""
+
+#. ID 7, Page 4, Line 511, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"It seems you would be able to\n"
+"save your current position and\n"
+"load whenever you want."
+msgstr ""
+
+#. ID 7, Page 4, Line 515, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"I said \"Record\", nevertheless,\n"
+"to be honest, its performance \n"
+"would be below your expectations."
+msgstr ""
+
+#. ID 7, Page 4, Line 519, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"High-end performance up to\n"
+"\"Total Recall\" is impossible."
+msgstr ""
+
+#. ID 7, Page 4, Line 523, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Because of it, as you load what you\n"
+"memorized, you may become quite a\n"
+"peculiar being."
+msgstr ""
+
+#. ID 7, Page 4, Line 527, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Space-time may be distorted as well."
+msgstr ""
+
+#. ID 7, Page 4, Line 531, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Since the operation method is very \n"
+"simple, it's up to you how to use it."
+msgstr ""
+
+#. ID 7, Page 4, Line 544, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Weight Transformation Art]\n"
+"- Petrification -."
+msgstr ""
+
+#. ID 7, Page 4, Line 548, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"With this Trans. Art, you would be \n"
+"petrified. Your weight\n"
+"increases as well."
+msgstr ""
+
+#. ID 7, Page 4, Line 553, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"It is quite difficult to move\n"
+"as you want."
+msgstr ""
+
+#. ID 7, Page 4, Line 558, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Well, your movement speed drops\n"
+"dramatically, even if you somehow\n"
+"managed to move..."
+msgstr ""
+
+#. ID 7, Page 4, Line 571, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Snowfall Transformation Art]\n"
+"- Freezing -."
+msgstr ""
+
+#. ID 7, Page 4, Line 575, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"With this Trans. Art, you would be \n"
+"frozen, so you would become easier to\n"
+"slip certain terrains."
+msgstr ""
+
+#. ID 7, Page 4, Line 580, Pos (12,6)
+msgid ""
+"\\>    Ko-omot\n"
+"You would barely stand on slope \n"
+"from slipping, however, you can't\n"
+"do that while climbing up ladders."
+msgstr ""
+
+#. ID 7, Page 4, Line 585, Pos (12,6)
+msgid ""
+"\\>    Ko-omot\n"
+"\n"
+"...I can't even be certain that \n"
+"a situation like this would occur."
+msgstr ""
+
+#. ID 7, Page 4, Line 598, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[  Transformation Art]\n"
+"- $d$d$d$d$d$d -."
+msgstr ""
+
+#. ID 7, Page 4, Line 603, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Oh? What did I just say?"
+msgstr ""
+
+#. ID 7, Page 4, Line 607, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"...It seems it's better to\n"
+"leave it alone..."
+msgstr ""
+
+#. ID 7, Page 4, Line 620, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Let me teach you this\n"
+"[Ultimate Transformation Art]\n"
+"- Noh Mask -."
+msgstr ""
+
+#. ID 7, Page 4, Line 625, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Since this is an ultimate Trans. Art,\n"
+"you can basically do anything with it."
+msgstr ""
+
+#. ID 7, Page 4, Line 631, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You are currently \"Hyottoko\".\n"
+"There's no special effect."
+msgstr ""
+
+#. ID 7, Page 4, Line 638, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You are currently \"Koomote\".\n"
+"You can attract various stuff."
+msgstr ""
+
+#. ID 7, Page 4, Line 643, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"I want to believe that there won't be\n"
+"such a case, but..."
+msgstr ""
+
+#. ID 7, Page 4, Line 647, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Although I am one of the members of \n"
+"the Mask Family, I'm the only Koomote\n"
+"so I hope they weren't mistaken."
+msgstr ""
+
+#. ID 7, Page 4, Line 654, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You are currently \"Hanya\".\n"
+"You can repel various stuff."
+msgstr ""
+
+#. ID 7, Page 4, Line 661, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You are currently \"Kitsune\".\n"
+"Your speed will be increased."
+msgstr ""
+
+#. ID 7, Page 4, Line 668, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"You are currently \"Kitsune\".\n"
+"Your speed will be increased\n"
+"at the water."
+msgstr ""
+
+#. ID 7, Page 4, Line 675, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"You are currently \"Okina\"."
+msgstr ""
+
+#. ID 7, Page 4, Line 679, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"Since Okina has mysterious power,\n"
+"it can be worked as a key of doors\n"
+"called \"Okina Gate\"."
+msgstr ""
+
+#. ID 7, Page 4, Line 684, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"With this, you will gain\n"
+"access to places you couldn't visit."
+msgstr ""
+
+#. ID 7, Page 4, Line 709, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Oh? I think you already got\n"
+"every Trans. Art."
+msgstr ""
+
+#. ID 7, Page 4, Line 714, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"All you have to do is following\n"
+"Lord of Mask."
+msgstr ""
+
+#. ID 7, Page 4, Line 725, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"Oh, you've possessed 20 of them."
+msgstr ""
+
+#. ID 7, Page 4, Line 728, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"In that case, \n"
+"Lord of Mask will wake up."
+msgstr ""
+
+#. ID 7, Page 4, Line 739, Pos (12,6)
+msgid ""
+"\\>    Ko-omote\n"
+"\n"
+"There are \\C[5]\\V[438]Transformation Arts \\C[0]left."
+msgstr ""
+
+#. ID 7, Page 4, Line 753, Pos (12,6)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"You look very beautiful!"
+msgstr ""
+

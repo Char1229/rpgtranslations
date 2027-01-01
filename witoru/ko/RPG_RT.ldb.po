@@ -1,0 +1,3727 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1
+#. ID 2
+#. ID 11
+#. ID 12
+msgctxt "actors.name"
+msgid "四号"
+msgstr ""
+
+#. ID 1
+#. ID 2
+#. ID 11
+#. ID 12
+msgctxt "actors.title"
+msgid "火焔少年"
+msgstr ""
+
+#. ID 1
+msgctxt "actors.skill_name"
+msgid "変化術(S)"
+msgstr ""
+
+#. ID 2
+msgctxt "actors.skill_name"
+msgid "火焔術"
+msgstr "됌뎸뢱"
+
+#. ID 3
+msgctxt "actors.name"
+msgid "影朗"
+msgstr "카게로"
+
+#. ID 3
+msgctxt "actors.title"
+msgid "影の住人"
+msgstr "그림자 주민"
+
+#. ID 4
+msgctxt "actors.name"
+msgid "御面の主"
+msgstr "가면의 주인"
+
+#. ID 4
+msgctxt "actors.title"
+msgid "ラスボス(笑)"
+msgstr "최종보스(ㅋ)"
+
+#. ID 5
+msgctxt "actors.name"
+msgid "ヤーリー博士"
+msgstr "스피어 박사"
+
+#. ID 7
+msgctxt "actors.name"
+msgid "翔太"
+msgstr "소년"
+
+#. ID 8
+#. ID 9
+msgctxt "actors.name"
+msgid "４号"
+msgstr ""
+
+#. ID 8
+msgctxt "actors.title"
+msgid "永遠の小６"
+msgstr "영원한 5학년"
+
+#. ID 8
+#. ID 11
+#. ID 12
+msgctxt "actors.skill_name"
+msgid "火焔刀(S)"
+msgstr "됌뎸뱚(S)"
+
+#. ID 9
+msgctxt "actors.title"
+msgid "ver.5(β)"
+msgstr "ver.5(Beta)"
+
+#. ID 9
+msgctxt "actors.skill_name"
+msgid "おきる"
+msgstr "궓궖귡"
+
+#. ID 10
+msgctxt "actors.name"
+msgid "さまよい"
+msgstr "방랑"
+
+#. ID 13
+#. ID 14
+msgctxt "actors.name"
+msgid "進捗"
+msgstr "진행도"
+
+#. ID 15
+msgctxt "actors.name"
+msgid "バージョン"
+msgstr "버전"
+
+#. ID 16
+msgctxt "actors.name"
+msgid "欠番"
+msgstr "Missing No."
+
+#. ID 1
+#. ID 3
+#. ID 5
+msgctxt "skills.name"
+msgid "おきる(W)"
+msgstr "기상(W)"
+
+#. ID 1
+msgctxt "skills.description"
+msgid "頬をつねって夢から覚める。"
+msgstr "뺨을 꼬집고 꿈에서 깬다."
+
+#. ID 2
+msgctxt "skills.name"
+msgid "ふりむく(T)"
+msgstr "뒤돌아 보기(T)"
+
+#. ID 2
+msgctxt "skills.description"
+msgid "右を向いて夢から覚める。"
+msgstr "오른쪽을 향해 돌아보고 꿈에서 깬다."
+
+#. ID 3
+msgctxt "skills.description"
+msgid "手が使えないので起きれません。"
+msgstr "손을 사용할 수 없기 때문에, 꿈에서 깰 수 없습니다."
+
+#. ID 4
+msgctxt "skills.name"
+msgid "縺翫″繧?W)"
+msgstr "7J287Ja064Kc64uk(W)"
+
+#. ID 4
+msgctxt "skills.description"
+msgid "鬆ｬ繧偵▽縺ｭ縺｣縺ｦ螟｢縺九ｉ隕壹ａ繧九?"
+msgstr "67qo7J2EIOq8rOynkeyWtOyEnCDqv4jsl5DshJwg6rms64ukLg"
+
+#. ID 5
+msgctxt "skills.description"
+msgid "シンバルをならして夢から覚める。"
+msgstr "심벌즈를 울려서 꿈에서 깬다."
+
+#. ID 8
+#. ID 9
+msgctxt "skills.name"
+msgid "ほおをつねる"
+msgstr "뺨 꼬집기"
+
+#. ID 8
+#. ID 9
+msgctxt "skills.description"
+msgid "『ほおをつねる』ことでめざめます。"
+msgstr "\"뺨 꼬집기\"를 사용하여 깬다."
+
+#. ID 10
+msgctxt "skills.name"
+msgid "タイトルにもどる"
+msgstr "타이틀 화면으로"
+
+#. ID 10
+msgctxt "skills.description"
+msgid "『さまよい日記』を終了するときにえらんでください。"
+msgstr "[방랑일기]를 종료하고 싶을 때 선택해주세요."
+
+#. ID 13
+#. ID 49
+msgctxt "skills.name"
+msgid "Ｆ４"
+msgstr ""
+
+#. ID 13
+msgctxt "skills.description"
+msgid "火焔封印(毎:404ダメージ)で永遠に苦しめる最強の技。"
+msgstr "화염봉인(피해량: 매턴 404)으로 영원한 고통을 선사."
+
+#. ID 13
+#. ID 49
+msgctxt "skills.using_message1"
+msgid "『Factory Final Fire Flash!!』"
+msgstr "걑Factory Final Fire Flash!!걒"
+
+#. ID 13
+#. ID 49
+msgctxt "skills.using_message2"
+msgid "「何だこの詠唱は!?…とりあえずいっけｪｪｪｪｪｪｪｪ!!!!」"
+msgstr "걏돺궬궞궻뎣룯궼!?갷궴귟궇궑궦궋궯궚おおおお!!!!걐"
+
+#. ID 14
+msgctxt "skills.name"
+msgid "火焔魂"
+msgstr "화염혼"
+
+#. ID 14
+msgctxt "skills.description"
+msgid "火焔魂で士気を向上させ、攻撃力を上げる【ジェット】"
+msgstr "화염혼을 불태워 사기충천하고 공격력이 향상.[제트]"
+
+#. ID 14
+msgctxt "skills.using_message1"
+msgid "「火焔魂！ファイヤー！！」"
+msgstr "걏됌뎸뜲갏긲�귽깂�갏갏걐"
+
+#. ID 14
+msgctxt "skills.using_message2"
+msgid "四号達の士気が向上した！"
+msgstr "럏뜂묪궻럐딠궕뛀뤵궢궫갏"
+
+#. ID 15
+msgctxt "skills.name"
+msgid "火焔斬"
+msgstr "화염칼 일격"
+
+#. ID 15
+msgctxt "skills.description"
+msgid "炎をまとった刀で燃えるような一撃を与える【刀】"
+msgstr "불꽃을 두른 칼로 상대방을 배어버린다. [칼]"
+
+#. ID 15
+msgctxt "skills.using_message1"
+msgid "「必殺！火焔斬！」"
+msgstr "걏뷠랤갏됌뎸럂갏걐"
+
+#. ID 15
+msgctxt "skills.using_message2"
+msgid "突如燃え上がる刀！即ち相手を切り裂く！"
+msgstr "벺�봕궑뤵궕귡뱚갏뫂궭몜롨귩먛귟쀴궘갏"
+
+#. ID 16
+msgctxt "skills.name"
+msgid "空の叫び"
+msgstr "하늘의 외침"
+
+#. ID 16
+msgctxt "skills.description"
+msgid "驚異的な叫びで相手の防御力を下げる【ドラム】"
+msgstr "상대방의 방어력을 떨어뜨린다. [드럼]"
+
+#. ID 16
+msgctxt "skills.using_message1"
+msgid "「うおぉぉぉぉぉぉぉぉ！！！」"
+msgstr "걏궎궓궒궒궒궒궒궒궒궒갏갏갏걐"
+
+#. ID 16
+msgctxt "skills.using_message2"
+msgid "何だこの叫びは！？"
+msgstr "돺궬궞궻떓귂궼갏갎"
+
+#. ID 17
+msgctxt "skills.name"
+msgid "ハッキリ眼光"
+msgstr "섬광안 -통찰의 섬광-"
+
+#. ID 17
+#. ID 63
+msgctxt "skills.description"
+msgid "しばらくの間相手の動きを止める【白黒】"
+msgstr ""
+
+#. ID 17
+msgctxt "skills.using_message1"
+msgid "のすごい眼光！"
+msgstr "궻궥궟궋듻뚹갏"
+
+#. ID 18
+msgctxt "skills.name"
+msgid "閃斬"
+msgstr "섬광격 -광속의 일격-"
+
+#. ID 18
+#. ID 62
+msgctxt "skills.description"
+msgid "閃光のようなスピードで皆を斬りつける【デジタル】"
+msgstr "섬광과 같은 속도로 모든 상대를 벤다. [디지털]"
+
+#. ID 18
+msgctxt "skills.using_message1"
+msgid "の閃斬！"
+msgstr "궻멝럂갏"
+
+#. ID 18
+msgctxt "skills.using_message2"
+msgid "目に見えないほどの速さの抜刀だ！"
+msgstr "뽞궸뙥궑궶궋귌궵궻뫊궠궻뵴뱚궬갏"
+
+#. ID 19
+msgctxt "skills.name"
+msgid "幻影斬"
+msgstr "환영의 일격"
+
+#. ID 19
+msgctxt "skills.description"
+msgid "確実に命中する一撃を与える【まぼろし】"
+msgstr "빗나가지 않는 일격을 상대방에게 가한다. [환영]"
+
+#. ID 19
+msgctxt "skills.using_message1"
+msgid "の幻影斬！"
+msgstr "궻뙳뎓럂갏"
+
+#. ID 20
+msgctxt "skills.name"
+msgid "太陽の加護"
+msgstr "태양의 가호"
+
+#. ID 20
+msgctxt "skills.description"
+msgid "心の太陽の力で体力を回復する【月光】"
+msgstr "마음속에 태양을 담는 정신으로 회복한다. [달빛]"
+
+#. ID 20
+msgctxt "skills.using_message1"
+msgid "は太陽の加護を得た！"
+msgstr "궼뫞뾸궻돿뚯귩벦궫갏"
+
+#. ID 21
+msgctxt "skills.name"
+msgid "畳返し"
+msgstr "다다미 세워 막기"
+
+#. ID 21
+msgctxt "skills.description"
+msgid "畳パワーで相手の攻撃力を下げる【畳シールド】"
+msgstr "상대방의 공격력을 감소시킨다. [다다미 실드]"
+
+#. ID 21
+msgctxt "skills.using_message1"
+msgid "「畳返しだ！」"
+msgstr "걏륊뺅궢궬갏걐"
+
+#. ID 22
+msgctxt "skills.name"
+msgid "サブマシンガン"
+msgstr "기관단총 발사"
+
+#. ID 22
+msgctxt "skills.using_message1"
+msgid "が短機関銃で撃ちまくる！"
+msgstr "궕뭒�듫뢤궳똼궭귏궘귡갏"
+
+#. ID 23
+#. ID 27
+msgctxt "skills.name"
+msgid "サブマシンガン乱射"
+msgstr ""
+
+#. ID 23
+#. ID 27
+msgctxt "skills.using_message1"
+msgid "は乱射をはじめた！"
+msgstr "궼뿉롅귩궼궣귕궫갏"
+
+#. ID 24
+msgctxt "skills.name"
+msgid "カゲボム"
+msgstr "그림자 폭탄"
+
+#. ID 24
+msgctxt "skills.using_message1"
+msgid "はカゲボムを放った！"
+msgstr "궼긇긒��귩뺳궯궫갏"
+
+#. ID 25
+msgctxt "skills.name"
+msgid "影風"
+msgstr "그림자 바람"
+
+#. ID 25
+msgctxt "skills.using_message1"
+msgid "は影風を起こした"
+msgstr "궼뎓븮귩딳궞궢궫"
+
+#. ID 26
+msgctxt "skills.name"
+msgid "カゲビーム"
+msgstr "그림자 빔"
+
+#. ID 26
+msgctxt "skills.using_message1"
+msgid "はカゲビームを放った！"
+msgstr "궼긇긒긮��귩뺳궯궫갏"
+
+#. ID 30
+msgctxt "skills.name"
+msgid "Ｆ４(焔符奉)"
+msgstr "F4(화봉부로 봉인)"
+
+#. ID 30
+msgctxt "skills.description"
+msgid "火焔家に伝わる技。余りの威力の為、封印されていた。"
+msgstr "화염 일가에 전수된 기술. 너무 강력하여 봉인되었다."
+
+#. ID 30
+msgctxt "skills.using_message1"
+msgid "「Force oF Forever Faith!」"
+msgstr "걏Force oF Forever Faith!걐"
+
+#. ID 30
+msgctxt "skills.using_message2"
+msgid "「永遠の火焔信仰の力、行っけェェェェェェ！！！」"
+msgstr "걏뎘돀궻됌뎸륪떷궻쀍갂뛱궯궚긃긃긃긃긃긃갏갏갏걐"
+
+#. ID 31
+msgctxt "skills.name"
+msgid "顔飛ばし"
+msgstr "얼굴 날리기"
+
+#. ID 31
+msgctxt "skills.using_message1"
+msgid "は顔を飛ばした！"
+msgstr "궼딁귩뷅궽궢궫갏"
+
+#. ID 32
+msgctxt "skills.name"
+msgid "神通力"
+msgstr "신통력"
+
+#. ID 32
+#. ID 35
+msgctxt "skills.using_message1"
+msgid "は強大な神通力を放った！"
+msgstr "궼떗묈궶�믅쀍귩뺳궯궫갏"
+
+#. ID 32
+msgctxt "skills.using_message2"
+msgid "つよい、つよすぎる…！！"
+msgstr "궰귝궋갂궰귝궥궗귡갷갏갏"
+
+#. ID 33
+msgctxt "skills.name"
+msgid "吸収"
+msgstr "흡수"
+
+#. ID 33
+msgctxt "skills.using_message1"
+msgid "は魂を吸収しはじめた！"
+msgstr "궼뜲귩땪뢁궢궼궣귕궫갏"
+
+#. ID 34
+msgctxt "skills.name"
+msgid "魂の加護"
+msgstr "영혼의 가호"
+
+#. ID 34
+msgctxt "skills.using_message1"
+msgid "の火が強くなる！"
+msgstr "궻됌궕떗궘궶귡갏"
+
+#. ID 35
+msgctxt "skills.name"
+msgid "神通力(妨害)"
+msgstr "신통력(방해)"
+
+#. ID 35
+msgctxt "skills.using_message2"
+msgid "…が、黒い砂嵐によって弱まった！"
+msgstr "갷궕갂뜒궋띀뿋궸귝궯궲롢귏궯궫갏"
+
+#. ID 36
+msgctxt "skills.name"
+msgid "特Ｑイカロスピア号"
+msgstr "스퓌드옥토피어호 "
+
+#. ID 36
+msgctxt "skills.description"
+msgid "自分たちのスピードを上げる。【タコ＆ヤリ＆イカ】"
+msgstr "서로의 속도를 올린다[문어&스피어&오징어]"
+
+#. ID 36
+msgctxt "skills.using_message1"
+msgid "「超特急ＳＯＳスピードォォ！」"
+msgstr "걏뮪벫�굍굈굍긚긯�긤긅긅갏걐"
+
+#. ID 36
+msgctxt "skills.using_message2"
+msgid "なんだか動きが早くなった気がするぞ！"
+msgstr "궶귪궬궔벍궖궕몓궘궶궯궫딠궕궥귡궪갏"
+
+#. ID 37
+#. ID 38
+msgctxt "skills.name"
+msgid "音楽チェンジャー"
+msgstr ""
+
+#. ID 37
+msgctxt "skills.description"
+msgid "戦闘BGMを変更できる【0.00＆音楽プレイヤー】"
+msgstr "전투 BGM을 변경. [0.00&뮤직 플레이어]"
+
+#. ID 37
+#. ID 38
+msgctxt "skills.using_message1"
+msgid "「ミュージック！チェーンジ！」"
+msgstr "걏�깄�긙긞긏갏�긃�깛긙갏걐"
+
+#. ID 38
+msgctxt "skills.description"
+msgid "今はBGMを変更できません【0.00＆音楽プレイヤー】"
+msgstr "음악을 변경할 수 없습니다. [0.00&뮤직 플레이어]"
+
+#. ID 39
+msgctxt "skills.name"
+msgid "天然水鉄砲"
+msgstr "천연수 포"
+
+#. ID 39
+msgctxt "skills.description"
+msgid "純粋な天然水を相手にぶつける【天然水】"
+msgstr "맑은 천연수를 상대방에게 분사한다. [천연수]"
+
+#. ID 39
+msgctxt "skills.using_message1"
+msgid "「ありのままの自然を食らえ！」"
+msgstr "걏궇귟궻귏귏궻렔멢귩륣귞궑갏걐"
+
+#. ID 39
+msgctxt "skills.using_message2"
+msgid "貴重な天然水が今、水鉄砲から放たれる！！"
+msgstr "딲뢣궶밮멢릣궕뜞갂릣밪뺺궔귞뺳궫귢귡갏갏"
+
+#. ID 40
+#. ID 41
+msgctxt "skills.name"
+msgid "黒い砂嵐"
+msgstr ""
+
+#. ID 40
+msgctxt "skills.description"
+msgid "見えない力を妨害する砂嵐を呼ぶ【黒煙＆テレビデオ】"
+msgstr "보이지 않는 힘을 방해하는 모래폭풍. [매연&TV-VCR]"
+
+#. ID 40
+msgctxt "skills.using_message1"
+msgid "は黒い砂嵐を呼んだ！"
+msgstr "궼뜒궋띀뿋귩뚁귪궬갏"
+
+#. ID 40
+msgctxt "skills.using_message2"
+msgid "四号たちの周りに黒い砂嵐が吹き始めた！"
+msgstr "럏뜂궫궭궻뢂귟궸뜒궋띀뿋궕릟궖럑귕궫갏"
+
+#. ID 41
+msgctxt "skills.description"
+msgid "すでに黒い砂嵐は吹いています【黒煙＆テレビデオ】"
+msgstr "검은 모래 폭풍이 이미 드리웠습니다. [매연&TV-VCR]"
+
+#. ID 42
+msgctxt "skills.name"
+msgid "ポケット氷河期"
+msgstr "간편 빙하기"
+
+#. ID 42
+msgctxt "skills.description"
+msgid "数ターン動けなくなるが蘇生＆全回復！【石化＆氷結】"
+msgstr "몇 턴동안 굳지만, 모두 부활+회복합니다![석화&빙결]"
+
+#. ID 42
+msgctxt "skills.using_message1"
+msgid "達に氷河期が訪れた！"
+msgstr "묪궸뷮됋딖궕뻂귢궫갏"
+
+#. ID 42
+msgctxt "skills.using_message2"
+msgid "体が凍って動けなくなったが、全員完全回復した！"
+msgstr "뫬궕�궯궲벍궚궶궘궶궯궫궕갂멣덒뒶멣됷븳궢궫갏"
+
+#. ID 49
+msgctxt "skills.description"
+msgid "この世界最強の技。余りの威力の為、封印されていた。"
+msgstr "세상에서 제일 강한 기술. 너무 강력하여 봉인되었다."
+
+#. ID 55
+msgctxt "skills.name"
+msgid "オメンアッパー"
+msgstr "마스크 어퍼컷"
+
+#. ID 55
+msgctxt "skills.description"
+msgid "強烈なオメンアッパーを繰り出す。"
+msgstr "강력한 마스크 어퍼컷을 계속 연타한다."
+
+#. ID 55
+msgctxt "skills.using_message1"
+msgid "のオメンアッパー！！"
+msgstr "궻긆긽깛귺긞긬�갏갏"
+
+#. ID 56
+msgctxt "skills.name"
+msgid "こっちみるぜ"
+msgstr "여길 봐라"
+
+#. ID 56
+msgctxt "skills.description"
+msgid "こっちを見てくる、だが強い。"
+msgstr "이쪽을 보게 될 뿐이지만, 강력하다."
+
+#. ID 56
+msgctxt "skills.using_message1"
+msgid "「こっちみるぜ！」"
+msgstr "걏궞궯궭귒귡궨갏걐"
+
+#. ID 56
+msgctxt "skills.using_message2"
+msgid "一同「こっちみんな！！」"
+msgstr "덇벏걏궞궯궭귒귪궶갏갏걐"
+
+#. ID 60
+msgctxt "skills.name"
+msgid "スーパーボイス"
+msgstr "슈퍼 보이스"
+
+#. ID 60
+msgctxt "skills.using_message1"
+msgid "のスーパーボイス！"
+msgstr "궻긚�긬��귽긚갏"
+
+#. ID 60
+msgctxt "skills.using_message2"
+msgid "「うおおおおおおおおおおおおおおおお！」"
+msgstr "걏궎궓궓궓궓궓궓궓궓궓궓궓궓궓궓궓궓갏걐"
+
+#. ID 61
+msgctxt "skills.name"
+msgid "カサドリル"
+msgstr "엄브렐러 드릴"
+
+#. ID 61
+msgctxt "skills.using_message1"
+msgid "のカサドリル"
+msgstr "궻긇긖긤깏깑"
+
+#. ID 61
+msgctxt "skills.using_message2"
+msgid "「傘の持ち方には気をつけようぜ！」"
+msgstr "걏랶궻렃궭뺴궸궼딠귩궰궚귝궎궨갏걐"
+
+#. ID 62
+msgctxt "skills.name"
+msgid "カドカドアタック"
+msgstr "모두까기 어택"
+
+#. ID 62
+msgctxt "skills.using_message1"
+msgid "のカドカドアタック"
+msgstr "궻긇긤긇긤귺�긞긏"
+
+#. ID 62
+msgctxt "skills.using_message2"
+msgid "「角に小指打って死ねぇ！！！」"
+msgstr "걏둷궸룷럚뫥궯궲�궺궏갏갏갏걐"
+
+#. ID 63
+msgctxt "skills.name"
+msgid "バケショック"
+msgstr "페인트 쇼크"
+
+#. ID 63
+msgctxt "skills.using_message1"
+msgid "のバケショック"
+msgstr "궻긫긑긘깈긞긏"
+
+#. ID 63
+msgctxt "skills.using_message2"
+msgid "「ｵｰｩｵｰｩｵｰｩ！目ェ瞑ンなよォ～？？？」"
+msgstr "걏뎔㈄갑뎔쯽I뽞긃韶깛궶귝긅�갎갎갎걐"
+
+#. ID 64
+msgctxt "skills.name"
+msgid "ダークスタンプ"
+msgstr "다크 스텀프"
+
+#. ID 64
+msgctxt "skills.using_message1"
+msgid "のダークスタンプ！"
+msgstr "궻��긏긚�깛긵갏"
+
+#. ID 64
+msgctxt "skills.using_message2"
+msgid "「私は極悪です。全長５メートルあります。」"
+msgstr "걏럡궼뗂닽궳궥갃멣뮮괫긽�긣깑궇귟귏궥갃걐"
+
+#. ID 65
+msgctxt "skills.name"
+msgid "没収ルーレット"
+msgstr "몰수 룰렛"
+
+#. ID 65
+msgctxt "skills.using_message1"
+msgid "の没収ルーレット！"
+msgstr "궻뻱뢁깑�깒긞긣갏"
+
+#. ID 67
+msgctxt "skills.name"
+msgid "すごい攻撃"
+msgstr "굉장한 공격"
+
+#. ID 67
+msgctxt "skills.using_message1"
+msgid "のすごい攻撃！"
+msgstr "궻궥궟궋뛘똼갏"
+
+#. ID 68
+msgctxt "skills.name"
+msgid "ものすごい攻撃"
+msgstr "어느정돈 굉장한 공격"
+
+#. ID 68
+msgctxt "skills.using_message1"
+msgid "のものすごい攻撃！"
+msgstr "궻귖궻궥궟궋뛘똼갏"
+
+#. ID 69
+msgctxt "skills.name"
+msgid "めっちゃすごい攻撃"
+msgstr "쩔어주게 굉장한 공격"
+
+#. ID 69
+msgctxt "skills.using_message1"
+msgid "のめっちゃすごい攻撃！"
+msgstr "궻귕궯궭귗궥궟궋뛘똼갏"
+
+#. ID 70
+msgctxt "skills.name"
+msgid "すごいすごすぎる攻撃"
+msgstr "탁치니억하고죽는공격"
+
+#. ID 70
+msgctxt "skills.using_message1"
+msgid "のすごいすごすぎる攻撃！"
+msgstr "궻궥궟궋궥궟궥궗귡뛘똼갏"
+
+#. ID 70
+msgctxt "skills.using_message2"
+msgid "すごい、すごすぎる！…そして相手は死ぬ！"
+msgstr "궥궟궋갂궥궟궥궗귡갏갷궩궢궲몜롨궼�궹갏"
+
+#. ID 71
+msgctxt "skills.name"
+msgid "強い攻撃"
+msgstr "강한공격(쑻)"
+
+#. ID 72
+msgctxt "skills.name"
+msgid "もっと強い攻撃"
+msgstr "좀 더 강한 공격(쑻)"
+
+#. ID 1
+msgctxt "items.name"
+msgid "グレーのパーカー"
+msgstr "회색 파카"
+
+#. ID 1
+msgctxt "items.description"
+msgid "グレーのチャック無しパーカー。"
+msgstr "채크 무늬가 없는 회색 파카."
+
+#. ID 2
+msgctxt "items.name"
+msgid "グレーの帽子"
+msgstr "회색 모자"
+
+#. ID 2
+msgctxt "items.description"
+msgid "グレーの帽子で愛用品。後ろ向きに被っている。"
+msgstr "애지중지하는 회색 모자. 뒤로 돌려서 쓰고 있다."
+
+#. ID 3
+msgctxt "items.name"
+msgid "濃いグレーの短パン"
+msgstr "짙은 회색 반바지"
+
+#. ID 3
+msgctxt "items.description"
+msgid "パーカーより黒っぽい短パン。そう、長袖短パン。"
+msgstr "파카보다 더 어두운 반바지. 일명 '긴 반바지'."
+
+#. ID 4
+msgctxt "items.name"
+msgid "火焔刀"
+msgstr "화염칼"
+
+#. ID 4
+msgctxt "items.description"
+msgid "火焔村でのみ作られる伝統の刀。火焔家だけが持てる。"
+msgstr "화염 마을에서 만든 전통 칼.화염 일가의 사람만 쓴다"
+
+#. ID 5
+msgctxt "items.name"
+msgid "火焔の守り"
+msgstr "화염 부적"
+
+#. ID 5
+msgctxt "items.description"
+msgid "Ｆが４つ合体した形をしている守り札。火焔神の加護。"
+msgstr "F가 4개 합쳐진 모양을 한 부적. 화염신의 가호."
+
+#. ID 6
+#. ID 103
+#. ID 113
+#. ID 144
+#. ID 179
+#. ID 183
+#. ID 187
+#. ID 193
+#. ID 247
+#. ID 251
+#. ID 262
+#. ID 281
+msgctxt "items.name"
+msgid "――――――――――"
+msgstr ""
+
+#. ID 7
+msgctxt "items.name"
+msgid "うぃとる"
+msgstr "위토루"
+
+#. ID 7
+msgctxt "items.description"
+msgid "【変化術】使うとタイトル画面に戻る。迷惑すぎる！"
+msgstr "[변환 기술]사용하면 타이틀 화면으로. 귀찮아졌다!"
+
+#. ID 8
+msgctxt "items.name"
+msgid "御面"
+msgstr "가면"
+
+#. ID 8
+#. ID 9
+msgctxt "items.description"
+msgid "【変化術】様々なお面を付ける。"
+msgstr "[변환 기술]여러가지 가면을 쓴다."
+
+#. ID 9
+msgctxt "items.name"
+msgid "　御面"
+msgstr "  가면"
+
+#. ID 10
+msgctxt "items.name"
+msgid "ジェット"
+msgstr "제트"
+
+#. ID 10
+#. ID 77
+msgctxt "items.description"
+msgid "【変化術】ジェットパックを背負って空を飛ぶ。"
+msgstr "[변환 기술]제트팩을 등에 짊어지고 비행한다."
+
+#. ID 11
+msgctxt "items.name"
+msgid "01_ランドセル"
+msgstr "01_책가방"
+
+#. ID 11
+msgctxt "items.description"
+msgid "濃い灰色のランドセル。もうしばらく背負っていない。"
+msgstr "짙은 잿빛이 도는 책가방. 더 이상 매진 않는다."
+
+#. ID 13
+msgctxt "items.name"
+msgid "刀"
+msgstr "검"
+
+#. ID 13
+#. ID 78
+msgctxt "items.description"
+msgid "【変化術】刀を装備する。"
+msgstr "[변환 기술]검을 품에 가지고 다닌다. 밸 수도 있다."
+
+#. ID 14
+msgctxt "items.name"
+msgid "02_火焔刀"
+msgstr "02_화염검"
+
+#. ID 14
+msgctxt "items.description"
+msgid "火焔家に伝わる伝統の刀。今は四号にしか扱えない。"
+msgstr "화염 지방에서 만든 이 검은 4호만 다룰 수 있다."
+
+#. ID 16
+msgctxt "items.name"
+msgid "ドラム"
+msgstr "드럼"
+
+#. ID 16
+#. ID 79
+msgctxt "items.description"
+msgid "【変化術】ドラムになる。向きによって音が変わるぞ！"
+msgstr "[변환기술]드럼이 되며 방향에 따라 다른 소리를 낸다"
+
+#. ID 17
+msgctxt "items.name"
+msgid "03_箸"
+msgstr "03_젓가락"
+
+#. ID 17
+msgctxt "items.description"
+msgid "火焔鉄の箸。これでよく食器を叩いて怒られたものだ。"
+msgstr "화염철로 만든 젓가락. 식기를 두들기다가 혼났었지."
+
+#. ID 19
+msgctxt "items.name"
+msgid "白黒"
+msgstr "흑백"
+
+#. ID 19
+#. ID 80
+msgctxt "items.description"
+msgid "【変化術】白と黒のみの1bitカラーに変化する。"
+msgstr "[변환 기술]자신의 몸을 흑백(1bit)으로 바꾼다."
+
+#. ID 20
+msgctxt "items.name"
+msgid "04_MOAIの消しゴム"
+msgstr "04_MOAI 모양 지우개"
+
+#. ID 20
+msgctxt "items.description"
+msgid "モアイの形をした白と黒の消しゴム。全然消せない。"
+msgstr "모아이 모양을 한 흑백 지우개.이걸론 뭣도 못지운다."
+
+#. ID 22
+msgctxt "items.name"
+msgid "デジタル"
+msgstr "디지털"
+
+#. ID 22
+#. ID 81
+msgctxt "items.description"
+msgid "【変化術】デジタルカラーになる。"
+msgstr "[변환 기술]디지털 컬러로 바뀐다."
+
+#. ID 23
+msgctxt "items.name"
+msgid "05_スマートフォン"
+msgstr "05_스마트폰"
+
+#. ID 23
+msgctxt "items.description"
+msgid "耐久性に優れた最強のスマフォ。カラーは緑と黒。"
+msgstr "뛰어난 내구성을 지닌 '체고조넘'폰. 초록/검정 혼합."
+
+#. ID 25
+msgctxt "items.name"
+msgid "まぼろし"
+msgstr "투명"
+
+#. ID 25
+#. ID 82
+msgctxt "items.description"
+msgid "【変化術】幻になり消滅する。完全に見えなくなる。"
+msgstr "[변환기술]모습이 완전히 사라지며 보이지 않게 된다."
+
+#. ID 26
+msgctxt "items.name"
+msgid "06_アルバム"
+msgstr "06_앨범"
+
+#. ID 26
+msgctxt "items.description"
+msgid "昔の写真のほとんどが収められたアルバム集。"
+msgstr "대부분 오래된 사진이 담긴 앨범이다."
+
+#. ID 28
+msgctxt "items.name"
+msgid "月光"
+msgstr "달빛"
+
+#. ID 28
+#. ID 83
+msgctxt "items.description"
+msgid "【変化術】月が光る原理と似た方法で自ら発光する。"
+msgstr "[변환 기술]달이 밝아지는 원리와 동일하게 밝아진다."
+
+#. ID 29
+msgctxt "items.name"
+msgid "07_心に太陽を持て"
+msgstr "07_\"마음속에 태양을"
+
+#. ID 29
+msgctxt "items.description"
+msgid "座右の銘。火焔村のスローガンでもある。"
+msgstr "가져라!\"는 나의 좌우명이자 화염 마을의 슬로건이다."
+
+#. ID 31
+msgctxt "items.name"
+msgid "畳シールド"
+msgstr "다다미 실드"
+
+#. ID 31
+#. ID 84
+msgctxt "items.description"
+msgid "【変化術】畳返しの要領で正面から身を守る。"
+msgstr "[변환기술]일명 \"다다미 세워막기\"로 정면을 보호한다"
+
+#. ID 32
+msgctxt "items.name"
+msgid "08_神社のお守り"
+msgstr "08_신사 부적"
+
+#. ID 32
+msgctxt "items.description"
+msgid "小さい頃から持ち続けている神社のお守り。"
+msgstr "어린 시절 때부터 지금까지 지니고 있는 신사 부적."
+
+#. ID 34
+msgctxt "items.name"
+msgid "タコ"
+msgstr "문어"
+
+#. ID 34
+#. ID 85
+msgctxt "items.description"
+msgid "【変化術】タコに化ける。ぴょんぴょんできる。"
+msgstr ""
+
+#. ID 35
+msgctxt "items.name"
+msgid "09_タコのストラップ"
+msgstr "09_문어 고리끈"
+
+#. ID 35
+msgctxt "items.description"
+msgid "火焔村のマスコット。足がブランブランしている。"
+msgstr "화염 마을의 마스코트. 다리는 매달린 채 고정되었다."
+
+#. ID 37
+msgctxt "items.name"
+msgid "ヤリ"
+msgstr "스피어"
+
+#. ID 37
+#. ID 86
+msgctxt "items.description"
+msgid "【変化術】ヤリに化ける。やっぱり正面は永遠の謎。"
+msgstr "[변환기술]스피어가 된다. 역시 정면 모습은 미스테리"
+
+#. ID 38
+msgctxt "items.name"
+msgid "10_ヤリのストラップ"
+msgstr "10_스피어 고리끈"
+
+#. ID 38
+msgctxt "items.description"
+msgid "火焔村のマスコット。横向きなので正面は永遠の謎。"
+msgstr "화염 마을의 마스코트. 가로여서 정면은 미스테리."
+
+#. ID 40
+msgctxt "items.name"
+msgid "イカ"
+msgstr "오징어"
+
+#. ID 40
+#. ID 87
+msgctxt "items.description"
+msgid "【変化術】イカに化ける。スイスイ泳げる。"
+msgstr "[변환 기술]오징어가 된다. 잘 헤엄친다."
+
+#. ID 41
+msgctxt "items.name"
+msgid "11_イカのストラップ"
+msgstr "11_오징어 고리끈"
+
+#. ID 41
+msgctxt "items.description"
+msgid "火焔村のマスコット。火焔鉄製の激レアバージョン。"
+msgstr "화염 마을의 마스코트. 화염철로 만든 희귀판."
+
+#. ID 43
+msgctxt "items.name"
+msgid "0.00"
+msgstr "0.00"
+
+#. ID 43
+msgctxt "items.description"
+msgid "【変化術】大昔の４号の姿になる。"
+msgstr "[변환 기술]아주 오래전의 4호의 모습으로 변한다."
+
+#. ID 44
+msgctxt "items.name"
+msgid "12_さまよい日記"
+msgstr "12_방랑일기"
+
+#. ID 44
+msgctxt "items.description"
+msgid "ゲームソフト。ゲーム機でさまよい日記が遊べる。"
+msgstr "게임 소프트. 게임기로 방랑일기를 플레이할 수 있다."
+
+#. ID 46
+msgctxt "items.name"
+msgid "音楽プレイヤー"
+msgstr "뮤직 플레이어"
+
+#. ID 46
+#. ID 89
+msgctxt "items.description"
+msgid "【変化術】いろいろな音色を再生してくれる。"
+msgstr "[변환 기술]여러가지 소리를 낸다."
+
+#. ID 47
+msgctxt "items.name"
+msgid "13_音楽プレイヤー"
+msgstr "13_뮤직 플레이어"
+
+#. ID 47
+msgctxt "items.description"
+msgid "お気に入りの音楽をたくさん聴くことができる。"
+msgstr "좋아하는 음악을 많이 들을 수 있다."
+
+#. ID 49
+msgctxt "items.name"
+msgid "天然水"
+msgstr "천연수"
+
+#. ID 49
+msgctxt "items.description"
+msgid "【変化術】天然水になる。水と一体化すると速くなる。"
+msgstr ""
+
+#. ID 50
+msgctxt "items.name"
+msgid "14_ボトルキャップ"
+msgstr "14_병뚜껑"
+
+#. ID 50
+msgctxt "items.description"
+msgid "支援のために集めている。"
+msgstr "지원하기 위해 모으고 있다."
+
+#. ID 52
+msgctxt "items.name"
+msgid "黒煙"
+msgstr "매연"
+
+#. ID 52
+#. ID 91
+msgctxt "items.description"
+msgid "【変化術】黒い煙になる。"
+msgstr "[변환 기술]매연이 된다."
+
+#. ID 53
+msgctxt "items.name"
+msgid "15_マスク"
+msgstr "15_마스크"
+
+#. ID 53
+msgctxt "items.description"
+msgid "空気がひどい日のための使い捨てマスク。"
+msgstr "공기가 너무 안 좋은 날을 위한 마스크."
+
+#. ID 55
+msgctxt "items.name"
+msgid "テレビデオ"
+msgstr "TV-VCR"
+
+#. ID 55
+#. ID 92
+msgctxt "items.description"
+msgid "【変化術】テレビデオにはならない。"
+msgstr "[변환기술]TV+비디오카세트로 결합된 모습은 아니다."
+
+#. ID 56
+msgctxt "items.name"
+msgid "16_テレビのリモコン"
+msgstr "16_TV 리모콘"
+
+#. ID 56
+msgctxt "items.description"
+msgid "どこかにいってしまう事で有名なテレビのリモコン。"
+msgstr "쥐도 새도 모르게 품 속에서 사라지는 리모콘."
+
+#. ID 58
+msgctxt "items.name"
+msgid "石化"
+msgstr "석화"
+
+#. ID 58
+#. ID 93
+msgctxt "items.description"
+msgid "【変化術】石化する。"
+msgstr "[변환 기술]석화된다."
+
+#. ID 59
+msgctxt "items.name"
+msgid "17_ヘビの抜け殻"
+msgstr "17_뱀 허물"
+
+#. ID 59
+msgctxt "items.description"
+msgid "財布に入れておくといいらしいって誰かが言ってた。"
+msgstr "지갑에 넣어 두면 좋은 일이 생긴다고 누가 그랬는데."
+
+#. ID 61
+msgctxt "items.name"
+msgid "氷結"
+msgstr "빙결"
+
+#. ID 61
+#. ID 94
+msgctxt "items.description"
+msgid "【変化術】凍りつく。意外と動ける。"
+msgstr "[변환 기술]얼어버린다. 의외로 움직일 수 있다."
+
+#. ID 62
+msgctxt "items.name"
+msgid "18_水筒"
+msgstr "18_물통"
+
+#. ID 62
+msgctxt "items.description"
+msgid "綺麗な水。火焔村の水道水は飲めたもんじゃない。"
+msgstr "깨끗한 물. 화염 마을에서 나오는 물은 음용 불가능."
+
+#. ID 65
+msgctxt "items.name"
+msgid "19_落書き帳"
+msgstr "19_낙서장"
+
+#. ID 65
+msgctxt "items.description"
+msgid "開くと我ながらカオスな世界が広がっている。"
+msgstr "열면 나조차도 혼돈의 장이 펼쳐질 듯한 세상이..."
+
+#. ID 67
+msgctxt "items.name"
+msgid "20_お祭りのお面"
+msgstr "20_축제용 가면"
+
+#. ID 67
+msgctxt "items.description"
+msgid "お祭りでよく売っているお面。安っぽいが大切なもの。"
+msgstr "축제에서 파는 싸구려 가면. 그렇지만 꽤 소중하다고."
+
+#. ID 68
+msgctxt "items.name"
+msgid "黒狐"
+msgstr "검은 여우"
+
+#. ID 69
+msgctxt "items.name"
+msgid "21_"
+msgstr "21_"
+
+#. ID 71
+msgctxt "items.name"
+msgid "つるはし"
+msgstr "곡괭이"
+
+#. ID 72
+msgctxt "items.name"
+msgid "22_"
+msgstr "22_"
+
+#. ID 74
+msgctxt "items.name"
+msgid "金色"
+msgstr "황금색"
+
+#. ID 75
+msgctxt "items.name"
+msgid "23_"
+msgstr "23_"
+
+#. ID 77
+msgctxt "items.name"
+msgid "　ジェット"
+msgstr "  제트"
+
+#. ID 78
+msgctxt "items.name"
+msgid "　刀"
+msgstr "  검"
+
+#. ID 79
+msgctxt "items.name"
+msgid "　ドラム"
+msgstr "  드럼"
+
+#. ID 80
+msgctxt "items.name"
+msgid "　白黒"
+msgstr "  흑백"
+
+#. ID 81
+msgctxt "items.name"
+msgid "　デジタル"
+msgstr "  디지털"
+
+#. ID 82
+msgctxt "items.name"
+msgid "　まぼろし"
+msgstr "  투명"
+
+#. ID 83
+msgctxt "items.name"
+msgid "　月光"
+msgstr "  달빛"
+
+#. ID 84
+msgctxt "items.name"
+msgid "　畳シールド"
+msgstr "  다다미 실드"
+
+#. ID 85
+msgctxt "items.name"
+msgid "　タコ"
+msgstr "  문어"
+
+#. ID 86
+msgctxt "items.name"
+msgid "　ヤリ"
+msgstr "  스피어"
+
+#. ID 87
+msgctxt "items.name"
+msgid "　イカ"
+msgstr "  오징어"
+
+#. ID 88
+msgctxt "items.name"
+msgid "　0.00"
+msgstr "  0.00"
+
+#. ID 88
+msgctxt "items.description"
+msgid "【変化術】"
+msgstr "[변환 기술]"
+
+#. ID 89
+msgctxt "items.name"
+msgid "　音楽プレイヤー"
+msgstr "  뮤직 플레이어"
+
+#. ID 90
+msgctxt "items.name"
+msgid "　天然水"
+msgstr "  천연수"
+
+#. ID 90
+msgctxt "items.description"
+msgid "【変化術】ミネラルウォーターになる。"
+msgstr ""
+
+#. ID 91
+msgctxt "items.name"
+msgid "　黒煙"
+msgstr "  매연"
+
+#. ID 92
+msgctxt "items.name"
+msgid "　テレビデオ"
+msgstr "  TV-VCR"
+
+#. ID 93
+msgctxt "items.name"
+msgid "　石化"
+msgstr "  석화"
+
+#. ID 94
+msgctxt "items.name"
+msgid "　氷結"
+msgstr "  빙결"
+
+#. ID 95
+msgctxt "items.name"
+msgid "　"
+msgstr "  "
+
+#. ID 96
+msgctxt "items.name"
+msgid "-------- 21"
+msgstr "-------- 21"
+
+#. ID 97
+msgctxt "items.name"
+msgid "-------- 22"
+msgstr "-------- 22"
+
+#. ID 98
+msgctxt "items.name"
+msgid "-------- 23"
+msgstr "-------- 23"
+
+#. ID 100
+#. ID 248
+#. ID 250
+msgctxt "items.name"
+msgid "影"
+msgstr ""
+
+#. ID 100
+#. ID 184
+#. ID 248
+msgctxt "items.description"
+msgid "【変化術】影になる。地面に潜ることができる。"
+msgstr "[변환 기술]그림자가 된다. 바닥에 딱 붙어 이동가능."
+
+#. ID 101
+#. ID 186
+msgctxt "items.name"
+msgid "24_親友との絆"
+msgstr ""
+
+#. ID 102
+msgctxt "items.name"
+msgid "　蠖ｱ"
+msgstr "6re466a87J6Q"
+
+#. ID 104
+msgctxt "items.name"
+msgid "稀有符"
+msgstr "희귀 부적 - 희귀부"
+
+#. ID 104
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】この世界の『コア』にアクセスする為の認証"
+msgstr "[아이템]이 세계의 \"중심\"에 들어갈 수 있는 증표."
+
+#. ID 105
+msgctxt "items.name"
+msgid "◆木札"
+msgstr "$h명패"
+
+#. ID 105
+msgctxt "items.description"
+msgid "地元で最も硬い木を使った札。家紋が刻まれている。"
+msgstr "이 지역 최강의 목재를 사용.가문의 문양이 새겨졌다."
+
+#. ID 106
+msgctxt "items.name"
+msgid "エフの欠片"
+msgstr "F의 파편"
+
+#. ID 106
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】何か凄く力を感じる『Ｆ』の形をした欠片。"
+msgstr "[아이템]'F'의 모양을 한 파편. 엄청난 힘이 느껴진다"
+
+#. ID 107
+msgctxt "items.name"
+msgid "エフの石板"
+msgstr "F의 석판"
+
+#. ID 107
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】最強の技である『Ｆ４』の封印を解く石板。"
+msgstr "[아이템]최강의 기술인 \"F4\"의 봉인을 풀게 하는 석판"
+
+#. ID 108
+msgctxt "items.name"
+msgid "E_青い珠"
+msgstr "E_푸른 구슬"
+
+#. ID 108
+msgctxt "items.description"
+msgid "力を秘めていそうな青い綺麗な珠。"
+msgstr ""
+
+#. ID 109
+msgctxt "items.name"
+msgid "W_白い珠"
+msgstr "W_하얀 구슬"
+
+#. ID 109
+msgctxt "items.description"
+msgid "力を秘めていそうな白い綺麗な珠。"
+msgstr ""
+
+#. ID 110
+msgctxt "items.name"
+msgid "S_赤い珠"
+msgstr "S_붉은 구슬"
+
+#. ID 110
+msgctxt "items.description"
+msgid "力を秘めていそうな赤い綺麗な珠。"
+msgstr ""
+
+#. ID 111
+msgctxt "items.name"
+msgid "N_黒い珠"
+msgstr "N_검은 구슬"
+
+#. ID 111
+msgctxt "items.description"
+msgid "力を秘めていそうな黒い綺麗な珠。"
+msgstr ""
+
+#. ID 112
+msgctxt "items.name"
+msgid "NEWS_四色の珠"
+msgstr "NEWS_4색의 구슬"
+
+#. ID 112
+msgctxt "items.description"
+msgid "力を秘めていそうな『青･白･赤･黒』四つの綺麗な珠。"
+msgstr "네 가지의 각기 다른 색을 가진 구슬이 모였다."
+
+#. ID 114
+msgctxt "items.name"
+msgid "-------- F"
+msgstr "-------- F"
+
+#. ID 115
+msgctxt "items.name"
+msgid "火_"
+msgstr "불_"
+
+#. ID 116
+#. ID 118
+msgctxt "items.name"
+msgid "-------- A"
+msgstr "-------- A"
+
+#. ID 117
+msgctxt "items.name"
+msgid "風A_"
+msgstr "바람 A_"
+
+#. ID 119
+msgctxt "items.name"
+msgid "風B_"
+msgstr "바람 B_"
+
+#. ID 120
+msgctxt "items.name"
+msgid "-------- W"
+msgstr "-------- W"
+
+#. ID 121
+msgctxt "items.name"
+msgid "水_"
+msgstr "물_"
+
+#. ID 122
+msgctxt "items.name"
+msgid "-------- P"
+msgstr "-------- P"
+
+#. ID 123
+msgctxt "items.name"
+msgid "魂_"
+msgstr "혼_"
+
+#. ID 124
+msgctxt "items.name"
+msgid "-------- T"
+msgstr "-------- T"
+
+#. ID 125
+msgctxt "items.name"
+msgid "雷_"
+msgstr "전기_"
+
+#. ID 126
+msgctxt "items.name"
+msgid "-------- I"
+msgstr "-------- I"
+
+#. ID 127
+msgctxt "items.name"
+msgid "氷_"
+msgstr "얼음_"
+
+#. ID 128
+msgctxt "items.name"
+msgid "-------- D"
+msgstr "-------- D"
+
+#. ID 129
+msgctxt "items.name"
+msgid "陰_"
+msgstr "그림자_"
+
+#. ID 130
+msgctxt "items.name"
+msgid "-------- L"
+msgstr "-------- L"
+
+#. ID 131
+msgctxt "items.name"
+msgid "陽_"
+msgstr "태양_"
+
+#. ID 132
+msgctxt "items.name"
+msgid "-------- B"
+msgstr "-------- B"
+
+#. ID 133
+msgctxt "items.name"
+msgid "木_"
+msgstr "나무_"
+
+#. ID 134
+msgctxt "items.name"
+msgid "-------- E"
+msgstr "-------- E"
+
+#. ID 135
+msgctxt "items.name"
+msgid "地_"
+msgstr "대지_"
+
+#. ID 136
+msgctxt "items.name"
+msgid "-------- M"
+msgstr "-------- M"
+
+#. ID 137
+msgctxt "items.name"
+msgid "金_"
+msgstr "금속_"
+
+#. ID 138
+msgctxt "items.name"
+msgid "-------- S"
+msgstr "-------- S"
+
+#. ID 139
+msgctxt "items.name"
+msgid "空_"
+msgstr "공기_"
+
+#. ID 140
+msgctxt "items.name"
+msgid "-------- Z"
+msgstr "-------- Z"
+
+#. ID 141
+msgctxt "items.name"
+msgid "永_"
+msgstr "영원_"
+
+#. ID 142
+msgctxt "items.name"
+msgid "-------- X"
+msgstr "-------- X"
+
+#. ID 143
+msgctxt "items.name"
+msgid "無_"
+msgstr "무_"
+
+#. ID 145
+msgctxt "items.name"
+msgid "切符"
+msgstr "표"
+
+#. ID 145
+#. ID 146
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】本日限りの切符。"
+msgstr "[아이템]오늘까지만 사용 가능한 표."
+
+#. ID 146
+msgctxt "items.name"
+msgid "/切符"
+msgstr "/표"
+
+#. ID 147
+msgctxt "items.name"
+msgid "ゴミ袋"
+msgstr "쓰레기 봉투"
+
+#. ID 147
+#. ID 149
+#. ID 151
+msgctxt "items.description"
+msgid "【ｺﾞﾐ】"
+msgstr "[쓰레기]"
+
+#. ID 148
+msgctxt "items.name"
+msgid "◆空き箱"
+msgstr "$h빈 상자"
+
+#. ID 148
+msgctxt "items.description"
+msgid "お菓子やダンボールなどの空き箱。何かに使えそう。"
+msgstr "과자 담는 상자나 골판지처럼 생겼다. 쓸 데가 있겠지"
+
+#. ID 149
+msgctxt "items.name"
+msgid "何かの部品"
+msgstr "알 수 없는 부품"
+
+#. ID 150
+msgctxt "items.name"
+msgid "◆ビンの王冠"
+msgstr "$h왕관 모양 병뚜껑"
+
+#. ID 150
+msgctxt "items.description"
+msgid "火焔村では瓶もメジャー。何かと集めてしまう。"
+msgstr "화염 마을에서는 병뚜껑도 많이 쓴다. 계속 모아볼까."
+
+#. ID 151
+msgctxt "items.name"
+msgid "がれき"
+msgstr "벽돌 조각"
+
+#. ID 152
+msgctxt "items.name"
+msgid "◆ただの石ころ"
+msgstr "$h그냥 돌"
+
+#. ID 152
+msgctxt "items.description"
+msgid "いい形の石ころがあるとつい集めてしまうものだ。"
+msgstr "모양이 괜찮은 돌이 있으면 줍는 것이 인지상정."
+
+#. ID 153
+msgctxt "items.name"
+msgid "コイン券"
+msgstr "동전 교환권"
+
+#. ID 153
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】もの凄い価値があるという謎の紙切れ。"
+msgstr "[아이템]엄청난 가치가 있는 수수께끼의 종이쪼가리."
+
+#. ID 154
+msgctxt "items.name"
+msgid "コイン券の束"
+msgstr "동전 교환권 묶음"
+
+#. ID 154
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】コイン券が99枚束になったもの。"
+msgstr "[아이템]동전 교환권 99개를 하나로 묶었다."
+
+#. ID 155
+msgctxt "items.name"
+msgid "◆レシート"
+msgstr "$h영수증"
+
+#. ID 155
+msgctxt "items.description"
+msgid "意味もないのに財布の中によく溜まっている。"
+msgstr "쓰잘데기도 없이 지갑 한 켠에 계속 쌓이고나 있다."
+
+#. ID 156
+msgctxt "items.name"
+msgid "◆レシートの束"
+msgstr "$h영수증 묶음"
+
+#. ID 156
+msgctxt "items.description"
+msgid "おかしい、こんなに買い物をした覚えはないのに…"
+msgstr "이상해... 이렇게 쌓일 정도로 쇼핑한 기억이 없다고."
+
+#. ID 167
+msgctxt "items.name"
+msgid "アルプ水"
+msgstr "알프수"
+
+#. ID 167
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】ヨーロッパの水ではない。　　　　　HP50回復"
+msgstr "[아이템]유럽에 있는 그'물'이 아니다.     HP50회복."
+
+#. ID 168
+msgctxt "items.name"
+msgid "選ばれしお茶"
+msgstr "선택받은 차"
+
+#. ID 168
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】誰もが選ぶ伝説のお茶。　　　　　　AP16回復"
+msgstr "[아이템]모두가 강추하는 전설의 차.       AP16회복."
+
+#. ID 169
+msgctxt "items.name"
+msgid "翠玉山"
+msgstr "에메랄드 마운틴"
+
+#. ID 169
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】牛乳100%の缶コーヒー。　　　　　 HP25%回復"
+msgstr "[아이템]우유 100% 함유된 캔커피.        HP25%회복."
+
+#. ID 170
+msgctxt "items.name"
+msgid "今日の紅茶"
+msgstr "오늘의 홍차"
+
+#. ID 170
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】ペットボトル紅茶の王道。　　　　 AP25%回復"
+msgstr "[아이템]패트병 홍차의 지존.             AP25%회복."
+
+#. ID 171
+msgctxt "items.name"
+msgid "枯山水"
+msgstr "고산수"
+
+#. ID 171
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】山を枯らすほど美味しい天然水　　  HP50回復"
+msgstr "[아이템]하나 먹다 산이 말라도 모를맛.   HP50회복."
+
+#. ID 172
+msgctxt "items.name"
+msgid "月見茶"
+msgstr "달구경차"
+
+#. ID 172
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】月見によく合う美味しいお茶　　　　AP24回復"
+msgstr "[아이템]달과 잘 어울려져 맛있어지는 차.  AP24회복."
+
+#. ID 173
+msgctxt "items.name"
+msgid "サニーマウンテン"
+msgstr "서니 마운틴"
+
+#. ID 173
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】飲みやすくて美味しいコーヒー　　 HP100回復"
+msgstr "[아이템]목에 잘 넘어가서 맛있는 커피.   HP100회복."
+
+#. ID 174
+msgctxt "items.name"
+msgid "星の紅茶"
+msgstr "별의 홍차"
+
+#. ID 174
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】贅沢で深みが凄い美味しい紅茶　　　AP48回復"
+msgstr "[아이템]비싸고 풍미가 깊은 맛있는 홍차.   AP48회복"
+
+#. ID 175
+msgctxt "items.name"
+msgid "× 火焔村の地図 旧"
+msgstr "X 화염마을의지도(구)"
+
+#. ID 175
+#. ID 244
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】あまりあてにならなそうな火焔村の地図"
+msgstr "[아이템]그닥 믿을 게 못되는 화염 마을의 지도."
+
+#. ID 176
+msgctxt "items.name"
+msgid "スーパー漢方"
+msgstr "슈퍼 한약"
+
+#. ID 176
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】GIDA兄弟特製のすごい漢方"
+msgstr "[아이템]GIDA형제의 굉장한 특제 한약.   AP최대치+24"
+
+#. ID 177
+msgctxt "items.name"
+msgid "ハイパー漢方"
+msgstr "하이퍼 한약"
+
+#. ID 177
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】GIDA兄弟特製のものすごい漢方"
+msgstr "[아이템]GIDA형제의 쩌는 특제 한약.     AP최대치+32"
+
+#. ID 178
+msgctxt "items.name"
+msgid "息還りの秘薬"
+msgstr "생기가 돌아오는 비약"
+
+#. ID 178
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】瀕死状態から生き返る事ができる不思議な秘薬"
+msgstr "[아이템]빈사상태를 회복해주는 불가사의한 비약."
+
+#. ID 180
+msgctxt "items.name"
+msgid "デバッグルーム転送機"
+msgstr "디버그룸 전송기"
+
+#. ID 180
+msgctxt "items.description"
+msgid "デバッグルームとの行き来がどこでも出来る様になる。"
+msgstr "디버그룸으로 마음대로 가거나 돌아올 수 있다."
+
+#. ID 181
+msgctxt "items.name"
+msgid "現実⇔稀有夢変換器"
+msgstr "희귀몽<->현실 변환기"
+
+#. ID 181
+msgctxt "items.description"
+msgid "ここは夢なのかをチェックしたり変更できる。"
+msgstr "여기가 꿈인지 현실인지 알게 해주며, 변환도 가능."
+
+#. ID 182
+msgctxt "items.name"
+msgid "簡易データ記録装置"
+msgstr "임시 데이터 기록장치"
+
+#. ID 182
+msgctxt "items.description"
+msgid "何処にいても、何が起きてもセーブが出来る優れもの。"
+msgstr "장소와 상황을 가리지 않고 저장 가능한 뛰어난 장치."
+
+#. ID 184
+msgctxt "items.name"
+msgid "影 旧☆☆☆☆"
+msgstr "그림자(구)$r$r$r$r$r"
+
+#. ID 185
+#. ID 249
+msgctxt "items.name"
+msgid "??_縺ｲ縺倥″"
+msgstr "??_7Yaz"
+
+#. ID 185
+#. ID 249
+msgctxt "items.description"
+msgid "縺ｲ縺倥″縺ｫ縺ｪ繧九?ゅ◎繧後□縺代?螟牙喧陦薙?"
+msgstr "7Yaz7J20IOuQnOuLpD8g6re46rKMIOuLpD8g67OA7Iug7IigPw"
+
+#. ID 188
+msgctxt "items.name"
+msgid "ヘルプの表示(H)旧"
+msgstr "헬프미 화면(H)구버전"
+
+#. ID 188
+#. ID 252
+msgctxt "items.description"
+msgid "【説明書】操作方法や探索方法が載せられている。"
+msgstr "[설명서]조작 방법과 탐색 방법이 적혀있다."
+
+#. ID 189
+#. ID 190
+msgctxt "items.name"
+msgid "バージョン情報(A)旧"
+msgstr "버전 정보(A)구버전"
+
+#. ID 189
+#. ID 253
+msgctxt "items.description"
+msgid "【情報】Witoru RDS [Version 1.0.0]"
+msgstr "[정보]Witoru RDS [Version 1.0.0]"
+
+#. ID 190
+#. ID 254
+msgctxt "items.description"
+msgid "【！】ここは現実です、バージョンを参照できません。"
+msgstr "[!]현실이라 버전 정보를 참조할 수 없었습니다."
+
+#. ID 191
+msgctxt "items.name"
+msgid "閉じる(Q)旧☆☆☆☆"
+msgstr "닫기(Q)구판$r$r$r$r"
+
+#. ID 191
+#. ID 255
+msgctxt "items.description"
+msgid "【権限】Xキーで閉じる。SHIFTキーでキャンセル。"
+msgstr "[권한]X키를 눌러 '닫기'를 실행. SHIFT키로 취소."
+
+#. ID 192
+msgctxt "items.name"
+msgid "閉じる(Q)旧☆☆☆"
+msgstr "닫기(Q)구버전$r$r$r"
+
+#. ID 192
+#. ID 256
+msgctxt "items.description"
+msgid "【！】ここは現実です、閉じることはできません。"
+msgstr "[!]현실이기 때문에 '닫기'를 실행할 수 없었습니다."
+
+#. ID 194
+msgctxt "items.name"
+msgid "カゲヂル"
+msgstr "그림자차"
+
+#. ID 194
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】影100%ｼﾞｭｰｽ！人が飲むと死にます。 HP全回復"
+msgstr "[아이템]그림자100%함유!사람이 마시면 사망 HP풀회복"
+
+#. ID 195
+msgctxt "items.name"
+msgid "陀Ｑ龍茶"
+msgstr "다크룡차"
+
+#. ID 195
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】クロイカたちが愛するお茶。　　HP&AP25%回復"
+msgstr "[아이템]흑오징어가 좋아하는 차.       HP&AP25%회복"
+
+#. ID 196
+msgctxt "items.name"
+msgid "◆墨汁"
+msgstr "$h먹물"
+
+#. ID 196
+msgctxt "items.description"
+msgid "書道用の墨汁。薬剤たっぷり！飲んだら有害です。"
+msgstr "서예용 먹물. 약재 다량 함유! 유해합니다."
+
+#. ID 197
+msgctxt "items.name"
+msgid "◆ウーロン茶"
+msgstr "$h우롱차"
+
+#. ID 197
+msgctxt "items.description"
+msgid "メーカー不詳。油っぽいものに非常に合うお茶。"
+msgstr "만든 회사는 불명. 기름진 음식과 잘 어울리는 차."
+
+#. ID 198
+msgctxt "items.name"
+msgid "陀Ｑ漢方"
+msgstr "다크한약"
+
+#. ID 198
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】クロイカたちが恐れる漢方。　　　 AP上限+16"
+msgstr "[아이템]흑오징어가 무서워하는 한약.    AP최대치+16"
+
+#. ID 199
+msgctxt "items.name"
+msgid "◆謎の漢方薬"
+msgstr "$h알 수 없는 한약"
+
+#. ID 199
+msgctxt "items.description"
+msgid "メーカー不詳。寝疲れに効くらしい。"
+msgstr "만든 회사는 불명. 잠에 취한 상태에 좋다고 알려졌다"
+
+#. ID 200
+msgctxt "items.name"
+msgid "かたすぎパン(5枚入)"
+msgstr "너무 단단한 빵(5개)"
+
+#. ID 200
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】決心して食せ、歯を失うぞ。　　　  AP16回復"
+msgstr "[아이템]각오하고 먹어라. 강냉이 털린다.  AP16회복."
+
+#. ID 201
+msgctxt "items.name"
+msgid "◆鋼鉄パン"
+msgstr "$h강철빵"
+
+#. ID 201
+msgctxt "items.description"
+msgid "火焔名物の非常食用ビスケット。あまりにも堅い。"
+msgstr "화염 마을 명물인 비상식량용 쿠키. 너무 단단하다."
+
+#. ID 202
+msgctxt "items.name"
+msgid "10秒マックス"
+msgstr "10초 맥스"
+
+#. ID 202
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】その10秒が命取りだ。　　　　　   HP75%回復"
+msgstr "[아이템]'그 10초'동안이 문제라 그렇지.   HP75%회복"
+
+#. ID 203
+msgctxt "items.name"
+msgid "◆イン・エナジー"
+msgstr "$h너박사 에너지바"
+
+#. ID 203
+msgctxt "items.description"
+msgid "メーカー不詳。たった10秒でエネルギーを補給できる。"
+msgstr "만든 회사는 불명. 10초 안에 기운이 솟아나게 해준다"
+
+#. ID 204
+msgctxt "items.name"
+msgid "栄養ブロック"
+msgstr "영양 블록"
+
+#. ID 204
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】栄養たっぷり！食べ過ぎ注意。　   AP50%回復"
+msgstr "[아이템]영양이 한 가득! 과식에 주의할 것.AP50%회복"
+
+#. ID 205
+msgctxt "items.name"
+msgid "◆ウマい栄養バー"
+msgstr "$h맛있는 영양바"
+
+#. ID 205
+msgctxt "items.description"
+msgid "メーカー不詳。素朴だが美味しく、栄養もとれる。"
+msgstr "만든 회사는 불명. 소박하지만 맛있고, 영양도 만점."
+
+#. ID 206
+msgctxt "items.name"
+msgid "戦闘食Ｘ"
+msgstr "전투식-X"
+
+#. ID 206
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】戦う者の食糧セット(3人分)　　全員HP75%回復"
+msgstr "[아이템]전투 식량 세트(3인분)  모든 동료 HP75%회복"
+
+#. ID 207
+msgctxt "items.name"
+msgid "◆謎のレーション"
+msgstr "$h수수께끼의 비상식"
+
+#. ID 207
+msgctxt "items.description"
+msgid "食料セット。なぜ家にあるのか謎だが、きっと非常食。"
+msgstr "왜 집에 이런 게 있는 진 모르겠으나, 일단은 비상식."
+
+#. ID 208
+msgctxt "items.name"
+msgid "黄金の桃"
+msgstr "황금 복숭아"
+
+#. ID 208
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】このままでは到底食べられそうにない。"
+msgstr "[아이템]이대론 도저히 먹을 수 없다."
+
+#. ID 209
+msgctxt "items.name"
+msgid "◆桃のチラシ"
+msgstr "$h복숭아 홍보지"
+
+#. ID 209
+msgctxt "items.description"
+msgid "桃の名産地でもある隣の県から送られてきたチラシ。"
+msgstr "복숭아가 특산품인 이웃 마을에서 만든 홍보지."
+
+#. ID 210
+msgctxt "items.name"
+msgid "桃源杏仁豆腐"
+msgstr "도원 행인두부"
+
+#. ID 210
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】桃源郷が見える美味しさ。　　     防御力+50"
+msgstr "[아이템]무릉도원이 느껴지는 맛.          방어력+50"
+
+#. ID 211
+msgctxt "items.name"
+msgid "◆杏仁アイス(桃味)"
+msgstr "$h행인아이스복숭맛"
+
+#. ID 211
+msgctxt "items.description"
+msgid "贅沢にもほどがある！あまりにも美味しすぎるアイス。"
+msgstr "사치도 적당히 부려야지! 너무나 맛있는 아이스크림."
+
+#. ID 212
+msgctxt "items.name"
+msgid "B.M.ゲソポテト"
+msgstr "B.C.오징어감자"
+
+#. ID 212
+msgctxt "items.description"
+msgid "\"ブルーをまとうゲソポテト\"らしい。　 HP&AP100%回復"
+msgstr "\"블루를 얹은 오징어감자\"같다.       HP&AP전부 회복"
+
+#. ID 213
+msgctxt "items.name"
+msgid "◆みそコロッケ"
+msgstr "$h미소 고로케"
+
+#. ID 213
+msgctxt "items.description"
+msgid "コロッケに甘辛い味噌ソースがかかっている逸品。"
+msgstr "고로케에 매콤달콤한 미소 소스가 들어간 게 포인트."
+
+#. ID 240
+msgctxt "items.name"
+msgid "カラスレコード"
+msgstr "까마귀 레코드"
+
+#. ID 240
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】カラスマンからもらったレコード。"
+msgstr "[아이템]까마귀맨이 준 레코드판."
+
+#. ID 241
+msgctxt "items.name"
+msgid "ロッカクン2のOST"
+msgstr "롯카쿤2 OST"
+
+#. ID 241
+msgctxt "items.description"
+msgid "セルコンの名作『ロッカクン2』のサウンドトラック。"
+msgstr "셀콤의 명작 \"롯카쿤2\"의 사운드트랙."
+
+#. ID 242
+msgctxt "items.name"
+msgid "謎の手紙"
+msgstr "수수께끼의 편지"
+
+#. ID 242
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】まだ読んでいないので詳細はわからない。"
+msgstr "[아이템]읽지 않아서 자세한 내용은 아직 잘 모르겠다"
+
+#. ID 243
+msgctxt "items.name"
+msgid "Ｄ４の手紙"
+msgstr "D4의 편지"
+
+#. ID 243
+msgctxt "items.description"
+msgid "【ｱｲﾃﾑ】通称「Ｄ４」からの手紙。これも運命か…？"
+msgstr "[아이템]일명[D4]가 쓴 수수께끼의 편지.이것도 운명?"
+
+#. ID 244
+msgctxt "items.name"
+msgid "火焔村の地図"
+msgstr "화염 마을의 지도"
+
+#. ID 246
+msgctxt "items.name"
+msgid "想像石の欠片"
+msgstr "상상석의 파편"
+
+#. ID 246
+msgctxt "items.description"
+msgid "不思議な力が宿っているとされる石の欠片。"
+msgstr "불가사의한 힘이 깃들었다고 알려진 돌의 파편."
+
+#. ID 250
+msgctxt "items.description"
+msgid "【ERROR】403 Forbidden - アクセス許可がありません"
+msgstr "[ERROR]403 Forbidden - 권한이 없습니다."
+
+#. ID 252
+msgctxt "items.name"
+msgid "ヘルプの表示(H)"
+msgstr "헬프 미(H)"
+
+#. ID 253
+#. ID 254
+msgctxt "items.name"
+msgid "バージョン情報(A)"
+msgstr "버전 정보(A)"
+
+#. ID 255
+#. ID 256
+#. ID 257
+msgctxt "items.name"
+msgid "閉じる(Q)"
+msgstr "닫기(Q)"
+
+#. ID 257
+msgctxt "items.description"
+msgid "【！】ここでの使用は制限されています。"
+msgstr "[!]여기선 사용이 제한되는 기능입니다."
+
+#. ID 258
+msgctxt "items.name"
+msgid "いつもの帽子"
+msgstr "항상 쓰는 모자"
+
+#. ID 258
+#. ID 259
+#. ID 260
+#. ID 261
+msgctxt "items.description"
+msgid "いつもの"
+msgstr "언제나"
+
+#. ID 259
+msgctxt "items.name"
+msgid "いつもの服装"
+msgstr "항상 입는 복장"
+
+#. ID 260
+msgctxt "items.name"
+msgid "いつもの服"
+msgstr "항상 입는 옷"
+
+#. ID 261
+msgctxt "items.name"
+msgid "いつものズボン"
+msgstr "항상 입는 바지"
+
+#. ID 263
+msgctxt "items.name"
+msgid "いきすだま"
+msgstr "생령"
+
+#. ID 263
+#. ID 264
+msgctxt "items.description"
+msgid "「いきすだま」をとばす。"
+msgstr "생령을 날린다."
+
+#. ID 264
+msgctxt "items.name"
+msgid "　いきすだま"
+msgstr "  생령"
+
+#. ID 265
+msgctxt "items.name"
+msgid "ドス"
+msgstr "단도"
+
+#. ID 265
+#. ID 266
+msgctxt "items.description"
+msgid "「ドス」をもつ。"
+msgstr "\"단도\"를 쥔다."
+
+#. ID 266
+msgctxt "items.name"
+msgid "　ドス"
+msgstr "  단도"
+
+#. ID 267
+msgctxt "items.name"
+msgid "まきもの"
+msgstr "두루마리"
+
+#. ID 267
+#. ID 268
+msgctxt "items.description"
+msgid "「まきもの」をひらく。"
+msgstr "\"두루마리\"를 펼친다."
+
+#. ID 268
+msgctxt "items.name"
+msgid "　まきもの"
+msgstr "  두루마리"
+
+#. ID 269
+msgctxt "items.name"
+msgid "おりん"
+msgstr "오린"
+
+#. ID 269
+#. ID 270
+msgctxt "items.description"
+msgid "「おりん」をならす。"
+msgstr "\"오린\"을 울린다."
+
+#. ID 270
+msgctxt "items.name"
+msgid "　おりん"
+msgstr "  오린"
+
+#. ID 271
+msgctxt "items.name"
+msgid "おせんこう"
+msgstr "오센코"
+
+#. ID 271
+#. ID 272
+msgctxt "items.description"
+msgid "「おせんこう」をたく。"
+msgstr "\"오센코\"를 피운다."
+
+#. ID 272
+msgctxt "items.name"
+msgid "　おせんこう"
+msgstr "  오센코"
+
+#. ID 273
+msgctxt "items.name"
+msgid "たいまつ"
+msgstr "횃불"
+
+#. ID 273
+#. ID 274
+msgctxt "items.description"
+msgid "「たいまつ」でてらす。"
+msgstr "\"횃불\"로 주위를 비춘다."
+
+#. ID 274
+msgctxt "items.name"
+msgid "　たいまつ"
+msgstr "  횃불"
+
+#. ID 275
+msgctxt "items.name"
+msgid "きつねび"
+msgstr "도깨비불"
+
+#. ID 275
+#. ID 276
+msgctxt "items.description"
+msgid "「きつねび」になる。"
+msgstr "\"도깨비불\"이 된다."
+
+#. ID 276
+msgctxt "items.name"
+msgid "　きつねび"
+msgstr "  도깨비불"
+
+#. ID 277
+msgctxt "items.name"
+msgid "ふゆう"
+msgstr "부유"
+
+#. ID 277
+#. ID 278
+msgctxt "items.description"
+msgid "「ふゆう」する。"
+msgstr "\"부유\"한다."
+
+#. ID 278
+msgctxt "items.name"
+msgid "　ふゆう"
+msgstr "  부유"
+
+#. ID 279
+msgctxt "items.name"
+msgid "いえい"
+msgstr "영정"
+
+#. ID 279
+#. ID 280
+msgctxt "items.description"
+msgid "「いえい」をとる。"
+msgstr "\"영정\"사진을 든다."
+
+#. ID 280
+msgctxt "items.name"
+msgid "　いえい"
+msgstr "  영정"
+
+#. ID 282
+msgctxt "items.name"
+msgid "せつめいしょ"
+msgstr "설명서"
+
+#. ID 282
+msgctxt "items.description"
+msgid "さまよい日記の『せつめいしょ』です。"
+msgstr "방랑일기의 \"설명서\"입니다."
+
+#. ID 283
+#. ID 284
+msgctxt "items.name"
+msgid "　　　いしょ"
+msgstr "    ㅇ서"
+
+#. ID 283
+msgctxt "items.description"
+msgid "さまよい　　の『　　　いしょ』です。"
+msgstr "방랑일기의    서\"입니다."
+
+#. ID 284
+msgctxt "items.description"
+msgid "　　　じろうの『いしょ』です。"
+msgstr "        둘째의 \"ㅇ서\"입니다."
+
+#. ID 286
+msgctxt "items.name"
+msgid "お冷"
+msgstr "냉수"
+
+#. ID 286
+msgctxt "items.description"
+msgid "喉が渇いたら、これが潤してくれる！"
+msgstr "목이 마르면 이걸로 목을 축여봐!"
+
+#. ID 287
+msgctxt "items.name"
+msgid "やきとり"
+msgstr "닭꼬치"
+
+#. ID 287
+msgctxt "items.description"
+msgid "※鶏肉は使用していません"
+msgstr "*닭고기는 사용되지 않았습니다."
+
+#. ID 288
+msgctxt "items.name"
+msgid "冷奴"
+msgstr "히야얏코"
+
+#. ID 288
+msgctxt "items.description"
+msgid "COOL GUYではないらしい"
+msgstr "이걸 먹는다고 COOL GUY가 되는 건 아닌 듯."
+
+#. ID 289
+msgctxt "items.name"
+msgid "タコ焼き"
+msgstr "타코야키"
+
+#. ID 289
+msgctxt "items.description"
+msgid "彼らにとっては本望らしい"
+msgstr "누군가에겐 숙원인 듯하다."
+
+#. ID 290
+msgctxt "items.name"
+msgid "冷やし中華"
+msgstr "히야시추카"
+
+#. ID 290
+msgctxt "items.description"
+msgid "はじめました！"
+msgstr "불기 시작했다!"
+
+#. ID 292
+msgctxt "items.name"
+msgid "ｾﾟへぉﾇﾞす！"
+msgstr "옆7Jy866GcIA==걷기!"
+
+#. ID 292
+msgctxt "items.description"
+msgid "横歩き　　　　　　　　　　　　【変化術】横向きに歩"
+msgstr "으로                            [변환 기술]걷기 옆"
+
+#. ID 294
+msgctxt "items.name"
+msgid "打杖"
+msgstr "지팡이"
+
+#. ID 295
+msgctxt "items.name"
+msgid "命の焔"
+msgstr "생명의 불씨"
+
+#. ID 297
+msgctxt "items.name"
+msgid "売切　　アルプ水"
+msgstr "품절          알프수"
+
+#. ID 298
+msgctxt "items.name"
+msgid "売切　　選ばれしお茶"
+msgstr "품절     선택받은 차"
+
+#. ID 299
+msgctxt "items.name"
+msgid "売切　　翠玉山"
+msgstr "품절 에메랄드 마운틴"
+
+#. ID 300
+msgctxt "items.name"
+msgid "売切　　今日の紅茶"
+msgstr "품절     오늘의 홍차"
+
+#. ID 1
+msgctxt "enemies.name"
+msgid "ｱﾙﾃｨﾒｯﾄ翔太爺ちゃん"
+msgstr "소년의할아버지궁극품"
+
+#. ID 2
+msgctxt "enemies.name"
+msgid "秘匿軍「ポーマシチ」"
+msgstr "은닉군[포머시티]"
+
+#. ID 3
+msgctxt "enemies.name"
+msgid "秘匿軍「シチート」"
+msgstr "은닉군[시치트]"
+
+#. ID 4
+msgctxt "enemies.name"
+msgid "秘匿軍「シーリヌィ」"
+msgstr "은닉군[시리뉘]"
+
+#. ID 5
+msgctxt "enemies.name"
+msgid "ダンシング太目様"
+msgstr "댄싱티크님"
+
+#. ID 6
+msgctxt "enemies.name"
+msgid "ダンシングアイ"
+msgstr "댄싱러브"
+
+#. ID 7
+#. ID 27
+msgctxt "enemies.name"
+msgid "ダーク４号"
+msgstr ""
+
+#. ID 8
+msgctxt "enemies.name"
+msgid "ミラノカベ"
+msgstr "미러 월"
+
+#. ID 9
+msgctxt "enemies.name"
+msgid "電機クラゲ"
+msgstr "전기 해파리"
+
+#. ID 10
+msgctxt "enemies.name"
+msgid "小面"
+msgstr "코오모테"
+
+#. ID 11
+#. ID 20
+msgctxt "enemies.name"
+msgid "御面の主"
+msgstr ""
+
+#. ID 12
+msgctxt "enemies.name"
+msgid "右翼"
+msgstr "오른쪽 날개"
+
+#. ID 13
+msgctxt "enemies.name"
+msgid "左翼"
+msgstr "왼쪽 날개"
+
+#. ID 14
+#. ID 18
+msgctxt "enemies.name"
+msgid "右手"
+msgstr "오른손"
+
+#. ID 15
+#. ID 19
+msgctxt "enemies.name"
+msgid "左手"
+msgstr "왼손"
+
+#. ID 16
+msgctxt "enemies.name"
+msgid "打杖"
+msgstr "지팡이"
+
+#. ID 17
+msgctxt "enemies.name"
+msgid "命の焔"
+msgstr "생명의 불씨"
+
+#. ID 21
+msgctxt "enemies.name"
+msgid "怨霊"
+msgstr "원령"
+
+#. ID 22
+msgctxt "enemies.name"
+msgid "ダーク唐傘"
+msgstr "다크 지우산"
+
+#. ID 23
+msgctxt "enemies.name"
+msgid "バケバケ"
+msgstr "요괴까기"
+
+#. ID 24
+msgctxt "enemies.name"
+msgid "ブラックレイ"
+msgstr "블랙 레이"
+
+#. ID 25
+msgctxt "enemies.name"
+msgid "ビッグ悪マン"
+msgstr "빅 악 맨"
+
+#. ID 26
+msgctxt "enemies.name"
+msgid "大鎌童影"
+msgstr "어린 큰 낫 그림자"
+
+#. ID 28
+#. ID 31
+msgctxt "enemies.name"
+msgid "うぃとる"
+msgstr "위토루"
+
+#. ID 29
+msgctxt "enemies.name"
+msgid "ミラノカベ(てすと)"
+msgstr "미러월(테스트)"
+
+#. ID 30
+msgctxt "enemies.name"
+msgid "ダーク４号(てすと)"
+msgstr "다크 4호(테스트)"
+
+#. ID 32
+msgctxt "enemies.name"
+msgid "バリア"
+msgstr "배리어"
+
+#. ID 1
+msgctxt "states.name"
+msgid "瀕死"
+msgstr "전투불능"
+
+#. ID 1
+msgctxt "states.message_actor"
+msgid "は倒れた！"
+msgstr "궼�귢궫갏"
+
+#. ID 1
+msgctxt "states.message_enemy"
+msgid "を倒した！"
+msgstr "귩�궢궫갏"
+
+#. ID 1
+msgctxt "states.message_recovery"
+msgid "は立ち上がった！"
+msgstr "궼뿧궭뤵궕궯궫갏"
+
+#. ID 2
+msgctxt "states.name"
+msgid "毒"
+msgstr "독"
+
+#. ID 2
+msgctxt "states.message_actor"
+msgid "は毒に冒された！"
+msgstr "궼벯궸�궠귢궫갏"
+
+#. ID 2
+msgctxt "states.message_enemy"
+msgid "は毒に冒された！"
+msgstr "궼벯궸�궠귢궫갏"
+
+#. ID 2
+msgctxt "states.message_already"
+msgid "はすでに毒に冒されている！"
+msgstr "궼궥궳궸벯궸�궠귢궲궋귡갏"
+
+#. ID 2
+msgctxt "states.message_recovery"
+msgid "の毒が消えた！"
+msgstr "궻벯궕뤑궑궫갏"
+
+#. ID 3
+msgctxt "states.name"
+msgid "暗闇"
+msgstr "어둠"
+
+#. ID 3
+msgctxt "states.message_actor"
+msgid "は暗闇に閉ざされた！"
+msgstr "궼댠댢궸빧궡궠귢궫갏"
+
+#. ID 3
+msgctxt "states.message_enemy"
+msgid "を暗闇に閉ざした！"
+msgstr "귩댠댢궸빧궡궢궫갏"
+
+#. ID 3
+msgctxt "states.message_already"
+msgid "はすでに暗闇に閉ざされている！"
+msgstr "궼궥궳궸댠댢궸빧궡궠귢궲궋귡갏"
+
+#. ID 3
+msgctxt "states.message_recovery"
+msgid "の暗闇が消えた！"
+msgstr "궻댠댢궕뤑궑궫갏"
+
+#. ID 4
+msgctxt "states.name"
+msgid "沈黙"
+msgstr "침묵"
+
+#. ID 4
+msgctxt "states.message_actor"
+msgid "は沈黙した！"
+msgstr "궼뮶뽝궢궫갏"
+
+#. ID 4
+msgctxt "states.message_enemy"
+msgid "を沈黙させた！"
+msgstr "귩뮶뽝궠궧궫갏"
+
+#. ID 4
+msgctxt "states.message_already"
+msgid "はすでに沈黙している！"
+msgstr "궼궥궳궸뮶뽝궢궲궋귡갏"
+
+#. ID 4
+msgctxt "states.message_recovery"
+msgid "の沈黙が解けた！"
+msgstr "궻뮶뽝궕됶궚궫갏"
+
+#. ID 5
+msgctxt "states.name"
+msgid "暴走"
+msgstr "폭주"
+
+#. ID 5
+msgctxt "states.message_actor"
+msgid "は暴走した！"
+msgstr "궼�몪궢궫갏"
+
+#. ID 5
+msgctxt "states.message_enemy"
+msgid "を暴走させた！"
+msgstr "귩�몪궠궧궫갏"
+
+#. ID 5
+msgctxt "states.message_already"
+msgid "はすでに暴走している！"
+msgstr "궼궥궳궸�몪궢궲궋귡갏"
+
+#. ID 5
+#. ID 6
+msgctxt "states.message_recovery"
+msgid "は我に返った！"
+msgstr "궼됦궸뺅궯궫갏"
+
+#. ID 6
+msgctxt "states.name"
+msgid "混乱"
+msgstr "혼란"
+
+#. ID 6
+msgctxt "states.message_actor"
+msgid "は混乱した！"
+msgstr "궼뜫뿉궢궫갏"
+
+#. ID 6
+msgctxt "states.message_enemy"
+msgid "を混乱させた！"
+msgstr "귩뜫뿉궠궧궫갏"
+
+#. ID 6
+msgctxt "states.message_already"
+msgid "はすでに混乱している！"
+msgstr "궼궥궳궸뜫뿉궢궲궋귡갏"
+
+#. ID 7
+msgctxt "states.name"
+msgid "睡眠"
+msgstr "수면"
+
+#. ID 7
+msgctxt "states.message_actor"
+msgid "は眠ってしまった！"
+msgstr "궼뼭궯궲궢귏궯궫갏"
+
+#. ID 7
+msgctxt "states.message_enemy"
+msgid "を眠らせた！"
+msgstr "귩뼭귞궧궫갏"
+
+#. ID 7
+msgctxt "states.message_already"
+msgid "はすでに眠っている！"
+msgstr "궼궥궳궸뼭궯궲궋귡갏"
+
+#. ID 7
+msgctxt "states.message_affected"
+msgid "は眠っている・・・"
+msgstr "궼뼭궯궲궋귡갋갋갋"
+
+#. ID 7
+msgctxt "states.message_recovery"
+msgid "は目を覚ました！"
+msgstr "궼뽞귩둶귏궢궫갏"
+
+#. ID 8
+msgctxt "states.name"
+msgid "麻痺"
+msgstr "마비"
+
+#. ID 8
+msgctxt "states.message_actor"
+msgid "は麻痺して動けなくなった！"
+msgstr "궼뻸�궢궲벍궚궶궘궶궯궫갏"
+
+#. ID 8
+msgctxt "states.message_enemy"
+msgid "を麻痺させた！"
+msgstr "귩뻸�궠궧궫갏"
+
+#. ID 8
+msgctxt "states.message_already"
+msgid "はすでに麻痺している！"
+msgstr "궼궥궳궸뻸�궢궲궋귡갏"
+
+#. ID 8
+msgctxt "states.message_affected"
+msgid "は麻痺していて動けない！"
+msgstr "궼뻸�궢궲궋궲벍궚궶궋갏"
+
+#. ID 8
+msgctxt "states.message_recovery"
+msgid "の麻痺が解けた！"
+msgstr "궻뻸�궕됶궚궫갏"
+
+#. ID 9
+msgctxt "states.name"
+msgid "よろめき"
+msgstr "매혹"
+
+#. ID 9
+msgctxt "states.message_actor"
+msgid "はバランスを崩した！"
+msgstr "궼긫깋깛긚귩뺯궢궫갏"
+
+#. ID 9
+msgctxt "states.message_enemy"
+msgid "はバランスを崩した！"
+msgstr "궼긫깋깛긚귩뺯궢궫갏"
+
+#. ID 9
+msgctxt "states.message_affected"
+msgid "はよろめいている・・・"
+msgstr "궼귝귣귕궋궲궋귡갋갋갋"
+
+#. ID 9
+msgctxt "states.message_recovery"
+msgid "はよろめいている・・・"
+msgstr "궼귝귣귕궋궲궋귡갋갋갋"
+
+#. ID 10
+msgctxt "states.name"
+msgid "驚き"
+msgstr "풀죽음"
+
+#. ID 10
+msgctxt "states.message_actor"
+msgid "は立ちすくんだ！"
+msgstr "궼뿧궭궥궘귪궬갏"
+
+#. ID 10
+msgctxt "states.message_enemy"
+msgid "は立ちすくんだ！"
+msgstr "궼뿧궭궥궘귪궬갏"
+
+#. ID 10
+msgctxt "states.message_affected"
+msgid "は立ちすくんでいる・・・"
+msgstr "궼뿧궭궥궘귪궳궋귡갋갋갋"
+
+#. ID 10
+msgctxt "states.message_recovery"
+msgid "は立ちすくんでいる・・・"
+msgstr "궼뿧궭궥궘귪궳궋귡갋갋갋"
+
+#. ID 11
+msgctxt "states.name"
+msgid "火焔封印"
+msgstr "화염봉인"
+
+#. ID 11
+msgctxt "states.message_actor"
+msgid "はＦ４で火焔封印状態になった！"
+msgstr "궼괻괪궳됌뎸븬덐륉뫴궸궶궯궫갏"
+
+#. ID 11
+msgctxt "states.message_enemy"
+msgid "はＦ４で火焔封印状態になった！"
+msgstr "궼괻괪궳됌뎸븬덐륉뫴궸궶궯궫갏"
+
+#. ID 11
+msgctxt "states.message_already"
+msgid "は既に火焔封印状態だ！"
+msgstr "궼딓궸됌뎸븬덐륉뫴궬갏"
+
+#. ID 11
+msgctxt "states.message_affected"
+msgid "は火焔封印の影響を受けている！"
+msgstr "궼됌뎸븬덐궻뎓떯귩롷궚궲궋귡갏"
+
+#. ID 11
+msgctxt "states.message_recovery"
+msgid "は火焔封印から解き放たれた！"
+msgstr "궼됌뎸븬덐궔귞됶궖뺳궫귢궫갏"
+
+#. ID 12
+msgctxt "states.name"
+msgid "うろたえ"
+msgstr "당황"
+
+#. ID 12
+msgctxt "states.message_actor"
+msgid "はうろたえた！"
+msgstr "궼궎귣궫궑궫갏"
+
+#. ID 12
+msgctxt "states.message_enemy"
+msgid "はうろたえた！"
+msgstr "궼궎귣궫궑궫갏"
+
+#. ID 12
+msgctxt "states.message_already"
+msgid "はうろたえている！"
+msgstr "궼궎귣궫궑궲궋귡갏"
+
+#. ID 12
+msgctxt "states.message_affected"
+msgid "はうろたえている！"
+msgstr "궼궎귣궫궑궲궋귡갏"
+
+#. ID 12
+msgctxt "states.message_recovery"
+msgid "は正気に戻った。"
+msgstr "궼맫딠궸뽣궯궫갃"
+
+#. ID 13
+msgctxt "states.name"
+msgid "炎上"
+msgstr "화상"
+
+#. ID 13
+msgctxt "states.message_actor"
+msgid "は炎上した！"
+msgstr "궼뎷뤵궢궫갏"
+
+#. ID 13
+msgctxt "states.message_enemy"
+msgid "は炎上した！"
+msgstr "궼뎷뤵궢궫갏"
+
+#. ID 13
+msgctxt "states.message_already"
+msgid "は炎上している！"
+msgstr "궼뎷뤵궢궲궋귡갏"
+
+#. ID 13
+msgctxt "states.message_affected"
+msgid "は炎上している！"
+msgstr "궼뎷뤵궢궲궋귡갏"
+
+#. ID 13
+msgctxt "states.message_recovery"
+msgid "は鎮火した。"
+msgstr "궼뮺됌궢궫갃"
+
+#. ID 14
+msgctxt "states.name"
+msgid "行動不可"
+msgstr "행동불가"
+
+#. ID 15
+msgctxt "states.name"
+msgid "ドン引き"
+msgstr "위압"
+
+#. ID 15
+msgctxt "states.message_actor"
+msgid "は強烈な顔にドン引きした！"
+msgstr "궼떗쀳궶딁궸긤깛덙궖궢궫갏"
+
+#. ID 15
+msgctxt "states.message_enemy"
+msgid "は強烈な顔にドン引きした！"
+msgstr "궼떗쀳궶딁궸긤깛덙궖궢궫갏"
+
+#. ID 15
+msgctxt "states.message_affected"
+msgid "は攻撃できない！"
+msgstr "궼뛘똼궳궖궶궋갏"
+
+#. ID 15
+msgctxt "states.message_recovery"
+msgid "は攻撃できない！"
+msgstr "궼뛘똼궳궖궶궋갏"
+
+#. ID 16
+msgctxt "states.name"
+msgid "空の叫び"
+msgstr "하늘외침"
+
+#. ID 17
+msgctxt "states.name"
+msgid "加護ロス"
+msgstr "가호 X"
+
+#. ID 18
+msgctxt "states.name"
+msgid "氷結"
+msgstr "빙결"
+
+#. ID 18
+msgctxt "states.message_already"
+msgid "は凍っている。"
+msgstr "궼�궯궲궋귡갃"
+
+#. ID 18
+msgctxt "states.message_affected"
+msgid "は凍っている。"
+msgstr "궼�궯궲궋귡갃"
+
+#. ID 18
+msgctxt "states.message_recovery"
+msgid "の氷河期が終わった！"
+msgstr "궻뷮됋딖궕뢎귦궯궫갏"
+
+#. ID 19
+msgctxt "states.name"
+msgid " "
+msgstr "67KE6re4"
+
+#. ID 19
+msgctxt "states.message_actor"
+msgid "はバグに侵食された！"
+msgstr "궼긫긐궸륬륣궠귢궫갏"
+
+#. ID 19
+msgctxt "states.message_enemy"
+msgid "はバグに侵食された！"
+msgstr "궼긫긐궸륬륣궠귢궫갏"
+
+#. ID 19
+msgctxt "states.message_already"
+msgid "はバグに侵食されている！"
+msgstr "궼긫긐궸륬륣궠귢궲궋귡갏"
+
+#. ID 20
+msgctxt "states.name"
+msgid "苦しみ"
+msgstr "고통받음"
+
+#. ID 20
+msgctxt "states.message_actor"
+msgid "は小指を打った！"
+msgstr "궼룷럚귩뫥궯궫갏"
+
+#. ID 20
+msgctxt "states.message_already"
+msgid "はすでに悶えている！"
+msgstr "궼궥궳궸뽧궑궲궋귡갏"
+
+#. ID 20
+msgctxt "states.message_affected"
+msgid "は悶えている！"
+msgstr "궼뽧궑궲궋귡갏"
+
+#. ID 20
+msgctxt "states.message_recovery"
+msgid "は持ちこたえた！"
+msgstr "궼렃궭궞궫궑궫갏"
+
+#. ID 21
+msgctxt "states.name"
+msgid "鈍足"
+msgstr "고뇌"
+
+#. ID 21
+msgctxt "states.message_actor"
+msgid "は衝撃で鈍足になった！"
+msgstr "궼뤧똼궳볔뫉궸궶궯궫갏"
+
+#. ID 21
+msgctxt "states.message_recovery"
+msgid "の鈍足は解消した！"
+msgstr "궻볔뫉궼됶뤑궢궫갏"
+
+#. ID 22
+msgctxt "states.name"
+msgid "死の宣告"
+msgstr "느려짐"
+
+#. ID 23
+msgctxt "states.name"
+msgid "弱まる"
+msgstr "약화"
+
+#. ID 23
+msgctxt "states.message_actor"
+msgid "の勢いが弱まった！"
+msgstr "궻맖궋궕롢귏궯궫갏"
+
+#. ID 23
+msgctxt "states.message_enemy"
+msgid "の勢いが弱まった！"
+msgstr "궻맖궋궕롢귏궯궫갏"
+
+#. ID 23
+msgctxt "states.message_recovery"
+msgid "の勢いが戻った。"
+msgstr "궻맖궋궕뽣궯궫갃"
+
+msgctxt "terms.encounter"
+msgid "が出現！"
+msgstr ""
+
+msgctxt "terms.special_combat"
+msgid "先制攻撃のチャンス！"
+msgstr "상대방을 놀래키는 걸 성공했다!"
+
+msgctxt "terms.escape_success"
+msgid "四号は戦いを諦めた…。"
+msgstr ""
+
+msgctxt "terms.escape_failure"
+msgid "だめだ！諦めさせてくれなかった！"
+msgstr "일행은 포기하지 않았다!"
+
+msgctxt "terms.victory"
+msgid "戦いに勝った！"
+msgstr "싸움에서 이겼다!"
+
+msgctxt "terms.defeat"
+msgid "負けてしまった…。"
+msgstr "져버렸다..."
+
+msgctxt "terms.exp_received"
+msgid "の経験値を獲得！"
+msgstr "%V 만큼의 경험치를 얻었다!"
+
+msgctxt "terms.gold_recieved_a"
+msgid "お金を"
+msgstr "돈을 %V%U 만큼 획득!"
+
+msgctxt "terms.gold_recieved_b"
+msgid "手に入れた！"
+msgstr ""
+
+msgctxt "terms.item_recieved"
+msgid "を手に入れた！"
+msgstr "%S 을(를) 얻었다!"
+
+msgctxt "terms.attacking"
+msgid "の攻撃！"
+msgstr "궻뛘똼갏"
+
+msgctxt "terms.enemy_critical"
+msgid "会心の一撃！！"
+msgstr "됵륲궻덇똼갏갏"
+
+msgctxt "terms.actor_critical"
+msgid "痛恨の一撃！！"
+msgstr "믃뜣궻덇똼갏갏"
+
+msgctxt "terms.defending"
+msgid "は身を守っている！"
+msgstr "궼릆귩롧궯궲궋귡갏"
+
+msgctxt "terms.observing"
+msgid "は様子を見ている…"
+msgstr "궼뾩럔귩뙥궲궋귡갷"
+
+msgctxt "terms.focus"
+msgid "は力をためている…"
+msgstr "궼쀍귩궫귕궲궋귡갷"
+
+msgctxt "terms.autodestruction"
+msgid "は爆発した！"
+msgstr "궼뵚뵯궢궫갏"
+
+msgctxt "terms.enemy_escape"
+msgid "は逃げてしまった！"
+msgstr "궼벀궛궲궢귏궯궫갏"
+
+msgctxt "terms.enemy_transform"
+msgid "は姿を変えた！"
+msgstr "궼럓귩빾궑궫갏"
+
+msgctxt "terms.enemy_damaged"
+msgid "のダメージを与えた！"
+msgstr "궻�긽�긙귩�궑궫갏"
+
+msgctxt "terms.enemy_undamaged"
+msgid "にダメージを与えられない！"
+msgstr "궸�긽�긙귩�궑귞귢궶궋갏"
+
+msgctxt "terms.actor_damaged"
+msgid "のダメージを受けた！"
+msgstr "궻�긽�긙귩롷궚궫갏"
+
+msgctxt "terms.actor_undamaged"
+msgid "はダメージを受けていない！"
+msgstr "궼�긽�긙귩롷궚궲궋궶궋갏"
+
+msgctxt "terms.skill_failure_a"
+msgid "には効かなかった！"
+msgstr "궸궼뚼궔궶궔궯궫갏"
+
+msgctxt "terms.skill_failure_b"
+msgid "は平気だった！"
+msgstr "궼빟딠궬궯궫갏"
+
+msgctxt "terms.skill_failure_c"
+msgid "は影響を受けなかった！"
+msgstr "궼뎓떯귩롷궚궶궔궯궫갏"
+
+msgctxt "terms.dodge"
+msgid "は攻撃をかわした！"
+msgstr "궼뛘똼귩궔귦궢궫갏"
+
+msgctxt "terms.use_item"
+msgid "をつかった！"
+msgstr "귩궰궔궯궫갏"
+
+msgctxt "terms.hp_recovery"
+msgid "回復した！"
+msgstr "됷븳궢궫갏"
+
+msgctxt "terms.parameter_increase"
+msgid "上がった！"
+msgstr "뤵궕궯궫갏"
+
+msgctxt "terms.parameter_decrease"
+msgid "下がった！"
+msgstr "돷궕궯궫갏"
+
+msgctxt "terms.enemy_hp_absorbed"
+msgid "奪った！"
+msgstr "묭궯궫갏"
+
+msgctxt "terms.actor_hp_absorbed"
+msgid "奪われた！"
+msgstr "묭귦귢궫갏"
+
+msgctxt "terms.resistance_increase"
+msgid "に強くなった！"
+msgstr "궸떗궘궶궯궫갏"
+
+msgctxt "terms.resistance_decrease"
+msgid "に弱くなった！"
+msgstr "궸롢궘궶궯궫갏"
+
+msgctxt "terms.level_up"
+msgid "になった！"
+msgstr "%S의 레벨업(%V)"
+
+msgctxt "terms.skill_learned"
+msgid "を覚えた！"
+msgstr "%S은(는) %O를 배웠다!"
+
+msgctxt "terms.shop_greeting1"
+msgid "「いらっしゃいませ」"
+msgstr "\"어서오세요.\""
+
+msgctxt "terms.shop_regreeting1"
+msgid "「ほかにご用件はございますか？」"
+msgstr "\"또 필요한 게 있으십니까?\""
+
+msgctxt "terms.shop_buy1"
+msgid "購入する"
+msgstr "산다"
+
+msgctxt "terms.shop_sell1"
+msgid "売却する"
+msgstr "판다"
+
+msgctxt "terms.shop_leave1"
+msgid "やめる"
+msgstr "그만두자"
+
+msgctxt "terms.shop_buy_select1"
+msgid "「何をお買い上げになりますか？」"
+msgstr "\"어떤 걸 구매하고 싶으십니까?\""
+
+msgctxt "terms.shop_buy_number1"
+msgid "「いくつお買い上げになりますか？」"
+msgstr "\"얼마나 구매하길 희망하십니까?\""
+
+msgctxt "terms.shop_purchased1"
+msgid "「毎度ありがとうございます」"
+msgstr "\"언제나 감사드립니다.\""
+
+msgctxt "terms.shop_sell_select1"
+msgid "「何をお売りになりますか？」"
+msgstr "\"어떤 걸 팔길 원하십니까?\""
+
+msgctxt "terms.shop_sell_number1"
+msgid "「いくつお売りになりますか？」"
+msgstr "\"어느 수량만큼을 팔길 원하십니까?\""
+
+msgctxt "terms.shop_sold1"
+msgid "「毎度ありがとうございます」"
+msgstr "\"언제나 감사드립니다.\""
+
+msgctxt "terms.shop_greeting2"
+msgid "「技打飯店へようこそ！」"
+msgstr "\"GIDA반점에 잘 왔어!\""
+
+msgctxt "terms.shop_regreeting2"
+msgid "「ほかにはどうする？」"
+msgstr "\"또 필요한 거라도?\""
+
+msgctxt "terms.shop_buy2"
+msgid "購入する"
+msgstr "산다"
+
+msgctxt "terms.shop_sell2"
+msgid "売却する"
+msgstr "판다"
+
+msgctxt "terms.shop_leave2"
+msgid "やめる"
+msgstr "그만두자"
+
+msgctxt "terms.shop_buy_select2"
+msgid "「どれにする？」"
+msgstr "\"뭘 사고 싶은데?\""
+
+msgctxt "terms.shop_buy_number2"
+msgid "「いくつにする？」"
+msgstr "\"얼마나 많이 사고 싶은데?\""
+
+msgctxt "terms.shop_purchased2"
+msgid "「ありがとう！」"
+msgstr "\"고마워!\""
+
+msgctxt "terms.shop_greeting3"
+msgid "自動販売機だ！"
+msgstr "자판기다!"
+
+msgctxt "terms.shop_regreeting3"
+msgid "他にも買おうかな？"
+msgstr "또 뭘 사볼까?"
+
+msgctxt "terms.shop_buy3"
+msgid "購入する"
+msgstr "사보자"
+
+msgctxt "terms.shop_sell3"
+msgid "売却する"
+msgstr "되팔자"
+
+msgctxt "terms.shop_leave3"
+msgid "やめる"
+msgstr "관둘래"
+
+msgctxt "terms.shop_buy_select3"
+msgid "何を買おうかな"
+msgstr "뭘 살까?"
+
+msgctxt "terms.shop_buy_number3"
+msgid "いくつにしようかな"
+msgstr "얼마나 많이 사둘까?"
+
+msgctxt "terms.shop_purchased3"
+msgid "決まり！"
+msgstr "이걸로 정했다!"
+
+msgctxt "terms.shop_sell_select3"
+msgid "「何を売ってくれますか？」"
+msgstr "뭘 되팔아볼까."
+
+msgctxt "terms.shop_sell_number3"
+msgid "「いくつ売ってくれますか？」"
+msgstr "수량을 정하자."
+
+msgctxt "terms.shop_sold3"
+msgid "もういいかな"
+msgstr "이정도 했으면 됐겠지."
+
+msgctxt "terms.inn_a_greeting_1"
+msgid "「宿泊料金は"
+msgstr "숙박비는 %V%U."
+
+msgctxt "terms.inn_a_greeting_2"
+msgid "になります。"
+msgstr "궸궶귟귏궥갃"
+
+msgctxt "terms.inn_a_greeting_3"
+msgid "　お泊まりになりますか？」"
+msgstr "묵고 가시겠나요?"
+
+msgctxt "terms.inn_a_accept"
+msgid "泊まる"
+msgstr "묵는다"
+
+msgctxt "terms.inn_a_cancel"
+msgid "泊まらない"
+msgstr "묵지 않는다"
+
+msgctxt "terms.inn_b_greeting_1"
+msgid "「一泊"
+msgstr "숙박비는 %V%U ."
+
+msgctxt "terms.inn_b_greeting_2"
+msgid "だが"
+msgstr ""
+
+msgctxt "terms.inn_b_greeting_3"
+msgid "　泊まっていくかい？」"
+msgstr "여기서 묵고 갈래?"
+
+msgctxt "terms.inn_b_accept"
+msgid "泊まる"
+msgstr "묵자"
+
+msgctxt "terms.inn_b_cancel"
+msgid "泊まらない"
+msgstr "묵지말자"
+
+msgctxt "terms.possessed_items"
+msgid "所持数"
+msgstr "현재 소지 갯수"
+
+msgctxt "terms.equipped_items"
+msgid "装備数"
+msgstr "현재 장비 수"
+
+msgctxt "terms.gold"
+msgid "焔(円)"
+msgstr "불(엔)"
+
+msgctxt "terms.battle_fight"
+msgid "戦う(F)"
+msgstr "공격(F)"
+
+msgctxt "terms.battle_auto"
+msgid "オート(A)"
+msgstr "자동(A)"
+
+msgctxt "terms.battle_escape"
+msgid "諦める(E)"
+msgstr "체념(G)"
+
+msgctxt "terms.command_attack"
+msgid "攻撃(F)"
+msgstr "뛘똼(F)"
+
+msgctxt "terms.command_defend"
+msgid "防御(D)"
+msgstr "뻞뚥(D)"
+
+msgctxt "terms.command_item"
+msgid "アーツ(A)"
+msgstr "기술(A)"
+
+msgctxt "terms.command_skill"
+msgid "おきる(W)"
+msgstr "기상(W)"
+
+msgctxt "terms.menu_equipment"
+msgid "装備(E)"
+msgstr "장비(E)"
+
+msgctxt "terms.menu_save"
+msgid "保存(S)"
+msgstr "보존(S)"
+
+msgctxt "terms.menu_quit"
+msgid "終了(X)"
+msgstr "종료(X)"
+
+msgctxt "terms.new_game"
+msgid "新規作成(N)"
+msgstr "새로 쓰기(N)"
+
+msgctxt "terms.load_game"
+msgid "　開く(O)"
+msgstr "  열기(O)"
+
+msgctxt "terms.exit_game"
+msgid "　終了(X)"
+msgstr "  종료(X)"
+
+msgctxt "terms.level"
+msgid "レベル"
+msgstr "레벨"
+
+msgctxt "terms.health_points"
+msgid "ＨＰ"
+msgstr "HP(체력)"
+
+msgctxt "terms.spirit_points"
+msgid "ＡＰ"
+msgstr "AP(기력)"
+
+msgctxt "terms.normal_status"
+msgid "正常"
+msgstr "정상"
+
+msgctxt "terms.exp_short"
+msgid "Ex"
+msgstr "Ex"
+
+msgctxt "terms.lvl_short"
+msgid "Lv"
+msgstr "Lv"
+
+msgctxt "terms.hp_short"
+msgid "HP"
+msgstr "HP"
+
+msgctxt "terms.sp_short"
+msgid "AP"
+msgstr "AP"
+
+msgctxt "terms.sp_cost"
+msgid "消費ＡＰ"
+msgstr "소비 AP"
+
+msgctxt "terms.attack"
+msgid "攻撃力"
+msgstr "공격력"
+
+msgctxt "terms.defense"
+msgid "防御力"
+msgstr "방어력"
+
+msgctxt "terms.spirit"
+msgid "技術力"
+msgstr "정신력"
+
+msgctxt "terms.agility"
+msgid "敏捷性"
+msgstr "민첩성"
+
+msgctxt "terms.weapon"
+msgid "武器"
+msgstr "무기"
+
+msgctxt "terms.shield"
+msgid "お守り"
+msgstr "가호"
+
+msgctxt "terms.armor"
+msgid "服"
+msgstr "옷"
+
+msgctxt "terms.helmet"
+msgid "帽子"
+msgstr "모자"
+
+msgctxt "terms.accessory"
+msgid "ズボン"
+msgstr "바지"
+
+msgctxt "terms.save_game_message"
+msgid "どのファイルに保存しますか？"
+msgstr "어느 파일에 현재 기록을 보존하시겠습니까?"
+
+msgctxt "terms.load_game_message"
+msgid "どのファイルを開きますか？"
+msgstr "어떤 파일을 열겠습니까?"
+
+msgctxt "terms.file"
+msgid "無題"
+msgstr "무제"
+
+msgctxt "terms.exit_game_message"
+msgid "『うぃとる』を終了してタイトルに戻りますか？"
+msgstr "\"위토루\"를 종료하고 타이틀 화면으로 돌아갑니다."
+
+msgctxt "terms.yes"
+msgid " はい(Y)"
+msgstr "  예(Y)"
+
+msgctxt "terms.no"
+msgid "いいえ(N)"
+msgstr "아니오(N)"
+
+msgctxt "terms.easyrpg_item_number_separator"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_skill_cost_separator"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_equipment_arrow"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_status_scene_name"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_status_scene_class"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_status_scene_title"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_status_scene_condition"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_status_scene_front"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_status_scene_back"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_order_scene_confirm"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_order_scene_redo"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_double_attack"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_defend"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_observe"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_charge"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_selfdestruct"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_escape"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_skill"
+msgid "default_term"
+msgstr "default_term"
+
+msgctxt "terms.easyrpg_battle2k3_item"
+msgid "default_term"
+msgstr "default_term"
+

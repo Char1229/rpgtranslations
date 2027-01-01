@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 5, Pos (38,38)
+#. ID 5, Page 2, Line 5, Pos (38,38)
+msgid ""
+"\\>   니카게츠노 슌스케\n"
+"\n"
+"내 이름은!! 니카게츠노 슌스케!!"
+msgstr ""
+
+#. ID 5, Page 1, Line 8, Pos (38,38)
+#. ID 5, Page 2, Line 8, Pos (38,38)
+msgid ""
+"\\>   니카게츠노 슌스케\n"
+"\n"
+"나야말로 이 땅을 수호하는 도량의 신이다!"
+msgstr ""
+
+#. ID 5, Page 1, Line 11, Pos (38,38)
+#. ID 5, Page 2, Line 11, Pos (38,38)
+msgid ""
+"\\>   니카게츠노 슌스케\n"
+"\n"
+"이 땅을 황폐하게 하는 존재는 떠나가리라!"
+msgstr ""
+
+#. ID 5, Page 1, Line 14, Pos (38,38)
+#. ID 5, Page 2, Line 14, Pos (38,38)
+msgid ""
+"\\>   니카게츠노 슌스케\n"
+"\n"
+"너 같은 건 순식간에 입구로 되돌려 보내주마!"
+msgstr ""
+
+#. ID 5, Page 1, Line 18, Pos (38,38)
+#. ID 5, Page 2, Line 17, Pos (38,38)
+msgid ""
+"\\>   니카게츠노 슌스케\n"
+"\n"
+"각오해!"
+msgstr ""
+

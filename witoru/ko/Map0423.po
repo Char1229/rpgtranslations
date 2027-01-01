@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 2, Line 3, Pos (8,5)
+#. ID 2, Page 3, Line 2, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"ヨッ！やってるカイ～？\n"
+"ここァ～イカの飛行場だべ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"요! 해볼래~?\n"
+"여기는~ 오징어 비행장어."
+
+#. ID 2, Page 2, Line 6, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"名物『イカッとび』たぁここのことじゃ～！\n"
+"お前さんもイカになれたらええね～？"
+msgstr ""
+"\\>  검은 오징어\n"
+"명물 \"오징어 날리기\"라고 여기는~\n"
+"당신도 오징어가 되보지 않을래?"
+
+#. ID 2, Page 3, Line 5, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"アンタ白いねぇ～！まぶしいねぇ～！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"당신 하얗네~! 눈 부시네~!"
+
+#. ID 2, Page 3, Line 8, Pos (8,5)
+msgid ""
+"\\>　　クロイカ\n"
+"そこの出っ張りから飛び立って、\n"
+"名物『イカッとび』楽しんでいってくんろ～。"
+msgstr ""
+"\\>  검은 오징어\n"
+"여기 앞으로 나가서 우뚝 서있으면,\n"
+"명물인 \"오징어 날리기\"를 즐길 수 있다고~"
+
+#. ID 7, Page 1, Line 3, Pos (10,5)
+#. ID 7, Page 2, Line 2, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ここはイカの飛行場だ。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"여기는 오징어 비행장이야."
+
+#. ID 7, Page 1, Line 6, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"ああ、お前もイカだったら、素晴らしい\n"
+"『イカッとび』を楽しめるんだけどなぁ…。"
+msgstr ""
+"\\>     오징어\n"
+"아, 너도 오징어라면 굉장한\n"
+"\"오징어 날리기\"를 즐길 수 있었을 텐데..."
+
+#. ID 7, Page 2, Line 5, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"お前もイカなら、人生に一度は\n"
+"『イカッとび』を楽しんでおくのがおすすめだ。"
+msgstr ""
+"\\>     오징어\n"
+"너도 오징어니까 살면서 한 번 쯤은\n"
+"\"오징어 날리기\"를 즐겨보는 건 어때."
+
+#. ID 7, Page 2, Line 8, Pos (10,5)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"…そこの出っ張りから飛び立つんだ、さぁ！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"거기 앞으로 가서 우뚝 서있으면 돼. 자!"
+

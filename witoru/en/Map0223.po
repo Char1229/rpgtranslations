@@ -1,0 +1,168 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 1, Line 4, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ココハ　火焔駅ダヨ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"THIS IS KAEN STATION"
+
+#. ID 9, Page 1, Line 7, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"デモ　デンシャ　来ナイ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"BUT TRAIN DOES NOT COME"
+
+#. ID 9, Page 1, Line 10, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ヒトモ　来ナイ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"EVEN A SINGLE PERSON DOES NOT COME"
+
+#. ID 9, Page 1, Line 13, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ダカラ　開放サレテルヨ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"I HOPE SOMEONE OPEN THIS STATION"
+
+#. ID 9, Page 1, Line 16, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"デモ　イツカ　デンシャ　来ルカモ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"DESPITE OF THIS I HAVE A GOOD FEELING\n"
+"THAT TRAIN MAY COME SOMEDAY"
+
+#. ID 9, Page 1, Line 19, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"アクマデ　噂ダケドネ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"IT IS JUST A RUMOR THOUGH"
+
+#. ID 10, Page 1, Line 3, Pos (26,8)
+#. ID 13, Page 1, Line 3, Pos (23,7)
+#. ID 14, Page 1, Line 3, Pos (25,11)
+#. ID 15, Page 1, Line 3, Pos (22,10)
+msgid "ヤーイヤーイ"
+msgstr "YAY- YAY-"
+
+#. ID 10, Page 2, Line 3, Pos (26,8)
+msgid "ウソー！　アリエナイ！"
+msgstr "NO THIS ISN'T HAPPENING!"
+
+#. ID 10, Page 2, Line 9, Pos (26,8)
+msgid "カレーライスウミニオチタ！"
+msgstr ""
+"I ACCIDENTLY DROPPED CURRIED RICE AT OCEAN\n"
+"WHA-\n"
+"\n"
+"WHAT AM I EATING FOR!!!"
+
+#. ID 11, Page 1, Line 3, Pos (11,10)
+msgid "イイネ　ココ"
+msgstr "I ENJOY HERE"
+
+#. ID 11, Page 1, Line 5, Pos (11,10)
+#. ID 11, Page 2, Line 8, Pos (11,10)
+msgid "ココナッツ！"
+msgstr "COCONUT!"
+
+#. ID 11, Page 2, Line 2, Pos (11,10)
+msgid "オオッ！ニンゲンノクセニ！"
+msgstr "OOH HOW PRESUMPTUOUS!"
+
+#. ID 11, Page 2, Line 4, Pos (11,10)
+msgid "デジタルカラーダ！　スゴイ!"
+msgstr "IT IS DIGITAL COLOR! THAT'S COOL!"
+
+#. ID 11, Page 2, Line 6, Pos (11,10)
+msgid "アト　ヤッパココ　イイネ"
+msgstr "AS I EXPECTED I ENJOY HERE"
+
+#. ID 12, Page 1, Line 3, Pos (16,8)
+#. ID 12, Page 2, Line 2, Pos (16,8)
+msgid "ココ　オレタチ　ノ　スミカ"
+msgstr "HERE IS A PLACE WHERE WE DWELL"
+
+#. ID 12, Page 1, Line 5, Pos (16,8)
+msgid "アマリ　チカズカナイデ　クレ"
+msgstr "DO NOT COME TOO CLOSE"
+
+#. ID 12, Page 2, Line 4, Pos (16,8)
+msgid "キミ　イロガニテルネ"
+msgstr "YOUR COLOR LOOKS LIKE OURS"
+
+#. ID 12, Page 2, Line 6, Pos (16,8)
+msgid "イロイロハナシシテッテクレ！"
+msgstr "TELL ME A STORY FOR THAT!"
+
+#. ID 13, Page 2, Line 3, Pos (23,7)
+msgid "ドッカーン！"
+msgstr "BOOM!"
+
+#. ID 13, Page 2, Line 4, Pos (23,7)
+msgid "・・・。"
+msgstr "..."
+
+#. ID 13, Page 2, Line 7, Pos (23,7)
+msgid "デチューーン！"
+msgstr "BZZT!"
+
+#. ID 14, Page 2, Line 3, Pos (25,11)
+msgid ""
+"デンザラシュナコトガ　\n"
+"タクサンアルダロー"
+msgstr ""
+"LOTS OF THIHGS WHICH HARDLY OCCUR\n"
+"HAPPEN FREQUENTLY"
+
+#. ID 14, Page 2, Line 6, Pos (25,11)
+msgid "シカタナイ！　ダッテ"
+msgstr "IT IS INEVITABLE! YOU SAY"
+
+#. ID 14, Page 2, Line 8, Pos (25,11)
+msgid "ニンゲンダモノ"
+msgstr "BUT THOSE ARE WHAT HUMANS HAVE TO DEAL WITH"
+
+#. ID 15, Page 2, Line 3, Pos (22,10)
+msgid "アノサ　ソウイエバ　ソバ"
+msgstr "HEY COME TO THINK OF IT NEXT TO YOU"
+
+#. ID 15, Page 2, Line 5, Pos (22,10)
+msgid "ソバ・・・　ソバ・・・"
+msgstr "NEXT TO... NEXT TO..."
+
+#. ID 15, Page 2, Line 7, Pos (22,10)
+msgid "ンバ・・・　ンバ・・・"
+msgstr "TO YOU... TO YOU..."
+

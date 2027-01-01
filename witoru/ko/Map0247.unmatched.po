@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 10, Page 1, Line 9, Pos (8,11)
+#. ID 10, Page 1, Line 13, Pos (8,11)
+msgid ""
+"\n"
+"                뭐라고 해야 할까..."
+msgstr ""
+
+#. ID 18, Page 2, Line 4, Pos (16,8)
+#. ID 18, Page 3, Line 4, Pos (16,8)
+msgid ""
+"\\>    창오징어\n"
+"\n"
+"5징어 빌딩 전시관에 어서ㅇ\\^"
+msgstr ""
+

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 10, Page 3, Line 6, Pos (12,11)
+msgid "                     STARFISH"
+msgstr "                       海星"
+
+#. ID 11, Page 3, Line 6, Pos (8,5)
+msgid "                  GARBAGE CAN LID"
+msgstr "                     垃圾桶盖"
+
+#. ID 12, Page 3, Line 6, Pos (16,5)
+msgid "                   TRAFFIC LIGHT"
+msgstr "                      红绿灯"
+
+#. ID 13, Page 3, Line 6, Pos (12,6)
+msgid "                       FLOAT"
+msgstr "                       漂浮"
+
+#. ID 14, Page 3, Line 6, Pos (6,8)
+msgid "                    WILD FLOWER"
+msgstr "                       野花"
+
+#. ID 15, Page 3, Line 6, Pos (8,12)
+msgid "                       MASK"
+msgstr "                       面具"
+
+#. ID 16, Page 3, Line 6, Pos (18,8)
+msgid "                        INK"
+msgstr "                       墨水"
+
+#. ID 17, Page 3, Line 6, Pos (16,12)
+msgid "                    STORYBOARD"
+msgstr "                       分镜"
+

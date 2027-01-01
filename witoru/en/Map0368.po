@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 5, Pos (9,8)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"ずっと動き続けると、疲れますなぁ。"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"When I keep moving like this,\n"
+"it really tires me out."
+
+#. ID 2, Page 1, Line 5, Pos (15,8)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"同じ意思なら踊らにゃ損々！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"If we understand each other,\n"
+"it's a loss not to dance!"
+
+#. ID 2, Page 1, Line 12, Pos (15,8)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"心の太陽は燃えているかー！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"Sunshine in our heart heats our spirit!"
+
+#. ID 3, Page 1, Line 5, Pos (9,14)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"遠慮せずに踊っちゃいなされな！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"Ignore the world and dance!"
+
+#. ID 4, Page 1, Line 5, Pos (15,14)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"楽しめぇぃ！楽しめぇぇぃ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"Enjoy! ENJOOOOOOOOY!"
+

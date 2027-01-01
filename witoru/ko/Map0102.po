@@ -1,0 +1,91 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 25, Page 1, Line 2, Pos (27,19)
+#. Choice (4 options)
+msgid ""
+"悪い夢\n"
+"良い夢\n"
+"変な夢\n"
+"おきる"
+msgstr ""
+"나쁜 꿈\n"
+"좋은 꿈\n"
+"이상한 꿈\n"
+"일어나기"
+
+#. ID 28, Page 1, Line 3, Pos (25,4)
+#. ID 28, Page 1, Line 18, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"諦めるな!"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"포기하지마!"
+
+#. ID 28, Page 1, Line 6, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"絶対にな!"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"절대로!"
+
+#. ID 28, Page 1, Line 9, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"諦めたら!"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"포기하면!"
+
+#. ID 28, Page 1, Line 12, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"The　End!"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"The  End!"
+
+#. ID 28, Page 1, Line 15, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"100%絶対!"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"100%, 무조건!"
+
+#. ID 28, Page 1, Line 21, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"どうだー!"
+msgstr ""
+"\\>     명언초\n"
+"\n"
+"어떠냐!"
+
+#. ID 28, Page 1, Line 24, Pos (25,4)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"！の並び!"
+msgstr ""
+

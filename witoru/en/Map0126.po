@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 2, Line 13, Pos (28,5)
+msgid ""
+"\\>\\S[4]\n"
+"\\>\\_　　　　　　　　　　\\<おーーーい　"
+msgstr ""
+"\\>\\S[4]\n"
+"\\>\\_                   \\<Heeeeeeeey!!"
+
+#. ID 2, Page 2, Line 21, Pos (28,5)
+msgid ""
+"\\>　　四号\n"
+"\n"
+"さっきの声だ、\\|しかもめっちゃ近！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"That's the voice I heard before. \n"
+"\\|Plus, IT IS REALLY LOUD!"
+
+#. ID 2, Page 2, Line 34, Pos (28,5)
+msgid ""
+"\\>　 ？？？\n"
+"やぁ、こんにちは。\\!\n"
+"ボクがこの月見岳の唯一の研究者の\n"
+"ヤーリー博士だよ！"
+msgstr ""
+"\\>      ???\n"
+"Ah, hello.\\!\n"
+"I'm Dr.Speader, the only one \n"
+"researcher of this Moonlight Mountain!"
+
+#. ID 2, Page 2, Line 42, Pos (28,5)
+msgid ""
+"\\>　　四号\n"
+"\n"
+"！？びっくりしたぁ！？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"?! I was startled all of a sudden ?!"
+

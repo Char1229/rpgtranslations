@@ -1,0 +1,810 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Line 2
+#. ChangeHeroTitle (Actor 1)
+#. ID 137, Line 4
+#. ChangeHeroTitle (Actor 1)
+#. ID 138, Line 2
+#. ChangeHeroTitle (Actor 1)
+#. ID 139, Line 2
+#. ChangeHeroTitle (Actor 1)
+msgctxt "actors.title"
+msgid "火焔少年"
+msgstr "Kaen Boy"
+
+#. ID 8, Line 3
+#. ChangeHeroName (Actor 1)
+#. ID 137, Line 5
+#. ChangeHeroName (Actor 1)
+#. ID 138, Line 3
+#. ChangeHeroName (Actor 1)
+#. ID 139, Line 3
+#. ChangeHeroName (Actor 1)
+msgctxt "actors.name"
+msgid "四号"
+msgstr "Yongou"
+
+#. ID 29, Line 418
+#. ID 81, Line 217
+msgid "\\$\\|\\^"
+msgstr "\\$\\|\\^"
+
+#. ID 81, Line 81
+msgid ""
+"\\$\\>\n"
+"\\>\n"
+"\\>　　　　　　　 100焔持っていかれた！\n"
+"\\>"
+msgstr ""
+"\\$\\>\n"
+"\\>\n"
+"\\>    Returned 100 KaYen!\n"
+"\\>"
+
+#. ID 81, Line 107
+msgid ""
+"\\$\\>\n"
+"\\>\n"
+"\\>　　　　　　　 200焔持っていかれた！\n"
+"\\>"
+msgstr ""
+"\\$\\>\n"
+"\\>\n"
+"\\>                200ºÒÀ» °¡Á®°¬´Ù!\n"
+"\\>"
+
+#. ID 81, Line 115
+msgid ""
+"\\$\\>\n"
+"\\>\n"
+"\\>　　　　　　　 160焔持っていかれた！\n"
+"\\>"
+msgstr ""
+"\\$\\>\n"
+"\\>\n"
+"\\>                160ºÒÀ» °¡Á®°¬´Ù!\n"
+"\\>"
+
+#. ID 81, Line 123
+msgid ""
+"\\$\\>\n"
+"\\>\n"
+"\\>　　　　　　　 150焔持っていかれた！\n"
+"\\>"
+msgstr ""
+"\\$\\>\n"
+"\\>\n"
+"\\>                150ºÒÀ» °¡Á®°¬´Ù!\n"
+"\\>"
+
+#. ID 81, Line 131
+msgid ""
+"\\$\\>\n"
+"\\>\n"
+"\\>　　　　　　　 140焔持っていかれた！\n"
+"\\>"
+msgstr ""
+"\\$\\>\n"
+"\\>\n"
+"\\>                140ºÒÀ» °¡Á®°¬´Ù!\n"
+"\\>"
+
+#. ID 81, Line 139
+msgid ""
+"\\$\\>\n"
+"\\>\n"
+"\\>　　　　　　　 120焔持っていかれた！\n"
+"\\>"
+msgstr ""
+"\\$\\>\n"
+"\\>\n"
+"\\>                120ºÒÀ» °¡Á®°¬´Ù!\n"
+"\\>"
+
+#. ID 84, Line 12
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\S[8]……？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"\\S[8]......?"
+
+#. ID 84, Line 15
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"うーーーん……？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"\\S[8]Huh...?"
+
+#. ID 84, Line 18
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"読めない！…まあ、夢の中だしな！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"I can't read it!"
+
+#. ID 84, Line 43
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\S[8]…Ｄ４…？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...Well, that's because\n"
+"I'm in a dream, that's for sure!"
+
+#. ID 84, Line 46
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"とにかく、これが事実なら大変だ…"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"\\S[8]...D4...?"
+
+#. ID 84, Line 49
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"あの夢の真実を解き明かさなければ…！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"Anyway, if that's true,\n"
+"I'm in a big trouble..."
+
+#. ID 86, Line 6
+msgid ""
+"\\$\\>\\C[5]8等　賞金:10焔\n"
+"\n"
+"\\.\"さんかしょう\""
+msgstr ""
+"\\$\\>\\C[5]8th prize    Prize money: 10 KaYen\\<\n"
+"\n"
+"\\>\\.\"[Participation] prize\"\\.\\<"
+
+#. ID 86, Line 14
+msgid ""
+"\\$\\>\\C[5]7等　賞金:25焔\n"
+"\n"
+"\\.\\C[1]\"そんなものでしょう\""
+msgstr ""
+"\\$\\>\\C[5]7th prize    Prize money: 25 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[1]\"[It is that sort of] prize\"\\.\\<"
+
+#. ID 86, Line 22
+msgid ""
+"\\$\\>\\C[5]6等　賞金:50焔\n"
+"\n"
+"\\.\\C[1]\"わるくないでしょう\""
+msgstr ""
+"\\$\\>\\C[5]6th prize    Prize money: 50 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[1]\"[I don't even know] prize\"\\.\\<"
+
+#. ID 86, Line 30
+msgid ""
+"\\$\\>\\C[5]5等　賞金:100焔\n"
+"\n"
+"\\.\\C[1]\"いいでしょう！\""
+msgstr ""
+"\\$\\>\\C[5]5th prize    Prize money: 100 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[1]\"[Nice] prize\"\\<"
+
+#. ID 86, Line 38
+msgid ""
+"\\$\\>\\C[5]4等　賞金:250焔\n"
+"\n"
+"\\.\\C[6]\"すごいでしょう！\""
+msgstr ""
+"\\$\\>\\C[5]4th prize    Prize money: 250 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[6]\"[Noice] prize\"\\.\\<"
+
+#. ID 86, Line 46
+msgid ""
+"\\$\\>\\C[5]3等　賞金:500焔\n"
+"\n"
+"\\.\\C[6]\"ありえないでしょう！？\""
+msgstr ""
+"\\$\\>\\C[5]3rd prize    Prize money: 500 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[6]\"[It can't be] prize\"\\.\\<"
+
+#. ID 86, Line 54
+msgid ""
+"\\$\\>\\C[5]2等　賞金:1000焔\n"
+"\n"
+"\\.\\C[6]\"なんということでしょう！！\""
+msgstr ""
+"\\$\\>\\C[5]2nd prize    Prize money: 1000 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[6]\"[How did I end up like this] prize\"\\.\\<"
+
+#. ID 86, Line 62
+msgid ""
+"\\$\\>\\C[5]1等　賞金:2500焔\n"
+"\n"
+"\\.\\C[6]\"なんということをしてくれたのでしょう！\"\\."
+msgstr ""
+"\\$\\>\\C[5]1st prize    Prize money: 2500 KaYen\\<\n"
+"\n"
+"\\>\\.\\C[6]\"[How did I come to this] prize\"\\.\\<"
+
+#. ID 86, Line 69
+msgid ""
+"\\$\\>\\C[4]0等　賞金:5000焔\n"
+"\n"
+"\\.\\C[4]\"か　い　き　げ　ん　し　ょ　う　！\"\\|"
+msgstr ""
+"\\$\\>\\C[5]0th prize    Prize money: 5000 KaYen\\<\n"
+"\n"
+"\\.\\C[4]\"[S U S P I C I O U S] p r i z e\"\\|"
+
+#. ID 87, Line 10
+msgid ""
+"\\>\\C[5]8等　賞金:10焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\"さんかしょう\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 19
+msgid ""
+"\\>\\C[5]7等　賞金:25焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[1]\"そんなものでしょう\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 28
+msgid ""
+"\\>\\C[5]6等　賞金:50焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[1]\"わるくないでしょう\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 37
+msgid ""
+"\\>\\C[5]5等　賞金:100焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[1]\"いいでしょう！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 46
+msgid ""
+"\\>\\C[5]4等　賞金:250焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[6]\"すごいでしょう！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 55
+msgid ""
+"\\>\\C[5]3等　賞金:500焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[6]\"ありえないでしょう！？\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 64
+msgid ""
+"\\>\\C[5]2等　賞金:1000焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[6]\"なんということでしょう！！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 73
+msgid ""
+"\\>\\C[5]1等　賞金:2500焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[6]\"なんということをしてくれたのでしょう！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 81
+msgid ""
+"\\>\\C[4]0等　賞金:5000焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\.\\>\\C[4]\"か　い　き　げ　ん　し　ょ　う　！\"\\<\\.\\.\\^"
+msgstr ""
+
+#. ID 88, Line 10
+msgid ""
+"\\>\\C[5]8等　賞金:10焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\"さんかしょう\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 19
+msgid ""
+"\\>\\C[5]7等　賞金:25焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[1]\"そんなものでしょう\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 28
+msgid ""
+"\\>\\C[5]6等　賞金:50焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[1]\"わるくないでしょう\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 37
+msgid ""
+"\\>\\C[5]5等　賞金:100焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[1]\"いいでしょう！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 46
+msgid ""
+"\\>\\C[5]4等　賞金:250焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"すごいでしょう！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 55
+msgid ""
+"\\>\\C[5]3等　賞金:500焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"ありえないでしょう！？\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 64
+msgid ""
+"\\>\\C[5]2等　賞金:1000焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"なんということでしょう！！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 73
+msgid ""
+"\\>\\C[5]1等　賞金:2500焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"なんということをしてくれたのでしょう！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 88, Line 81
+msgid ""
+"\\>\\C[4]0等　賞金:5000焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[4]\"か　い　き　げ　ん　し　ょ　う　！\"\\<\\.\\.\\^"
+msgstr ""
+
+#. ID 89, Line 11
+msgid ""
+"\\>\\C[5]8等　賞金:10焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\"さんかしょう\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 23
+msgid ""
+"\\>\\C[5]7等　賞金:25焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[1]\"そんなものでしょう\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 35
+msgid ""
+"\\>\\C[5]6等　賞金:50焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[1]\"わるくないでしょう\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 47
+msgid ""
+"\\>\\C[5]5等　賞金:100焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[1]\"いいでしょう！\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 59
+msgid ""
+"\\>\\C[5]4等　賞金:250焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"すごいでしょう！\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 71
+msgid ""
+"\\>\\C[5]3等　賞金:500焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"ありえないでしょう！？\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 83
+msgid ""
+"\\>\\C[5]2等　賞金:1000焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"なんということでしょう！！\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 95
+msgid ""
+"\\>\\C[5]1等　賞金:2500焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[6]\"なんということをしてくれたのでしょう！\"\\< \\^"
+msgstr ""
+
+#. ID 89, Line 106
+msgid ""
+"\\>\\C[4]0等　賞金:5000焔　\\C[0](合計:\\V[226]焔/あと\\V[148]枚)\n"
+"\n"
+"\\>\\C[4]\"か　い　き　げ　ん　し　ょ　う　！\"\\<\\.\\^"
+msgstr ""
+
+#. ID 97, Line 2
+#. Contains choice at line 2 (2 options)
+msgid "さあ行こう、デバッグへ。"
+msgstr "Here, let's activate debug mode."
+
+#. ID 97, Line 3
+#. Choice (2 options, embedded in a message)
+#. ID 97, Line 17
+#. Choice (2 options, embedded in a message)
+msgid ""
+"YES!!\n"
+"NO!!"
+msgstr ""
+"YES!!\n"
+"NO!!"
+
+#. ID 97, Line 8
+msgid "おいでませ、デバッグルームへ。"
+msgstr "Welcome to Debug Room."
+
+#. ID 97, Line 16
+#. Contains choice at line 2 (2 options)
+msgid "さあ帰ろう、元の場所へ。"
+msgstr ""
+
+#. ID 97, Line 21
+msgid "おかえり。"
+msgstr "Welcome back."
+
+#. ID 98, Line 1
+msgid ""
+"爰は稀有夢なりや？\n"
+"そんなことよりスクリーム。"
+msgstr ""
+"Is this in Rare Dream?\n"
+"Don't think about your answer silently.\n"
+"JUST SCREAM!"
+
+#. ID 98, Line 3
+#. Choice (4 options)
+msgid ""
+"爰は夢なのか？\n"
+"爰は現実なのか？\n"
+"爰を稀有夢にしよう。\n"
+"爰を現実にしよう。"
+msgstr ""
+"IS THIS INSIDE OF RARE DREAM?\n"
+"IS THIS REAL WORLD?\n"
+"Make this world to Rare Dream\n"
+"Make this world to Real world."
+
+#. ID 98, Line 6
+msgid "はい、爰が稀有夢です。"
+msgstr "Yes. This is a Rare Dream."
+
+#. ID 98, Line 9
+msgid "いいえ、爰は現実です。"
+msgstr "No, this is a real world."
+
+#. ID 98, Line 15
+msgid "はい、爰が現実です。"
+msgstr "Yes, this is a real world."
+
+#. ID 98, Line 18
+msgid "いいえ、爰は稀有夢です。"
+msgstr "No, this is a Rare Dream."
+
+#. ID 98, Line 24
+msgid "やすみおなさい。"
+msgstr "Good night."
+
+#. ID 98, Line 28
+msgid "おハローございます。"
+msgstr "Did you sleep well?"
+
+#. ID 99, Line 1
+msgid "ここをキャンプ地とする。"
+msgstr "Building campsite on here in progress."
+
+#. ID 112, Line 29
+#. ChangeHeroTitle (Actor 1)
+#. ID 112, Line 51
+#. ChangeHeroTitle (Actor 1)
+msgctxt "actors.title"
+msgid "Ver.4.5(β)"
+msgstr "Ver.4.5(B)"
+
+#. ID 112, Line 30
+#. ChangeHeroName (Actor 1)
+#. ID 112, Line 52
+#. ChangeHeroName (Actor 1)
+msgctxt "actors.name"
+msgid "４号"
+msgstr "No.4"
+
+#. ID 235, Line 2
+msgid "\\C[1]火焔駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]Kaen Station\\C[0] with this ticket."
+
+#. ID 235, Line 6
+msgid "\\C[1]テクノ駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]Techno Station\\C[0] with this ticket."
+
+#. ID 235, Line 10
+msgid "\\C[1]新TYIシティ駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]New O.S.S. Station\\C[0] with this ticket."
+
+#. ID 235, Line 14
+msgid "\\C[1]アサセ駅\\C[0]行きの切符だ。"
+msgstr ""
+"I can go to \\C[1]Shallow Shoal Station\\C[0]\n"
+"with this ticket."
+
+#. ID 235, Line 18
+msgid "\\C[1]森駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]Forest Station\\C[0] with this ticket."
+
+#. ID 235, Line 22
+msgid "\\C[1]商店街駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]Chineat Station\\C[0] with this ticket."
+
+#. ID 235, Line 26
+msgid "\\C[1]研究所駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]Laboratory Station\\C[0] with this ticket."
+
+#. ID 235, Line 30
+msgid "\\C[1]ドリームパーク駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]Dream Park Station\\C[0] with this ticket."
+
+#. ID 235, Line 34
+msgid "\\C[1]　　　　駅\\C[0]行きの切符だ。"
+msgstr "I can go to \\C[1]$A$B$C$D Station\\C[0] with this ticket."
+
+#. ID 239, Line 17
+msgid ""
+"\n"
+"　　　　　　　　　　約５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 5 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 22
+msgid ""
+"\n"
+"　　　　　　　　　 約１０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 10 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 27
+msgid ""
+"\n"
+"　　　　　　　　　 約１５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 15 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 32
+msgid ""
+"\n"
+"　　　　　　　　　 約２０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 20 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 37
+msgid ""
+"\n"
+"　　　　　　　　　 約２５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 25 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 42
+msgid ""
+"\n"
+"　　　　　　　　　 約３０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 30 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 47
+msgid ""
+"\n"
+"　　　　　　　　　 約３５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 35 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 52
+msgid ""
+"\n"
+"　　　　　　　　　 約４０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 40 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 57
+msgid ""
+"\n"
+"　　　　　　　　　 約４５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 45 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 62
+msgid ""
+"\n"
+"　　　　　　　　　 約５０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                 50 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 67
+msgid ""
+"\n"
+"　　　　　　　　約１時間１０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"          One hour and 10 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 72
+msgid ""
+"\n"
+"　　　　　　　　約１時間１５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"          One hour and 15 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 77
+msgid ""
+"\n"
+"　　　　　　　　約１時間２０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"          One hour and 20 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 82
+msgid ""
+"\n"
+"　　　　　　　　約１時間３０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"          One hour and 30 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 87
+msgid ""
+"\n"
+"　　　　　　　　約１時間５０分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"          One hour and 40 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 92
+msgid ""
+"\n"
+"　　　　　　　　約１時間５５分後…\\|\\|\\^"
+msgstr ""
+"\n"
+"          One hour and 50 minutes later...\\|\\|\\^"
+
+#. ID 239, Line 97
+msgid ""
+"\n"
+"　　　　　　　　　 約２時間後…\\|\\|\\^"
+msgstr ""
+"\n"
+"                  Two hours later...\\|\\|\\^"
+
+#. ID 393, Line 1
+#. ChangeHeroName (Actor 10)
+#. ID 398, Line 9
+#. ChangeHeroName (Actor 10)
+#. ID 408, Line 11
+#. ChangeHeroName (Actor 10)
+msgctxt "actors.name"
+msgid "さまよい"
+msgstr "Wanderer"
+
+#. ID 394, Line 103
+msgid ""
+"\n"
+"\\>\\C[1][INFO]さまよい日記の真クリアデータを記録しました。\\<\\|\n"
+"\\>\\C[0]※現実世界でのセーブも忘れないようにしてください。\\<\\|"
+msgstr ""
+"\n"
+"\\>\\C[1][INFO]Wandering Diary[True End]: Data saved.\\<\\|\n"
+"\\>\\C[0]Don't forget to save the game on real world.\\<\\|"
+
+#. ID 394, Line 108
+msgid ""
+"\n"
+"\\>\\C[1][INFO]さまよい日記のクリアデータを記録しました。\\<\\|\n"
+"\\>\\C[0]※現実世界でのセーブも忘れないようにしてください。\\<\\|"
+msgstr ""
+"\n"
+"\\>\\C[1][INFO]Wandering Diary[The End]: Data saved.\\<\\|\n"
+"\\>\\C[0]Don't forget to save the game on real world.\\<\\|"
+
+#. ID 394, Line 118
+msgid ""
+"\n"
+"\\>\\C[1][INFO]さまよい日記のデータを記録しました。\\<\\|\n"
+"\\>\\C[0]※現実世界でのセーブも忘れないようにしてください。\\<\\|"
+msgstr ""
+"\n"
+"\\>\\C[1]Wandering Diary: Data saved.\\<\\|\n"
+"\\>\\C[0]Don't forget to save the game on real world.\\<\\|"
+
+#. ID 394, Line 125
+#. Contains choice at line 4 (1 options)
+msgid ""
+"\\S[3][注意]終了の際はメニュー画面の\"終了(X)\"ではなく\n"
+"\"おきる(W)\"の『タイトルにもどる』からお願いします。\\|\n"
+"\\C[3](※強制リセットのF12キーにも十分お気をつけ下さい)\\C[0]\\|\\|"
+msgstr ""
+
+#. ID 394, Line 128
+#. Choice (1 options, embedded in a message)
+#. ID 394, Line 135
+#. Choice (1 options, embedded in a message)
+msgid "\\>はい"
+msgstr "\\>Yes"
+
+#. ID 394, Line 132
+#. Contains choice at line 4 (1 options)
+msgid ""
+"\\S[3]\\C[4]\"終了(X)\"では現実世界に戻ることができません。\\|\n"
+"セーブも行えないため、全ての進行状況が失われます。\\C[0]\\|\n"
+"必ず『タイトルにもどる』から終わらせてください。\\|\\|"
+msgstr ""
+"\\S[3]\\C[4]You can't go back to real world by choosing\\|\n"
+"\"Exit(X)\" and any unsaved data won't be retrieved.\\C[0]\\|\n"
+"You have to select \"To Title Screen\" to quit.\\|\\|"
+
+#. ID 394, Line 143
+msgid ""
+"\n"
+"\\>[注意]終了の際はメニュー画面の\"終了(X)\"ではなく\n"
+"\\>\"おきる(W)\"の『タイトルにもどる』からお願いします。"
+msgstr ""
+
+#. ID 394, Line 146
+msgid ""
+"\n"
+"\\>\"終了(X)\"では現実世界でのセーブが行えないため、\n"
+"\\>全ての進行状況が失われます。十分気をつけて下さい。"
+msgstr ""
+"\n"
+"\\>Selcting \"Exit(X)\" WON'T save data on real life,\n"
+"\\>and any unsaved data won't be retrieved. Be aware."
+
+#. ID 408, Line 16
+#. ChangeHeroName (Actor 10)
+msgctxt "actors.name"
+msgid "参○四壹"
+msgstr "Samayoi"
+

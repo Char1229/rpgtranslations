@@ -1,0 +1,638 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 13, Page 1, Line 4, Pos (47,17)
+msgid ""
+"\\>　ビッグ悪マン\n"
+"\n"
+"私は極悪です。全長５メートルあります。"
+msgstr ""
+"\\>    \\_Badman\n"
+"\n"
+"I am the evil of evil, Badman."
+
+#. ID 13, Page 1, Line 7, Pos (47,17)
+msgid ""
+"\\>　ビッグ悪マン\n"
+"\n"
+"天井が低すぎです。"
+msgstr ""
+"\\>    \\_Badman\n"
+"\n"
+"This ceiling is too low for me."
+
+#. ID 13, Page 1, Line 10, Pos (47,17)
+msgid ""
+"\\>　ビッグ悪マン\n"
+"\n"
+"そりゃワルにもなりますよ。"
+msgstr ""
+"\\>    \\_Badman\n"
+"\n"
+"This fact also goes to other\n"
+"evil beings."
+
+#. ID 21, Page 1, Line 4, Pos (38,34)
+msgid ""
+"\\>　　バケバケ\n"
+"\n"
+"怖がれぇぇ！"
+msgstr ""
+"\\> Spooky Spooky\n"
+"\n"
+"Fear us...!"
+
+#. ID 21, Page 1, Line 7, Pos (38,34)
+msgid ""
+"\\>　　バケバケ\n"
+"\n"
+"角だらけだぞ！"
+msgstr ""
+"\\> Spooky Spooky\n"
+"\n"
+"We are angular!"
+
+#. ID 21, Page 1, Line 10, Pos (38,34)
+msgid ""
+"\\>　　バケバケ\n"
+"\n"
+"小指打って痛がれー！"
+msgstr ""
+"\\> Spooky Spooky\n"
+"\n"
+"Your little fingers shall be hurt!"
+
+#. ID 22, Page 1, Line 4, Pos (59,34)
+msgid ""
+"\\>　 ダーク唐傘\n"
+"\n"
+"YEEAH！ダークだぜーぃ！"
+msgstr ""
+"\\> Dark Karakasa\n"
+"\n"
+"YEEAH! I'm Dark Karakasa!"
+
+#. ID 22, Page 1, Line 7, Pos (59,34)
+msgid ""
+"\\>　 ダーク唐傘\n"
+"\n"
+"ダークだからって悪者じゃないぜーぃ！"
+msgstr ""
+"\\> Dark Karakasa\n"
+"\n"
+"\"Dark\" does not always mean \"evil\"!"
+
+#. ID 22, Page 1, Line 10, Pos (59,34)
+msgid ""
+"\\>　 ダーク唐傘\n"
+"\n"
+"傘の持ち方には気をつけてくれよーぅ！"
+msgstr ""
+"\\> Dark Karakasa\n"
+"\n"
+"You should be careful\n"
+"when you hold your umbrella!"
+
+#. ID 23, Page 1, Line 4, Pos (46,52)
+msgid ""
+"\\>　　　怨霊\n"
+"\n"
+"ようよう、怨霊だ。"
+msgstr ""
+"\\>    Wraith\n"
+"\n"
+"Yo. I'm Wraith."
+
+#. ID 23, Page 1, Line 7, Pos (46,52)
+msgid ""
+"\\>　　　怨霊\n"
+"\n"
+"主様に勝てると思うなよ！"
+msgstr ""
+"\\>    Wraith\n"
+"Don't you dare think about discussing\n"
+"any chance of winning \n"
+"against my master."
+
+#. ID 23, Page 1, Line 10, Pos (46,52)
+msgid ""
+"\\>　　　怨霊\n"
+"\n"
+"あと、主様は黒幕なんかじゃないぞ！"
+msgstr ""
+"\\>    Wraith\n"
+"\n"
+"Besides, my master has \n"
+"nothing to do with this!"
+
+#. ID 24, Page 1, Line 4, Pos (51,52)
+msgid ""
+"\\>　　 ブラック・レイ\n"
+"\n"
+"ＤＶＤなんて古い古い！"
+msgstr ""
+"\\>   Black-Ray\n"
+"\n"
+"What do mean by DVD?\n"
+"It's so \"has been\"!"
+
+#. ID 24, Page 1, Line 7, Pos (51,52)
+msgid ""
+"\\>　　 ブラック・レイ\n"
+"\n"
+"ＶＨＳなんて化石化石！"
+msgstr ""
+"\\>   Black-Ray\n"
+"\n"
+"What do mean by VHS?\n"
+"Just go straight to museum!"
+
+#. ID 24, Page 1, Line 10, Pos (51,52)
+msgid ""
+"\\>　　 ブラック・レイ\n"
+"\n"
+"そう！オレたちこそ最高最高！"
+msgstr ""
+"\\>   Black-Ray\n"
+"\n"
+"Yeah, WE ARE THE BEST!"
+
+#. ID 25, Page 1, Line 4, Pos (24,177)
+#. ID 50, Page 1, Line 4, Pos (37,94)
+#. ID 52, Page 1, Line 4, Pos (61,94)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"はい、私がビッグマンです。"
+msgstr ""
+
+#. ID 25, Page 1, Line 7, Pos (24,177)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"でかいのが取り柄です。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"Big height is my strong point."
+
+#. ID 25, Page 1, Line 10, Pos (24,177)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"全長３メートルあります。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"I am 3 meters tall."
+
+#. ID 27, Page 1, Line 4, Pos (73,177)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"私はビッグマンです。"
+msgstr ""
+
+#. ID 27, Page 1, Line 7, Pos (73,177)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"でかいだけです。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"I'm just big."
+
+#. ID 27, Page 1, Line 10, Pos (73,177)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"全長３メートルです。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"I'm 3 meters tall."
+
+#. ID 29, Page 1, Line 4, Pos (44,158)
+#. ID 30, Page 1, Line 4, Pos (41,181)
+#. ID 31, Page 1, Line 4, Pos (56,174)
+#. ID 43, Page 1, Line 4, Pos (53,158)
+#. ID 44, Page 1, Line 4, Pos (44,163)
+msgid ""
+"\\>　 　 唐傘\n"
+"\n"
+"HEEEY！皆大好き唐傘だぜーぃ！"
+msgstr ""
+"\\>   \\_Karakasa\n"
+"\n"
+"HEEEY~ Here comes\n"
+"everyone's favorite, Karakasa!"
+
+#. ID 30, Page 1, Line 8, Pos (41,181)
+#. ID 31, Page 1, Line 8, Pos (56,174)
+msgid ""
+"\\>　 　 唐傘\n"
+"\n"
+"片足だからバランスが怖いぜーぃ！"
+msgstr ""
+"\\>   \\_Karakasa\n"
+"\n"
+"Since I have only one foot, my\n"
+"balance is quite unstable right now!"
+
+#. ID 32, Page 1, Line 4, Pos (25,189)
+msgid ""
+"\\>　　ディスクゴースト\n"
+"１０８６４２(とやろしに～）\n"
+"とても暑いぜ\n"
+"日の光～"
+msgstr ""
+"\\>  \\_Disc Ghost\n"
+"\n"
+"It's so warm~\n"
+"Sunlight, that is."
+
+#. ID 33, Page 1, Line 4, Pos (47,190)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"ゴースレェェェイ…"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"Gothreeeeeeei..."
+
+#. ID 33, Page 1, Line 7, Pos (47,190)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"ここは『有為取神社』だよ…"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"Here is \"Witoru Shrine\"..."
+
+#. ID 33, Page 1, Line 10, Pos (47,190)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"レーイゴォォォス…"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"Reigooooooooth..."
+
+#. ID 35, Page 1, Line 4, Pos (43,194)
+msgid ""
+"\\>　　　霊Ａ\n"
+"\n"
+"どうも、霊です。"
+msgstr ""
+"\\>    Ghost A\n"
+"\n"
+"Greetings. I'm Ghost A."
+
+#. ID 35, Page 1, Line 8, Pos (43,194)
+msgid ""
+"\\>　　　霊Ａ\n"
+"\n"
+"ついにラストダンジョンですね。"
+msgstr ""
+"\\>    Ghost A\n"
+"\n"
+"At last. It's the final dungeon."
+
+#. ID 35, Page 1, Line 11, Pos (43,194)
+msgid ""
+"\\>　　　霊Ａ\n"
+"\n"
+"この神社の先に噂の『黒幕』がいるぞ！"
+msgstr ""
+"\\>    Ghost A\n"
+"\n"
+"Ahead this way, there's an infamous\n"
+"\"Mastermind\" who's waiting for you!"
+
+#. ID 36, Page 1, Line 5, Pos (46,118)
+msgid ""
+"\n"
+"\n"
+"技打飯店出張店だよ！なにする？"
+msgstr ""
+"\n"
+"Welcome to GIDA Restaurant - \n"
+"Take Out Store(tm)! Can we help you?"
+
+#. ID 36, Page 1, Line 12, Pos (46,118)
+msgid ""
+"\n"
+"\n"
+"ありがとね！"
+msgstr ""
+
+#. ID 36, Page 1, Line 18, Pos (46,118)
+msgid ""
+"\n"
+"\n"
+"またきてね！"
+msgstr ""
+"\n"
+"\n"
+"See you later!"
+
+#. ID 37, Page 1, Line 4, Pos (54,193)
+msgid ""
+"\\>　　ディスクゴースト\n"
+"\n"
+"外観に対して中広すぎでは？"
+msgstr ""
+"\\>  \\_Disc Ghost\n"
+"\n"
+"Isn't the inside bigger\n"
+"than the outside?"
+
+#. ID 38, Page 1, Line 5, Pos (51,118)
+msgid ""
+"\n"
+"\n"
+"いらないものを買い取るよ！"
+msgstr ""
+"\n"
+"\n"
+"I'll purchase what you don't need!"
+
+#. ID 38, Page 1, Line 12, Pos (51,118)
+msgid ""
+"\n"
+"\n"
+"ありがとねー！"
+msgstr ""
+
+#. ID 38, Page 1, Line 18, Pos (51,118)
+msgid ""
+"\n"
+"\n"
+"また来てね～！"
+msgstr ""
+"\n"
+"\n"
+"Come again!"
+
+#. ID 39, Page 1, Line 4, Pos (61,119)
+msgid ""
+"\\>　　　霊Ｂ\n"
+"\n"
+"どうも、霊です。"
+msgstr ""
+"\\>    Ghost B\n"
+"\n"
+"Greetings. I'm Ghost B."
+
+#. ID 39, Page 1, Line 8, Pos (61,119)
+msgid ""
+"\\>　　　霊Ｂ\n"
+"『黒幕』が何をするかわからないから\n"
+"備えていたほうがいいかもね！"
+msgstr ""
+"\\>    Ghost B\n"
+"You should be prepared because \n"
+"we don't know what the \n"
+"Mastermind's plan is!"
+
+#. ID 41, Page 1, Line 4, Pos (72,189)
+msgid ""
+"\\>　　ディスクゴースト\n"
+"２４６８１０(にしろやと～）\n"
+"とても涼しい\n"
+"夜の光～"
+msgstr ""
+"\\>  \\_Disc Ghost\n"
+"\n"
+"It's so cold~\n"
+"Moonlight, that is."
+
+#. ID 42, Page 1, Line 4, Pos (36,119)
+msgid ""
+"\\>　　　霊Ｃ\n"
+"\n"
+"どうも、霊です。"
+msgstr ""
+"\\>    Ghost C\n"
+"\n"
+"Greetings. I'm Ghost C."
+
+#. ID 42, Page 1, Line 8, Pos (36,119)
+msgid ""
+"\\>　　　霊Ｃ\n"
+"みんな喋るようになりました。\n"
+"嬉しいことですね。"
+msgstr ""
+"\\>    Ghost C\n"
+"\n"
+"Now everyone can talk about what\n"
+"they want to. I'm grateful."
+
+#. ID 45, Page 1, Line 4, Pos (46,91)
+msgid ""
+"\\>　　　霊Ｄ\n"
+"\n"
+"どうも、霊です。"
+msgstr ""
+"\\>    Ghost D\n"
+"\n"
+"Greetings. I'm Ghost D."
+
+#. ID 45, Page 1, Line 8, Pos (46,91)
+msgid ""
+"\\>　　　霊Ｄ\n"
+"\n"
+"この先から、凄く闇の空気を感じます…"
+msgstr ""
+"\\>    Ghost D\n"
+"\n"
+"I can sense an ominous \n"
+"feeling over there."
+
+#. ID 45, Page 1, Line 11, Pos (46,91)
+msgid ""
+"\\>　　　霊Ｄ\n"
+"\n"
+"十分に気をつけてくださいね。"
+msgstr ""
+"\\>    Ghost D\n"
+"\n"
+"Again, please be careful."
+
+#. ID 46, Page 1, Line 4, Pos (53,103)
+#. ID 48, Page 1, Line 4, Pos (44,103)
+msgid ""
+"\\>　 　 唐傘\n"
+"\n"
+"HEEEY！四畳半だぜーぃ！"
+msgstr ""
+"\\>   \\_Karakasa\n"
+"\n"
+"HEEEY! It's 4.5 Tatami size!"
+
+#. ID 46, Page 1, Line 8, Pos (53,103)
+msgid ""
+"\\>　 　 唐傘\n"
+"\n"
+"快適だぜーぃ！"
+msgstr ""
+"\\>   \\_Karakasa\n"
+"\n"
+"It's noice~"
+
+#. ID 47, Page 1, Line 4, Pos (53,163)
+msgid ""
+"\\>　 　 唐傘\n"
+"\n"
+"HEEEY！俺だけ昔のまんまだぜーぃ！"
+msgstr ""
+"\\>   \\_Karakasa\n"
+"\n"
+"HEEEY~ My graphic is the old one!"
+
+#. ID 48, Page 1, Line 8, Pos (44,103)
+msgid ""
+"\\>　 　 唐傘\n"
+"\n"
+"もっと広い部屋が良かったぜーぃ…"
+msgstr ""
+"\\>   \\_Karakasa\n"
+"\n"
+"I wish my room was bigger than this."
+
+#. ID 49, Page 1, Line 4, Pos (51,91)
+msgid ""
+"\\>　　　霊Ｅ\n"
+"\n"
+"どうも、霊です。"
+msgstr ""
+"\\>    Ghost E\n"
+"\n"
+"Greetings. I'm Ghost E."
+
+#. ID 49, Page 1, Line 8, Pos (51,91)
+msgid ""
+"\\>　　　霊Ｅ\n"
+"\n"
+"ちゃんと用意はできてるかな？"
+msgstr ""
+"\\>    Ghost E\n"
+"\n"
+"Did you prepare well?"
+
+#. ID 49, Page 1, Line 11, Pos (51,91)
+msgid ""
+"\\>　　　霊Ｅ\n"
+"\n"
+"セーブも忘れないようにね。"
+msgstr ""
+"\\>    Ghost E\n"
+"\n"
+"Don't forget to record\n"
+"your journey."
+
+#. ID 50, Page 1, Line 7, Pos (37,94)
+#. ID 52, Page 1, Line 7, Pos (61,94)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"天井スレスレです。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"I'm barely touching the ceiling."
+
+#. ID 50, Page 1, Line 10, Pos (37,94)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"つまり、天井高も３メートルくらいです。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"This indicates its ceiling is\n"
+"3M tall as well."
+
+#. ID 52, Page 1, Line 10, Pos (61,94)
+msgid ""
+"\\>　 ビッグマン\n"
+"\n"
+"私の実家の天井は３．５メートルです。"
+msgstr ""
+"\\>    \\_Bigman\n"
+"\n"
+"The ceiling in my house is\n"
+"3.5 meters tall."
+
+#. ID 54, Page 1, Line 4, Pos (26,118)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"地味に天井が高くなったね…"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"It seems the ceiling has risen.,,"
+
+#. ID 54, Page 1, Line 8, Pos (26,118)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"リフォームしてから住みやすくなったよ…"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"After remodeling, my life have become \n"
+"more comfortable than in the past..."
+
+#. ID 55, Page 1, Line 4, Pos (71,118)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"ビッグマンさん、身長伸びたのかな？"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"Did Bigman get taller than before?"
+
+#. ID 55, Page 1, Line 8, Pos (71,118)
+msgid ""
+"\\>　バケブロック\n"
+"\n"
+"\\S[3]ボクは全く変わらないねぇ…"
+msgstr ""
+"\\> Spooky Blocks\n"
+"\n"
+"\\S[3]I haven't changed anything..."
+
+#. ID 56, Page 1, Line 4, Pos (31,104)
+msgid ""
+"\\>　　ディスクゴースト\n"
+"\n"
+"すばやさこそ正義！\\^"
+msgstr ""
+"\\>  \\_Disc Ghost\n"
+"\n"
+"Nimbleness rules!\\^"
+
+#. ID 57, Page 1, Line 4, Pos (66,104)
+msgid ""
+"\\>　　ディスクゴースト\n"
+"\n"
+"大容量こそ正義！\\^"
+msgstr ""
+"\\>  \\_Disc Ghost\n"
+"\n"
+"Large capacity rules!\\^"
+

@@ -1,0 +1,253 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 381, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]火焔駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]화염역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 382, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 395, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 408, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 421, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 434, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 447, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 460, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 473, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 3, Page 1, Line 8, Pos (19,26)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 8, Pos (21,26)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 8, Pos (20,26)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>네\n"
+"\\>아니오"
+
+#. ID 1, Page 1, Line 394, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]テクノ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]테크노역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 407, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]新TYIシティ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]뉴 O.S.S. 시티역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 420, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]アサセ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]여울역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 433, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]森駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]숲역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 446, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]商店街駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]상점가역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 459, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]研究所駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]연구소역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 472, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]ドリームパーク駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]드림파크역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 504, Pos (21,17)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 1, Page 1, Line 515, Pos (21,17)
+msgid "所持金が足りません！"
+msgstr "돈이 모자릅니다!"
+
+#. ID 3, Page 1, Line 6, Pos (19,26)
+#. Contains choice at line 3 (2 options)
+#. ID 4, Page 1, Line 6, Pos (21,26)
+#. Contains choice at line 3 (2 options)
+#. ID 5, Page 1, Line 6, Pos (20,26)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　　　　　　\\C[4]※※　注意　※※\\C[0]\n"
+"\\>駅から出ると切符が消滅します。よろしいですか？"
+msgstr ""
+"\\>                   \\C[4]** 주의 **\\C[0]\n"
+"\\>역에서 나가면 표가 사라집니다. 진행하시겠습니까?"
+
+#. ID 9, Page 1, Line 3, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ココハ　火焔駅ダヨ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"여기는  화염역이야"
+
+#. ID 9, Page 1, Line 6, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ツイニ　デンシャ　来タネ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"드디어  전철이  왔어"
+
+#. ID 9, Page 1, Line 9, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"デモ　ヒトハ　来ナイ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"그래도  사람은  오지 않아"
+
+#. ID 9, Page 1, Line 12, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ウソミタイダネ　ナンデ？"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"거짓말같아  어째서"
+
+#. ID 9, Page 1, Line 15, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"マー　カシキリ　キブン　ウレシイネ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"아-  확실히  기분  행복해"
+
+#. ID 9, Page 1, Line 18, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"乗ラナイケドネ"
+msgstr ""
+"\\>    디지털군\n"
+"\n"
+"전철에  탈 수 없지만  말이지"
+
+#. ID 10, Page 1, Line 2, Pos (26,8)
+#. ID 13, Page 1, Line 2, Pos (23,7)
+#. ID 14, Page 1, Line 2, Pos (25,11)
+#. ID 15, Page 1, Line 2, Pos (22,10)
+msgid "ヤーイヤーイ"
+msgstr "와- 와-"
+
+#. ID 10, Page 2, Line 2, Pos (26,8)
+msgid "ウソー！　アリエナイ！"
+msgstr "거짓말! 이럴리 없어!"
+
+#. ID 10, Page 2, Line 8, Pos (26,8)
+msgid "カレーライスウミニオチタ！"
+msgstr "카레라이스를 바다에 쏟아 버렸어!"
+
+#. ID 11, Page 1, Line 2, Pos (11,10)
+msgid "イイネ　ココ"
+msgstr "좋네 여기"
+
+#. ID 11, Page 1, Line 4, Pos (11,10)
+#. ID 11, Page 2, Line 8, Pos (11,10)
+msgid "ココナッツ！"
+msgstr "코코넛!"
+
+#. ID 11, Page 2, Line 2, Pos (11,10)
+msgid "オオッ！ニンゲンノクセニ！"
+msgstr "오오, 인간 주제에!"
+
+#. ID 11, Page 2, Line 4, Pos (11,10)
+msgid "デジタルカラーダ！　スゴイ!"
+msgstr "디지털 컬러네! 굉장하다!"
+
+#. ID 11, Page 2, Line 6, Pos (11,10)
+msgid "アト　ヤッパココ　イイネ"
+msgstr "역시 좋네 여기"
+
+#. ID 12, Page 1, Line 2, Pos (16,8)
+#. ID 12, Page 2, Line 2, Pos (16,8)
+msgid "ココ　オレタチ　ノ　スミカ"
+msgstr "여긴 우리의 거처"
+
+#. ID 12, Page 1, Line 4, Pos (16,8)
+msgid "アマリ　チカズカナイデ　クレ"
+msgstr "너무 가까이 붙어 있지 말아줘"
+
+#. ID 12, Page 2, Line 4, Pos (16,8)
+msgid "キミ　イロガニテルネ"
+msgstr "너 색이 우리와 닮았네"
+
+#. ID 12, Page 2, Line 6, Pos (16,8)
+msgid "イロイロハナシシテッテクレ！"
+msgstr "여러가지 이야기 해주라!"
+
+#. ID 13, Page 2, Line 2, Pos (23,7)
+msgid "ドッカーン！"
+msgstr "..."
+
+#. ID 13, Page 2, Line 3, Pos (23,7)
+msgid "・・・。"
+msgstr "펑!"
+
+#. ID 13, Page 2, Line 6, Pos (23,7)
+msgid "デチューーン！"
+msgstr "피슝!"
+
+#. ID 14, Page 2, Line 2, Pos (25,11)
+msgid ""
+"デンザラシュナコトガ　\n"
+"タクサンアルダロー"
+msgstr ""
+"일어나기 어려운 일이\n"
+"많이 일어나잖아"
+
+#. ID 14, Page 2, Line 5, Pos (25,11)
+msgid "シカタナイ！　ダッテ"
+msgstr "어쩔 수 없었잖아! 라고 해도"
+
+#. ID 14, Page 2, Line 7, Pos (25,11)
+msgid "ニンゲンダモノ"
+msgstr "인간이 감당해야 할 일인 것을"
+
+#. ID 15, Page 2, Line 2, Pos (22,10)
+msgid "アノサ　ソウイエバ　ソバ"
+msgstr "저기 그러고 보니 옆에"
+
+#. ID 15, Page 2, Line 4, Pos (22,10)
+msgid "ソバ・・・　ソバ・・・"
+msgstr ""
+
+#. ID 15, Page 2, Line 6, Pos (22,10)
+msgid "ンバ・・・　ンバ・・・"
+msgstr ""
+

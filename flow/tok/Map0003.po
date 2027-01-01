@@ -1,0 +1,698 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 1, Pos (11,3)
+msgid "ヘッドフォン"
+msgstr "ilo kute"
+
+#. ID 3, Page 1, Line 3, Pos (11,3)
+#. Contains choice at line 2 (2 options)
+#. ID 6, Page 1, Line 2, Pos (12,1)
+#. ID 9, Page 1, Line 3, Pos (15,3)
+#. Contains choice at line 2 (2 options)
+#. ID 12, Page 1, Line 3, Pos (13,3)
+#. Contains choice at line 2 (2 options)
+#. ID 15, Page 1, Line 3, Pos (17,3)
+#. Contains choice at line 2 (2 options)
+#. ID 16, Page 1, Line 3, Pos (11,5)
+#. Contains choice at line 2 (2 options)
+#. ID 18, Page 1, Line 3, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+#. ID 19, Page 1, Line 5, Pos (15,5)
+#. Contains choice at line 2 (2 options)
+#. ID 21, Page 1, Line 3, Pos (17,5)
+#. Contains choice at line 2 (2 options)
+#. ID 24, Page 1, Line 5, Pos (13,9)
+#. Contains choice at line 2 (2 options)
+#. ID 27, Page 1, Line 3, Pos (11,7)
+#. Contains choice at line 2 (2 options)
+#. ID 28, Page 1, Line 3, Pos (17,7)
+#. Contains choice at line 2 (2 options)
+#. ID 31, Page 1, Line 3, Pos (11,9)
+#. Contains choice at line 2 (2 options)
+#. ID 33, Page 1, Line 3, Pos (13,7)
+#. Contains choice at line 2 (2 options)
+#. ID 34, Page 1, Line 3, Pos (15,7)
+#. Contains choice at line 2 (2 options)
+#. ID 35, Page 1, Line 3, Pos (15,9)
+#. Contains choice at line 2 (2 options)
+#. ID 36, Page 1, Line 4, Pos (11,11)
+#. Contains choice at line 2 (2 options)
+#. ID 37, Page 1, Line 4, Pos (13,11)
+#. Contains choice at line 2 (2 options)
+#. ID 38, Page 1, Line 3, Pos (17,9)
+#. Contains choice at line 2 (2 options)
+#. ID 39, Page 1, Line 3, Pos (15,11)
+#. Contains choice at line 2 (2 options)
+#. ID 40, Page 1, Line 3, Pos (17,11)
+#. Contains choice at line 2 (2 options)
+#. ID 42, Page 1, Line 3, Pos (11,13)
+#. Contains choice at line 2 (2 options)
+#. ID 44, Page 1, Line 3, Pos (13,13)
+#. Contains choice at line 2 (2 options)
+#. ID 46, Page 1, Line 3, Pos (15,13)
+#. Contains choice at line 2 (2 options)
+#. ID 47, Page 1, Line 3, Pos (17,13)
+#. Contains choice at line 2 (2 options)
+msgid "エフェクト破棄"
+msgstr ""
+
+#. ID 3, Page 1, Line 4, Pos (11,3)
+#. Choice (2 options, embedded in a message)
+#. ID 3, Page 1, Line 24, Pos (11,3)
+#. Choice (2 options, embedded in a message)
+#. ID 9, Page 1, Line 4, Pos (15,3)
+#. Choice (2 options, embedded in a message)
+#. ID 9, Page 1, Line 24, Pos (15,3)
+#. Choice (2 options, embedded in a message)
+#. ID 12, Page 1, Line 4, Pos (13,3)
+#. Choice (2 options, embedded in a message)
+#. ID 12, Page 1, Line 24, Pos (13,3)
+#. Choice (2 options, embedded in a message)
+#. ID 15, Page 1, Line 4, Pos (17,3)
+#. Choice (2 options, embedded in a message)
+#. ID 15, Page 1, Line 24, Pos (17,3)
+#. Choice (2 options, embedded in a message)
+#. ID 16, Page 1, Line 4, Pos (11,5)
+#. Choice (2 options, embedded in a message)
+#. ID 16, Page 1, Line 24, Pos (11,5)
+#. Choice (2 options, embedded in a message)
+#. ID 18, Page 1, Line 4, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 18, Page 1, Line 24, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 19, Page 1, Line 6, Pos (15,5)
+#. Choice (2 options, embedded in a message)
+#. ID 19, Page 1, Line 26, Pos (15,5)
+#. Choice (2 options, embedded in a message)
+#. ID 21, Page 1, Line 4, Pos (17,5)
+#. Choice (2 options, embedded in a message)
+#. ID 21, Page 1, Line 24, Pos (17,5)
+#. Choice (2 options, embedded in a message)
+#. ID 24, Page 1, Line 6, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 24, Page 1, Line 26, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 27, Page 1, Line 4, Pos (11,7)
+#. Choice (2 options, embedded in a message)
+#. ID 27, Page 1, Line 24, Pos (11,7)
+#. Choice (2 options, embedded in a message)
+#. ID 28, Page 1, Line 4, Pos (17,7)
+#. Choice (2 options, embedded in a message)
+#. ID 28, Page 1, Line 24, Pos (17,7)
+#. Choice (2 options, embedded in a message)
+#. ID 31, Page 1, Line 4, Pos (11,9)
+#. Choice (2 options, embedded in a message)
+#. ID 31, Page 1, Line 24, Pos (11,9)
+#. Choice (2 options, embedded in a message)
+#. ID 33, Page 1, Line 4, Pos (13,7)
+#. Choice (2 options, embedded in a message)
+#. ID 33, Page 1, Line 24, Pos (13,7)
+#. Choice (2 options, embedded in a message)
+#. ID 34, Page 1, Line 4, Pos (15,7)
+#. Choice (2 options, embedded in a message)
+#. ID 34, Page 1, Line 24, Pos (15,7)
+#. Choice (2 options, embedded in a message)
+#. ID 35, Page 1, Line 4, Pos (15,9)
+#. Choice (2 options, embedded in a message)
+#. ID 35, Page 1, Line 24, Pos (15,9)
+#. Choice (2 options, embedded in a message)
+#. ID 36, Page 1, Line 5, Pos (11,11)
+#. Choice (2 options, embedded in a message)
+#. ID 36, Page 1, Line 25, Pos (11,11)
+#. Choice (2 options, embedded in a message)
+#. ID 37, Page 1, Line 5, Pos (13,11)
+#. Choice (2 options, embedded in a message)
+#. ID 37, Page 1, Line 25, Pos (13,11)
+#. Choice (2 options, embedded in a message)
+#. ID 38, Page 1, Line 4, Pos (17,9)
+#. Choice (2 options, embedded in a message)
+#. ID 38, Page 1, Line 24, Pos (17,9)
+#. Choice (2 options, embedded in a message)
+#. ID 39, Page 1, Line 4, Pos (15,11)
+#. Choice (2 options, embedded in a message)
+#. ID 39, Page 1, Line 24, Pos (15,11)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 1, Line 4, Pos (17,11)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 1, Line 24, Pos (17,11)
+#. Choice (2 options, embedded in a message)
+#. ID 42, Page 1, Line 4, Pos (11,13)
+#. Choice (2 options, embedded in a message)
+#. ID 42, Page 1, Line 24, Pos (11,13)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 4, Pos (13,13)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 24, Pos (13,13)
+#. Choice (2 options, embedded in a message)
+#. ID 46, Page 1, Line 4, Pos (15,13)
+#. Choice (2 options, embedded in a message)
+#. ID 46, Page 1, Line 24, Pos (15,13)
+#. Choice (2 options, embedded in a message)
+#. ID 47, Page 1, Line 4, Pos (17,13)
+#. Choice (2 options, embedded in a message)
+#. ID 47, Page 1, Line 24, Pos (17,13)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"する\n"
+"しない"
+msgstr ""
+
+#. ID 3, Page 1, Line 6, Pos (11,3)
+msgid "ヘッドフォン破棄"
+msgstr "ilo kute li weka lon tenpo ni."
+
+#. ID 3, Page 1, Line 23, Pos (11,3)
+#. Contains choice at line 2 (2 options)
+#. ID 9, Page 1, Line 23, Pos (15,3)
+#. Contains choice at line 2 (2 options)
+#. ID 12, Page 1, Line 23, Pos (13,3)
+#. Contains choice at line 2 (2 options)
+#. ID 15, Page 1, Line 23, Pos (17,3)
+#. Contains choice at line 2 (2 options)
+#. ID 16, Page 1, Line 23, Pos (11,5)
+#. Contains choice at line 2 (2 options)
+#. ID 18, Page 1, Line 23, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+#. ID 19, Page 1, Line 25, Pos (15,5)
+#. Contains choice at line 2 (2 options)
+#. ID 21, Page 1, Line 23, Pos (17,5)
+#. Contains choice at line 2 (2 options)
+#. ID 22, Page 1, Line 3, Pos (11,1)
+#. ID 24, Page 1, Line 25, Pos (13,9)
+#. Contains choice at line 2 (2 options)
+#. ID 27, Page 1, Line 23, Pos (11,7)
+#. Contains choice at line 2 (2 options)
+#. ID 28, Page 1, Line 23, Pos (17,7)
+#. Contains choice at line 2 (2 options)
+#. ID 31, Page 1, Line 23, Pos (11,9)
+#. Contains choice at line 2 (2 options)
+#. ID 33, Page 1, Line 23, Pos (13,7)
+#. Contains choice at line 2 (2 options)
+#. ID 34, Page 1, Line 23, Pos (15,7)
+#. Contains choice at line 2 (2 options)
+#. ID 35, Page 1, Line 23, Pos (15,9)
+#. Contains choice at line 2 (2 options)
+#. ID 36, Page 1, Line 24, Pos (11,11)
+#. Contains choice at line 2 (2 options)
+#. ID 37, Page 1, Line 24, Pos (13,11)
+#. Contains choice at line 2 (2 options)
+#. ID 38, Page 1, Line 23, Pos (17,9)
+#. Contains choice at line 2 (2 options)
+#. ID 39, Page 1, Line 23, Pos (15,11)
+#. Contains choice at line 2 (2 options)
+#. ID 40, Page 1, Line 23, Pos (17,11)
+#. Contains choice at line 2 (2 options)
+#. ID 42, Page 1, Line 23, Pos (11,13)
+#. Contains choice at line 2 (2 options)
+#. ID 44, Page 1, Line 23, Pos (13,13)
+#. Contains choice at line 2 (2 options)
+#. ID 46, Page 1, Line 23, Pos (15,13)
+#. Contains choice at line 2 (2 options)
+#. ID 47, Page 1, Line 23, Pos (17,13)
+#. Contains choice at line 2 (2 options)
+msgid "エフェクト取得"
+msgstr ""
+
+#. ID 3, Page 1, Line 26, Pos (11,3)
+msgid "ヘッドフォン取得"
+msgstr "sina kama jo e ilo kute."
+
+#. ID 8, Page 1, Line 1, Pos (7,1)
+#. Contains choice at line 2 (3 options)
+msgid "エントランスの背景をきめてね"
+msgstr "sitelen monsi nanpa seme li pona tawa sina?"
+
+#. ID 8, Page 1, Line 2, Pos (7,1)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"1\n"
+"2\n"
+"3"
+msgstr ""
+"nanpa wan\n"
+"nanpa tu\n"
+"nanpa tu wan"
+
+#. ID 9, Page 1, Line 1, Pos (15,3)
+msgid "じょうろ"
+msgstr "poki telo"
+
+#. ID 9, Page 1, Line 6, Pos (15,3)
+msgid "じょうろ破棄"
+msgstr "poki telo li weka lon tenpo ni."
+
+#. ID 9, Page 1, Line 26, Pos (15,3)
+msgid "じょうろ取得"
+msgstr "sina kama jo e poki telo."
+
+#. ID 10, Page 1, Line 1, Pos (8,1)
+msgid "はやくはしるよ！"
+msgstr "o tawa wawa!"
+
+#. ID 10, Page 1, Line 2, Pos (8,1)
+#. Choice (4 options)
+msgid ""
+"ふつう\n"
+"はやい\n"
+"はあやい\n"
+"神速"
+msgstr ""
+"meso\n"
+"pona\n"
+"pona mute\n"
+"epiku"
+
+#. ID 11, Page 1, Line 1, Pos (9,1)
+#. Contains choice at line 2 (2 options)
+msgid "いつでもセーブ可能になるよ！"
+msgstr ""
+
+#. ID 11, Page 1, Line 2, Pos (9,1)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"する\n"
+"いい"
+msgstr ""
+
+#. ID 12, Page 1, Line 1, Pos (13,3)
+msgid "てつパイプ"
+msgstr "palisa"
+
+#. ID 12, Page 1, Line 6, Pos (13,3)
+msgid "てつパイプ破棄"
+msgstr "palisa li weka lon tenpo ni."
+
+#. ID 12, Page 1, Line 26, Pos (13,3)
+msgid "てつパイプ取得"
+msgstr "sina kama jo e palisa."
+
+#. ID 15, Page 1, Line 1, Pos (17,3)
+msgid "モノアイ　かわいい"
+msgstr ""
+"oko wan\n"
+"suwi."
+
+#. ID 15, Page 1, Line 6, Pos (17,3)
+#, fuzzy
+msgid "モノアイ破棄"
+msgstr "oko wan li weka lon tenpo ni."
+
+#. ID 15, Page 1, Line 26, Pos (17,3)
+#, fuzzy
+msgid "モノアイ取得"
+msgstr "sina kama jo e oko wan."
+
+#. ID 16, Page 1, Line 1, Pos (11,5)
+msgid "せんすいふく　ふく…？"
+msgstr ""
+"len telo\n"
+"ona li len anu seme?"
+
+#. ID 16, Page 1, Line 6, Pos (11,5)
+#, fuzzy
+msgid "せんすいふく破棄"
+msgstr "len telo li weka lon tenpo ni."
+
+#. ID 16, Page 1, Line 26, Pos (11,5)
+#, fuzzy
+msgid "せんすいふく取得"
+msgstr "sina kama jo e len telo."
+
+#. ID 18, Page 1, Line 1, Pos (13,5)
+msgid "ねこ　小さいところに入れるようになりました。"
+msgstr ""
+"soweli\n"
+"sina ken tawa insa lupa lili kepeken ni."
+
+#. ID 18, Page 1, Line 6, Pos (13,5)
+#, fuzzy
+msgid "ねこ破棄"
+msgstr "soweli li weka lon tenpo ni."
+
+#. ID 18, Page 1, Line 26, Pos (13,5)
+#, fuzzy
+msgid "ねこ取得"
+msgstr "sina kama jo e soweli."
+
+#. ID 19, Page 1, Line 1, Pos (15,5)
+msgid ""
+"ほうき　魔女＋自転車\n"
+"ほうきイベントをどうしても作りたかったから\n"
+"作っちゃった。"
+msgstr ""
+"ilo weka (meli usawi + ilo tawa)\n"
+"tenpo pali la mi wile mute lukin e ni: ona li\n"
+"tawa kon."
+
+#. ID 19, Page 1, Line 8, Pos (15,5)
+msgid "ほうき破棄"
+msgstr "ilo weka li weka lon tenpo ni."
+
+#. ID 19, Page 1, Line 28, Pos (15,5)
+msgid "ほうき取得"
+msgstr "sina kama jo e ilo weka."
+
+#. ID 20, Page 1, Line 1, Pos (10,1)
+msgid "メニュータイプ変更"
+msgstr "lipu nanpa seme li pona tawa sina?"
+
+#. ID 20, Page 1, Line 2, Pos (10,1)
+#. Choice (4 options)
+msgid ""
+"タイプflow\n"
+"タイプfc\n"
+"タイプdot\n"
+"次"
+msgstr ""
+"nanpa kon\n"
+"nanpa majuna\n"
+"nanpa kipisi\n"
+"ante"
+
+#. ID 20, Page 1, Line 5, Pos (10,1)
+msgid "メニュータイプflow"
+msgstr "lipu nanpa kon"
+
+#. ID 20, Page 1, Line 10, Pos (10,1)
+msgid "メニュータイプfc"
+msgstr "lipu nanpa majuna"
+
+#. ID 20, Page 1, Line 15, Pos (10,1)
+msgid "メニュータイプドット"
+msgstr "lipu nanpa kipisi"
+
+#. ID 20, Page 1, Line 19, Pos (10,1)
+#. Choice (4 options)
+msgid ""
+"タイプorange\n"
+"タイプflower\n"
+"タイプsugar\n"
+"タイプrust"
+msgstr ""
+"nanpa jelo\n"
+"nanpa kasi\n"
+"nanpa suwi\n"
+"ante"
+
+#. ID 20, Page 1, Line 22, Pos (10,1)
+msgid "メニュータイプorange"
+msgstr "lipu nanpa jelo"
+
+#. ID 20, Page 1, Line 27, Pos (10,1)
+msgid "メニュータイプflower"
+msgstr "lipu nanpa kasi"
+
+#. ID 20, Page 1, Line 32, Pos (10,1)
+msgid "メニュータイプsugar"
+msgstr "lipu nanpa suwi"
+
+#. ID 20, Page 1, Line 37, Pos (10,1)
+#, fuzzy
+msgid "メニュータイプrust"
+msgstr "lipu nanpa loje"
+
+#. ID 21, Page 1, Line 1, Pos (17,5)
+msgid "ゆうれい"
+msgstr "jan moli"
+
+#. ID 21, Page 1, Line 6, Pos (17,5)
+msgid "ゆうれい破棄"
+msgstr "jan moli li weka lon tenpo ni."
+
+#. ID 21, Page 1, Line 26, Pos (17,5)
+msgid "ゆうれい取得"
+msgstr "sina kama jo e jan moli."
+
+#. ID 24, Page 1, Line 1, Pos (13,9)
+msgid ""
+"うで\n"
+"モノ子ッッ可愛いよかわいいいよォモノ子ォォァアアアアッアァッッ！\n"
+"！！"
+msgstr ""
+"luka\n"
+"jan Monoko li suwi mute a!"
+
+#. ID 24, Page 1, Line 8, Pos (13,9)
+#, fuzzy
+msgid "うで破棄"
+msgstr "luka li weka lon tenpo ni."
+
+#. ID 24, Page 1, Line 28, Pos (13,9)
+#, fuzzy
+msgid "うで取得"
+msgstr "sina kama jo e luka."
+
+#. ID 25, Page 1, Line 1, Pos (14,1)
+#. Contains choice at line 2 (2 options)
+msgid ".かそくそうち."
+msgstr ".ilo pi tawa wawa."
+
+#. ID 25, Page 1, Line 2, Pos (14,1)
+#. Choice (2 options, embedded in a message)
+#. ID 29, Page 1, Line 3, Pos (3,13)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+
+#. ID 25, Page 1, Line 4, Pos (14,1)
+msgid "メニューのとくべつから。"
+msgstr "sina ken kepeken e ona lon lipu \"ken\"."
+
+#. ID 27, Page 1, Line 1, Pos (11,7)
+msgid "ホイッスル"
+msgstr "ilo kalama"
+
+#. ID 27, Page 1, Line 6, Pos (11,7)
+msgid "ホイッスル破棄"
+msgstr "ilo kalama li weka lon tenpo ni."
+
+#. ID 27, Page 1, Line 26, Pos (11,7)
+msgid "ホイッスル取得"
+msgstr "sina kama jo e ilo kalama."
+
+#. ID 28, Page 1, Line 1, Pos (17,7)
+msgid "だるま　動作追加。違和感あり。"
+msgstr ""
+"jan awen\n"
+"ona li ken pana pilin ike e jan."
+
+#. ID 28, Page 1, Line 6, Pos (17,7)
+#, fuzzy
+msgid "だるま破棄"
+msgstr "jan awen li weka lon tenpo ni."
+
+#. ID 28, Page 1, Line 26, Pos (17,7)
+#, fuzzy
+msgid "だるま取得"
+msgstr "sina kama jo e jan awen."
+
+#. ID 29, Page 1, Line 1, Pos (3,13)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"ガスマスクツインテールver\n"
+"せっかく作ったので。"
+msgstr ""
+
+#. ID 29, Page 1, Line 6, Pos (3,13)
+#, fuzzy
+msgid "ver.ツインテールon"
+msgstr ""
+"len sinpin (nanpa tu)\n"
+"pali ona li ike tawa mi.\n"
+""
+
+#. ID 29, Page 1, Line 11, Pos (3,13)
+#, fuzzy
+msgid "ver.ツインテールoff"
+msgstr "nanpa tu"
+
+#. ID 31, Page 1, Line 1, Pos (11,9)
+msgid "スライム　ぶよぶよ強化。"
+msgstr ""
+"ko\n"
+"puwa mute."
+
+#. ID 31, Page 1, Line 6, Pos (11,9)
+#, fuzzy
+msgid "スライム破棄"
+msgstr "ko li weka lon tenpo ni."
+
+#. ID 31, Page 1, Line 26, Pos (11,9)
+#, fuzzy
+msgid "スライム取得"
+msgstr "sina kama jo e ko."
+
+#. ID 33, Page 1, Line 1, Pos (13,7)
+msgid "ガスマスク　非常に可愛い"
+msgstr ""
+"len sinpin\n"
+"suwi mute."
+
+#. ID 33, Page 1, Line 6, Pos (13,7)
+#, fuzzy
+msgid "ガスマスク破棄"
+msgstr "len sinpin li weka lon tenpo ni."
+
+#. ID 33, Page 1, Line 26, Pos (13,7)
+#, fuzzy
+msgid "ガスマスク取得"
+msgstr "sina kama jo e len sinpin."
+
+#. ID 34, Page 1, Line 1, Pos (15,7)
+msgid "きかい　やっつけかもしれない。"
+msgstr ""
+"ilo\n"
+"ona li ken pakala lon tenpo ale."
+
+#. ID 34, Page 1, Line 6, Pos (15,7)
+#, fuzzy
+msgid "きかい破棄"
+msgstr "ilo li weka lon tenpo ni."
+
+#. ID 34, Page 1, Line 26, Pos (15,7)
+#, fuzzy
+msgid "きかい取得"
+msgstr "sina kama jo e ilo."
+
+#. ID 35, Page 1, Line 1, Pos (15,9)
+msgid "ないぞう　リョナいよ。"
+msgstr ""
+"insa\n"
+"sina jan nasa la sina olin e ni."
+
+#. ID 35, Page 1, Line 6, Pos (15,9)
+#, fuzzy
+msgid "ないぞう破棄"
+msgstr "insa li weka lon tenpo ni."
+
+#. ID 35, Page 1, Line 26, Pos (15,9)
+#, fuzzy
+msgid "ないぞう取得"
+msgstr "sina kama jo e insa."
+
+#. ID 36, Page 1, Line 1, Pos (11,11)
+msgid ""
+"けんじゅう\n"
+"ドットが小さくて見えにくい。"
+msgstr ""
+"ilo utala\n"
+"leko ona li lili la lukin li ike."
+
+#. ID 36, Page 1, Line 7, Pos (11,11)
+msgid "けんじゅう破棄"
+msgstr "ilo utala li weka lon tenpo ni."
+
+#. ID 36, Page 1, Line 27, Pos (11,11)
+msgid "けんじゅう取得"
+msgstr "sina kama jo e ilo utala."
+
+#. ID 37, Page 1, Line 1, Pos (13,11)
+msgid ""
+"したい\n"
+"腐乱死体。"
+msgstr ""
+"sijelo moli\n"
+"sijelo moli majuna."
+
+#. ID 37, Page 1, Line 7, Pos (13,11)
+msgid "したい破棄"
+msgstr "sijelo moli li weka lon tenpo ni."
+
+#. ID 37, Page 1, Line 27, Pos (13,11)
+msgid "したい取得"
+msgstr "sina kama jo e sijelo moli."
+
+#. ID 38, Page 1, Line 1, Pos (17,9)
+msgid "サイケデリック　"
+msgstr "nasa"
+
+#. ID 38, Page 1, Line 6, Pos (17,9)
+msgid "サイケデリック破棄"
+msgstr "nasa li weka lon tenpo ni."
+
+#. ID 38, Page 1, Line 26, Pos (17,9)
+msgid "サイケデリック取得"
+msgstr "sina kama jo e nasa."
+
+#. ID 39, Page 1, Line 1, Pos (15,11)
+msgid "くろフード"
+msgstr "len pimeja"
+
+#. ID 39, Page 1, Line 6, Pos (15,11)
+msgid "くろフード破棄"
+msgstr "len pimeja li weka lon tenpo ni."
+
+#. ID 39, Page 1, Line 26, Pos (15,11)
+msgid "くろフード取得"
+msgstr "sina kama jo e len pimeja."
+
+#. ID 40, Page 1, Line 1, Pos (17,11)
+msgid "せいふく"
+msgstr "len nasin"
+
+#. ID 40, Page 1, Line 6, Pos (17,11)
+msgid "せいふく破棄"
+msgstr "len nasin li weka lon tenpo ni."
+
+#. ID 40, Page 1, Line 26, Pos (17,11)
+msgid "せいふく取得"
+msgstr "sina kama jo e len nasin."
+
+#. ID 42, Page 1, Line 1, Pos (11,13)
+msgid "テレビ"
+msgstr "ilo lukin"
+
+#. ID 42, Page 1, Line 6, Pos (11,13)
+msgid "テレビ破棄"
+msgstr "ilo lukin li weka lon tenpo ni."
+
+#. ID 42, Page 1, Line 26, Pos (11,13)
+msgid "テレビ取得"
+msgstr "sina kama jo e ilo lukin."
+
+#. ID 44, Page 1, Line 1, Pos (13,13)
+msgid "いれずみ"
+msgstr "sitelen selo"
+
+#. ID 44, Page 1, Line 6, Pos (13,13)
+msgid "いれずみ破棄"
+msgstr "sitelen selo li weka lon tenpo ni."
+
+#. ID 44, Page 1, Line 26, Pos (13,13)
+msgid "いれずみ取得"
+msgstr "sina kama jo e sitelen selo."
+
+#. ID 46, Page 1, Line 1, Pos (15,13)
+msgid "しょくぶつ"
+msgstr "kasi"
+
+#. ID 46, Page 1, Line 6, Pos (15,13)
+msgid "しょくぶつ破棄"
+msgstr "kasi li weka lon tenpo ni."
+
+#. ID 46, Page 1, Line 26, Pos (15,13)
+msgid "しょくぶつ取得"
+msgstr "sina kama jo e kasi."
+
+#. ID 47, Page 1, Line 1, Pos (17,13)
+msgid "ドレス"
+msgstr "len suli"
+
+#. ID 47, Page 1, Line 6, Pos (17,13)
+msgid "ドレス破棄"
+msgstr "len suli li weka lon tenpo ni."
+
+#. ID 47, Page 1, Line 26, Pos (17,13)
+msgid "ドレス取得"
+msgstr "sina kama jo e len suli."
+

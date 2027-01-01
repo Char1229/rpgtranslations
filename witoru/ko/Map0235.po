@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 33, Pos (0,0)
+msgid ""
+"\n"
+" 　　 こうして、四号達はダーク４号に勝利した。"
+msgstr ""
+"\n"
+"      이리하여, 4호 일행은 다크 4호를 이겼다."
+
+#. ID 1, Page 1, Line 35, Pos (0,0)
+msgid ""
+"\n"
+"　　 その夜はたんとごちそうを食べたことだろう。"
+msgstr ""
+"\n"
+"      그 날 밤에는 분명 진수성찬을 먹었으리라."
+
+#. ID 1, Page 1, Line 37, Pos (0,0)
+msgid ""
+"\n"
+" 　　 四号は、その後もぐうたら過ごしていった。"
+msgstr ""
+"\n"
+"       4호는, 그 이후에도 빈둥대며 잘 지냈다."
+
+#. ID 1, Page 1, Line 43, Pos (0,0)
+msgid ""
+"\n"
+"\\> 　　　　　　　 \\<\\S[3]そして、数ヶ月後…。"
+msgstr ""
+"\n"
+"\\>                \\<\\S[3]그리고, 수일 후..."
+

@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 6, Pos (9,8)
+#. ID 5, Page 2, Line 5, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ようこそ！我らが陀Ｑ帝天(ダーＱテウティス)へ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"어서와, 우리의 타쿠디티엔(다크 천명)에!"
+
+#. ID 5, Page 2, Line 8, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ってお前！シロイカかー！！？"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"잠깐, 너는! 흰 오징어?!"
+
+#. ID 5, Page 2, Line 11, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こんなところまできて、スパイのつもりか？"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"이런 곳까지 와서 스파이짓을 하는 거냐?"
+
+#. ID 5, Page 2, Line 14, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"しかぁし！我らはお前達とは違う文字を使っている。"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"그으렇지만! 우리는 너희와는 다른 문자체계를\n"
+"사용하고 있지."
+
+#. ID 5, Page 2, Line 17, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"きっと、なにも情報は得られんだろうな！ハッハッハ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"분명 그 어떠한 정보도 얻어내진 못하겠지! 하하하!"
+

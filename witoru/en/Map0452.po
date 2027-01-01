@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 1, Line 3, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"調査隊本部へようこそ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Welcome to Squid Research Group HQ!"
+
+#. ID 18, Page 1, Line 6, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"あいにく、他の皆は遠征中なんだ。"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"At the very moment, other members\n"
+"went to expedition."
+
+#. ID 18, Page 1, Line 9, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"そしてオレはお留守番！暇でしょうがないぜ！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"And I remained here because of guard duty!\n"
+"There's no way I'm free right now!"
+
+#. ID 18, Page 2, Line 3, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"調査隊本部へようこs\\^"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"\\S[2]Well... Take your time, ohoho..."
+
+#. ID 18, Page 2, Line 6, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"ってタコ！！！！！"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"...Wait, YOU ARE AN OCTOPUS!!!!"
+
+#. ID 18, Page 2, Line 9, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"なんだ、タコの侵入が許されてしまったのか！？"
+msgstr ""
+
+#. ID 18, Page 2, Line 12, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"\\S[2]…まあ、ゆっくりしてけよ。トホホ…。"
+msgstr ""
+
+#. ID 18, Page 3, Line 3, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"調査隊本部へようk\\^"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"\\S[2]Well... Be careful of walls, ohoho..."
+
+#. ID 18, Page 3, Line 6, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"おっと！\\.ヤリ！？！？"
+msgstr ""
+"\\> Swordern Squid\n"
+"\n"
+"Oh, YOU ARE A SPEAR!!!!"
+
+#. ID 18, Page 3, Line 9, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"まさか、ヤリの侵入を許してしまったのか！？"
+msgstr ""
+
+#. ID 18, Page 3, Line 12, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"\\S[2]…まあ、壁に気をつけるんだな。トホホ…。"
+msgstr ""
+

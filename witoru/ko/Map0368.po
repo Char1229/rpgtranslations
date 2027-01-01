@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 5, Pos (9,8)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"ずっと動き続けると、疲れますなぁ。"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"계속 이리 움직이면, 피곤해지네요."
+
+#. ID 2, Page 1, Line 5, Pos (15,8)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"同じ意思なら踊らにゃ損々！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"서로 뜻이 통한다면, 춤을 안 추는 게 손해지!"
+
+#. ID 2, Page 1, Line 12, Pos (15,8)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"心の太陽は燃えているかー！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"마음속의 태양은 불타고 있으니!"
+
+#. ID 3, Page 1, Line 5, Pos (9,14)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"遠慮せずに踊っちゃいなされな！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"세상 신경쓰지 말고 춤춰!"
+
+#. ID 4, Page 1, Line 5, Pos (15,14)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"楽しめぇぃ！楽しめぇぇぃ！"
+msgstr ""
+"\\>      횻토코 가면\n"
+"\n"
+"즐겨라아! 즐겨라아아아아!"
+

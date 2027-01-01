@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 6, Pos (9,8)
+#. ID 5, Page 2, Line 5, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ようこそ！我らが陀Ｑ帝天(ダーＱテウティス)へ！"
+msgstr ""
+
+#. ID 5, Page 2, Line 8, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ってお前！シロイカかー！！？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Welcome, to our TaQ Dai Tin(DarQ_Providence)!"
+
+#. ID 5, Page 2, Line 11, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こんなところまできて、スパイのつもりか？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Wait, you! Aren't you a white Squid?!"
+
+#. ID 5, Page 2, Line 14, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"しかぁし！我らはお前達とは違う文字を使っている。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"You came all the way here to\n"
+"spy on us or what?"
+
+#. ID 5, Page 2, Line 17, Pos (9,8)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"きっと、なにも情報は得られんだろうな！ハッハッハ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Buuuuut! We use a character system\n"
+"which is completely different kind of yours."
+

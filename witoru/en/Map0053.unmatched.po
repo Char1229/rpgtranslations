@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 2, Pos (75,36)
+msgid ""
+"\\>\n"
+"\\>                       \\_[9]\n"
+"\\>\n"
+"\\>       "
+msgstr ""
+
+#. ID 84, Page 1, Line 2, Pos (48,50)
+msgid ""
+"\\>\n"
+"\\>                       [89]\n"
+"\\>\n"
+"\\>       "
+msgstr ""
+
+#. ID 86, Page 1, Line 2, Pos (94,96)
+msgid ""
+"\\>\n"
+"\\>                       [15]\n"
+"\\>\n"
+"\\>       "
+msgstr ""
+
+#. ID 105, Page 1, Line 2, Pos (15,67)
+msgid ""
+"\\>\n"
+"\\>                       [42]\n"
+"\\>\n"
+"\\>       "
+msgstr ""
+
+#. ID 106, Page 1, Line 2, Pos (93,64)
+msgid ""
+"\\>\n"
+"\\>                      [3041]\n"
+"\\>\n"
+"\\>       "
+msgstr ""
+

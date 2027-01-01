@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 11, Page 1, Line 4, Pos (7,7)
+#. ID 15, Page 1, Line 4, Pos (10,7)
+msgid ""
+"\\>デジタル君\n"
+"\\S[2]これは数値加算装置だよ。\\!\n"
+"真ん中にある部分を調べると、\\.オンとオフ\n"
+"の切り替えができるよ。"
+msgstr ""
+"\\>    디지털군\n"
+"\\S[2]이건 '수치 가산 장치'라고 해.\\!\n"
+"가운데 있는 부분을 조사하면, \\.ON/OFF\n"
+"토글이 가능하지."
+
+#. ID 11, Page 1, Line 9, Pos (7,7)
+#. ID 15, Page 1, Line 9, Pos (10,7)
+msgid ""
+"\\>デジタル君\n"
+"\\S[2]だからと言って、\\.何かが有るという訳では\n"
+"ないっぽいねぇ。"
+msgstr ""
+"\\>    디지털군\n"
+"\\S[2]그렇다고 해서 \\. 그 이외에\n"
+"뭔가가 더 있다고 말할 수는 \n"
+"없을 것 같은데."
+
+#. ID 11, Page 1, Line 13, Pos (7,7)
+#. ID 15, Page 1, Line 13, Pos (10,7)
+msgid ""
+"\\>デジタル君\n"
+"\\S[2]でも、\\.世の中何が起こるか分からないから\n"
+"ね！\\!\n"
+"\\S[3]なにかが起こるかもしれないよ…？"
+msgstr ""
+"\\>    디지털군\n"
+"\\S[2]그치만 말야, \\.살면서 뭔 일이 \n"
+"생길 지 알 수 없으니까!\\!\n"
+"\\S[3]어떤 일이 일어날 지도...?"
+
+#. ID 14, Page 1, Line 2, Pos (12,7)
+msgid "\\$\\.\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\.\\^"
+

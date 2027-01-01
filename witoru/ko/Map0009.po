@@ -1,0 +1,2363 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 1, Pos (10,8)
+msgid ""
+"デバッグルームだヨ！\\.\n"
+"いろいろあるヨ！"
+msgstr ""
+"여긴 디버그 룸이야!\\.\n"
+"여러가지 많다고!"
+
+#. ID 1, Page 1, Line 4, Pos (10,8)
+#. Choice (4 options)
+msgid ""
+"デバッグルームって？\n"
+"帰るぜ！\n"
+"次へ\n"
+"特に無いです"
+msgstr ""
+"디버그 룸이 뭔데?\n"
+"돌아갈래!\n"
+"(다음 선택지로)\n"
+"딱히 용무는 없습니다"
+
+#. ID 1, Page 1, Line 6, Pos (10,8)
+msgid ""
+"作者の遊び場でもあり、\n"
+"足音やイベントをテストする場所だヨ！\n"
+"万能な部屋らしいネ！"
+msgstr ""
+"제작자의 놀이터이자\n"
+"발소리나 이벤트를 테스트하는 곳이야!\n"
+"만능 맵인 것같네!"
+
+#. ID 1, Page 1, Line 22, Pos (10,8)
+#. Choice (4 options)
+msgid ""
+"BGMかけて下さい\n"
+"あんた何者？\n"
+"もどる\n"
+"次へ"
+msgstr ""
+"음악좀 틀어주세요\n"
+"당신은 누구죠?\n"
+"(이전 선택지로)\n"
+"(다음 선택지로)"
+
+#. ID 1, Page 1, Line 24, Pos (10,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"ネタバレ有りか無しかで選べるヨ！\n"
+"(※ゲーム中で使われているか、使われていないか)"
+msgstr ""
+"스포일러 여부를 고를 수 있어!\n"
+"(*게임내에 사용되었는지, 아니면 되지 않았는지)"
+
+#. ID 1, Page 1, Line 26, Pos (10,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ネタバレなし\n"
+"ネタバレあり"
+msgstr ""
+"스포일러 없음\n"
+"스포일러 있음"
+
+#. ID 1, Page 1, Line 28, Pos (10,8)
+#. Choice (4 options)
+msgid ""
+"RPGっぽいBGM\n"
+"火人のテーマ\n"
+"火焔四号のテーマ\n"
+"やっぱりやめます。"
+msgstr ""
+"RPG스러운 BGM\n"
+"화인의 테마곡\n"
+"화염4호의 테마곡\n"
+"역시 그만둘래."
+
+#. ID 1, Page 1, Line 31, Pos (10,8)
+msgid ""
+"使い所に困ったと作者が言って曲ダヨ。\n"
+"適当に弾いてたら出来た曲らしいヨ。\n"
+"マー、結局没になったみたいだけどネ！"
+msgstr ""
+"딱히 사용할 곳이 마땅치 않다고 제작자가 말한 음악이야.\n"
+"대충 연주해서 만든 곡인 것 같은데.\n"
+"결국 이런 몰골이 되었지만 말이지!"
+
+#. ID 1, Page 1, Line 37, Pos (10,8)
+msgid ""
+"ワタクシ、火人の曲だヨ！\n"
+"どうしてワタクシ達だけ使われないのかナ？\n"
+"風人や水人はちゃんと使われてるのにネ！"
+msgstr ""
+"나, 화인의 테마곡이야!\n"
+"어째서 우리들만 이 음악을 쓰지 않는걸까?\n"
+"풍인이나 수임들은 잘만 쓰던데!"
+
+#. ID 1, Page 1, Line 43, Pos (10,8)
+msgid ""
+"みんな大好き四号君のテーマだヨ！\n"
+"ホントかっこいいネ！\n"
+"火焔村を代表する大スターだネェ！"
+msgstr ""
+"모두가 좋아하는 4호의 테마곡이야!\n"
+"정말로 좋네!\n"
+"화염 마을을 대표하는 대스타이니까!"
+
+#. ID 1, Page 1, Line 52, Pos (10,8)
+#. Choice (4 options)
+msgid ""
+"OCEAN\n"
+"BGM_004\n"
+"題名未定のORGOLE\n"
+"やっぱりやめます。"
+msgstr ""
+"OCEAN\n"
+"BGM_004\n"
+"제목을 결정하지 않은 ORGOLE\n"
+"역시 그만둘래요."
+
+#. ID 1, Page 1, Line 55, Pos (10,8)
+msgid ""
+"過去Verでもお馴染みの曲だヨ。\n"
+"タコイカ海のＢＧＭのアレンジだネ。"
+msgstr ""
+"이전 버전에서도 들었던 익숙한 음악이야.\n"
+"문어오징어바다에 나오는 음악의 어레인지지."
+
+#. ID 1, Page 1, Line 60, Pos (10,8)
+msgid ""
+"鈴のような音色が出来たから作ったらしいネ。\n"
+"作者曰く「何かの曲に似てる」らしいヨ！"
+msgstr ""
+"방울같은 음색을 내는 것부터 시작해서 만든 음악이야.\n"
+"제작자 말로는 \"어디선가 많이 듣던 음악인데\"라고 하더군!"
+
+#. ID 1, Page 1, Line 65, Pos (10,8)
+msgid ""
+"過去Verで聴いたことが有るかもネ。\n"
+"向こうの街(癸都)が見えるマップのＢＧＭの\n"
+"オルゴールアレンジだヨ。"
+msgstr ""
+"이전 버전에서 들은 적이 있을지도 모르는 음악이야.\n"
+"['타워가 보이는 어떤 맵'에서 나온 음악의 어레인지지.\n"
+""
+
+#. ID 1, Page 1, Line 79, Pos (10,8)
+msgid ""
+"ワタクシは「火人」と呼ばれる者であるヨ。\n"
+"作者の権限によって完全な不死身だヨ！\n"
+"詳しくは夢世界のワタクシ達に聞いてネ！"
+msgstr ""
+"나는 '화인'이라고 불리는 사람이야.\n"
+"제작자의 재량으로 우린 완전히 불사신이지!\n"
+"자세한 건 꿈 세계에 흩어져 있는 우리들에게 물어봐."
+
+#. ID 1, Page 1, Line 87, Pos (10,8)
+#. Choice (4 options)
+msgid ""
+"このゲームに作者は出ますか？\n"
+"ワンワンいうな！の真相は？\n"
+"もどる\n"
+"おどる"
+msgstr ""
+"이 게임에 제작자가 출현하나요?\n"
+"\"멍멍거리지 마!\"의 진상은?\n"
+"(이전 선택지로)\n"
+"춤추기"
+
+#. ID 1, Page 1, Line 89, Pos (10,8)
+msgid "今回は一切出ないヨ！"
+msgstr "이번엔 아예 등장하지 않아!"
+
+#. ID 1, Page 1, Line 92, Pos (10,8)
+msgid ""
+"きっと、一生わからないネ。\n"
+"泣き声なのか、犬なのかさえ不明だからネ。\n"
+"ワンワンいうな！"
+msgstr ""
+"분명 평생 알지 못하겠지.\n"
+"우는 소리인지 개가 짖는 소리인지도 불분명하니.\n"
+"멍멍거리지 마!"
+
+#. ID 1, Page 1, Line 100, Pos (10,8)
+msgid ""
+"踊ってくれてありがとネ！\n"
+"マー、ここには詩は無いみたいだけどネ！"
+msgstr ""
+"춤 춰줘서 고마워!\n"
+"음, 여기엔 시가 없는 것 같은데."
+
+#. ID 2, Page 1, Line 4, Pos (15,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\S[5]Ｓ　Ｐ　Ｅ　Ｅ　Ｄ　\n"
+"\\S[5]婆　さ　ん　だ　よ　！　！"
+msgstr ""
+"\\S[5]S P E E D\n"
+"\\S[5]할 아 버 지 라 네 !"
+
+#. ID 2, Page 1, Line 6, Pos (15,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"どうでもいいです\n"
+"足の速さを変えてくれ！"
+msgstr ""
+"그런 건 딱히 상관 없잖아요\n"
+"걷는 속도를 바꿔주세요"
+
+#. ID 2, Page 1, Line 9, Pos (15,8)
+msgid "\\S[5]あ　た　し　ゃ　悲　し　い　よ　！　！"
+msgstr "\\S[5]난  무 척 이 나  슬 프 다 네 !"
+
+#. ID 2, Page 1, Line 13, Pos (15,8)
+msgid "\\S[5]１　か　ら　６　で　決　め　る　の　じ　ゃ　！　！"
+msgstr "\\S[5]1 부 터  6 까 지  바 꿀  수  있 다 네 !"
+
+#. ID 2, Page 1, Line 20, Pos (15,8)
+msgid "\\S[5]よ　ろ　し　い　！　！"
+msgstr "\\S[5]무 리 라 네 !"
+
+#. ID 2, Page 1, Line 25, Pos (15,8)
+#. ID 2, Page 1, Line 32, Pos (15,8)
+msgid "\\S[5]む　り　じ　ゃ　！"
+msgstr "\\S[5]알 겠 다 네 !"
+
+#. ID 3, Page 1, Line 4, Pos (10,12)
+msgid "My name is Syota Niho."
+msgstr "My name is Syota Niho."
+
+#. ID 3, Page 1, Line 6, Pos (10,12)
+#. Choice (4 options)
+msgid ""
+"I kill you!!!\n"
+"I want to be saved!!!\n"
+"My name is Yon-goh Kaen.\n"
+"I see..."
+msgstr ""
+"I kill you!!!\n"
+"I want to be saved!!!\n"
+"My name is Yon-goh Kaen.\n"
+"I see..."
+
+#. ID 3, Page 1, Line 9, Pos (10,12)
+msgid "Help me!!!!!"
+msgstr "Help me!!!!!"
+
+#. ID 3, Page 1, Line 113, Pos (10,12)
+msgid ""
+"\n"
+"　　　　　　英雄は何度でも蘇るのです…。"
+msgstr ""
+"\n"
+"영웅은 몇번이고 되살아나는 겁니다..."
+
+#. ID 3, Page 1, Line 125, Pos (10,12)
+msgid "Sure!"
+msgstr "Sure!"
+
+#. ID 3, Page 1, Line 130, Pos (10,12)
+msgid "Nice to meet you!"
+msgstr "Nice to meet you!"
+
+#. ID 4, Page 1, Line 1, Pos (26,1)
+#. Contains choice at line 2 (2 options)
+msgid "じぇじぇじぇット？"
+msgstr "제제제제제제제트?"
+
+#. ID 4, Page 1, Line 2, Pos (26,1)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 1, Pos (37,27)
+#. Choice (2 options)
+#. ID 214, Page 1, Line 3, Pos (38,62)
+#. Choice (2 options, embedded in a message)
+#. ID 215, Page 1, Line 3, Pos (40,62)
+#. Choice (2 options, embedded in a message)
+#. ID 216, Page 1, Line 3, Pos (42,62)
+#. Choice (2 options, embedded in a message)
+#. ID 217, Page 1, Line 3, Pos (44,62)
+#. Choice (2 options, embedded in a message)
+#. ID 218, Page 1, Line 3, Pos (38,60)
+#. Choice (2 options, embedded in a message)
+#. ID 219, Page 1, Line 3, Pos (40,60)
+#. Choice (2 options, embedded in a message)
+#. ID 220, Page 1, Line 3, Pos (42,60)
+#. Choice (2 options, embedded in a message)
+#. ID 221, Page 1, Line 3, Pos (44,60)
+#. Choice (2 options, embedded in a message)
+#. ID 222, Page 1, Line 3, Pos (38,58)
+#. Choice (2 options, embedded in a message)
+#. ID 223, Page 1, Line 3, Pos (38,56)
+#. Choice (2 options, embedded in a message)
+#. ID 224, Page 1, Line 3, Pos (40,56)
+#. Choice (2 options, embedded in a message)
+#. ID 225, Page 1, Line 3, Pos (42,56)
+#. Choice (2 options, embedded in a message)
+#. ID 226, Page 1, Line 3, Pos (38,54)
+#. Choice (2 options, embedded in a message)
+#. ID 227, Page 1, Line 3, Pos (40,54)
+#. Choice (2 options, embedded in a message)
+#. ID 228, Page 1, Line 3, Pos (42,54)
+#. Choice (2 options, embedded in a message)
+#. ID 229, Page 1, Line 3, Pos (40,58)
+#. Choice (2 options, embedded in a message)
+#. ID 230, Page 1, Line 3, Pos (42,58)
+#. Choice (2 options, embedded in a message)
+#. ID 231, Page 1, Line 3, Pos (44,58)
+#. Choice (2 options, embedded in a message)
+#. ID 232, Page 1, Line 3, Pos (44,54)
+#. Choice (2 options, embedded in a message)
+#. ID 233, Page 1, Line 3, Pos (44,56)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+
+#. ID 8, Page 1, Line 1, Pos (28,1)
+#. Contains choice at line 2 (2 options)
+msgid "斬れぬものなど、"
+msgstr "베어내지 못하는 건"
+
+#. ID 8, Page 1, Line 2, Pos (28,1)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"有る！\n"
+"あんまり無い！"
+msgstr ""
+"있어!\n"
+"별로 없어!"
+
+#. ID 9, Page 1, Line 1, Pos (22,9)
+#. Contains choice at line 2 (2 options)
+#. ID 9, Page 2, Line 1, Pos (22,9)
+#. Contains choice at line 2 (2 options)
+msgid "Music?"
+msgstr "Music?"
+
+#. ID 9, Page 1, Line 2, Pos (22,9)
+#. Choice (2 options, embedded in a message)
+#. ID 9, Page 2, Line 2, Pos (22,9)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Come on!\n"
+"Not come!"
+msgstr ""
+"Come on!\n"
+"Not come!"
+
+#. ID 12, Page 1, Line 1, Pos (8,14)
+#. ID 12, Page 2, Line 1, Pos (8,14)
+msgid "ここではエフェクトゲット時の演出が見れるよ！"
+msgstr "여기선 이펙트를 획득할 때의 연출을 볼 수 있어!"
+
+#. ID 12, Page 1, Line 2, Pos (8,14)
+#. ID 12, Page 2, Line 2, Pos (8,14)
+msgid ""
+"そんなことより、一大事のニュースだよ！\n"
+"犬みたいな標識の付喪神っぽい俺の正体は\n"
+"実は作者もわからないみたいなんだ！"
+msgstr ""
+"그런 건 둘째치고, 중대한 소식이야!\n"
+"개처럼 보이는 표지판의 츠쿠모가미스러운 \n"
+"나의 정체는 사실 제작자도 모르는 것 같아!"
+
+#. ID 12, Page 1, Line 5, Pos (8,14)
+#. ID 12, Page 2, Line 5, Pos (8,14)
+msgid ""
+"取り敢えず名前は「一ツ目標識」らしい。でも名前を\n"
+"考えてる時の作者の頭の中にはこんな名前があった。\n"
+"「わんわん標識」「唐傘お化けの親戚」「標識丸」\n"
+"「名無し」「標識の妖」　…なんじゃこりゃぁ！"
+msgstr ""
+"일단 이름은 [외눈 표지판]인 것 같아. 그렇지만 이름 \n"
+"후보를 생각할 땐 제작자의 마음속에는:\n"
+"[멍멍 표지판], [지우산 요괴의 친척] [표지판환]\n"
+"[이름 없음], [표지판 요괴]... 뭐냐, 이것들은!"
+
+#. ID 14, Page 1, Line 1, Pos (14,21)
+msgid ""
+"inu\n"
+""
+msgstr ""
+"inu\n"
+""
+
+#. ID 17, Page 1, Line 4, Pos (25,10)
+#. ID 17, Page 2, Line 4, Pos (25,10)
+msgid "ワシが翔太君の爺さんじゃ。"
+msgstr "난 소년(상태)의 할아버지라네."
+
+#. ID 17, Page 1, Line 5, Pos (25,10)
+#. Choice (4 options)
+#. ID 17, Page 2, Line 5, Pos (25,10)
+#. Choice (4 options)
+msgid ""
+"お金を下さい。\n"
+"名前は何ですか？\n"
+"バトルしましょう。\n"
+"何でもないです。"
+msgstr ""
+"돈을 주세요.\n"
+"이름이 어떻게 되나요?\n"
+"싸웁시다.\n"
+"아무것도 아닙니다."
+
+#. ID 17, Page 1, Line 7, Pos (25,10)
+#. ID 17, Page 2, Line 7, Pos (25,10)
+msgid "よろしい！いくらじゃ？"
+msgstr "알겠네! 얼마면 되겠나?"
+
+#. ID 17, Page 1, Line 10, Pos (25,10)
+#. ID 17, Page 2, Line 10, Pos (25,10)
+msgid "おや？いらぬのかい？"
+msgstr "역시 너무 많이 가지고 나가는 게 아니더냐!"
+
+#. ID 17, Page 1, Line 14, Pos (25,10)
+#. ID 17, Page 2, Line 14, Pos (25,10)
+msgid "それっぽっちでいいのかね…？"
+msgstr "이정도면 되려나...?"
+
+#. ID 17, Page 1, Line 18, Pos (25,10)
+#. ID 17, Page 2, Line 18, Pos (25,10)
+msgid "よろしい！"
+msgstr "알겠네!"
+
+#. ID 17, Page 1, Line 22, Pos (25,10)
+#. ID 17, Page 2, Line 22, Pos (25,10)
+msgid "ずいぶん多いのう…"
+msgstr "꽤 많구만..."
+
+#. ID 17, Page 1, Line 26, Pos (25,10)
+msgid "流石に持って行きすぎじゃ！"
+msgstr "으음? 필요 없는 건가?"
+
+#. ID 17, Page 1, Line 30, Pos (25,10)
+#. ID 17, Page 2, Line 26, Pos (25,10)
+msgid ""
+"ひえぇぇ！！\n"
+"恐ろしいわい！！"
+msgstr ""
+"이익!!\n"
+"무섭다네!!"
+
+#. ID 17, Page 1, Line 35, Pos (25,10)
+#. ID 17, Page 2, Line 31, Pos (25,10)
+msgid ""
+"ひええええ！！\n"
+"ああ…さらば…ワシの財産よ…。"
+msgstr ""
+"히이이이이익!\n"
+"아아... 안녕히... 나의 재산이여..."
+
+#. ID 17, Page 1, Line 56, Pos (25,10)
+#. ID 17, Page 2, Line 50, Pos (25,10)
+msgid ""
+"ワシの名前はのう…なんじゃったっけか？\n"
+"仮に「貳歩 円蔵」とでも\n"
+"名乗っておくかのう…。"
+msgstr ""
+"나의 이름이... 어떻게 되었더라...?\n"
+"가령 [이보 엔조]라고\n"
+"이름을 말하면 되는 걸까."
+
+#. ID 17, Page 1, Line 61, Pos (25,10)
+#. ID 17, Page 2, Line 55, Pos (25,10)
+msgid "このワシに戦いを挑むというのかね？"
+msgstr "나에게 싸움을 걸겠다는 건가?"
+
+#. ID 17, Page 1, Line 62, Pos (25,10)
+#. ID 17, Page 2, Line 56, Pos (25,10)
+msgid "ならば容赦はしないぞよ！"
+msgstr "그렇다면 용서하지 않겠네!"
+
+#. ID 17, Page 1, Line 66, Pos (25,10)
+#. ID 17, Page 2, Line 60, Pos (25,10)
+msgid ""
+"ワシの負けじゃ…。\n"
+"かと言って何が有るわけでもないがのう…。"
+msgstr ""
+"...내가 졌다네...\n"
+"그렇다고 해서, 딱히 뭔가 더 있다던가 이런 건 아니라네."
+
+#. ID 17, Page 1, Line 72, Pos (25,10)
+#. ID 17, Page 2, Line 66, Pos (25,10)
+msgid ""
+"ふぉっふぉっふぉっ…。\n"
+"真の姿を見たものは皆腰を抜…\n"
+"ァァ…腰がァァ…"
+msgstr ""
+"후우... 후우... 후우...\n"
+"나의 진정한 모습을 본 사람을 모두 허리를 삐었...\n"
+"아아... 허리가..."
+
+#. ID 19, Page 1, Line 1, Pos (10,23)
+msgid ""
+"命名：ジャグおじさん (Uncle Jag)\n"
+"尖った所は刺さると痛い。"
+msgstr ""
+"이름: 재그 아저씨(Uncle Jag)\n"
+"뾰족한 곳을 찔리면 아프다."
+
+#. ID 20, Page 1, Line 1, Pos (12,23)
+msgid ""
+"命名：不相配(Bu xiang pei)\n"
+"噛み合わない事が大好きである。"
+msgstr ""
+"이름: 부샹베이(Bu xiang pei)\n"
+"맞물리지 않는 것을 좋아한다."
+
+#. ID 21, Page 1, Line 1, Pos (8,23)
+msgid ""
+"命名：肉唐傘(にくからかさ)\n"
+"好き好んでこんな傘を差す人のほうが少ない。"
+msgstr ""
+"이름: 고기지우산\n"
+"자기가 좋아서 이런 우산을 쓰는 사람은 없다."
+
+#. ID 22, Page 1, Line 1, Pos (6,23)
+msgid ""
+"命名：ﾟ皿ﾟ(Min)\n"
+"(ﾟ皿ﾟV)三　三(ﾟ皿ﾟV)"
+msgstr "이름: ㅇ皿ㅇ(Min)"
+
+#. ID 23, Page 1, Line 1, Pos (4,23)
+msgid ""
+"命名：歩く図形 (Walking Figure)\n"
+"徐ろに歩き続ける、無心の図形である。"
+msgstr ""
+"이름: 걷는 형상 (Walking Figure)\n"
+"천천히 계속 걷는 무심한 형상이다."
+
+#. ID 24, Page 1, Line 1, Pos (14,23)
+msgid ""
+"命名：ロッカ君\n"
+"正六角形の謎の生物。アルバイトも熟す優れもの。"
+msgstr ""
+"이름: 육각맨\n"
+"정육각형의 수수께끼의 생물. \n"
+"아르바이트도 수준급이다."
+
+#. ID 26, Page 1, Line 1, Pos (32,1)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"0100010001101001011001110110\n"
+"1001011101000110000101101100"
+msgstr ""
+"0100010001101001011001110110\n"
+"1001011101000110000101101100"
+
+#. ID 26, Page 1, Line 3, Pos (32,1)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"010110010110010101110011\n"
+"0100111001101111"
+msgstr ""
+"010110010110010101110011\n"
+"0100111001101111"
+
+#. ID 27, Page 1, Line 1, Pos (30,1)
+#. Contains choice at line 2 (2 options)
+msgid "グラデーションにはならないんだ。"
+msgstr "그라데이션은 안 되는 거야."
+
+#. ID 27, Page 1, Line 2, Pos (30,1)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"オセロ\n"
+"チェス"
+msgstr ""
+"오세로\n"
+"체스"
+
+#. ID 28, Page 1, Line 1, Pos (32,3)
+#. Contains choice at line 2 (3 options)
+msgid "バッテリーください"
+msgstr "배터리 주세요"
+
+#. ID 28, Page 1, Line 2, Pos (32,3)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"くれ\n"
+"あいよ\n"
+"無視する"
+msgstr ""
+"줘\n"
+"오케이\n"
+"무시한다"
+
+#. ID 29, Page 1, Line 3, Pos (32,5)
+#. ID 62, Page 1, Line 3, Pos (35,5)
+#. ID 62, Page 2, Line 3, Pos (35,5)
+msgid ""
+"\\>バケブロック\n"
+"ｺﾞｰｽﾚｪｲ…\\.\n"
+"デジタルで見えるようになるテストだよぉぉ…\\.\n"
+"ﾚｪｲｺﾞｰｽ…"
+msgstr ""
+"\\>    바케블록\n"
+"고스레이...\\.\n"
+"디지털로 보는 오브젝트 테스트야아...\\.\n"
+"레이고스..."
+
+#. ID 29, Page 1, Line 8, Pos (32,5)
+#. ID 62, Page 1, Line 8, Pos (35,5)
+#. ID 62, Page 2, Line 8, Pos (35,5)
+msgid ""
+"\\>バケブロック\n"
+"\n"
+"\\S[8]　　 僕も\\.\\.悲しい存在だよねぇぇ…"
+msgstr ""
+"\\>    바케블록\n"
+"\n"
+"\\S[8]나도... \\.\\.참 슬픈 존재야..."
+
+#. ID 32, Page 1, Line 1, Pos (13,13)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"私はピエールです。\n"
+"全長３メートルあります。"
+msgstr ""
+"저는 피어입니다.\n"
+"키는 3M입니다."
+
+#. ID 32, Page 1, Line 3, Pos (13,13)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"なにかしてよ\n"
+"そうですか…"
+msgstr ""
+"뭐라도 해주세요\n"
+"그렇습니까..."
+
+#. ID 32, Page 1, Line 5, Pos (13,13)
+msgid "第二のデバッグルームへ飛ばします。"
+msgstr "디버그 룸 #2로 보내버리겠습니다."
+
+#. ID 32, Page 1, Line 6, Pos (13,13)
+msgid "身動き取れなくなる事もあるから気をつけてね。"
+msgstr "움직이지 못하게 될 수도 있으니 조심하시길."
+
+#. ID 32, Page 1, Line 7, Pos (13,13)
+msgid "ピェェェェェイ！！！"
+msgstr "..."
+
+#. ID 33, Page 1, Line 1, Pos (19,18)
+msgid "動くのが好きです。"
+msgstr "움직이는 게 너무 좋습니다."
+
+#. ID 33, Page 2, Line 1, Pos (19,18)
+msgid "動けないのは嫌いです。"
+msgstr "움직이지 않는 건 싫습니다."
+
+#. ID 35, Page 2, Line 1, Pos (28,15)
+msgid ""
+"ジャンプのテストだよ。\n"
+"僕は頭がジャンプしてるけどね。"
+msgstr ""
+"점프 테스트야.\n"
+"난 머리가 '점프'하는데."
+
+#. ID 56, Page 1, Line 1, Pos (18,26)
+msgid "えふかけら"
+msgstr "F의 갯수가"
+
+#. ID 56, Page 1, Line 3, Pos (18,26)
+#. Choice (4 options)
+msgid ""
+"0\n"
+"1\n"
+"2\n"
+"->"
+msgstr ""
+"0\n"
+"1\n"
+"2\n"
+"->"
+
+#. ID 56, Page 1, Line 6, Pos (18,26)
+#. Choice (1 options)
+msgid "確認"
+msgstr "확인"
+
+#. ID 56, Page 1, Line 16, Pos (18,26)
+#. Choice (2 options)
+#. ID 56, Page 1, Line 29, Pos (18,26)
+#. Choice (2 options)
+#. ID 56, Page 1, Line 44, Pos (18,26)
+#. Choice (2 options)
+#. ID 56, Page 1, Line 57, Pos (18,26)
+#. Choice (2 options)
+msgid ""
+"確認\n"
+"取得"
+msgstr ""
+"확인\n"
+"획득"
+
+#. ID 56, Page 1, Line 41, Pos (18,26)
+#. Choice (3 options)
+msgid ""
+"3\n"
+"4\n"
+"<-"
+msgstr ""
+"3\n"
+"4\n"
+"<-"
+
+#. ID 60, Page 1, Line 6, Pos (17,12)
+msgid ""
+"\\>　名前名前名前\n"
+"\\>―――――――――――――――――――\n"
+"\\>顔グラが左に表示されるウィンドウです\n"
+"\\>  顔グラが左に表示されるウィンドウです"
+msgstr ""
+"\\>�뼹멟뼹멟뼹멟\n"
+"\\>�������������������\n"
+"\\>딁긐깋궕뜺궸�렑궠귢귡긂귻깛긤긂궳궥\n"
+"\\>  딁긐깋궕뜺궸�렑궠귢귡긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 10, Pos (17,12)
+#. Contains choice at line 2 (3 options)
+#. ID 60, Page 1, Line 29, Pos (17,12)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　名前名前名前"
+msgstr "\\>�뼹멟뼹멟뼹멟"
+
+#. ID 60, Page 1, Line 11, Pos (17,12)
+#. Choice (3 options, embedded in a message)
+#. ID 60, Page 1, Line 30, Pos (17,12)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>選択肢\n"
+"\\>選択肢\n"
+"\\>選択肢"
+msgstr ""
+"\\>멗묖럥\n"
+"\\>멗묖럥\n"
+"\\>멗묖럥"
+
+#. ID 60, Page 1, Line 25, Pos (17,12)
+msgid ""
+"\\>　名前名前名前\n"
+"\\>―――――――――――――――――――\n"
+"\\>顔グラが右に表示されるウィンドウです\n"
+"\\>  顔グラが右に表示されるウィンドウです"
+msgstr ""
+"\\>�뼹멟뼹멟뼹멟\n"
+"\\>�������������������\n"
+"\\>딁긐깋궕덭궸�렑궠귢귡긂귻깛긤긂궳궥\n"
+"\\>  딁긐깋궕덭궸�렑궠귢귡긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 44, Pos (17,12)
+msgid ""
+"\\>　名前名前名前名前名前\n"
+"\\>顔グラが左に表示されるウィンドウです\n"
+"\\> 顔グラが左に表示されるウィンドウです\n"
+"\\>  顔グラが左に表示されるウィンドウです"
+msgstr ""
+"\\>�뼹멟뼹멟뼹멟뼹멟뼹멟\n"
+"\\>딁긐깋궕뜺궸�렑궠귢귡긂귻깛긤긂궳궥\n"
+"\\> 딁긐깋궕뜺궸�렑궠귢귡긂귻깛긤긂궳궥\n"
+"\\>  딁긐깋궕뜺궸�렑궠귢귡긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 54, Pos (17,12)
+msgid ""
+"\\>　名前名前名前名前名前\n"
+"\\>顔グラが右に表示されるウィンドウです\n"
+"\\> 顔グラが右に表示されるウィンドウです\n"
+"\\>  顔グラが右に表示されるウィンドウです"
+msgstr ""
+"\\>�뼹멟뼹멟뼹멟뼹멟뼹멟\n"
+"\\>딁긐깋궕덭궸�렑궠귢귡긂귻깛긤긂궳궥\n"
+"\\> 딁긐깋궕덭궸�렑궠귢귡긂귻깛긤긂궳궥\n"
+"\\>  딁긐깋궕덭궸�렑궠귢귡긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 64, Pos (17,12)
+msgid ""
+"\\>　名前名前名前\n"
+"\\>顔グラが表示されないウィンドウです\n"
+"\\>　　　　顔グラが表示されないウィンドウです\n"
+"\\>　　　　　　　　顔グラが表示されないウィンドウです"
+msgstr ""
+"\\>�뼹멟뼹멟뼹멟\n"
+"\\>딁긐깋궕�렑궠귢궶궋긂귻깛긤긂궳궥\n"
+"\\>����딁긐깋궕�렑궠귢궶궋긂귻깛긤긂궳궥\n"
+"\\>��������딁긐깋궕�렑궠귢궶궋긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 74, Pos (17,12)
+msgid ""
+"\\>　名前名前名前名前名前\n"
+"\\>顔グラが表示されないウィンドウです\n"
+"\\>　　　　顔グラが表示されないウィンドウです\n"
+"\\>　　　　　　　　顔グラが表示されないウィンドウです"
+msgstr ""
+"\\>�뼹멟뼹멟뼹멟뼹멟뼹멟\n"
+"\\>딁긐깋궕�렑궠귢궶궋긂귻깛긤긂궳궥\n"
+"\\>����딁긐깋궕�렑궠귢궶궋긂귻깛긤긂궳궥\n"
+"\\>��������딁긐깋궕�렑궠귢궶궋긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 84, Pos (17,12)
+msgid ""
+"\\> 　　名前名前名前名前名前名前名前名前名前名前\n"
+"\\>アイテム入手時などのウィンドウです\n"
+"\\>　　　　アイテム入手時などのウィンドウです\n"
+"\\>　　　　　　　　アイテム入手時などのウィンドウです"
+msgstr ""
+"\\> ��뼹멟뼹멟뼹멟뼹멟뼹멟뼹멟뼹멟뼹멟뼹멟뼹멟\n"
+"\\>귺귽긡�볺롨렄궶궵궻긂귻깛긤긂궳궥\n"
+"\\>����귺귽긡�볺롨렄궶궵궻긂귻깛긤긂궳궥\n"
+"\\>��������귺귽긡�볺롨렄궶궵궻긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 94, Pos (17,12)
+msgid ""
+"\\>四行用のウィンドウです\n"
+"\\>　　　　 四行用のウィンドウです\n"
+"\\>　　　　　　　　　 四行用のウィンドウです\n"
+"\\>　　　　　　　　　　　　　　四行用のウィンドウです"
+msgstr ""
+"\\>럏뛱뾭궻긂귻깛긤긂궳궥\n"
+"\\>���� 럏뛱뾭궻긂귻깛긤긂궳궥\n"
+"\\>��������� 럏뛱뾭궻긂귻깛긤긂궳궥\n"
+"\\>��������������럏뛱뾭궻긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 104, Pos (17,12)
+msgid ""
+"\\>\n"
+"\\>三行用のウィンドウです\n"
+"\\>　　　　　　　三行用のウィンドウです\n"
+"\\>　　　　　　　　　　　　　　三行用のウィンドウです"
+msgstr ""
+"\\>\n"
+"\\>랳뛱뾭궻긂귻깛긤긂궳궥\n"
+"\\>�������랳뛱뾭궻긂귻깛긤긂궳궥\n"
+"\\>��������������랳뛱뾭궻긂귻깛긤긂궳궥"
+
+#. ID 60, Page 1, Line 114, Pos (17,12)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　一　行　用　の　ウ　ィ　ン　ド　ウ　で　す\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>��덇�뛱�뾭�궻�긂�귻�깛�긤�긂�궳�궥\n"
+"\\>"
+
+#. ID 61, Page 1, Line 1, Pos (18,8)
+#. Choice (4 options)
+msgid ""
+"DIGITAL\n"
+"METAL\n"
+"ARTIFICIAL\n"
+"LOGICAL"
+msgstr ""
+"DIGITAL\n"
+"METAL\n"
+"ARTIFICIAL\n"
+"LOGICAL"
+
+#. ID 70, Page 2, Line 15, Pos (47,3)
+#. ID 71, Page 1, Line 18, Pos (54,7)
+#. ID 76, Page 2, Line 15, Pos (50,8)
+msgid ""
+"\n"
+"　　　　　　　　　残念！もう一回"
+msgstr ""
+"\n"
+"���������럄봑갏귖궎덇됷"
+
+#. ID 71, Page 1, Line 3, Pos (54,7)
+msgid ""
+"\\>　　四号\n"
+"\n"
+"あっ…\\.\\.\\^"
+msgstr ""
+"\\>��럏뜂\n"
+"\n"
+"궇궯갷\\.\\.\\^"
+
+#. ID 71, Page 2, Line 13, Pos (54,7)
+msgid ""
+"\n"
+"　　　　　　　 　残念！もう一回"
+msgstr ""
+"\n"
+"������� �럄봑갏귖궎덇됷"
+
+#. ID 123, Page 1, Line 6, Pos (62,19)
+#. ID 124, Page 1, Line 6, Pos (64,19)
+#. ID 126, Page 1, Line 29, Pos (68,19)
+#. ID 126, Page 1, Line 99, Pos (68,19)
+#. ID 127, Page 1, Line 29, Pos (70,19)
+#. ID 127, Page 1, Line 99, Pos (70,19)
+#. ID 128, Page 1, Line 29, Pos (72,19)
+#. ID 128, Page 1, Line 99, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"くっそ…やっぱり負けたのか…。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"궘궯궩갷귘궯궾귟븠궚궫궻궔갷갃"
+
+#. ID 123, Page 1, Line 9, Pos (62,19)
+#. ID 126, Page 1, Line 32, Pos (68,19)
+#. ID 127, Page 1, Line 32, Pos (70,19)
+#. ID 128, Page 1, Line 32, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ミラノも……。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"�깋긩귖갷갷갃"
+
+#. ID 123, Page 1, Line 15, Pos (62,19)
+#. ID 124, Page 1, Line 12, Pos (64,19)
+#. ID 126, Page 1, Line 38, Pos (68,19)
+#. ID 126, Page 1, Line 105, Pos (68,19)
+#. ID 127, Page 1, Line 38, Pos (70,19)
+#. ID 127, Page 1, Line 105, Pos (70,19)
+#. ID 128, Page 1, Line 38, Pos (72,19)
+#. ID 128, Page 1, Line 105, Pos (72,19)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"本当に…本当に決着がついたの…？"
+msgstr ""
+"\\>��  뎓쁍\n"
+"\n"
+"�뱰궸갷�뱰궸뙂뭶궕궰궋궫궻갷갎"
+
+#. ID 123, Page 1, Line 21, Pos (62,19)
+#. ID 126, Page 1, Line 44, Pos (68,19)
+#. ID 127, Page 1, Line 44, Pos (70,19)
+#. ID 128, Page 1, Line 44, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ああ…俺の完全敗北だ。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"궇궇갷돱궻뒶멣봲뻢궬갃"
+
+#. ID 123, Page 1, Line 27, Pos (62,19)
+#. ID 124, Page 1, Line 24, Pos (64,19)
+#. ID 126, Page 1, Line 50, Pos (68,19)
+#. ID 126, Page 1, Line 117, Pos (68,19)
+#. ID 127, Page 1, Line 50, Pos (70,19)
+#. ID 127, Page 1, Line 117, Pos (70,19)
+#. ID 128, Page 1, Line 50, Pos (72,19)
+#. ID 128, Page 1, Line 117, Pos (72,19)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"やったー！"
+msgstr ""
+"\\>���럏뜂\n"
+"\n"
+"귘궯궫�갏"
+
+#. ID 123, Page 1, Line 30, Pos (62,19)
+#. ID 126, Page 1, Line 53, Pos (68,19)
+#. ID 127, Page 1, Line 53, Pos (70,19)
+#. ID 128, Page 1, Line 53, Pos (72,19)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"だがそのミラノってやつはどうした？"
+msgstr ""
+"\\>���럏뜂\n"
+"\n"
+"궬궕궩궻�깋긩궯궲귘궰궼궵궎궢궫갎"
+
+#. ID 123, Page 1, Line 36, Pos (62,19)
+#. ID 126, Page 1, Line 59, Pos (68,19)
+#. ID 127, Page 1, Line 59, Pos (70,19)
+#. ID 128, Page 1, Line 59, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"もう、元には戻らないだろう…。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"귖궎갂뙰궸궼뽣귞궶궋궬귣궎갷갃"
+
+#. ID 123, Page 1, Line 39, Pos (62,19)
+#. ID 126, Page 1, Line 62, Pos (68,19)
+#. ID 127, Page 1, Line 62, Pos (70,19)
+#. ID 128, Page 1, Line 62, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"俺たちはやっぱり鉄くずだったようだ。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"돱궫궭궼귘궯궾귟밪궘궦궬궯궫귝궎궬갃"
+
+#. ID 123, Page 1, Line 45, Pos (62,19)
+#. ID 126, Page 1, Line 68, Pos (68,19)
+#. ID 127, Page 1, Line 68, Pos (70,19)
+#. ID 128, Page 1, Line 68, Pos (72,19)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"…もう、僕たちを消さないよね？"
+msgstr ""
+"\\>��  뎓쁍\n"
+"\n"
+"갷귖궎갂뻦궫궭귩뤑궠궶궋귝궺갎"
+
+#. ID 123, Page 1, Line 51, Pos (62,19)
+#. ID 126, Page 1, Line 74, Pos (68,19)
+#. ID 127, Page 1, Line 74, Pos (70,19)
+#. ID 128, Page 1, Line 74, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"ああ、もちろん約束する。\n"
+"お前も相棒はちゃんと大事にしろよ。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"궇궇갂귖궭귣귪뽵뫆궥귡갃\n"
+"궓멟귖몜�궼궭귗귪궴묈럷궸궢귣귝갃"
+
+#. ID 123, Page 1, Line 59, Pos (62,19)
+#. ID 126, Page 1, Line 82, Pos (68,19)
+#. ID 127, Page 1, Line 82, Pos (70,19)
+#. ID 128, Page 1, Line 82, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"さて、俺の役目は終わった。\n"
+"お前達に会うことはもうないだろう。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"궠궲갂돱궻뽴뽞궼뢎귦궯궫갃\n"
+"궓멟묪궸됵궎궞궴궼귖궎궶궋궬귣궎갃"
+
+#. ID 123, Page 1, Line 62, Pos (62,19)
+#. ID 124, Page 1, Line 60, Pos (64,19)
+#. ID 126, Page 1, Line 85, Pos (68,19)
+#. ID 126, Page 1, Line 153, Pos (68,19)
+#. ID 127, Page 1, Line 85, Pos (70,19)
+#. ID 127, Page 1, Line 153, Pos (70,19)
+#. ID 128, Page 1, Line 85, Pos (72,19)
+#. ID 128, Page 1, Line 153, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[3]……じゃあな、４号。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[3]갷갷궣귗궇궶갂괪뜂갃"
+
+#. ID 124, Page 1, Line 18, Pos (64,19)
+#. ID 126, Page 1, Line 111, Pos (68,19)
+#. ID 127, Page 1, Line 111, Pos (70,19)
+#. ID 128, Page 1, Line 111, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"ああ…今度こそ\n"
+"紛れもなく俺たちの敗北だ。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"궇궇갷뜞뱗궞궩\n"
+"빐귢귖궶궘돱궫궭궻봲뻢궬갃"
+
+#. ID 124, Page 1, Line 30, Pos (64,19)
+#. ID 126, Page 1, Line 123, Pos (68,19)
+#. ID 127, Page 1, Line 123, Pos (70,19)
+#. ID 128, Page 1, Line 123, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"さて、俺の役目は終わった。\n"
+"お前達を消すことはもうないだろう。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"궠궲갂돱궻뽴뽞궼뢎귦궯궫갃\n"
+"궓멟묪귩뤑궥궞궴궼귖궎궶궋궬귣궎갃"
+
+#. ID 124, Page 1, Line 33, Pos (64,19)
+#. ID 126, Page 1, Line 126, Pos (68,19)
+#. ID 127, Page 1, Line 126, Pos (70,19)
+#. ID 128, Page 1, Line 126, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"もう、安心していい。約束する。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"귖궎갂댝륲궢궲궋궋갃뽵뫆궥귡갃"
+
+#. ID 124, Page 1, Line 42, Pos (64,19)
+#. ID 126, Page 1, Line 135, Pos (68,19)
+#. ID 127, Page 1, Line 135, Pos (70,19)
+#. ID 128, Page 1, Line 135, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"…ミラノ、帰ろう。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"갷�깋긩갂딞귣궎갃"
+
+#. ID 124, Page 1, Line 46, Pos (64,19)
+#. ID 126, Page 1, Line 139, Pos (68,19)
+#. ID 127, Page 1, Line 139, Pos (70,19)
+#. ID 128, Page 1, Line 139, Pos (72,19)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"……ドコニ？"
+msgstr ""
+"\\>� \\C[6]�깋긩긇긹\\C[0]\n"
+"\n"
+"갷갷긤긓긦갎"
+
+#. ID 124, Page 1, Line 50, Pos (64,19)
+#. ID 126, Page 1, Line 143, Pos (68,19)
+#. ID 127, Page 1, Line 143, Pos (70,19)
+#. ID 128, Page 1, Line 143, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"さあな？なんならこれから\n"
+"いろんな場所でも見て回ろうか？"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"궠궇궶갎궶귪궶귞궞귢궔귞\n"
+"궋귣귪궶뤾룋궳귖뙥궲됷귣궎궔갎"
+
+#. ID 124, Page 1, Line 55, Pos (64,19)
+#. ID 126, Page 1, Line 148, Pos (68,19)
+#. ID 127, Page 1, Line 148, Pos (70,19)
+#. ID 128, Page 1, Line 148, Pos (72,19)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"ヤッタ！　タノシミ！"
+msgstr ""
+"\\>� \\C[6]�깋긩긇긹\\C[0]\n"
+"\n"
+"깂긞�갏��긩긘�갏"
+
+#. ID 125, Page 1, Line 6, Pos (66,19)
+#. ID 126, Page 1, Line 262, Pos (68,19)
+#. ID 127, Page 1, Line 262, Pos (70,19)
+#. ID 128, Page 1, Line 262, Pos (72,19)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"くっそー！最後の爆発でやられるとは！"
+msgstr ""
+"\\>���럏뜂\n"
+"\n"
+"궘궯궩�갏띍뚣궻뵚뵯궳귘귞귢귡궴궼갏"
+
+#. ID 125, Page 1, Line 10, Pos (66,19)
+#. ID 126, Page 1, Line 268, Pos (68,19)
+#. ID 127, Page 1, Line 268, Pos (70,19)
+#. ID 128, Page 1, Line 268, Pos (72,19)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"…つまりこれは…結局…引きわけ…？"
+msgstr ""
+"\\>��  뎓쁍\n"
+"\n"
+"갷궰귏귟궞귢궼갷뙅떿갷덙궖귦궚갷갎"
+
+#. ID 125, Page 1, Line 16, Pos (66,19)
+#. ID 126, Page 1, Line 274, Pos (68,19)
+#. ID 127, Page 1, Line 274, Pos (70,19)
+#. ID 128, Page 1, Line 274, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"なぜだ！なぜいつも決着が…！"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"궶궨궬갏궶궨궋궰귖뙂뭶궕갷갏"
+
+#. ID 125, Page 1, Line 19, Pos (66,19)
+#. ID 126, Page 1, Line 277, Pos (68,19)
+#. ID 127, Page 1, Line 277, Pos (70,19)
+#. ID 128, Page 1, Line 277, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……だが、俺はもう戦えない。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"갷갷궬궕갂돱궼귖궎먰궑궶궋갃"
+
+#. ID 125, Page 1, Line 22, Pos (66,19)
+#. ID 126, Page 1, Line 280, Pos (68,19)
+#. ID 127, Page 1, Line 280, Pos (70,19)
+#. ID 128, Page 1, Line 280, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[5]……ミラノ……。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[5]갷갷�깋긩갷갷갃"
+
+#. ID 125, Page 1, Line 28, Pos (66,19)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"\\S[5]……。"
+msgstr ""
+"\\>��  뎓쁍\n"
+"\n"
+"\\S[5]갷갷갃"
+
+#. ID 125, Page 1, Line 34, Pos (66,19)
+#. ID 126, Page 1, Line 292, Pos (68,19)
+#. ID 127, Page 1, Line 292, Pos (70,19)
+#. ID 128, Page 1, Line 292, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"…戦えないなら\n"
+"もう決着を付ける事もできない。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"갷먰궑궶궋궶귞\n"
+"귖궎뙂뭶귩븊궚귡럷귖궳궖궶궋갃"
+
+#. ID 125, Page 1, Line 37, Pos (66,19)
+#. ID 126, Page 1, Line 295, Pos (68,19)
+#. ID 127, Page 1, Line 295, Pos (70,19)
+#. ID 128, Page 1, Line 295, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"残念だが、俺はもうだめだ。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"럄봑궬궕갂돱궼귖궎궬귕궬갃"
+
+#. ID 125, Page 1, Line 40, Pos (66,19)
+#. ID 126, Page 1, Line 298, Pos (68,19)
+#. ID 127, Page 1, Line 298, Pos (70,19)
+#. ID 128, Page 1, Line 298, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……俺はここから出ていく。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"갷갷돱궼궞궞궔귞뢯궲궋궘갃"
+
+#. ID 125, Page 1, Line 43, Pos (66,19)
+#. ID 126, Page 1, Line 301, Pos (68,19)
+#. ID 127, Page 1, Line 301, Pos (70,19)
+#. ID 128, Page 1, Line 301, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……じゃあな。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"갷갷궣귗궇궶갃"
+
+#. ID 125, Page 1, Line 51, Pos (66,19)
+#. ID 126, Page 1, Line 309, Pos (68,19)
+#. ID 127, Page 1, Line 309, Pos (70,19)
+#. ID 128, Page 1, Line 309, Pos (72,19)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"えーと、一応勝ったのか…？"
+msgstr ""
+"\\>���럏뜂\n"
+"\n"
+"궑�궴갂덇돒룦궯궫궻궔갷갎"
+
+#. ID 125, Page 1, Line 55, Pos (66,19)
+msgid ""
+"\\>　　  影朗\n"
+"もう戦えないらしいから\n"
+"実質不戦勝になるのかな？"
+msgstr ""
+"\\>��  뎓쁍\n"
+"귖궎먰궑궶궋귞궢궋궔귞\n"
+"렳렲븉먰룦궸궶귡궻궔궶갎"
+
+#. ID 125, Page 1, Line 59, Pos (66,19)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"よくわからんけど、なんだかなー。"
+msgstr ""
+"\\>���럏뜂\n"
+"\n"
+"귝궘귦궔귞귪궚궵갂궶귪궬궔궶�갃"
+
+#. ID 125, Page 1, Line 62, Pos (66,19)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"まいっか！平和は保たれたぜ！！"
+msgstr ""
+"\\>���럏뜂\n"
+"\n"
+"귏궋궯궔갏빟쁝궼뺎궫귢궫궨갏갏"
+
+#. ID 126, Page 1, Line 6, Pos (68,19)
+#. Contains choice at line 2 (3 options)
+#. ID 127, Page 1, Line 6, Pos (70,19)
+#. Contains choice at line 2 (3 options)
+#. ID 128, Page 1, Line 6, Pos (72,19)
+#. Contains choice at line 2 (3 options)
+msgid "戦闘が始まります。準備はよろしいですか？"
+msgstr "먰벉궕럑귏귟귏궥갃�뷈궼귝귣궢궋궳궥궔갎"
+
+#. ID 126, Page 1, Line 7, Pos (68,19)
+#. Choice (3 options, embedded in a message)
+#. ID 127, Page 1, Line 7, Pos (70,19)
+#. Choice (3 options, embedded in a message)
+#. ID 128, Page 1, Line 7, Pos (72,19)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ\n"
+"戦闘をスキップする"
+msgstr ""
+"궼궋\n"
+"궋궋궑\n"
+"먰벉귩긚긌긞긵궥귡"
+
+#. ID 126, Page 1, Line 174, Pos (68,19)
+#. ID 127, Page 1, Line 174, Pos (70,19)
+#. ID 128, Page 1, Line 174, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[5]……ミラノ……？"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[5]갷갷�깋긩갷갷갎"
+
+#. ID 126, Page 1, Line 180, Pos (68,19)
+#. ID 127, Page 1, Line 180, Pos (70,19)
+#. ID 128, Page 1, Line 180, Pos (72,19)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"爆発しちゃったね、もう動かないのかな？"
+msgstr ""
+"\\>��  뎓쁍\n"
+"\n"
+"뵚뵯궢궭귗궯궫궺갂귖궎벍궔궶궋궻궔궶갎"
+
+#. ID 126, Page 1, Line 187, Pos (68,19)
+#. ID 127, Page 1, Line 187, Pos (70,19)
+#. ID 128, Page 1, Line 187, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[2]……お前、なぜそこで諦めた……？"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[2]갷갷궓멟갂궶궨궩궞궳믺귕궫갷갷갎"
+
+#. ID 126, Page 1, Line 190, Pos (68,19)
+#. ID 127, Page 1, Line 190, Pos (70,19)
+#. ID 128, Page 1, Line 190, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[4]…………。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[4]갷갷갷갷갃"
+
+#. ID 126, Page 1, Line 193, Pos (68,19)
+#. ID 127, Page 1, Line 193, Pos (70,19)
+#. ID 128, Page 1, Line 193, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[5]……こうなったら……。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[5]갷갷궞궎궶궯궫귞갷갷갃"
+
+#. ID 126, Page 1, Line 197, Pos (68,19)
+#. ID 127, Page 1, Line 197, Pos (70,19)
+#. ID 128, Page 1, Line 197, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[4]……一騎打ちだ……。　　\\^"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[4]갷갷덇딹뫥궭궬갷갷갃��\\^"
+
+#. ID 126, Page 1, Line 200, Pos (68,19)
+#. ID 127, Page 1, Line 200, Pos (70,19)
+#. ID 128, Page 1, Line 200, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[2]……待ったなしだ……。　　　　\\^"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"\\S[2]갷갷뫲궯궫궶궢궬갷갷갃����\\^"
+
+#. ID 126, Page 1, Line 205, Pos (68,19)
+#. ID 127, Page 1, Line 205, Pos (70,19)
+#. ID 128, Page 1, Line 205, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……死にさらせ！！！！！\\|\\^"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"갷갷�궸궠귞궧갏갏갏갏갏\\|\\^"
+
+#. ID 126, Page 1, Line 224, Pos (68,19)
+#. ID 127, Page 1, Line 224, Pos (70,19)
+#. ID 128, Page 1, Line 224, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ヘッ…　逃げる気か？"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"긶긞갷�벀궛귡딠궔갎"
+
+#. ID 126, Page 1, Line 227, Pos (68,19)
+#. ID 127, Page 1, Line 227, Pos (70,19)
+#. ID 128, Page 1, Line 227, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"まあ…いいだろう、何度でも戦ってやる。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"귏궇갷궋궋궬귣궎갂돺뱗궳귖먰궯궲귘귡갃"
+
+#. ID 126, Page 1, Line 230, Pos (68,19)
+#. ID 127, Page 1, Line 230, Pos (70,19)
+#. ID 128, Page 1, Line 230, Pos (72,19)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"せいぜい準備でもするがいい。"
+msgstr ""
+"\\>� \\C[4]��긏괪뜂\\C[0]\n"
+"\n"
+"궧궋궨궋�뷈궳귖궥귡궕궋궋갃"
+
+#. ID 126, Page 1, Line 236, Pos (68,19)
+#. ID 126, Page 1, Line 330, Pos (68,19)
+#. ID 127, Page 1, Line 236, Pos (70,19)
+#. ID 127, Page 1, Line 330, Pos (70,19)
+#. ID 128, Page 1, Line 236, Pos (72,19)
+#. ID 128, Page 1, Line 330, Pos (72,19)
+msgid ""
+"\n"
+"　　　　　それでは、一旦自室に戻ります。"
+msgstr ""
+"\n"
+"�����궩귢궳궼갂덇뭊렔렭궸뽣귟귏궥갃"
+
+#. ID 126, Page 1, Line 286, Pos (68,19)
+#. ID 127, Page 1, Line 286, Pos (70,19)
+#. ID 128, Page 1, Line 286, Pos (72,19)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"……。"
+msgstr ""
+"\\>��  뎓쁍\n"
+"\n"
+"갷갷갃"
+
+#. ID 130, Page 1, Line 4, Pos (62,33)
+msgid ""
+"\\> 　カラスマン\n"
+"\n"
+"カー！"
+msgstr ""
+"\\>      크로맨\n"
+"\n"
+"까악!"
+
+#. ID 159, Page 1, Line 6, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"ようよう、クロイカだぜ。コイン券って知ってるか？"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"어이, 검은 오징어야. 동전 교환권에 대해 알고 있나?"
+
+#. ID 159, Page 1, Line 9, Pos (29,8)
+#. ID 159, Page 1, Line 231, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"凄い価値があるみたいで復興のために回収してるんだぜ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"높은 가치가 있어서 \n"
+"거리 부흥을 위해 회수하고 있지."
+
+#. ID 159, Page 1, Line 12, Pos (29,8)
+#. ID 159, Page 1, Line 234, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"…だが、それだけじゃ面白くない！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"...하지만, 그렇기만 하면 재미 없겠지!"
+
+#. ID 159, Page 1, Line 15, Pos (29,8)
+#. ID 159, Page 1, Line 237, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"きっと、だーれも持ってきてくれない！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"그렇기만 하면 분명히\n"
+"아무도 가져다 주지 않을테니!"
+
+#. ID 159, Page 1, Line 18, Pos (29,8)
+#. ID 159, Page 1, Line 240, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"だから、ちょっとした遊びができるようにしたぜ！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"그러니, 약간의 유흥 거리를 할 수 있게 만들었지!"
+
+#. ID 159, Page 1, Line 21, Pos (29,8)
+#. ID 159, Page 1, Line 243, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"コイン券一枚につき、抽選ができるんだ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"동전 교환권 한 장에 한 번씩 추첨을 할 수 있게."
+
+#. ID 159, Page 1, Line 24, Pos (29,8)
+#. ID 159, Page 1, Line 246, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"なんとハズレ無し！しかも全部現金で交換してやるぜ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"꽝 없이! 심지어 현금 100%로 교환해 주지."
+
+#. ID 159, Page 1, Line 27, Pos (29,8)
+#. ID 159, Page 1, Line 249, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"確率に関しては、そこの壁の紙を見てくれ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"확률은 저기 벽에 붙어 있는 종이를 보도록."
+
+#. ID 159, Page 1, Line 30, Pos (29,8)
+#. ID 159, Page 1, Line 252, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"ちなみに、持てるお金の上限は999999焔だ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"참고로, 가질 수 있는 돈의 최대값은 999999불."
+
+#. ID 159, Page 1, Line 33, Pos (29,8)
+#. ID 159, Page 1, Line 255, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"それ以上は不思議な力で消滅するから気をつけろよ？"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"이를 넘겨서 가지고 있으려고 하면\n"
+"불가사의한 힘으로 없어져 버리니까 주의하라고?"
+
+#. ID 159, Page 1, Line 36, Pos (29,8)
+#. ID 159, Page 1, Line 258, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"じゃ、よろしくー！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"자, 그럼 잘 부탁한다!"
+
+#. ID 159, Page 1, Line 43, Pos (29,8)
+#. Contains choice at line 2 (3 options)
+msgid "\\>クロイカだぜ。どうした？"
+msgstr "어이, 검은 오징어야. 뭘 할래?"
+
+#. ID 159, Page 1, Line 44, Pos (29,8)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>コイン券で抽選する\n"
+"\\>説明を聞く\n"
+"\\>やめる"
+msgstr ""
+"\\>동전 교환권을 교환한다\n"
+"\\>설명을 듣는다\n"
+"\\>딱히"
+
+#. ID 159, Page 1, Line 53, Pos (29,8)
+#. Contains choice at line 2 (3 options)
+msgid "\\>コイン券で抽選するぜ！　\\C[1]所持数:\\V[148]\\C[0]"
+msgstr "\\>동전 교환권을 교환해주지! \\C[1]남은 갯수:\\V[148]\\C[0]"
+
+#. ID 159, Page 1, Line 54, Pos (29,8)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>使う\n"
+"\\>連続で使う(Xで途中キャンセル)\n"
+"\\>やめる"
+msgstr ""
+"\\>사용한다\n"
+"\\>연속 사용(X키로 중단)\n"
+"\\>그만둔다"
+
+#. ID 159, Page 1, Line 75, Pos (29,8)
+#. ID 159, Page 1, Line 87, Pos (29,8)
+msgid "コイン券がないよ！"
+msgstr "동전 교환권이 없어!"
+
+#. ID 159, Page 1, Line 217, Pos (29,8)
+msgid ""
+"\\$\\>8等:\\V[402]回　／　7等:\\V[403]回　／　6等:\\V[404]回\n"
+"\\>5等:\\V[405]回　／　4等:\\V[406]回　／　3等:\\V[407]回\n"
+"\\>2等:\\V[408]回　／　1等:\\V[409]回　／　0等:\\V[410]回\n"
+"\\>　　　　　　　　　　　　　　　　　　\\C[6]合計:\\V[226]焔"
+msgstr ""
+"\\$\\>8등:\\V[402]회, 7등:\\V[403]회, 6등:\\V[404]회\n"
+"\\>5등:\\V[405]회 4등:\\V[406]회, 3등:\\V[407]회\n"
+"\\>2등:\\V[408]회 1등:\\V[409]회 0등:\\V[410]회\n"
+"\\>\\C[6]총 획득 금액:\\V[226]불"
+
+#. ID 159, Page 1, Line 228, Pos (29,8)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"コイン券って知ってるか？"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"동전 교환권에 대해 알고 있나?"
+
+#. ID 160, Page 1, Line 1, Pos (19,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"01_ジェット（英語: Jet）は、倍速のアーツ。\n"
+"改造することで性能が強化出来る王道の倍速アーツ。"
+msgstr ""
+"01_제트 (Jet)는 배속 변환 기술.\n"
+"개조하면 성능이 강화되는 왕도의 배속 변환 기술."
+
+#. ID 160, Page 1, Line 3, Pos (19,56)
+#. Choice (2 options, embedded in a message)
+#. ID 161, Page 1, Line 3, Pos (21,56)
+#. Choice (2 options, embedded in a message)
+#. ID 162, Page 1, Line 3, Pos (23,56)
+#. Choice (2 options, embedded in a message)
+#. ID 163, Page 1, Line 3, Pos (25,56)
+#. Choice (2 options, embedded in a message)
+#. ID 164, Page 1, Line 3, Pos (27,56)
+#. Choice (2 options, embedded in a message)
+#. ID 165, Page 1, Line 3, Pos (29,56)
+#. Choice (2 options, embedded in a message)
+#. ID 166, Page 1, Line 3, Pos (19,58)
+#. Choice (2 options, embedded in a message)
+#. ID 167, Page 1, Line 3, Pos (21,58)
+#. Choice (2 options, embedded in a message)
+#. ID 168, Page 1, Line 3, Pos (23,58)
+#. Choice (2 options, embedded in a message)
+#. ID 169, Page 1, Line 3, Pos (25,58)
+#. Choice (2 options, embedded in a message)
+#. ID 170, Page 1, Line 3, Pos (27,58)
+#. Choice (2 options, embedded in a message)
+#. ID 171, Page 1, Line 3, Pos (29,58)
+#. Choice (2 options, embedded in a message)
+#. ID 172, Page 1, Line 3, Pos (19,60)
+#. Choice (2 options, embedded in a message)
+#. ID 188, Page 1, Line 3, Pos (21,60)
+#. Choice (2 options, embedded in a message)
+#. ID 189, Page 1, Line 3, Pos (23,60)
+#. Choice (2 options, embedded in a message)
+#. ID 190, Page 1, Line 3, Pos (25,60)
+#. Choice (2 options, embedded in a message)
+#. ID 191, Page 1, Line 3, Pos (27,60)
+#. Choice (2 options, embedded in a message)
+#. ID 192, Page 1, Line 3, Pos (29,60)
+#. Choice (2 options, embedded in a message)
+#. ID 193, Page 1, Line 3, Pos (19,62)
+#. Choice (2 options, embedded in a message)
+#. ID 194, Page 1, Line 3, Pos (21,62)
+#. Choice (2 options, embedded in a message)
+#. ID 195, Page 1, Line 3, Pos (29,62)
+#. Choice (2 options, embedded in a message)
+#. ID 196, Page 1, Line 3, Pos (31,62)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"持っていることにする\n"
+"持っていないことにする"
+msgstr ""
+
+#. ID 161, Page 1, Line 1, Pos (21,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"02_刀（英語: Katana）は、殺傷のアーツ。\n"
+"居合斬りしかできないが、その速度はすさまじい。"
+msgstr ""
+"02_칼 (Sword)는 살상 변환 기술.\n"
+"발도술만 가능하지만, 그 속도는 엄청나다."
+
+#. ID 162, Page 1, Line 1, Pos (23,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"03_ドラム（英: Drum）は、演奏のアーツ。\n"
+"音色を変えるたり、プロドラムでドンドコ楽しめる。"
+msgstr ""
+"03_드럼 (Drum)은 연주 변환 기술.\n"
+"음색을 바꾸거나 Pro_Drum으로 즐길 수도 있다."
+
+#. ID 163, Page 1, Line 1, Pos (25,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"04_白黒（英: 1-Bit）は、停止のアーツ。\n"
+"今までと違い、白黒世界でしか使えないのは匙加減。"
+msgstr ""
+
+#. ID 164, Page 1, Line 1, Pos (27,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"05_デジタル（英: Digital）は、情報のアーツ。\n"
+"バッテリーという悪しき文化を無くし改良された。"
+msgstr ""
+"05_디지털 (Digital)은 정보 변환 기술.\n"
+"배터리라는 나쁜 문화를 제거하여 개량시켰다."
+
+#. ID 165, Page 1, Line 1, Pos (29,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"06_まぼろし（英: Vision）は、消滅のアーツ。\n"
+"実体はあるのか本当に消えてるのかが問題ですよね。"
+msgstr ""
+
+#. ID 166, Page 1, Line 1, Pos (19,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"07_月光（英: Moonlight）は、発光のアーツ。\n"
+"全身がこんなに発光したら視界どうなるんですかね。"
+msgstr ""
+"07_달빛 (Moonlight)는 발광 변환 기술.\n"
+"전신이 이렇게 빛나고 있으면 시야는 어찌딜까요?"
+
+#. ID 167, Page 1, Line 1, Pos (21,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"08_畳シールド（英: Tatami）は、防御のアーツ。\n"
+"機能実装！もうこれでいらない子とは言わせない！"
+msgstr ""
+
+#. ID 168, Page 1, Line 1, Pos (23,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"09_タコ（英: Octopus）は、跳躍のアーツ。\n"
+"各地のショートカット対応で地味に大変だった…。"
+msgstr ""
+"09_문어 (Octopus)는 도약 변환 기술.\n"
+"각 지역의 지름길의 지원으로 인해 좀 힘들었다."
+
+#. ID 169, Page 1, Line 1, Pos (25,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"10_タコ（英: Spear）は、神速のアーツ。\n"
+"全国のヤリファン待望のアーツ昇格！超お騒がせ性能！"
+msgstr ""
+
+#. ID 170, Page 1, Line 1, Pos (27,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"11_イカ（英: Squid）は、遊泳のアーツ。\n"
+"イカはいいぞ。イカはかわいいぞ。世界はイカが生み出した。"
+msgstr ""
+
+#. ID 171, Page 1, Line 1, Pos (29,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"12_0.00 は、初期のアーツ。\n"
+"ちなみに、実際にはそんなバージョンは存在しない。"
+msgstr ""
+"12_0.00은 초기 변환 기술.\n"
+"참고로, 실제로 그런 버전은 존재하지 않아."
+
+#. ID 172, Page 1, Line 1, Pos (19,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"13_音楽プレイヤー（英: Music Player）は、\n"
+"音楽のアーツ。音系アーツが２つとは如何なものか。"
+msgstr ""
+
+#. ID 188, Page 1, Line 1, Pos (21,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"14_天然水（英: Natural Water）は、液体のアーツ。\n"
+"ワケあって今回からはミネラルウォーターではない。"
+msgstr ""
+"14_천연수(Natural Water)는 액체 변환 기술.\n"
+"의미에 있어서 이번에는 미네랄 워터가 아니다."
+
+#. ID 189, Page 1, Line 1, Pos (23,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"15_黒煙（英: Black Smoke）は、汚染のアーツ。\n"
+"降雨アーツに適役がいたけどなんかシャレにならない。"
+msgstr ""
+
+#. ID 190, Page 1, Line 1, Pos (25,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"16_テレビデオ（英: Televideo）は、記録のアーツ。\n"
+"本当はイベントの位置も記憶したかったが無理でしょ。"
+msgstr ""
+
+#. ID 191, Page 1, Line 1, Pos (27,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"17_石化（英: Petrification）は、石像のアーツ。\n"
+"改めて並べると、やけに状態変化系アーツが多くね？"
+msgstr ""
+
+#. ID 192, Page 1, Line 1, Pos (29,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"18_氷結（英: Freezing）は、凍結のアーツ。\n"
+"普通カチコチになるのに平然と歩けてる四号は超人。"
+msgstr ""
+
+#. ID 193, Page 1, Line 1, Pos (19,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"19_　　　 は、　　のアーツ。\\C[3]（Xキーで続きの文章）\n"
+"\\C[0]きっと『横歩き』って呼ばれる運命なんだろうな…。"
+msgstr ""
+"19_  은   변환 기술.\\C[3](X키로 이어지는 문장)\n"
+"\\C[0]분명 \"옆으로 걷기\"라고 불릴 운명이었겠지."
+
+#. ID 193, Page 1, Line 14, Pos (19,62)
+msgid ""
+"『ｾﾟヘぉﾇﾞす！』と呼ばれて欲しい思いは身勝手か。\n"
+"名前を呼んではいけない『あのアーツ』でもいいね。"
+msgstr ""
+"\"(편집됨)\"이라고 불렸으면 하는 마음은\n"
+"내 멋대로 정한 것인가.\n"
+"이름을 언급해서는 안 되는 그 변환 기술이라고\n"
+"불렀으면 좋겠다."
+
+#. ID 194, Page 1, Line 1, Pos (21,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"20_御面（英: Noh-Mask）は、変化のアーツ。\n"
+"昔とは比べ物にならないほどドットが良くなった。"
+msgstr ""
+
+#. ID 195, Page 1, Line 1, Pos (29,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"24_影（英: Shadow）は、影朗のアーツ。\n"
+"今回影界以外で一切使えないのは実は仕様です。"
+msgstr ""
+
+#. ID 196, Page 1, Line 1, Pos (31,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"閉じる（英: Quit）は、強制終了の\\C[1]『権限』\\C[0]。\n"
+"\\C[2]アーツではない\\C[0]ので、実は取らなくてもクリア可能。"
+msgstr ""
+
+#. ID 197, Page 1, Line 1, Pos (33,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"ｸｲｯｸｱｰﾂﾁｪﾝｼﾞ（英: Quick Arts Changer、略: QuAC）\n"
+"は、タイムアタックに最適な機能かもしれないです。"
+msgstr ""
+"QUICK ARTS CHANGER(QuAC)는\n"
+"스피드런에 최적인 기능일 수도 있습니다."
+
+#. ID 197, Page 1, Line 3, Pos (33,62)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"有効にする\n"
+"無効にする"
+msgstr ""
+"적용한다\n"
+"적용하지 않는다"
+
+#. ID 201, Page 1, Line 1, Pos (23,62)
+msgid ""
+"21_UNKNOWN は、未知のアーツ。\n"
+"今後、実装予定のアーツが３つあります。"
+msgstr ""
+"21_UNKNOWN은 미지의 변환 기술.\n"
+"향후 구현 예정인 변환 기술이 3개 정도 있어요."
+
+#. ID 202, Page 1, Line 1, Pos (25,62)
+msgid ""
+"22_UNKNOWN は、未知のアーツ。\n"
+"でも、中覗いたら多分わかっちゃうからやめてね。"
+msgstr ""
+"22_UNKNOWN은 미지의 변환 기술.\n"
+"그래도 게임을 뜯어보면 아마 알 수 있을테니\n"
+"그러진 말아줘."
+
+#. ID 203, Page 1, Line 1, Pos (27,62)
+msgid ""
+"23_UNKNOWN は、未知のアーツ。\n"
+"グラフィックも既にあるけど…まあ、自己責任で…。"
+msgstr ""
+"23_UNKNOWN은 미지의 변환 기술.\n"
+"그래픽도 있고... 뭐, 뜯어 보는 건\n"
+"본인 책임인 걸로..."
+
+#. ID 204, Page 1, Line 1, Pos (31,60)
+msgid ""
+"鉱石（英: Ores）は、かつての悪しき収集要素です。\n"
+"もちろん、実装予定ですし匙加減ちゃんと考えます。"
+msgstr ""
+"광석(Ore)은 과거에 있던 안 좋은 수집 요소.\n"
+"물론 구현 예정이고 침착히 잘 생각해보겠습니다."
+
+#. ID 205, Page 1, Line 1, Pos (31,58)
+#. Contains choice at line 2 (3 options)
+msgid "βで取れるアーツを全て取得します。"
+msgstr "베타판에서 얻을 수 있는 모든 변환 기술 획득."
+
+#. ID 205, Page 1, Line 2, Pos (31,58)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"持っていることにする\n"
+"御面以外持っていることにする\n"
+"持っていないことにする"
+msgstr ""
+"가지고 있을래\n"
+"가면을 제외하고 가지고 있을래\n"
+"가지고 있지 않을래"
+
+#. ID 207, Page 1, Line 1, Pos (31,56)
+#. Contains choice at line 2 (3 options)
+msgid "αで取れるアーツを全て取得します。"
+msgstr "알파판에서 얻을 수 있는 모든 변환 기술을 획득."
+
+#. ID 207, Page 1, Line 2, Pos (31,56)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"持っていることにする\n"
+"影以外持っていることにする\n"
+"持っていないことにする"
+msgstr ""
+"가지고 있을래\n"
+"그림자 빼고 가지고 있을래\n"
+"가지고 있지 않을래"
+
+#. ID 208, Page 1, Line 1, Pos (5,8)
+#. Contains choice at line 2 (2 options)
+#. ID 208, Page 2, Line 1, Pos (5,8)
+#. Contains choice at line 2 (2 options)
+msgid "僕はデバッグ担当のロッカ君だよ！"
+msgstr "나는 디버그 담당 육각맨이야!"
+
+#. ID 208, Page 1, Line 2, Pos (5,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"β版にする\n"
+"ドリームパーク最深部に行く"
+msgstr ""
+"베타판으로 변경\n"
+"드림파크 최심부로 ㄱ"
+
+#. ID 208, Page 1, Line 5, Pos (5,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"β版にするんだね！\n"
+"手数料として１００焔いただくよ！"
+msgstr ""
+"베타판으로 바꾸고 싶구나!\n"
+"수수료로 100불을 받고 있어!"
+
+#. ID 208, Page 1, Line 7, Pos (5,8)
+#. Choice (2 options, embedded in a message)
+#. ID 208, Page 1, Line 44, Pos (5,8)
+#. Choice (2 options, embedded in a message)
+#. ID 208, Page 2, Line 43, Pos (5,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"は？"
+msgstr ""
+"네\n"
+"뭐?"
+
+#. ID 208, Page 1, Line 13, Pos (5,8)
+#. ID 208, Page 1, Line 50, Pos (5,8)
+#. ID 208, Page 2, Line 13, Pos (5,8)
+#. ID 208, Page 2, Line 49, Pos (5,8)
+msgid "\\$\\|\\^"
+msgstr "\\$\\|\\^"
+
+#. ID 208, Page 1, Line 23, Pos (5,8)
+#. ID 208, Page 1, Line 57, Pos (5,8)
+#. ID 208, Page 2, Line 18, Pos (5,8)
+#. ID 208, Page 2, Line 56, Pos (5,8)
+msgid ""
+"\n"
+"　お　か　ね　た　り　な　い　ね　\n"
+"　　　　お　と　と　い　き　や　が　れ"
+msgstr ""
+"\n"
+"돈 이  없 잖 아\n"
+"  잘  가 고"
+
+#. ID 208, Page 1, Line 30, Pos (5,8)
+msgid "これも仕事だもん！お金くらいいただくよ！"
+msgstr "이런 것도 일이니까 돈 정도는 받을 수 있잖아!"
+
+#. ID 208, Page 1, Line 37, Pos (5,8)
+msgid "既にβ版だよ！"
+msgstr "이미 베타판인 걸!"
+
+#. ID 208, Page 1, Line 42, Pos (5,8)
+#. Contains choice at line 3 (2 options)
+#. ID 208, Page 2, Line 41, Pos (5,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"自慢のドリームパークに飛ばしてほしいんだね！\n"
+"手数料として５００焔いただくよ！"
+msgstr ""
+"자랑스러운 드림파크로 보내줬으면 하는 것이구나!\n"
+"수수료로 500불을 받고 있어!"
+
+#. ID 208, Page 1, Line 64, Pos (5,8)
+#. ID 208, Page 2, Line 63, Pos (5,8)
+msgid ""
+"これも仕事だもん！お金くらいいただくよ！\n"
+"というかほとんど電車代だよ！"
+msgstr ""
+"이런 것도 일이니까 돈 정도는 받을 수 있잖아!\n"
+"그건 그렇고, 이건 거의 전철값이니까!"
+
+#. ID 208, Page 2, Line 2, Pos (5,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"全てのアーツを入手する\n"
+"ドリームパーク最深部に行く"
+msgstr ""
+"모든 변환 기술 습득\n"
+"드림 파크 최심부로 ㄱ"
+
+#. ID 208, Page 2, Line 5, Pos (5,8)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"現地点で入手できるアーツ全てがほしいんだね！\n"
+"手数料として１０００焔いただくよ！"
+msgstr ""
+"현 시점에서 얻을 수 있는 모든 변환 기술을\n"
+"얻고 싶은 것 같네! 수수료로 1000불!"
+
+#. ID 208, Page 2, Line 7, Pos (5,8)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"高くね？"
+msgstr ""
+"네\n"
+"비싸잖아?"
+
+#. ID 208, Page 2, Line 25, Pos (5,8)
+msgid "真っ当な価格だよ！いや、マジで！"
+msgstr "이정도는 적당한 가격이잖아? 아니, 진심으로!"
+
+#. ID 208, Page 2, Line 26, Pos (5,8)
+msgid ""
+"実際にやってみるとわかるけど\n"
+"１０００焔ぐらいかかるんだよ！"
+msgstr ""
+"실제로 해보면 알겠지만,\n"
+"1000불 정도의 가치가 있는 거야!"
+
+#. ID 208, Page 2, Line 28, Pos (5,8)
+msgid ""
+"下手したらもっとかかるかもしれないし。\n"
+"これ、僕にしたら相当良心的な値段だよ？"
+msgstr ""
+"잘못하면 더 많은 비용이 필요할 수도 있고.\n"
+"내가 보기엔 이정도면 양심 있는 가격 아닌가?"
+
+#. ID 208, Page 2, Line 36, Pos (5,8)
+msgid "既に全部のアーツを持ってるよ！"
+msgstr "이미 모든 변환 기술을 전부 얻었잖아!"
+
+#. ID 210, Page 1, Line 1, Pos (44,22)
+msgid ""
+"特定の条件下のためだけに用意したから\n"
+"基本的に使わないでね。"
+msgstr ""
+"특정 조건을 위해서 특별히 준비한 것이니\n"
+"기본적으로는 사용하지 말도록"
+
+#. ID 210, Page 1, Line 3, Pos (44,22)
+#. Contains choice at line 2 (2 options)
+msgid "APをデフォルト(96)にするよ。"
+msgstr "AP 기본 수치를 96으로 만들어 줄게."
+
+#. ID 210, Page 1, Line 4, Pos (44,22)
+#. Choice (2 options, embedded in a message)
+#. ID 213, Page 1, Line 2, Pos (38,22)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"する\n"
+"やめる"
+msgstr ""
+
+#. ID 213, Page 1, Line 1, Pos (38,22)
+#. Contains choice at line 2 (2 options)
+msgid "四号を脳筋にするよ。"
+msgstr "4호를 근육뇌로 만들어 줄게."
+
+#. ID 214, Page 1, Line 1, Pos (38,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"アルプ水：HP50回復\n"
+"【ｱｲﾃﾑ】ヨーロッパの水ではない。"
+msgstr ""
+"알프수:     HP50회복.\n"
+"[아이템]유럽에 있는 그'물'이 아니다."
+
+#. ID 215, Page 1, Line 1, Pos (40,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"選ばれしお茶：AP16回復\n"
+"【ｱｲﾃﾑ】誰もが選ぶ伝説のお茶。"
+msgstr ""
+"선택받은 차:       AP16회복.\n"
+"[아이템]모두가 강추하는 전설의 차."
+
+#. ID 216, Page 1, Line 1, Pos (42,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"翠玉山：HP25%回復\n"
+"【ｱｲﾃﾑ】牛乳100%の缶コーヒー。"
+msgstr ""
+"에메랄드 마운틴:        HP25%회복.\n"
+"[아이템]우유 100% 함유된 캔커피."
+
+#. ID 217, Page 1, Line 1, Pos (44,62)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"今日の紅茶：AP25%回復\n"
+"【ｱｲﾃﾑ】ペットボトル紅茶の王道。"
+msgstr ""
+"오늘의 홍차:             AP25%회복.\n"
+"[아이템]패트병 홍차의 지존."
+
+#. ID 218, Page 1, Line 1, Pos (38,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"枯山水：HP50回復\n"
+"【ｱｲﾃﾑ】山を枯らすほど美味しい天然水"
+msgstr ""
+"고산수:   HP50회복.\n"
+"[아이템]하나 먹다 산이 말라도 모를맛."
+
+#. ID 219, Page 1, Line 1, Pos (40,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"月見茶：AP24回復\n"
+"【ｱｲﾃﾑ】月見によく合う美味しいお茶"
+msgstr ""
+"달구경차:  AP24회복.\n"
+"[아이템]달과 잘 어울려져 맛있어지는 차."
+
+#. ID 220, Page 1, Line 1, Pos (42,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"サニーマウンテン：HP100回復\n"
+"【ｱｲﾃﾑ】飲みやすくて美味しいコーヒー"
+msgstr ""
+"서니 마운틴:   HP100회복.\n"
+"[아이템]목에 잘 넘어가서 맛있는 커피."
+
+#. ID 221, Page 1, Line 1, Pos (44,60)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"星の紅茶：AP48回復\n"
+"【ｱｲﾃﾑ】贅沢で深みが凄い美味しい紅茶"
+msgstr ""
+"별의 홍차:   AP48회복\n"
+"[아이템]비싸고 풍미가 깊은 맛있는 홍차."
+
+#. ID 222, Page 1, Line 1, Pos (38,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"かたすぎパン(5枚入)：AP16回復\n"
+"【ｱｲﾃﾑ】決心して食せ、歯を失うぞ。"
+msgstr ""
+"너무 단단한 빵(5개):  AP16회복.\n"
+"[아이템]각오하고 먹어라. 강냉이 털린다."
+
+#. ID 223, Page 1, Line 1, Pos (38,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"息還りの秘薬\n"
+"【ｱｲﾃﾑ】瀕死状態から生き返る事ができる不思議な秘薬"
+msgstr ""
+"생기가 돌아오는 비약\n"
+"[아이템]빈사상태를 회복해주는 불가사의한 비약."
+
+#. ID 224, Page 1, Line 1, Pos (40,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"カゲヂル：HP全回復\n"
+"【ｱｲﾃﾑ】影100%ｼﾞｭｰｽ！人が飲むと死にます。"
+msgstr ""
+"그림자차: HP풀회복\n"
+"[아이템]그림자100%함유!사람이 마시면 사망 "
+
+#. ID 225, Page 1, Line 1, Pos (42,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"陀Ｑ龍茶：HP&AP25%回復\n"
+"【ｱｲﾃﾑ】クロイカたちが愛するお茶。"
+msgstr ""
+"다크룡차:       HP&AP25%회복\n"
+"[아이템]흑오징어가 좋아하는 차."
+
+#. ID 226, Page 1, Line 1, Pos (38,54)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"スーパー漢方：AP上限+48\n"
+"【ｱｲﾃﾑ】GIDA兄弟特製のすごい漢方"
+msgstr ""
+"슈퍼 한약: 최대 AP +48\n"
+"[아이템]GIDA 형제가 만든 굉장한 한약"
+
+#. ID 227, Page 1, Line 1, Pos (40,54)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"ハイパー漢方：AP上限+64\n"
+"【ｱｲﾃﾑ】GIDA兄弟特製のものすごい漢方"
+msgstr ""
+"하이퍼 한약: 최대 AP +64\n"
+"[아이템]GIDA형제의 쩌는 특제 한약."
+
+#. ID 228, Page 1, Line 1, Pos (42,54)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"陀Ｑ漢方：AP上限+16\n"
+"【ｱｲﾃﾑ】クロイカたちが恐れる漢方。"
+msgstr ""
+"다크한약:    AP최대치+16\n"
+"[아이템]흑오징어가 무서워하는 한약."
+
+#. ID 229, Page 1, Line 1, Pos (40,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"10秒マックス：HP75%回復\n"
+"【ｱｲﾃﾑ】その10秒が命取りだ。"
+msgstr ""
+"10초 맥스:   HP75%회복\n"
+"[아이템]'그 10초'동안이 문제라 그렇지."
+
+#. ID 230, Page 1, Line 1, Pos (42,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"栄養ブロック：AP50%回復\n"
+"【ｱｲﾃﾑ】栄養たっぷり！食べ過ぎ注意。"
+msgstr ""
+"영양 블록: AP 50% 회복\n"
+"[아이템]영양이 한 가득! 과식에 주의할 것."
+
+#. ID 231, Page 1, Line 1, Pos (44,58)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"戦闘食Ｘ：全員HP全回復\n"
+"【ｱｲﾃﾑ】戦う者の食糧セット(3人分)"
+msgstr ""
+"전투식-X:  모든 동료 HP75%회복\n"
+"[아이템]전투 식량 세트(3인분)"
+
+#. ID 232, Page 1, Line 1, Pos (44,54)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"桃源杏仁豆腐：防御力+50\n"
+"【ｱｲﾃﾑ】桃源郷が見える美味しさ。"
+msgstr ""
+"도원 행인두부          방어력+50\n"
+"[아이템]무릉도원이 느껴지는 맛."
+
+#. ID 233, Page 1, Line 1, Pos (44,56)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"B.M.ゲソポテト：HP全回復\n"
+"\"ブルーをまとうゲソポテト\"らしい。"
+msgstr ""
+"B.C. 오징어감자       HP&AP전부 회복\n"
+"\"블루를 얹은 오징어감자\"같다."
+

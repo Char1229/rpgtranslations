@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 13, Page 1, Line 4, Pos (9,66)
+msgid ""
+"\\>\n"
+"\\>　　　　この壁に描かれた記号は雪国の言葉で\n"
+"\\>　　『水』を意味する記号に棒を付け足したもので\n"
+"\\>　　　　『潜れる』という意味を表します。"
+msgstr ""
+"\\>\n"
+"\\> <여기 있는 벽에 그려진 기호는 설국 세계 언어로,\n"
+"\\>     \"물\"을 뜻하는 기호와 막대기가 결합하여\n"
+"\\>       \"잠수하다\"라는 뜻을 담고 있습니다.>"
+

@@ -1,0 +1,1400 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 1
+msgid ""
+"― 怨霊Ａ ―\n"
+"主様には会わせないぞ！"
+msgstr ""
+"-Vindictive Spirit A-\n"
+"I won't let you facing our master!"
+
+#. ID 4, Page 1, Line 3
+msgid ""
+"― 怨霊Ｂ ―\n"
+"主様は黒幕なんかじゃないぞ！"
+msgstr ""
+"-Vindictive Spirit B-\n"
+"Secret agitation is the last thing \n"
+"our master's do!"
+
+#. ID 4, Page 1, Line 5
+msgid ""
+"― 怨霊Ｃ ―\n"
+"武器なんて捨ててかかってこい！"
+msgstr ""
+"-Vindictive Spirit C-\n"
+"Drop your any weapon and fight!"
+
+#. ID 4, Page 1, Line 8
+msgid "怨霊達のツクモアタック！"
+msgstr "Vindictive Spirit's False Swipe attack!"
+
+#. ID 4, Page 1, Line 10
+msgid "四号達の武器が一時的に使えなくなった！"
+msgstr ""
+"Yongou and his companions were disabled\n"
+"for equipping any weaponry!"
+
+#. ID 12, Page 1, Line 3
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"始まりじゃぁぁぁ！！！"
+msgstr ""
+
+#. ID 12, Page 1, Line 18
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"真の火焔少年よ！その実力、見せてもらおうぞ！"
+msgstr ""
+
+#. ID 12, Page 4, Line 13
+#. ID 12, Page 5, Line 13
+msgid ""
+"- 御面の主 -\n"
+"\n"
+"ワシの手は翼があるかぎり蘇るぞい…！"
+msgstr ""
+
+#. ID 12, Page 4, Line 34
+#. ID 12, Page 5, Line 34
+#. ID 12, Page 6, Line 7
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"まだまだじゃ！"
+msgstr ""
+
+#. ID 12, Page 4, Line 37
+#. ID 12, Page 5, Line 37
+#. ID 12, Page 6, Line 10
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"これこそ、ワシの真の力じゃーーー！！"
+msgstr ""
+
+#. ID 12, Page 4, Line 66
+#. ID 12, Page 5, Line 66
+#. ID 12, Page 6, Line 35
+msgid ""
+"- 御面の主 -\n"
+"\n"
+"どうじゃ！このワシに勝てるかな…？"
+msgstr ""
+
+#. ID 12, Page 6, Line 38
+msgid ""
+"- 御面の主 -\n"
+"\n"
+"ワシの偉大な力、神通力で勝負じゃ…！"
+msgstr ""
+
+#. ID 12, Page 7, Line 16
+msgid ""
+"\\>打杖は力をためている・・・\\<\\|\n"
+"\n"
+"\\>目に見えない強力な攻撃に備えよ！\\<\\|"
+msgstr ""
+
+#. ID 12, Page 12, Line 2
+#. ID 12, Page 12, Line 9
+#. ID 14, Page 11, Line 2
+#. ID 14, Page 11, Line 16
+#. ID 15, Page 3, Line 2
+#. ID 15, Page 3, Line 16
+#. ID 16, Page 3, Line 2
+#. ID 16, Page 3, Line 16
+#. ID 17, Page 3, Line 2
+#. ID 17, Page 3, Line 16
+msgid "\\>黒い砂嵐が吹き荒れている！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 12, Page 12, Line 18
+#. ID 14, Page 11, Line 25
+#. ID 15, Page 3, Line 25
+#. ID 16, Page 3, Line 25
+#. ID 17, Page 3, Line 25
+msgid "\\>黒い砂嵐は消え去った…\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 12, Page 15, Line 6
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"\\S[5]お主…なかなかやるのう…!\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 13, Page 1, Line 1
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"火焔少年よ！これが本当の最後の戦いだ！"
+msgstr ""
+
+#. ID 13, Page 1, Line 4
+#. ID 14, Page 1, Line 7
+#. ID 15, Page 1, Line 7
+#. ID 16, Page 1, Line 7
+#. ID 17, Page 1, Line 7
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"だが、今日は以前のようにはいかないぞ！"
+msgstr ""
+
+#. ID 13, Page 1, Line 7
+msgid ""
+"\\>- 四号 -\n"
+"\n"
+"おうよ！なんだか知らないがかかってこい！"
+msgstr ""
+
+#. ID 13, Page 1, Line 94
+#. ID 14, Page 1, Line 97
+#. ID 15, Page 1, Line 97
+#. ID 16, Page 1, Line 97
+#. ID 17, Page 1, Line 97
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"バリアーーー！！！"
+msgstr ""
+
+#. ID 13, Page 1, Line 100
+#. ID 14, Page 1, Line 103
+#. ID 15, Page 1, Line 103
+#. ID 16, Page 1, Line 103
+#. ID 17, Page 1, Line 103
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…よし！これでわたしには何も効かないぞ！"
+msgstr ""
+
+#. ID 13, Page 1, Line 103
+#. ID 14, Page 1, Line 106
+#. ID 15, Page 1, Line 106
+#. ID 16, Page 1, Line 106
+#. ID 17, Page 1, Line 106
+msgid ""
+"\\>- 四号 -\n"
+"\n"
+"バリア～～～～！？！？！？"
+msgstr ""
+
+#. ID 13, Page 1, Line 106
+#. ID 13, Page 2, Line 30
+#. ID 14, Page 1, Line 109
+#. ID 14, Page 2, Line 30
+#. ID 15, Page 1, Line 109
+#. ID 16, Page 1, Line 109
+#. ID 17, Page 1, Line 109
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"いざ、覚悟ーッ！"
+msgstr ""
+
+#. ID 13, Page 2, Line 5
+#. ID 14, Page 2, Line 5
+#. ID 15, Page 2, Line 5
+#. ID 16, Page 2, Line 5
+#. ID 17, Page 2, Line 5
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"なに…！わたしのバリアが…！！"
+msgstr ""
+
+#. ID 13, Page 2, Line 8
+#. ID 14, Page 2, Line 8
+#. ID 15, Page 2, Line 8
+#. ID 16, Page 2, Line 8
+#. ID 17, Page 2, Line 8
+msgid ""
+"\\>- 四号 -\n"
+"\n"
+"この攻撃はバリアが破れます～～～ｗｗｗｗ"
+msgstr ""
+
+#. ID 13, Page 2, Line 11
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"（４号ってやっぱりうざい所あるんだな…）"
+msgstr ""
+
+#. ID 13, Page 2, Line 14
+#. ID 14, Page 2, Line 14
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならば奥の手だ！スーパーバリアー！"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·¯¸é ÃÖÈÄÀÇ ¼ö´ÜÀÌ´Ù! ½´ÆÛ ¹è¸®¾î!"
+
+#. ID 13, Page 2, Line 18
+#. ID 14, Page 2, Line 18
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"はっはっは！これでわたしには何も効かんぞ！"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"Å©ÇÏÇÏ! ÀÌÁ¦ ³ª¿¡°Ô ´ê´Â ÀÏÀº ¾ø´Ù!"
+
+#. ID 13, Page 2, Line 21
+#. ID 14, Page 2, Line 21
+msgid ""
+"\\>- 四号 -\n"
+"\n"
+"スーパーバリア～～～～！？！？！？"
+msgstr ""
+"\\>- 4È£ -\n"
+"\n"
+"½´ÆÛ ¹è¸®¾î¾î¾î¾î¾î¾î?!?!?!"
+
+#. ID 13, Page 2, Line 24
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"今からわたしの忠実なる部下と戦ってもらうぞ！"
+msgstr ""
+
+#. ID 13, Page 2, Line 27
+#. ID 14, Page 2, Line 27
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"何！？部下じゃと！？お主いつの間に…！"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÀÌÁ¦ ³» Ãæ½ÇÇÑ ºÎÇÏµé°ú ½Î¿öº¸°Å¶ó!"
+
+#. ID 13, Page 3, Line 1
+#. ID 14, Page 10, Line 4
+msgid ""
+"\\>- 四号 -\n"
+"\n"
+"なーんだ、大したこと無いな！"
+msgstr ""
+"\\>- 4È£ -\n"
+"\n"
+"¹¹¾ß, º°°Å ¾Æ´ÏÀÝ¾Æ!"
+
+#. ID 13, Page 3, Line 91
+#. ID 14, Page 10, Line 101
+#. ID 15, Page 2, Line 102
+#. ID 16, Page 2, Line 102
+#. ID 17, Page 2, Line 102
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならば仕方ない、もう手加減はせんぞ！"
+msgstr ""
+
+#. ID 14, Page 1, Line 4
+#. ID 15, Page 1, Line 4
+#. ID 16, Page 1, Line 4
+#. ID 17, Page 1, Line 4
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"火焔少年よ！これが本当に最後の戦いだ！"
+msgstr ""
+
+#. ID 14, Page 1, Line 10
+#. ID 15, Page 1, Line 10
+#. ID 16, Page 1, Line 10
+#. ID 17, Page 1, Line 10
+msgid ""
+"\\>- 四号 -\n"
+"\n"
+"おうよ！なんだか知らないが、かかってこい！"
+msgstr ""
+
+#. ID 14, Page 2, Line 11
+#. ID 15, Page 2, Line 11
+#. ID 16, Page 2, Line 11
+#. ID 17, Page 2, Line 11
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"（４号ってやっぱりウザい所あるんだな…）"
+msgstr ""
+
+#. ID 14, Page 2, Line 24
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"代わりにわたしの忠実なる部下と戦ってもらうぞ！"
+msgstr ""
+
+#. ID 14, Page 3, Line 5
+msgid ""
+"\\>うぃとる「いけ！怨霊！」\\.\\.\\.\n"
+"怨霊があらわれた！\\.\\.\\.\\^"
+msgstr ""
+"\\>À§Åä·ç: °¡¶ó! ¿ø·ÉÀÌ¿©! \\.\\.\\.\n"
+"¿ø·ÉÀÌ ³­ÀÔÇß´Ù!\\.\\.\\.\\^"
+
+#. ID 14, Page 3, Line 14
+msgid ""
+"\\>うぃとる「いけ！ダーク唐傘！」\\.\\.\\.\n"
+"ダーク唐傘があらわれた！\\.\\.\\.\\^"
+msgstr ""
+"\\>À§Åä·ç: °¡¶ó! ´ÙÅ© Áö¿ì»êÀÌ¿©! \\.\\.\\.\n"
+"´ÙÅ© Áö¿ì»êÀÌ ³­ÀÔÇß´Ù!\\.\\.\\.\\^"
+
+#. ID 14, Page 3, Line 22
+msgid ""
+"\\>うぃとる「いけ！バケバケ！」\\.\\.\\.\n"
+"バケバケがあらわれた！\\.\\.\\.\\^"
+msgstr ""
+"\\>À§Åä·ç: °¡¶ó! ¿ä±«±î±â¿©! \\.\\.\\.\n"
+"¿ä±«±î±â°¡ ³­ÀÔÇß´Ù!\\.\\.\\.\\^"
+
+#. ID 14, Page 3, Line 30
+msgid ""
+"\\>うぃとる「いけ！ブラックレイ！」\\.\\.\\.\n"
+"ブラックレイがあらわれた！\\.\\.\\.\\^"
+msgstr ""
+"\\>À§Åä·ç: °¡¶ó! ºí·¢ ·¹ÀÌ¿©! \\.\\.\\.\n"
+"ºí·¢ ·¹ÀÌ°¡ ³­ÀÔÇß´Ù!\\.\\.\\.\\^"
+
+#. ID 14, Page 3, Line 38
+msgid ""
+"\\>うぃとる「いけ！ビッグ悪マン！」\\.\\.\\.\n"
+"ビッグ悪マンがあらわれた！\\.\\.\\.\\^"
+msgstr ""
+"\\>À§Åä·ç: °¡¶ó! ºò ¾Ç ¸ÇÀÌ¿©! \\.\\.\\.\n"
+"ºò ¾Ç ¸ÇÀÌ ³­ÀÔÇß´Ù!\\.\\.\\.\\^"
+
+#. ID 14, Page 4, Line 19
+msgid ""
+"\\>ビッグ悪マンは力をためている・・・\\<\\|\n"
+"\n"
+"\\>強力な攻撃に備えよ！\\<\\|"
+msgstr ""
+"\\>ºò ¾Ç ¸ÇÀº ÈûÀ» ¸ðÀ¸°í ÀÖ´Ù...\\<\\|\n"
+"\n"
+"\\>°­·ÂÇÑ ÀÏ°Ý¿¡ ´ëºñ!\\<\\|"
+
+#. ID 14, Page 5, Line 9
+msgid ""
+"\\>- 怨霊 -\n"
+"\n"
+"一時撤退だー！"
+msgstr ""
+"\\>- ¿ø·É -\n"
+"\n"
+"¿ì¼± ¹°·¯°¡°Ú´Ù!"
+
+#. ID 14, Page 6, Line 9
+msgid ""
+"\\>- ダーク唐傘 -\n"
+"\n"
+"流石に逃げるぜー！ひどいぜ作者ー！"
+msgstr ""
+"\\>- ´ÙÅ© Áö¿ì»ê -\n"
+"\n"
+"¿ª½Ã µµ¸Á°¡ÀÚ! ³Ê¹«ÇÑ °Å ¾Æ´Ï³Ä°í, Á¦ÀÛÀÚ¾ß!!"
+
+#. ID 14, Page 7, Line 9
+msgid ""
+"\\>- バケバケ -\n"
+"\n"
+"つよすぎるよ～無理～～！"
+msgstr ""
+"\\>- ¿ä±«±î±â -\n"
+"\n"
+"³Ê¹« ½ØÀÝ¾Æ~ ¹«¸®¾ß~~!"
+
+#. ID 14, Page 8, Line 9
+msgid ""
+"\\>- ブラックレイ -\n"
+"\n"
+"こりゃァ～勝ち目がねェな！"
+msgstr ""
+"\\>- ºí·¢ ·¹ÀÌ -\n"
+"\n"
+"ÀÌºÁ~ ÀÌ±æ ¸®°¡ ¾øÀÝ¾Æ!"
+
+#. ID 14, Page 9, Line 9
+msgid ""
+"\\>- ビッグ悪マン -\n"
+"\n"
+"私は負けを確信します。私は離脱します。"
+msgstr ""
+"\\>- ºò ¾Ç ¸Ç -\n"
+"\n"
+"Áú °ÍÀÌ È®½Ç½Ã µË´Ï´Ù.\n"
+"ÀüÅõ¿¡¼­ ÀÌÅ»ÇÏ°Ú½À´Ï´Ù."
+
+#. ID 14, Page 10, Line 7
+msgid ""
+"\\>- 御面の主 -\n"
+"\n"
+"ただの悪霊じゃ。恐れるに足りんわい！"
+msgstr ""
+"\\>- °¡¸éÀÇ ÁÖÀÎ -\n"
+"\n"
+"±×³É ¾Ç·ÉÀÌÀÝ¾Æ. ¹«¼­¿ï °Ç ¾øÁö!"
+
+#. ID 14, Page 10, Line 98
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"そうか…。実力は確かのようだな！"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·±°¡... ½Ç·ÂÀº È®½ÇÇÏ³ª º¸±º!"
+
+#. ID 14, Page 12, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+msgid "どのBGMに変更しますか？"
+msgstr ""
+
+#. ID 14, Page 12, Line 3
+#. Choice (3 options, embedded in a message)
+msgid ""
+"バリアの時のBGM\n"
+"スーパーバリアの時のBGM\n"
+"火焔の太陽.mid"
+msgstr ""
+
+#. ID 14, Page 12, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"本気モードのBGM\n"
+"スーパーバリアの時のBGM\n"
+"火焔の太陽.mid"
+msgstr ""
+
+#. ID 14, Page 12, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+msgid ""
+"本気モードのBGM\n"
+"バリアの時のBGM\n"
+"火焔の太陽.mid"
+msgstr ""
+"¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"½´ÆÛ ¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"È­¿°ÀÇ ÅÂ¾ç.mid"
+
+#. ID 14, Page 12, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"本気モードのBGM\n"
+"バリアの時のBGM\n"
+"スーパーバリアの時のBGM"
+msgstr ""
+
+#. ID 14, Page 14, Line 5
+#. ID 15, Page 6, Line 5
+#. ID 16, Page 6, Line 13
+#. ID 17, Page 6, Line 6
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"早速だが、わたしの番だ！"
+msgstr ""
+
+#. ID 14, Page 14, Line 8
+#. ID 14, Page 14, Line 11
+#. ID 15, Page 6, Line 8
+#. ID 16, Page 6, Line 16
+#. ID 17, Page 6, Line 9
+msgid "\\>うぃとるの没収ルーレット！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 24
+#. ID 15, Page 6, Line 201
+#. ID 16, Page 6, Line 268
+#. ID 16, Page 7, Line 221
+#. ID 16, Page 12, Line 235
+#. ID 17, Page 6, Line 373
+#. ID 17, Page 7, Line 280
+#. ID 17, Page 12, Line 317
+msgid ""
+"\\>ジェットが没収された！\\<\\.\\.\\.\n"
+"\\>更に火焔魂が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 29
+#. ID 14, Page 14, Line 46
+#. ID 14, Page 14, Line 63
+#. ID 14, Page 14, Line 80
+#. ID 14, Page 14, Line 97
+#. ID 14, Page 14, Line 114
+#. ID 14, Page 14, Line 131
+#. ID 14, Page 14, Line 148
+#. ID 14, Page 14, Line 177
+#. ID 14, Page 14, Line 206
+#. ID 14, Page 14, Line 235
+#. ID 14, Page 14, Line 252
+#. ID 14, Page 14, Line 276
+#. ID 14, Page 14, Line 300
+#. ID 14, Page 14, Line 323
+#. ID 14, Page 14, Line 346
+#. ID 15, Page 6, Line 206
+#. ID 15, Page 6, Line 225
+#. ID 15, Page 6, Line 244
+#. ID 15, Page 6, Line 263
+#. ID 15, Page 6, Line 282
+#. ID 15, Page 6, Line 301
+#. ID 15, Page 6, Line 320
+#. ID 15, Page 6, Line 339
+#. ID 15, Page 6, Line 370
+#. ID 15, Page 6, Line 401
+#. ID 15, Page 6, Line 432
+#. ID 15, Page 6, Line 451
+#. ID 15, Page 6, Line 477
+#. ID 15, Page 6, Line 503
+#. ID 15, Page 6, Line 528
+#. ID 15, Page 6, Line 553
+#. ID 16, Page 6, Line 273
+#. ID 16, Page 6, Line 292
+#. ID 16, Page 6, Line 311
+#. ID 16, Page 6, Line 330
+#. ID 16, Page 6, Line 349
+#. ID 16, Page 6, Line 368
+#. ID 16, Page 6, Line 397
+#. ID 16, Page 6, Line 416
+#. ID 16, Page 6, Line 447
+#. ID 16, Page 6, Line 478
+#. ID 16, Page 6, Line 509
+#. ID 16, Page 6, Line 528
+#. ID 16, Page 6, Line 554
+#. ID 16, Page 6, Line 580
+#. ID 16, Page 6, Line 605
+#. ID 16, Page 6, Line 630
+#. ID 16, Page 7, Line 226
+#. ID 16, Page 7, Line 245
+#. ID 16, Page 7, Line 264
+#. ID 16, Page 7, Line 283
+#. ID 16, Page 7, Line 302
+#. ID 16, Page 7, Line 321
+#. ID 16, Page 7, Line 350
+#. ID 16, Page 7, Line 369
+#. ID 16, Page 7, Line 400
+#. ID 16, Page 7, Line 431
+#. ID 16, Page 7, Line 462
+#. ID 16, Page 7, Line 481
+#. ID 16, Page 7, Line 507
+#. ID 16, Page 7, Line 533
+#. ID 16, Page 7, Line 558
+#. ID 16, Page 7, Line 583
+#. ID 16, Page 12, Line 240
+#. ID 16, Page 12, Line 259
+#. ID 16, Page 12, Line 278
+#. ID 16, Page 12, Line 297
+#. ID 16, Page 12, Line 316
+#. ID 16, Page 12, Line 335
+#. ID 16, Page 12, Line 358
+#. ID 16, Page 12, Line 377
+#. ID 16, Page 12, Line 408
+#. ID 16, Page 12, Line 439
+#. ID 16, Page 12, Line 470
+#. ID 16, Page 12, Line 489
+#. ID 16, Page 12, Line 515
+#. ID 16, Page 12, Line 541
+#. ID 16, Page 12, Line 566
+#. ID 16, Page 12, Line 591
+#. ID 17, Page 6, Line 378
+#. ID 17, Page 6, Line 397
+#. ID 17, Page 6, Line 416
+#. ID 17, Page 6, Line 435
+#. ID 17, Page 6, Line 454
+#. ID 17, Page 6, Line 473
+#. ID 17, Page 6, Line 502
+#. ID 17, Page 6, Line 521
+#. ID 17, Page 6, Line 552
+#. ID 17, Page 6, Line 583
+#. ID 17, Page 6, Line 614
+#. ID 17, Page 6, Line 633
+#. ID 17, Page 6, Line 659
+#. ID 17, Page 6, Line 685
+#. ID 17, Page 6, Line 710
+#. ID 17, Page 6, Line 735
+#. ID 17, Page 7, Line 285
+#. ID 17, Page 7, Line 304
+#. ID 17, Page 7, Line 323
+#. ID 17, Page 7, Line 342
+#. ID 17, Page 7, Line 361
+#. ID 17, Page 7, Line 380
+#. ID 17, Page 7, Line 409
+#. ID 17, Page 7, Line 428
+#. ID 17, Page 7, Line 459
+#. ID 17, Page 7, Line 490
+#. ID 17, Page 7, Line 521
+#. ID 17, Page 7, Line 540
+#. ID 17, Page 7, Line 566
+#. ID 17, Page 7, Line 592
+#. ID 17, Page 7, Line 617
+#. ID 17, Page 7, Line 642
+#. ID 17, Page 12, Line 322
+#. ID 17, Page 12, Line 341
+#. ID 17, Page 12, Line 360
+#. ID 17, Page 12, Line 379
+#. ID 17, Page 12, Line 398
+#. ID 17, Page 12, Line 417
+#. ID 17, Page 12, Line 436
+#. ID 17, Page 12, Line 455
+#. ID 17, Page 12, Line 486
+#. ID 17, Page 12, Line 517
+#. ID 17, Page 12, Line 548
+#. ID 17, Page 12, Line 567
+#. ID 17, Page 12, Line 593
+#. ID 17, Page 12, Line 619
+#. ID 17, Page 12, Line 644
+#. ID 17, Page 12, Line 669
+msgid "\\>すでに没収済みだ！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 41
+#. ID 15, Page 6, Line 220
+#. ID 16, Page 6, Line 287
+#. ID 16, Page 7, Line 240
+#. ID 16, Page 12, Line 254
+#. ID 17, Page 6, Line 392
+#. ID 17, Page 7, Line 299
+#. ID 17, Page 12, Line 336
+msgid ""
+"\\>刀が没収された！\\<\\.\\.\\.\n"
+"\\>更に火焔斬が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 58
+#. ID 15, Page 6, Line 239
+#. ID 16, Page 6, Line 306
+#. ID 16, Page 7, Line 259
+#. ID 16, Page 12, Line 273
+#. ID 17, Page 6, Line 411
+#. ID 17, Page 7, Line 318
+#. ID 17, Page 12, Line 355
+msgid ""
+"\\>ドラムが没収された！\\<\\.\\.\\.\n"
+"\\>更に空の叫びが使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 75
+#. ID 15, Page 6, Line 258
+#. ID 16, Page 6, Line 325
+#. ID 16, Page 7, Line 278
+#. ID 16, Page 12, Line 292
+#. ID 17, Page 6, Line 430
+#. ID 17, Page 7, Line 337
+#. ID 17, Page 12, Line 374
+msgid ""
+"\\>白黒が没収された！\\<\\.\\.\\.\n"
+"\\>更にハッキリ眼光が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 92
+#. ID 15, Page 6, Line 277
+#. ID 16, Page 6, Line 344
+#. ID 16, Page 7, Line 297
+#. ID 16, Page 12, Line 311
+#. ID 17, Page 6, Line 449
+#. ID 17, Page 7, Line 356
+#. ID 17, Page 12, Line 393
+msgid ""
+"\\>デジタルが没収された！\\<\\.\\.\\.\n"
+"\\>更に閃斬が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 109
+#. ID 15, Page 6, Line 296
+#. ID 16, Page 6, Line 363
+#. ID 16, Page 7, Line 316
+#. ID 16, Page 12, Line 330
+#. ID 17, Page 6, Line 468
+#. ID 17, Page 7, Line 375
+#. ID 17, Page 12, Line 412
+msgid ""
+"\\>まぼろしが没収された！\\<\\.\\.\\.\n"
+"\\>更に幻影斬が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 126
+#. ID 15, Page 6, Line 315
+#. ID 16, Page 6, Line 382
+#. ID 16, Page 7, Line 335
+#. ID 16, Page 12, Line 349
+#. ID 17, Page 6, Line 487
+#. ID 17, Page 7, Line 394
+#. ID 17, Page 12, Line 431
+msgid ""
+"\\>月光が没収された！\\<\\.\\.\\.\n"
+"\\>更に太陽の加護が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 143
+#. ID 15, Page 6, Line 334
+#. ID 16, Page 6, Line 411
+#. ID 16, Page 7, Line 364
+#. ID 16, Page 12, Line 372
+#. ID 17, Page 6, Line 516
+#. ID 17, Page 7, Line 423
+#. ID 17, Page 12, Line 450
+msgid ""
+"\\>畳シールドが没収された！\\<\\.\\.\\.\n"
+"\\>更に畳返しが使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 162
+#. ID 15, Page 6, Line 355
+#. ID 16, Page 6, Line 432
+#. ID 16, Page 7, Line 385
+#. ID 16, Page 12, Line 393
+#. ID 17, Page 6, Line 537
+#. ID 17, Page 7, Line 444
+#. ID 17, Page 12, Line 471
+msgid ""
+"\\>タコが没収された！\\<\\.\\.\\.\n"
+"\\>更に特Ｑイカロスピア号が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 166
+#. ID 14, Page 14, Line 171
+#. ID 15, Page 6, Line 359
+#. ID 15, Page 6, Line 364
+#. ID 16, Page 6, Line 436
+#. ID 16, Page 6, Line 441
+#. ID 16, Page 7, Line 389
+#. ID 16, Page 7, Line 394
+#. ID 16, Page 12, Line 397
+#. ID 16, Page 12, Line 402
+#. ID 17, Page 6, Line 541
+#. ID 17, Page 6, Line 546
+#. ID 17, Page 7, Line 448
+#. ID 17, Page 7, Line 453
+#. ID 17, Page 12, Line 475
+#. ID 17, Page 12, Line 480
+msgid "\\>タコが没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 191
+#. ID 15, Page 6, Line 386
+#. ID 16, Page 6, Line 463
+#. ID 16, Page 7, Line 416
+#. ID 16, Page 12, Line 424
+#. ID 17, Page 6, Line 568
+#. ID 17, Page 7, Line 475
+#. ID 17, Page 12, Line 502
+msgid ""
+"\\>ヤリが没収された！\\<\\.\\.\\.\n"
+"\\>更に特Ｑイカロスピア号が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 195
+#. ID 14, Page 14, Line 200
+#. ID 15, Page 6, Line 390
+#. ID 15, Page 6, Line 395
+#. ID 16, Page 6, Line 467
+#. ID 16, Page 6, Line 472
+#. ID 16, Page 7, Line 420
+#. ID 16, Page 7, Line 425
+#. ID 16, Page 12, Line 428
+#. ID 16, Page 12, Line 433
+#. ID 17, Page 6, Line 572
+#. ID 17, Page 6, Line 577
+#. ID 17, Page 7, Line 479
+#. ID 17, Page 7, Line 484
+#. ID 17, Page 12, Line 506
+#. ID 17, Page 12, Line 511
+msgid "\\>ヤリが没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 220
+#. ID 15, Page 6, Line 417
+#. ID 16, Page 6, Line 494
+#. ID 16, Page 7, Line 447
+#. ID 16, Page 12, Line 455
+#. ID 17, Page 6, Line 599
+#. ID 17, Page 7, Line 506
+#. ID 17, Page 12, Line 533
+msgid ""
+"\\>イカが没収された！\\<\\.\\.\\.\n"
+"\\>更に特Ｑイカロスピア号が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 224
+#. ID 14, Page 14, Line 229
+#. ID 15, Page 6, Line 421
+#. ID 15, Page 6, Line 426
+#. ID 16, Page 6, Line 498
+#. ID 16, Page 6, Line 503
+#. ID 16, Page 7, Line 451
+#. ID 16, Page 7, Line 456
+#. ID 16, Page 12, Line 459
+#. ID 16, Page 12, Line 464
+#. ID 17, Page 6, Line 603
+#. ID 17, Page 6, Line 608
+#. ID 17, Page 7, Line 510
+#. ID 17, Page 7, Line 515
+#. ID 17, Page 12, Line 537
+#. ID 17, Page 12, Line 542
+msgid "\\>イカが没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 247
+#. ID 15, Page 6, Line 446
+#. ID 16, Page 6, Line 523
+#. ID 16, Page 7, Line 476
+#. ID 16, Page 12, Line 484
+#. ID 17, Page 6, Line 628
+#. ID 17, Page 7, Line 535
+#. ID 17, Page 12, Line 562
+msgid ""
+"\\>天然水が没収された！\\<\\.\\.\\.\n"
+"\\>更に天然水鉄砲が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 266
+#. ID 15, Page 6, Line 467
+#. ID 16, Page 6, Line 544
+#. ID 16, Page 7, Line 497
+#. ID 16, Page 12, Line 505
+#. ID 17, Page 6, Line 649
+#. ID 17, Page 7, Line 556
+#. ID 17, Page 12, Line 583
+msgid ""
+"\\>黒煙が没収された！\\<\\.\\.\\.\n"
+"\\>更に黒い砂嵐が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 270
+#. ID 15, Page 6, Line 471
+#. ID 16, Page 6, Line 548
+#. ID 16, Page 7, Line 501
+#. ID 16, Page 12, Line 509
+#. ID 17, Page 6, Line 653
+#. ID 17, Page 7, Line 560
+#. ID 17, Page 12, Line 587
+msgid "\\>黒煙が没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 290
+#. ID 15, Page 6, Line 493
+#. ID 16, Page 6, Line 570
+#. ID 16, Page 7, Line 523
+#. ID 16, Page 12, Line 531
+#. ID 17, Page 6, Line 675
+#. ID 17, Page 7, Line 582
+#. ID 17, Page 12, Line 609
+msgid ""
+"\\>テレビデオが没収された！\\<\\.\\.\\.\n"
+"\\>更に黒い砂嵐が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 294
+#. ID 15, Page 6, Line 497
+#. ID 16, Page 6, Line 574
+#. ID 16, Page 7, Line 527
+#. ID 16, Page 12, Line 535
+#. ID 17, Page 6, Line 679
+#. ID 17, Page 7, Line 586
+#. ID 17, Page 12, Line 613
+msgid "\\>テレビデオが没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 313
+#. ID 15, Page 6, Line 518
+#. ID 16, Page 6, Line 595
+#. ID 16, Page 7, Line 548
+#. ID 16, Page 12, Line 556
+#. ID 17, Page 6, Line 700
+#. ID 17, Page 7, Line 607
+#. ID 17, Page 12, Line 634
+msgid ""
+"\\>石化が没収された！\\<\\.\\.\\.\n"
+"\\>更にポケット氷河期が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 317
+#. ID 15, Page 6, Line 522
+#. ID 16, Page 6, Line 599
+#. ID 16, Page 7, Line 552
+#. ID 16, Page 12, Line 560
+#. ID 17, Page 6, Line 704
+#. ID 17, Page 7, Line 611
+#. ID 17, Page 12, Line 638
+msgid "\\>石化が没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 336
+#. ID 15, Page 6, Line 543
+#. ID 16, Page 6, Line 620
+#. ID 16, Page 7, Line 573
+#. ID 16, Page 12, Line 581
+#. ID 17, Page 6, Line 725
+#. ID 17, Page 7, Line 632
+#. ID 17, Page 12, Line 659
+msgid ""
+"\\>氷結が没収された！\\<\\.\\.\\.\n"
+"\\>更にポケット氷河期が使えなくなった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 340
+#. ID 15, Page 6, Line 547
+#. ID 16, Page 6, Line 624
+#. ID 16, Page 7, Line 577
+#. ID 16, Page 12, Line 585
+#. ID 17, Page 6, Line 729
+#. ID 17, Page 7, Line 636
+#. ID 17, Page 12, Line 663
+msgid "\\>氷結が没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 15, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+msgid ""
+"バリアの時のBGM\n"
+"未使用アレンジ\n"
+"火焔の太陽.mid"
+msgstr ""
+
+#. ID 15, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"本気モードのBGM\n"
+"未使用アレンジ\n"
+"火焔の太陽.mid"
+msgstr ""
+
+#. ID 15, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"本気モードのBGM\n"
+"バリアの時のBGM\n"
+"未使用アレンジ"
+msgstr ""
+
+#. ID 15, Page 6, Line 559
+#. ID 16, Page 6, Line 636
+#. ID 16, Page 7, Line 589
+#. ID 16, Page 12, Line 597
+#. ID 17, Page 6, Line 741
+#. ID 17, Page 7, Line 648
+#. ID 17, Page 12, Line 675
+msgid "\\>全てのルーレットが揃ってしまった！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 15, Page 6, Line 560
+#. ID 16, Page 6, Line 637
+#. ID 16, Page 7, Line 590
+#. ID 16, Page 12, Line 598
+#. ID 17, Page 6, Line 742
+#. ID 17, Page 7, Line 649
+#. ID 17, Page 12, Line 676
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"すべての技のアーツを奪ったぞ！\\."
+msgstr ""
+
+#. ID 15, Page 6, Line 563
+#. ID 16, Page 6, Line 640
+#. ID 16, Page 7, Line 593
+#. ID 16, Page 12, Line 601
+#. ID 17, Page 6, Line 745
+#. ID 17, Page 7, Line 652
+#. ID 17, Page 12, Line 679
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"これでわたしも最強だ！"
+msgstr ""
+
+#. ID 15, Page 6, Line 566
+#. ID 16, Page 6, Line 643
+#. ID 16, Page 7, Line 596
+#. ID 16, Page 12, Line 604
+#. ID 17, Page 6, Line 748
+#. ID 17, Page 7, Line 655
+#. ID 17, Page 12, Line 682
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"運命を受け入れろ！"
+msgstr ""
+
+#. ID 15, Page 6, Line 570
+#. ID 16, Page 6, Line 647
+#. ID 16, Page 7, Line 600
+#. ID 16, Page 12, Line 608
+#. ID 17, Page 6, Line 752
+#. ID 17, Page 7, Line 659
+#. ID 17, Page 12, Line 686
+msgid ""
+"\\>やばい、やばすぎる！\\<\\|\n"
+"\n"
+"\\>これはもはや死の宣告だ！\\<\\|"
+msgstr ""
+
+#. ID 15, Page 8, Line 3
+#. ID 16, Page 9, Line 6
+#. ID 17, Page 9, Line 6
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"くっ…！なかなかやるな！"
+msgstr ""
+
+#. ID 15, Page 8, Line 6
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならば私はもっと攻撃をしよう！"
+msgstr ""
+
+#. ID 15, Page 9, Line 3
+#. ID 16, Page 10, Line 5
+#. ID 17, Page 10, Line 5
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ハッハッハ！！"
+msgstr ""
+
+#. ID 15, Page 9, Line 6
+#. ID 16, Page 10, Line 8
+#. ID 17, Page 10, Line 8
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"わたしはまだ本気を出していない！"
+msgstr ""
+
+#. ID 15, Page 9, Line 9
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"だから今から強い攻撃をするぞ！"
+msgstr ""
+
+#. ID 15, Page 10, Line 3
+#. ID 16, Page 11, Line 5
+#. ID 17, Page 11, Line 5
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"な、なんだ！？強すぎる…！"
+msgstr ""
+
+#. ID 15, Page 10, Line 6
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならば私はもっと強い攻撃をするぞ！！"
+msgstr ""
+
+#. ID 15, Page 11, Line 17
+#. ID 16, Page 12, Line 21
+#. ID 17, Page 12, Line 30
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ギャァァァァァァァァアァァ！！！\\^"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"...ÀÌÁ¦ ÀÌ·¸°Ô µÇ¾ú´Ù¸é,\n"
+"¾ÕµÚ¸¦ °¡¸®¸é ¾ÈµÇ°ÚÁö...!"
+
+#. ID 15, Page 11, Line 23
+#. ID 16, Page 12, Line 27
+#. ID 17, Page 12, Line 36
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"とでも言うと思ったか！！！！"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÀÌÁ¦ ·ê·¿¸¸ µ¹¸®´Â °Í ¸»°í´Â ¹æµµ°¡ ¾ø´Ù!"
+
+#. ID 15, Page 11, Line 26
+#. ID 16, Page 12, Line 30
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…もうこうなったら、わたしには後はない…！"
+msgstr ""
+
+#. ID 15, Page 11, Line 29
+#. ID 16, Page 12, Line 33
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならば奥の手、背水の陣の最終手段だ…！"
+msgstr ""
+
+#. ID 15, Page 11, Line 32
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"わたしはもう、ルーレットしか回さないぞ！"
+msgstr ""
+
+#. ID 15, Page 11, Line 35
+#. ID 16, Page 12, Line 39
+#. ID 17, Page 12, Line 51
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"覚悟ーッ！"
+msgstr ""
+
+#. ID 15, Page 12, Line 7
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…！？"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"...?!"
+
+#. ID 15, Page 12, Line 15
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"なっ…！？"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¹½...?!"
+
+#. ID 15, Page 12, Line 23
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…"
+msgstr ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"..."
+
+#. ID 15, Page 12, Line 31
+#. ID 16, Page 13, Line 32
+#. ID 17, Page 13, Line 36
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"そうか…"
+msgstr ""
+
+#. ID 15, Page 12, Line 34
+#. ID 16, Page 13, Line 35
+#. ID 17, Page 13, Line 39
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"わたしの活躍は、これで本当に終わったのだな…"
+msgstr ""
+
+#. ID 16, Page 6, Line 239
+#. ID 17, Page 6, Line 314
+msgid ""
+"\\>ＡＰが没収された！\\<\\.\\.\\.\n"
+"\\>あたりがでたのでもう一度！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 6, Line 247
+#. ID 16, Page 6, Line 254
+#. ID 17, Page 6, Line 324
+#. ID 17, Page 6, Line 333
+msgid "\\>ＡＰが没収された！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 6, Line 387
+#. ID 16, Page 7, Line 340
+#. ID 17, Page 6, Line 492
+#. ID 17, Page 7, Line 399
+msgid ""
+"\\>うぃとるは太陽の加護を得た！\\<\\.\\.\\.\n"
+"\\>うぃとるのHPが2000回復した！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 7, Line 209
+#. ID 17, Page 7, Line 268
+msgid "\\>ＡＰが没収された！\\<\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 9, Line 9
+#. ID 17, Page 9, Line 9
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならば私はもっとすごい攻撃をしよう！"
+msgstr ""
+
+#. ID 16, Page 10, Line 11
+#. ID 17, Page 10, Line 11
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"今からものすごい攻撃を解禁するぞ！"
+msgstr ""
+
+#. ID 16, Page 11, Line 8
+#. ID 17, Page 11, Line 8
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ならばわたしは…ものすごい攻撃も使ってやる！！"
+msgstr ""
+
+#. ID 16, Page 12, Line 36
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"わたしはもう、ルーレットばかり回すぞ！"
+msgstr ""
+
+#. ID 16, Page 12, Line 352
+msgid ""
+"\\>うぃとるは太陽の加護を得た！\\<\\.\\.\\.\n"
+"\\>うぃとるのHPが4000回復した！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 13, Line 7
+#. ID 17, Page 13, Line 11
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…！？\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 15
+#. ID 17, Page 13, Line 19
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"なっ…！？\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 23
+#. ID 17, Page 13, Line 27
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…\\.\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 14, Line 2
+#. ID 17, Page 14, Line 3
+msgid ""
+"\\>めっちゃすごい攻撃が来そうだ・・・\\<\\|\\.\\.\n"
+"\n"
+"\\>超強力な攻撃に備えろ！\\<\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 6, Line 347
+msgid ""
+"\\>残念！ハズレだ！\\<\\.\\.\\.\n"
+"\n"
+"\\>ショックでうぃとるは1000ダメージ受けた！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 6, Line 354
+msgid ""
+"\\>残念！ハズレだ！\\<\\.\\.\\.\n"
+"\n"
+"\\>ショックでうぃとるは500ダメージ受けた！\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 12, Line 39
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"…もはやこうなったら、背水の陣だ！"
+msgstr ""
+
+#. ID 17, Page 12, Line 42
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"わたしはもう、一切攻撃をしない。"
+msgstr ""
+
+#. ID 17, Page 12, Line 45
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"だがその代わり、没収ルーレットしか回さないぞ！"
+msgstr ""
+
+#. ID 17, Page 12, Line 48
+msgid ""
+"\\>- うぃとる -\n"
+"\n"
+"ハッハッハ！これぞ最終手段…いや、奥の手だ…！"
+msgstr ""
+

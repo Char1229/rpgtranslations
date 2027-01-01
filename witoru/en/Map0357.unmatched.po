@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 2, Line 20, Pos (13,12)
+#. ID 1, Page 2, Line 75, Pos (13,12)
+#. ID 1, Page 3, Line 22, Pos (13,12)
+#. ID 1, Page 3, Line 71, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"\n"
+"It's me, Lord of Mask."
+msgstr ""
+
+#. ID 1, Page 2, Line 66, Pos (13,12)
+#. ID 1, Page 2, Line 78, Pos (13,12)
+#. ID 1, Page 3, Line 62, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"\n"
+"Pleasant to meet you."
+msgstr ""
+
+#. ID 1, Page 2, Line 215, Pos (13,12)
+#. Contains choice at line 2 (3 options)
+msgid "\\>     Yongou"
+msgstr ""
+
+#. ID 1, Page 2, Line 264, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"Then, you don't even have to \n"
+"fight with me. Come back later \n"
+"if you decided to do that."
+msgstr ""
+
+#. ID 1, Page 3, Line 147, Pos (13,12)
+#. Contains choice at line 2 (3 options)
+msgid "\\>    \\_Yongou"
+msgstr ""
+
+#. ID 1, Page 3, Line 193, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"Then, you don't even have to fight\n"
+"with me. A peaceful way to resolve,\n"
+"it is. I'll wait your final decision."
+msgstr ""
+
+#. ID 1, Page 4, Line 223, Pos (13,12)
+#. ID 1, Page 4, Line 283, Pos (13,12)
+#. ID 1, Page 4, Line 324, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"\n"
+"Alright. Try and try again \n"
+"until you succeed."
+msgstr ""
+
+#. ID 1, Page 4, Line 227, Pos (13,12)
+#. ID 1, Page 4, Line 287, Pos (13,12)
+#. ID 1, Page 4, Line 328, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"\n"
+"Meticulous preparation is important..."
+msgstr ""
+
+#. ID 1, Page 4, Line 242, Pos (13,12)
+#. ID 1, Page 4, Line 302, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"\n"
+"But I can't see you that your\n"
+"potential strength is sufficient."
+msgstr ""
+
+#. ID 1, Page 4, Line 246, Pos (13,12)
+#. ID 1, Page 4, Line 306, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"\n"
+"If you're confident in your strength,\n"
+"you can get examined, instead."
+msgstr ""
+
+#. ID 1, Page 4, Line 250, Pos (13,12)
+#. ID 1, Page 4, Line 310, Pos (13,12)
+msgid ""
+"\\>  Lord of Mask\n"
+"If you want to fight with me in order to\n"
+"prove your power by any means, \n"
+"corresponding determination is needed."
+msgstr ""
+

@@ -1,0 +1,253 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 381, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]火焔駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Kaen Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 382, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 395, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 408, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 421, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 434, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 447, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 460, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 473, Pos (21,17)
+#. Choice (2 options, embedded in a message)
+#. ID 3, Page 1, Line 8, Pos (19,26)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 8, Pos (21,26)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 8, Pos (20,26)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+
+#. ID 1, Page 1, Line 394, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]テクノ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Techno Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 407, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]新TYIシティ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]New O.S.S. Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 420, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]アサセ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Shoal Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 433, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]森駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Forest Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 446, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]商店街駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Chineat Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 459, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]研究所駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Jingauzungsam Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 472, Pos (21,17)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]ドリームパーク駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Dream Park Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 504, Pos (21,17)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 1, Page 1, Line 515, Pos (21,17)
+msgid "所持金が足りません！"
+msgstr "Insufficient money!"
+
+#. ID 3, Page 1, Line 6, Pos (19,26)
+#. Contains choice at line 3 (2 options)
+#. ID 4, Page 1, Line 6, Pos (21,26)
+#. Contains choice at line 3 (2 options)
+#. ID 5, Page 1, Line 6, Pos (20,26)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　　　　　　\\C[4]※※　注意　※※\\C[0]\n"
+"\\>駅から出ると切符が消滅します。よろしいですか？"
+msgstr ""
+
+#. ID 9, Page 1, Line 3, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ココハ　火焔駅ダヨ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"THIS IS KAEN STATION"
+
+#. ID 9, Page 1, Line 6, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ツイニ　デンシャ　来タネ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"FINALLY  TRAIN  CAME"
+
+#. ID 9, Page 1, Line 9, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"デモ　ヒトハ　来ナイ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"BUT  PEOPLE NEVER  COME"
+
+#. ID 9, Page 1, Line 12, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"ウソミタイダネ　ナンデ？"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"IT CAN'T  BE  SERIOUS  JUST WHY"
+
+#. ID 9, Page 1, Line 15, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"マー　カシキリ　キブン　ウレシイネ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"AH- AT LEAST  I FEEL  EUPHORIA"
+
+#. ID 9, Page 1, Line 18, Pos (20,20)
+msgid ""
+"\\>　 デジタル君\n"
+"\n"
+"乗ラナイケドネ"
+msgstr ""
+"\\>   Digitalian\n"
+"\n"
+"I CAN'T  BOARD  TRAIN  THOUGH"
+
+#. ID 10, Page 1, Line 2, Pos (26,8)
+#. ID 13, Page 1, Line 2, Pos (23,7)
+#. ID 14, Page 1, Line 2, Pos (25,11)
+#. ID 15, Page 1, Line 2, Pos (22,10)
+msgid "ヤーイヤーイ"
+msgstr "YAY- YAY-"
+
+#. ID 10, Page 2, Line 2, Pos (26,8)
+msgid "ウソー！　アリエナイ！"
+msgstr "NO THIS ISN'T HAPPENING!"
+
+#. ID 10, Page 2, Line 8, Pos (26,8)
+msgid "カレーライスウミニオチタ！"
+msgstr ""
+"I ACCIDENTLY DROPPED CURRIED RICE AT OCEAN\n"
+"WHA-\n"
+"\n"
+"WHAT AM I EATING FOR!!!"
+
+#. ID 11, Page 1, Line 2, Pos (11,10)
+msgid "イイネ　ココ"
+msgstr "I ENJOY HERE"
+
+#. ID 11, Page 1, Line 4, Pos (11,10)
+#. ID 11, Page 2, Line 8, Pos (11,10)
+msgid "ココナッツ！"
+msgstr "COCONUT!"
+
+#. ID 11, Page 2, Line 2, Pos (11,10)
+msgid "オオッ！ニンゲンノクセニ！"
+msgstr "OOH HOW PRESUMPTUOUS!"
+
+#. ID 11, Page 2, Line 4, Pos (11,10)
+msgid "デジタルカラーダ！　スゴイ!"
+msgstr "IT IS DIGITAL COLOR! THAT'S COOL!"
+
+#. ID 11, Page 2, Line 6, Pos (11,10)
+msgid "アト　ヤッパココ　イイネ"
+msgstr "AS I EXPECTED I ENJOY HERE"
+
+#. ID 12, Page 1, Line 2, Pos (16,8)
+#. ID 12, Page 2, Line 2, Pos (16,8)
+msgid "ココ　オレタチ　ノ　スミカ"
+msgstr "HERE IS A PLACE WHERE WE DWELL"
+
+#. ID 12, Page 1, Line 4, Pos (16,8)
+msgid "アマリ　チカズカナイデ　クレ"
+msgstr "DO NOT COME TOO CLOSE"
+
+#. ID 12, Page 2, Line 4, Pos (16,8)
+msgid "キミ　イロガニテルネ"
+msgstr "YOUR COLOR LOOKS LIKE OURS"
+
+#. ID 12, Page 2, Line 6, Pos (16,8)
+msgid "イロイロハナシシテッテクレ！"
+msgstr "TELL ME A STORY FOR THAT!"
+
+#. ID 13, Page 2, Line 2, Pos (23,7)
+msgid "ドッカーン！"
+msgstr "..."
+
+#. ID 13, Page 2, Line 3, Pos (23,7)
+msgid "・・・。"
+msgstr "BOOM!"
+
+#. ID 13, Page 2, Line 6, Pos (23,7)
+msgid "デチューーン！"
+msgstr "BZZT!"
+
+#. ID 14, Page 2, Line 2, Pos (25,11)
+msgid ""
+"デンザラシュナコトガ　\n"
+"タクサンアルダロー"
+msgstr ""
+"LOTS OF THIHGS WHICH HARDLY OCCUR\n"
+"HAPPEN FREQUENTLY"
+
+#. ID 14, Page 2, Line 5, Pos (25,11)
+msgid "シカタナイ！　ダッテ"
+msgstr "IT IS INEVITABLE! YOU SAY"
+
+#. ID 14, Page 2, Line 7, Pos (25,11)
+msgid "ニンゲンダモノ"
+msgstr "BUT THOSE ARE WHAT HUMANS HAVE TO DEAL WITH"
+
+#. ID 15, Page 2, Line 2, Pos (22,10)
+msgid "アノサ　ソウイエバ　ソバ"
+msgstr "HEY COME TO THINK OF IT NEXT TO YOU"
+
+#. ID 15, Page 2, Line 4, Pos (22,10)
+msgid "ソバ・・・　ソバ・・・"
+msgstr "NEXT TO... NEXT TO..."
+
+#. ID 15, Page 2, Line 6, Pos (22,10)
+msgid "ンバ・・・　ンバ・・・"
+msgstr "TO YOU... TO YOU..."
+

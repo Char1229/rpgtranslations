@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 86, Page 1, Line 2, Pos (43,48)
+msgid ""
+"\\>　　　火人\n"
+"\\>\n"
+"ここは工事中ネ、\\.まだ入れないヨ！"
+msgstr ""
+"\\>    Mr. Fire\n"
+"\\>\n"
+"Hey, it's still under construction. \\.\n"
+"You can't enter now!"
+
+#. ID 87, Page 1, Line 2, Pos (44,48)
+msgid ""
+"\\>　　 ロッカ君\n"
+"火焔ブレイズ工業さん達の協力を得て\n"
+"僕は私鉄を経営することにしたよ！"
+msgstr ""
+"\\>     Hexaman\n"
+"I'm running a private railroad car after seeking a\n"
+"partnership with Kaen Blaze Industries and making\n"
+"contact with entrepreneurs from the company."
+
+#. ID 87, Page 1, Line 5, Pos (44,48)
+msgid ""
+"\\>　　 ロッカ君\n"
+"世界の各地に駅を作って繋げる予定だから\n"
+"楽しみにして待っててね！"
+msgstr ""
+"\\>     Hexaman\n"
+"We will build stations from each district and\n"
+"connect them, so please wait patiently!"
+

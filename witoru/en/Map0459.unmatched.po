@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 7, Pos (7,11)
+msgid ""
+"\n"
+"\\>             Due to the wave of time,\n"
+"\\>      \\_its cushions became flat and stiffen.\n"
+"\\>  I've collected lukewarm drinks under the sofa."
+msgstr ""
+
+#. ID 7, Page 1, Line 7, Pos (14,9)
+msgid ""
+"\n"
+"\\>       Inside of this shelf, it's full of\n"
+"\\>    precooked food, spoons + wooden chopsticks\n"
+"\\>           \\_from the convenience store!"
+msgstr ""
+

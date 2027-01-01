@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 3, Pos (49,49)
+msgid "心に太陽を持て!"
+msgstr "Have sunshine in your heart!"
+
+#. ID 4, Page 1, Line 4, Pos (49,49)
+msgid "風が吹いても"
+msgstr "Even wind blows"
+
+#. ID 4, Page 1, Line 5, Pos (49,49)
+msgid "雷が轟いても"
+msgstr "Even thunder strikes"
+
+#. ID 4, Page 1, Line 6, Pos (49,49)
+msgid "いつも心に太陽を持て！"
+msgstr "Always have sunshine in your heart!"
+
+#. ID 1757, Page 1, Line 4, Pos (53,28)
+#. ID 1758, Page 1, Line 4, Pos (29,56)
+#. ID 1759, Page 1, Line 4, Pos (65,63)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　なにかの儀式に使う祭壇のようだ。"
+msgstr ""
+"\n"
+"\n"
+"\\>      It seems it's an altar for some rites."
+
+#. ID 1757, Page 1, Line 9, Pos (53,28)
+msgid ""
+"\\C[11]\n"
+"\n"
+"\\>　　　　　　 \"ヒの力、ここに導き給え\""
+msgstr ""
+"\\C[11]\n"
+"\n"
+"\\>          \\_\"Power of One, Lead us here.\""
+
+#. ID 1758, Page 1, Line 9, Pos (29,56)
+msgid ""
+"\\C[12]\n"
+"\n"
+"\\>　　　　　　 \"フの力、ここに導き給え\""
+msgstr ""
+"\\C[12]\n"
+"\n"
+"\\>          \\_\"Power of Two, Lead us here.\""
+
+#. ID 1759, Page 1, Line 9, Pos (65,63)
+msgid ""
+"\\C[13]\n"
+"\n"
+"\\>　　　　　　 \"ミの力、ここに導き給え\""
+msgstr ""
+"\\C[13]\n"
+"\n"
+"\\>         \\_\"Power of Three, Lead us here.\""
+

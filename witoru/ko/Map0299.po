@@ -1,0 +1,371 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 3, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"ゆっくりしていってね。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"느긋하게 앉아 있다 가."
+
+#. ID 1, Page 1, Line 6, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"\\C[2]座る\\C[0]といっても、そこの座布団しかないけどね。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"\\C[2]앉아 있다\\C[0]고 해도, 거기 방석 뿐이지만."
+
+#. ID 1, Page 1, Line 11, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"…こ…これは！遠い昔の落とし物…！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"이... 이것은... 예전에 잃어버렸던 것...!"
+
+#. ID 1, Page 1, Line 14, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"遠い昔のはずだったが、見つかったんだねぇ"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"아주 오래 전에 잃어버렸는데, 드디어 찾았구나."
+
+#. ID 1, Page 1, Line 17, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"…まぁ、もう最新型の機械を買ったんだけどね～。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"...뭐, 이미 최신 기종을 구매해버렸는데 말이야~"
+
+#. ID 1, Page 1, Line 20, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"だから、それは君にプレゼントしよう！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"그러니, 이걸 선물로 줄게!"
+
+#. ID 1, Page 1, Line 23, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"ついでに、お土産の音楽を送っておいたからね～"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"겸사겸사 기념품으로 음악도 전송했으니까~"
+
+#. ID 1, Page 1, Line 26, Pos (11,6)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"どこかで、きいてちょ～だい！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"어디든 들어주기 바라!"
+
+#. ID 1, Page 1, Line 33, Pos (11,6)
+msgid ""
+"\\>　　　　　　　　　　北の超空間　　　　\n"
+"　　　　\n"
+"\\>　現実の音楽プレイヤーで聴く事ができる音楽データ。"
+msgstr ""
+"\\>        북쪽의 초공간(Northern Hyperspace)\n"
+"\n"
+"\\>      현실의 음악 플레이어에서 감상할 수 있는\n"
+"\\>                   음악 데이터."
+
+#. ID 3, Page 1, Line 2, Pos (9,4)
+#. Contains choice at line 3 (2 options)
+#. ID 4, Page 1, Line 2, Pos (10,4)
+#. Contains choice at line 3 (2 options)
+#. ID 5, Page 1, Line 2, Pos (11,4)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 1, Line 2, Pos (12,4)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 1, Line 2, Pos (8,4)
+#. Contains choice at line 3 (2 options)
+#. ID 8, Page 1, Line 2, Pos (7,4)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\n"
+"\\>このさきに　いきたいのですか？"
+msgstr ""
+
+#. ID 3, Page 1, Line 4, Pos (9,4)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 4, Pos (10,4)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 4, Pos (11,4)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 1, Line 4, Pos (12,4)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 1, Line 4, Pos (8,4)
+#. Choice (2 options, embedded in a message)
+#. ID 8, Page 1, Line 4, Pos (7,4)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+
+#. ID 3, Page 1, Line 8, Pos (9,4)
+#. ID 4, Page 1, Line 8, Pos (10,4)
+#. ID 5, Page 1, Line 8, Pos (11,4)
+#. ID 6, Page 1, Line 8, Pos (12,4)
+#. ID 7, Page 1, Line 8, Pos (8,4)
+#. ID 8, Page 1, Line 8, Pos (7,4)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　　　　 \\<いきましょう…"
+msgstr ""
+
+#. ID 3, Page 1, Line 14, Pos (9,4)
+#. ID 4, Page 1, Line 14, Pos (10,4)
+#. ID 5, Page 1, Line 14, Pos (11,4)
+#. ID 6, Page 1, Line 14, Pos (12,4)
+#. ID 7, Page 1, Line 14, Pos (8,4)
+#. ID 8, Page 1, Line 14, Pos (7,4)
+msgid ""
+"\n"
+"\n"
+"\\>　 　　 \\<とおもったら　とりっくあぁと　です"
+msgstr ""
+
+#. ID 3, Page 1, Line 17, Pos (9,4)
+#. ID 3, Page 1, Line 31, Pos (9,4)
+#. ID 4, Page 1, Line 17, Pos (10,4)
+#. ID 4, Page 1, Line 31, Pos (10,4)
+#. ID 5, Page 1, Line 17, Pos (11,4)
+#. ID 5, Page 1, Line 31, Pos (11,4)
+#. ID 6, Page 1, Line 17, Pos (12,4)
+#. ID 6, Page 1, Line 31, Pos (12,4)
+#. ID 7, Page 1, Line 17, Pos (8,4)
+#. ID 7, Page 1, Line 31, Pos (8,4)
+#. ID 8, Page 1, Line 17, Pos (7,4)
+#. ID 8, Page 1, Line 31, Pos (7,4)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　　　　　\\<残念っ！！！"
+msgstr ""
+
+#. ID 3, Page 1, Line 25, Pos (9,4)
+#. ID 4, Page 1, Line 25, Pos (10,4)
+#. ID 5, Page 1, Line 25, Pos (11,4)
+#. ID 6, Page 1, Line 25, Pos (12,4)
+#. ID 7, Page 1, Line 25, Pos (8,4)
+#. ID 8, Page 1, Line 25, Pos (7,4)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　　　　 \\<ばれましたね…"
+msgstr ""
+
+#. ID 3, Page 1, Line 28, Pos (9,4)
+#. ID 4, Page 1, Line 28, Pos (10,4)
+#. ID 5, Page 1, Line 28, Pos (11,4)
+#. ID 6, Page 1, Line 28, Pos (12,4)
+#. ID 7, Page 1, Line 28, Pos (8,4)
+#. ID 8, Page 1, Line 28, Pos (7,4)
+msgid ""
+"\n"
+"\n"
+"\\>　　 　\\<じつは　これは　とりっくあぁと　です"
+msgstr ""
+
+#. ID 11, Page 2, Line 3, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"どうじゃ、この襖、いいよねぇ～。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"어때, 이 맹장지. 좋지 않나~"
+
+#. ID 11, Page 2, Line 6, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"あくまで、『とりっくあぁと』だけどね！わっはっは！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"어디까지나 \"트릭 아트\"일 뿐인데 말이지! 와하핫!"
+
+#. ID 11, Page 2, Line 16, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"ここは寄席の舞台。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"이곳은 만담을 위한 무대야."
+
+#. ID 11, Page 2, Line 19, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"ここでの落語は天下一品だよ～わっはっは！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"여기서 진행되는 만담은 아주 일품이지~ 와하하!"
+
+#. ID 11, Page 2, Line 29, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"こらこら、向こうを向かないで～。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"이봐 이봐, 그 쪽은 보지 말아줘~"
+
+#. ID 11, Page 2, Line 32, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"ちゃんと目を見て話そうね。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"눈은 재대로 보고 말하자."
+
+#. ID 11, Page 2, Line 42, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"いやいや～君なら来てくれると思ったよ！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"오우, 너라면 여기까지 와 줄거라고 믿고 있었다구!"
+
+#. ID 11, Page 2, Line 45, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"ここは北の屋敷、よいとこだよね～？"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"여긴 북쪽의 저택이야. 좋은 곳이지 않나~"
+
+#. ID 11, Page 2, Line 49, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"それはそうとて、落とし物をしてしまったんだよ。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"그건 그렇고, 내가 잃어버린 게 있어."
+
+#. ID 11, Page 2, Line 52, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"音楽の流れる機械、どこへいったのかなあ…。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"음악이 나오는 기계, 대체 어디에 있는 걸까..."
+
+#. ID 11, Page 2, Line 57, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"それはそれとして、和風と音楽が大好きなんだ。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"그건 그렇고, 난 일본풍 분위기랑 음악을 좋아해."
+
+#. ID 11, Page 2, Line 60, Pos (0,0)
+msgid ""
+"\\>　　 北の主\n"
+"\\>\n"
+"この世界には、たくさんの音楽で満ち溢れている。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"이 세상은 수 많은 음악으로 북새통이니."
+
+#. ID 11, Page 2, Line 63, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"すべての音楽を聴いてみたいものだね～。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"모든 음악을 다 들어보고 싶어~"
+
+#. ID 11, Page 2, Line 66, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"その中でも、北の主が大好きな音楽があるんだよ～。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"그 중에서 북쪽의 주인이 가장 좋아하는 음악이 있지~"
+
+#. ID 11, Page 2, Line 69, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"でも、ただプレゼントするだけじゃ面白くない。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"그렇지만, 그냥 선물하는 건 재미가 없잖아?"
+
+#. ID 11, Page 2, Line 72, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"だから、世界各地に\\C[2]レコード\\C[0]を置いてみたんだ。"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"그러니, 온갖 곳에 \\C[2]레코드\\C[0]를 숨겨봤어."
+
+#. ID 11, Page 2, Line 75, Pos (0,0)
+msgid ""
+"\\>　 　北の主\n"
+"\\>\n"
+"北の主選りすぐりの音楽、是非さがしてちょ～だい！"
+msgstr ""
+"\\>  북쪽의 주인\n"
+"\\>\n"
+"북쪽의 주인이 강추하는 음악, 꼭 찾아보길 바라~!"
+

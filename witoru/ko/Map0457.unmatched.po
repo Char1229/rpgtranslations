@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 724, Pos (15,3)
+#. ID 5, Page 1, Line 769, Pos (15,3)
+#. ID 5, Page 1, Line 810, Pos (15,3)
+#. ID 5, Page 1, Line 912, Pos (15,3)
+msgid ""
+"\\>     이간메\n"
+"\n"
+"합쳐서 \\C[5]118800불\\C[0]이 나온다고?!"
+msgstr ""
+

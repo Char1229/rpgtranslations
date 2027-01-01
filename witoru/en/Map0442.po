@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 4, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"心の目で見ろ！"
+msgstr ""
+"\\> Mythical Grass\n"
+"\n"
+"Gaze through your minds' eyes!"
+
+#. ID 5, Page 1, Line 7, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"真実とは違うものが見えるかも知れない！"
+msgstr ""
+"\\> Mythical Grass\n"
+"\n"
+"You may see something \n"
+"different from the truth!"
+
+#. ID 5, Page 1, Line 10, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"存在しないものも見えるかもしれない！"
+msgstr ""
+"\\> Mythical Grass\n"
+"\n"
+"You may see non-existent thing!"
+
+#. ID 5, Page 1, Line 13, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"さらに、未来が見えるかもしれない…"
+msgstr ""
+"\\> Mythical Grass\n"
+"\n"
+"You may see even future..."
+
+#. ID 5, Page 1, Line 16, Pos (12,10)
+msgid ""
+"\\>　 　名言草\n"
+"\n"
+"だから！\\!心の目で見ろ！"
+msgstr ""
+"\\> Mythical Grass\n"
+"\n"
+"So! \\!Gaze through your minds' eyes!"
+

@@ -1,0 +1,1488 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 2, Line 6
+msgid "어떤 스위치가 켜지는 소리가 났다!"
+msgstr ""
+
+#. ID 13, Page 1, Line 1
+#. ID 14, Page 1, Line 4
+#. ID 15, Page 1, Line 4
+#. ID 16, Page 1, Line 4
+#. ID 17, Page 1, Line 4
+#. ID 21, Page 1, Line 4
+#. ID 22, Page 1, Line 4
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"화염소년이여! 이것이 진정한\n"
+"최후의 전투가 될 것이다!"
+msgstr ""
+
+#. ID 13, Page 1, Line 5
+#. ID 14, Page 1, Line 8
+#. ID 15, Page 1, Line 8
+#. ID 16, Page 1, Line 8
+#. ID 17, Page 1, Line 8
+#. ID 21, Page 1, Line 8
+#. ID 22, Page 1, Line 8
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"그러나... 오늘은 예전처럼 되진 않을 것이다!"
+msgstr ""
+
+#. ID 13, Page 1, Line 8
+#. ID 14, Page 1, Line 11
+#. ID 15, Page 1, Line 11
+#. ID 16, Page 1, Line 11
+#. ID 17, Page 1, Line 11
+#. ID 21, Page 1, Line 11
+#. ID 22, Page 1, Line 11
+msgid ""
+"\\>- 4호 -\n"
+"\n"
+"오! 뭔진 모르겠지만 덤벼라!"
+msgstr ""
+
+#. ID 13, Page 1, Line 95
+#. ID 14, Page 1, Line 98
+#. ID 15, Page 1, Line 98
+#. ID 16, Page 1, Line 98
+#. ID 17, Page 1, Line 98
+#. ID 21, Page 1, Line 99
+#. ID 22, Page 1, Line 99
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"배리어!!!"
+msgstr ""
+
+#. ID 13, Page 1, Line 101
+#. ID 14, Page 1, Line 104
+#. ID 15, Page 1, Line 104
+#. ID 16, Page 1, Line 104
+#. ID 17, Page 1, Line 104
+#. ID 21, Page 1, Line 106
+#. ID 22, Page 1, Line 106
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"좋았어! 이제 나에겐 \n"
+"그 어떤 공격도 통하지 않는다!"
+msgstr ""
+
+#. ID 13, Page 1, Line 105
+#. ID 14, Page 1, Line 108
+#. ID 15, Page 1, Line 108
+#. ID 16, Page 1, Line 108
+#. ID 17, Page 1, Line 108
+#. ID 21, Page 1, Line 110
+#. ID 22, Page 1, Line 110
+msgid ""
+"\\>- 4호 -\n"
+"\n"
+"배리어라고오오오오오?!?!?!"
+msgstr ""
+
+#. ID 13, Page 1, Line 108
+#. ID 13, Page 2, Line 31
+#. ID 14, Page 1, Line 111
+#. ID 14, Page 2, Line 31
+#. ID 15, Page 1, Line 111
+#. ID 16, Page 1, Line 111
+#. ID 17, Page 1, Line 111
+#. ID 21, Page 1, Line 113
+#. ID 22, Page 1, Line 113
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"자, 각오하거라!"
+msgstr ""
+
+#. ID 13, Page 2, Line 5
+#. ID 14, Page 2, Line 5
+#. ID 15, Page 2, Line 6
+#. ID 16, Page 2, Line 5
+#. ID 17, Page 2, Line 5
+#. ID 21, Page 2, Line 8
+#. ID 22, Page 2, Line 8
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"뭣...! 내 배리어가...!!"
+msgstr ""
+
+#. ID 13, Page 2, Line 8
+#. ID 14, Page 2, Line 8
+#. ID 15, Page 2, Line 9
+#. ID 16, Page 2, Line 8
+#. ID 17, Page 2, Line 8
+#. ID 21, Page 2, Line 11
+#. ID 22, Page 2, Line 11
+msgid ""
+"\\>- 4호 -\n"
+"\n"
+"이 공격은 배리어를 말 그대로\n"
+"찢어버릴 수 있답니다~~~ ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
+msgstr ""
+
+#. ID 13, Page 2, Line 12
+#. ID 14, Page 2, Line 12
+#. ID 15, Page 2, Line 13
+#. ID 16, Page 2, Line 12
+#. ID 17, Page 2, Line 12
+#. ID 21, Page 2, Line 15
+#. ID 22, Page 2, Line 15
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"(4호라는 저 녀석은 정말이지 짜증나게 하는군...)"
+msgstr ""
+
+#. ID 13, Page 2, Line 28
+#. ID 14, Page 2, Line 28
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"뭐!? 부하라고?! 어느 틈에...!"
+msgstr ""
+
+#. ID 13, Page 3, Line 91
+#. ID 14, Page 10, Line 101
+#. ID 15, Page 2, Line 104
+#. ID 16, Page 2, Line 103
+#. ID 17, Page 2, Line 103
+#. ID 21, Page 2, Line 106
+#. ID 22, Page 2, Line 106
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"그러면 어쩔 수 없지. 더 이상 봐주진 않겠다!"
+msgstr ""
+
+#. ID 14, Page 11, Line 2
+#. ID 14, Page 11, Line 16
+#. ID 15, Page 3, Line 2
+#. ID 15, Page 3, Line 16
+#. ID 16, Page 3, Line 2
+#. ID 16, Page 3, Line 16
+#. ID 17, Page 3, Line 2
+#. ID 17, Page 3, Line 16
+#. ID 19, Page 7, Line 5
+#. ID 21, Page 3, Line 5
+#. ID 22, Page 3, Line 5
+msgid "\\>검은 모래 폭풍이 휘몰아치고 있다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 11, Line 25
+#. ID 15, Page 3, Line 25
+#. ID 16, Page 3, Line 25
+#. ID 17, Page 3, Line 25
+#. ID 19, Page 7, Line 27
+#. ID 21, Page 3, Line 27
+#. ID 22, Page 3, Line 27
+msgid "\\>검은 모래 폭풍이 사라졌다...\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 12, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+msgid "어느 전투 음악으로 변경하겠습니까?"
+msgstr ""
+
+#. ID 14, Page 12, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"진심 모드 당시의 음악\n"
+"슈퍼 배리어 당시의 음악\n"
+"화염의 태양.mid"
+msgstr ""
+
+#. ID 14, Page 12, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 21, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 22, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+msgid ""
+"진심 모드 당시의 음악\n"
+"배리어 당시의 음악\n"
+"화염의 태양.mid"
+msgstr ""
+
+#. ID 14, Page 12, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"진심 모드 당시의 음악\n"
+"배리어 당시의 음악\n"
+"슈퍼 배리어 당시의 음악"
+msgstr ""
+
+#. ID 14, Page 14, Line 5
+#. ID 15, Page 6, Line 5
+#. ID 16, Page 6, Line 13
+#. ID 17, Page 6, Line 6
+#. ID 21, Page 6, Line 6
+#. ID 22, Page 6, Line 6
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"좀 빠르긴 하지만, 내 차례다!"
+msgstr ""
+
+#. ID 14, Page 14, Line 8
+#. ID 14, Page 14, Line 11
+#. ID 15, Page 6, Line 8
+#. ID 16, Page 6, Line 16
+#. ID 17, Page 6, Line 9
+#. ID 21, Page 6, Line 9
+#. ID 22, Page 6, Line 9
+msgid "\\>위토루의 몰수 룰렛!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 22
+#. ID 15, Page 6, Line 195
+#. ID 16, Page 6, Line 260
+#. ID 16, Page 7, Line 213
+#. ID 16, Page 12, Line 230
+#. ID 17, Page 6, Line 363
+#. ID 17, Page 7, Line 272
+#. ID 17, Page 12, Line 311
+#. ID 21, Page 6, Line 363
+#. ID 21, Page 7, Line 272
+#. ID 21, Page 12, Line 312
+#. ID 22, Page 6, Line 363
+#. ID 22, Page 7, Line 272
+#. ID 22, Page 12, Line 312
+msgid ""
+"\\>제트가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>화염혼을 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 27
+#. ID 15, Page 6, Line 200
+#. ID 16, Page 6, Line 265
+#. ID 16, Page 7, Line 218
+#. ID 16, Page 12, Line 235
+#. ID 17, Page 6, Line 368
+#. ID 17, Page 7, Line 277
+#. ID 17, Page 12, Line 316
+#. ID 21, Page 6, Line 368
+#. ID 21, Page 7, Line 277
+#. ID 21, Page 12, Line 317
+#. ID 22, Page 6, Line 368
+#. ID 22, Page 7, Line 277
+#. ID 22, Page 12, Line 317
+msgid "\\>이미 몰수 되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 37
+#. ID 15, Page 6, Line 212
+#. ID 16, Page 6, Line 277
+#. ID 16, Page 7, Line 230
+#. ID 16, Page 12, Line 247
+#. ID 17, Page 6, Line 380
+#. ID 17, Page 7, Line 289
+#. ID 17, Page 12, Line 328
+#. ID 21, Page 6, Line 380
+#. ID 21, Page 7, Line 289
+#. ID 21, Page 12, Line 329
+#. ID 22, Page 6, Line 380
+#. ID 22, Page 7, Line 289
+#. ID 22, Page 12, Line 329
+msgid ""
+"\\>칼이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>화염칼 일격을 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 42
+#. ID 14, Page 14, Line 57
+#. ID 14, Page 14, Line 73
+#. ID 14, Page 14, Line 89
+#. ID 14, Page 14, Line 104
+#. ID 14, Page 14, Line 119
+#. ID 14, Page 14, Line 134
+#. ID 14, Page 14, Line 161
+#. ID 14, Page 14, Line 188
+#. ID 14, Page 14, Line 215
+#. ID 14, Page 14, Line 230
+#. ID 14, Page 14, Line 252
+#. ID 14, Page 14, Line 274
+#. ID 14, Page 14, Line 295
+#. ID 14, Page 14, Line 316
+#. ID 15, Page 6, Line 217
+#. ID 15, Page 6, Line 234
+#. ID 15, Page 6, Line 252
+#. ID 15, Page 6, Line 270
+#. ID 15, Page 6, Line 287
+#. ID 15, Page 6, Line 304
+#. ID 15, Page 6, Line 321
+#. ID 15, Page 6, Line 350
+#. ID 15, Page 6, Line 379
+#. ID 15, Page 6, Line 408
+#. ID 15, Page 6, Line 425
+#. ID 15, Page 6, Line 449
+#. ID 15, Page 6, Line 473
+#. ID 15, Page 6, Line 496
+#. ID 15, Page 6, Line 519
+#. ID 16, Page 6, Line 282
+#. ID 16, Page 6, Line 299
+#. ID 16, Page 6, Line 317
+#. ID 16, Page 6, Line 335
+#. ID 16, Page 6, Line 352
+#. ID 16, Page 6, Line 379
+#. ID 16, Page 6, Line 396
+#. ID 16, Page 6, Line 425
+#. ID 16, Page 6, Line 454
+#. ID 16, Page 6, Line 483
+#. ID 16, Page 6, Line 500
+#. ID 16, Page 6, Line 524
+#. ID 16, Page 6, Line 548
+#. ID 16, Page 6, Line 571
+#. ID 16, Page 6, Line 594
+#. ID 16, Page 7, Line 235
+#. ID 16, Page 7, Line 252
+#. ID 16, Page 7, Line 270
+#. ID 16, Page 7, Line 288
+#. ID 16, Page 7, Line 305
+#. ID 16, Page 7, Line 332
+#. ID 16, Page 7, Line 349
+#. ID 16, Page 7, Line 378
+#. ID 16, Page 7, Line 407
+#. ID 16, Page 7, Line 436
+#. ID 16, Page 7, Line 453
+#. ID 16, Page 7, Line 477
+#. ID 16, Page 7, Line 501
+#. ID 16, Page 7, Line 524
+#. ID 16, Page 7, Line 547
+#. ID 16, Page 12, Line 252
+#. ID 16, Page 12, Line 269
+#. ID 16, Page 12, Line 287
+#. ID 16, Page 12, Line 305
+#. ID 16, Page 12, Line 322
+#. ID 16, Page 12, Line 339
+#. ID 16, Page 12, Line 356
+#. ID 16, Page 12, Line 385
+#. ID 16, Page 12, Line 414
+#. ID 16, Page 12, Line 443
+#. ID 16, Page 12, Line 460
+#. ID 16, Page 12, Line 484
+#. ID 16, Page 12, Line 508
+#. ID 16, Page 12, Line 531
+#. ID 16, Page 12, Line 554
+#. ID 17, Page 6, Line 385
+#. ID 17, Page 6, Line 402
+#. ID 17, Page 6, Line 420
+#. ID 17, Page 6, Line 438
+#. ID 17, Page 6, Line 455
+#. ID 17, Page 6, Line 482
+#. ID 17, Page 6, Line 499
+#. ID 17, Page 6, Line 528
+#. ID 17, Page 6, Line 557
+#. ID 17, Page 6, Line 586
+#. ID 17, Page 6, Line 603
+#. ID 17, Page 6, Line 627
+#. ID 17, Page 6, Line 651
+#. ID 17, Page 6, Line 674
+#. ID 17, Page 6, Line 697
+#. ID 17, Page 7, Line 294
+#. ID 17, Page 7, Line 311
+#. ID 17, Page 7, Line 329
+#. ID 17, Page 7, Line 347
+#. ID 17, Page 7, Line 364
+#. ID 17, Page 7, Line 391
+#. ID 17, Page 7, Line 408
+#. ID 17, Page 7, Line 437
+#. ID 17, Page 7, Line 466
+#. ID 17, Page 7, Line 495
+#. ID 17, Page 7, Line 512
+#. ID 17, Page 7, Line 536
+#. ID 17, Page 7, Line 560
+#. ID 17, Page 7, Line 583
+#. ID 17, Page 7, Line 606
+#. ID 17, Page 12, Line 333
+#. ID 17, Page 12, Line 350
+#. ID 17, Page 12, Line 368
+#. ID 17, Page 12, Line 386
+#. ID 17, Page 12, Line 403
+#. ID 17, Page 12, Line 420
+#. ID 17, Page 12, Line 437
+#. ID 17, Page 12, Line 466
+#. ID 17, Page 12, Line 495
+#. ID 17, Page 12, Line 524
+#. ID 17, Page 12, Line 541
+#. ID 17, Page 12, Line 565
+#. ID 17, Page 12, Line 589
+#. ID 17, Page 12, Line 612
+#. ID 17, Page 12, Line 635
+#. ID 21, Page 6, Line 385
+#. ID 21, Page 6, Line 402
+#. ID 21, Page 6, Line 420
+#. ID 21, Page 6, Line 438
+#. ID 21, Page 6, Line 455
+#. ID 21, Page 6, Line 482
+#. ID 21, Page 6, Line 499
+#. ID 21, Page 6, Line 528
+#. ID 21, Page 6, Line 557
+#. ID 21, Page 6, Line 586
+#. ID 21, Page 6, Line 603
+#. ID 21, Page 6, Line 627
+#. ID 21, Page 6, Line 651
+#. ID 21, Page 6, Line 674
+#. ID 21, Page 6, Line 697
+#. ID 21, Page 7, Line 294
+#. ID 21, Page 7, Line 311
+#. ID 21, Page 7, Line 329
+#. ID 21, Page 7, Line 347
+#. ID 21, Page 7, Line 364
+#. ID 21, Page 7, Line 391
+#. ID 21, Page 7, Line 408
+#. ID 21, Page 7, Line 437
+#. ID 21, Page 7, Line 466
+#. ID 21, Page 7, Line 495
+#. ID 21, Page 7, Line 512
+#. ID 21, Page 7, Line 536
+#. ID 21, Page 7, Line 560
+#. ID 21, Page 7, Line 583
+#. ID 21, Page 7, Line 606
+#. ID 21, Page 12, Line 334
+#. ID 21, Page 12, Line 351
+#. ID 21, Page 12, Line 369
+#. ID 21, Page 12, Line 387
+#. ID 21, Page 12, Line 404
+#. ID 21, Page 12, Line 421
+#. ID 21, Page 12, Line 438
+#. ID 21, Page 12, Line 467
+#. ID 21, Page 12, Line 496
+#. ID 21, Page 12, Line 525
+#. ID 21, Page 12, Line 542
+#. ID 21, Page 12, Line 566
+#. ID 21, Page 12, Line 590
+#. ID 21, Page 12, Line 613
+#. ID 21, Page 12, Line 636
+#. ID 22, Page 6, Line 385
+#. ID 22, Page 6, Line 402
+#. ID 22, Page 6, Line 420
+#. ID 22, Page 6, Line 438
+#. ID 22, Page 6, Line 455
+#. ID 22, Page 6, Line 482
+#. ID 22, Page 6, Line 499
+#. ID 22, Page 6, Line 528
+#. ID 22, Page 6, Line 557
+#. ID 22, Page 6, Line 586
+#. ID 22, Page 6, Line 603
+#. ID 22, Page 6, Line 627
+#. ID 22, Page 6, Line 651
+#. ID 22, Page 6, Line 674
+#. ID 22, Page 6, Line 697
+#. ID 22, Page 7, Line 294
+#. ID 22, Page 7, Line 311
+#. ID 22, Page 7, Line 329
+#. ID 22, Page 7, Line 347
+#. ID 22, Page 7, Line 364
+#. ID 22, Page 7, Line 391
+#. ID 22, Page 7, Line 408
+#. ID 22, Page 7, Line 437
+#. ID 22, Page 7, Line 466
+#. ID 22, Page 7, Line 495
+#. ID 22, Page 7, Line 512
+#. ID 22, Page 7, Line 536
+#. ID 22, Page 7, Line 560
+#. ID 22, Page 7, Line 583
+#. ID 22, Page 7, Line 606
+#. ID 22, Page 12, Line 334
+#. ID 22, Page 12, Line 351
+#. ID 22, Page 12, Line 369
+#. ID 22, Page 12, Line 387
+#. ID 22, Page 12, Line 404
+#. ID 22, Page 12, Line 421
+#. ID 22, Page 12, Line 438
+#. ID 22, Page 12, Line 467
+#. ID 22, Page 12, Line 496
+#. ID 22, Page 12, Line 525
+#. ID 22, Page 12, Line 542
+#. ID 22, Page 12, Line 566
+#. ID 22, Page 12, Line 590
+#. ID 22, Page 12, Line 613
+#. ID 22, Page 12, Line 636
+msgid "\\>이미 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 52
+#. ID 15, Page 6, Line 229
+#. ID 16, Page 6, Line 294
+#. ID 16, Page 7, Line 247
+#. ID 16, Page 12, Line 264
+#. ID 17, Page 6, Line 397
+#. ID 17, Page 7, Line 306
+#. ID 17, Page 12, Line 345
+#. ID 21, Page 6, Line 397
+#. ID 21, Page 7, Line 306
+#. ID 21, Page 12, Line 346
+#. ID 22, Page 6, Line 397
+#. ID 22, Page 7, Line 306
+#. ID 22, Page 12, Line 346
+msgid ""
+"\\>드럼이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>하늘의 외침을 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 67
+#. ID 15, Page 6, Line 246
+#. ID 16, Page 6, Line 311
+#. ID 16, Page 7, Line 264
+#. ID 16, Page 12, Line 281
+#. ID 17, Page 6, Line 414
+#. ID 17, Page 7, Line 323
+#. ID 17, Page 12, Line 362
+#. ID 21, Page 6, Line 414
+#. ID 21, Page 7, Line 323
+#. ID 21, Page 12, Line 363
+#. ID 22, Page 6, Line 414
+#. ID 22, Page 7, Line 323
+#. ID 22, Page 12, Line 363
+msgid ""
+"\\>흑백이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>섬광안 -통찰의 섬광-을 \n"
+"사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 83
+#. ID 15, Page 6, Line 264
+#. ID 16, Page 6, Line 329
+#. ID 16, Page 7, Line 282
+#. ID 16, Page 12, Line 299
+#. ID 17, Page 6, Line 432
+#. ID 17, Page 7, Line 341
+#. ID 17, Page 12, Line 380
+#. ID 21, Page 6, Line 432
+#. ID 21, Page 7, Line 341
+#. ID 21, Page 12, Line 381
+#. ID 22, Page 6, Line 432
+#. ID 22, Page 7, Line 341
+#. ID 22, Page 12, Line 381
+msgid ""
+"\\>디지털이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>섬광격 -광속의 일격-을 \n"
+"사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 99
+#. ID 15, Page 6, Line 282
+#. ID 16, Page 6, Line 347
+#. ID 16, Page 7, Line 300
+#. ID 16, Page 12, Line 317
+#. ID 17, Page 6, Line 450
+#. ID 17, Page 7, Line 359
+#. ID 17, Page 12, Line 398
+#. ID 21, Page 6, Line 450
+#. ID 21, Page 7, Line 359
+#. ID 21, Page 12, Line 399
+#. ID 22, Page 6, Line 450
+#. ID 22, Page 7, Line 359
+#. ID 22, Page 12, Line 399
+msgid ""
+"\\>투명이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>환영의 일격을 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 114
+#. ID 15, Page 6, Line 299
+#. ID 16, Page 6, Line 364
+#. ID 16, Page 7, Line 317
+#. ID 16, Page 12, Line 334
+#. ID 17, Page 6, Line 467
+#. ID 17, Page 7, Line 376
+#. ID 17, Page 12, Line 415
+#. ID 21, Page 6, Line 467
+#. ID 21, Page 7, Line 376
+#. ID 21, Page 12, Line 416
+#. ID 22, Page 6, Line 467
+#. ID 22, Page 7, Line 376
+#. ID 22, Page 12, Line 416
+msgid ""
+"\\>달빛이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>태양의 가호를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 129
+#. ID 15, Page 6, Line 316
+#. ID 16, Page 6, Line 391
+#. ID 16, Page 7, Line 344
+#. ID 16, Page 12, Line 351
+#. ID 17, Page 6, Line 494
+#. ID 17, Page 7, Line 403
+#. ID 17, Page 12, Line 432
+#. ID 21, Page 6, Line 494
+#. ID 21, Page 7, Line 403
+#. ID 21, Page 12, Line 433
+#. ID 22, Page 6, Line 494
+#. ID 22, Page 7, Line 403
+#. ID 22, Page 12, Line 433
+msgid ""
+"\\>다다미 실드가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>다다미 세워 막기를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 146
+#. ID 15, Page 6, Line 335
+#. ID 16, Page 6, Line 410
+#. ID 16, Page 7, Line 363
+#. ID 16, Page 12, Line 370
+#. ID 17, Page 6, Line 513
+#. ID 17, Page 7, Line 422
+#. ID 17, Page 12, Line 451
+#. ID 21, Page 6, Line 513
+#. ID 21, Page 7, Line 422
+#. ID 21, Page 12, Line 452
+#. ID 22, Page 6, Line 513
+#. ID 22, Page 7, Line 422
+#. ID 22, Page 12, Line 452
+msgid ""
+"\\>문어가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>스퓌드옥토피어호를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 150
+#. ID 14, Page 14, Line 155
+#. ID 15, Page 6, Line 339
+#. ID 15, Page 6, Line 344
+#. ID 16, Page 6, Line 414
+#. ID 16, Page 6, Line 419
+#. ID 16, Page 7, Line 367
+#. ID 16, Page 7, Line 372
+#. ID 16, Page 12, Line 374
+#. ID 16, Page 12, Line 379
+#. ID 17, Page 6, Line 517
+#. ID 17, Page 6, Line 522
+#. ID 17, Page 7, Line 426
+#. ID 17, Page 7, Line 431
+#. ID 17, Page 12, Line 455
+#. ID 17, Page 12, Line 460
+#. ID 21, Page 6, Line 517
+#. ID 21, Page 6, Line 522
+#. ID 21, Page 7, Line 426
+#. ID 21, Page 7, Line 431
+#. ID 21, Page 12, Line 456
+#. ID 21, Page 12, Line 461
+#. ID 22, Page 6, Line 517
+#. ID 22, Page 6, Line 522
+#. ID 22, Page 7, Line 426
+#. ID 22, Page 7, Line 431
+#. ID 22, Page 12, Line 456
+#. ID 22, Page 12, Line 461
+msgid "\\>문어가 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 173
+#. ID 15, Page 6, Line 364
+#. ID 16, Page 6, Line 439
+#. ID 16, Page 7, Line 392
+#. ID 16, Page 12, Line 399
+#. ID 17, Page 6, Line 542
+#. ID 17, Page 7, Line 451
+#. ID 17, Page 12, Line 480
+#. ID 21, Page 6, Line 542
+#. ID 21, Page 7, Line 451
+#. ID 21, Page 12, Line 481
+#. ID 22, Page 6, Line 542
+#. ID 22, Page 7, Line 451
+#. ID 22, Page 12, Line 481
+msgid ""
+"\\>스피어가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>스퓌드옥토피어호를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 177
+#. ID 14, Page 14, Line 182
+#. ID 15, Page 6, Line 368
+#. ID 15, Page 6, Line 373
+#. ID 16, Page 6, Line 443
+#. ID 16, Page 6, Line 448
+#. ID 16, Page 7, Line 396
+#. ID 16, Page 7, Line 401
+#. ID 16, Page 12, Line 403
+#. ID 16, Page 12, Line 408
+#. ID 17, Page 6, Line 546
+#. ID 17, Page 6, Line 551
+#. ID 17, Page 7, Line 455
+#. ID 17, Page 7, Line 460
+#. ID 17, Page 12, Line 484
+#. ID 17, Page 12, Line 489
+#. ID 21, Page 6, Line 546
+#. ID 21, Page 6, Line 551
+#. ID 21, Page 7, Line 455
+#. ID 21, Page 7, Line 460
+#. ID 21, Page 12, Line 485
+#. ID 21, Page 12, Line 490
+#. ID 22, Page 6, Line 546
+#. ID 22, Page 6, Line 551
+#. ID 22, Page 7, Line 455
+#. ID 22, Page 7, Line 460
+#. ID 22, Page 12, Line 485
+#. ID 22, Page 12, Line 490
+msgid "\\>스피어가 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 200
+#. ID 15, Page 6, Line 393
+#. ID 16, Page 6, Line 468
+#. ID 16, Page 7, Line 421
+#. ID 16, Page 12, Line 428
+#. ID 17, Page 6, Line 571
+#. ID 17, Page 7, Line 480
+#. ID 17, Page 12, Line 509
+#. ID 21, Page 6, Line 571
+#. ID 21, Page 7, Line 480
+#. ID 21, Page 12, Line 510
+#. ID 22, Page 6, Line 571
+#. ID 22, Page 7, Line 480
+#. ID 22, Page 12, Line 510
+msgid ""
+"\\>오징어가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>스퓌드옥토피어호를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 204
+#. ID 14, Page 14, Line 209
+#. ID 15, Page 6, Line 397
+#. ID 15, Page 6, Line 402
+#. ID 16, Page 6, Line 472
+#. ID 16, Page 6, Line 477
+#. ID 16, Page 7, Line 425
+#. ID 16, Page 7, Line 430
+#. ID 16, Page 12, Line 432
+#. ID 16, Page 12, Line 437
+#. ID 17, Page 6, Line 575
+#. ID 17, Page 6, Line 580
+#. ID 17, Page 7, Line 484
+#. ID 17, Page 7, Line 489
+#. ID 17, Page 12, Line 513
+#. ID 17, Page 12, Line 518
+#. ID 21, Page 6, Line 575
+#. ID 21, Page 6, Line 580
+#. ID 21, Page 7, Line 484
+#. ID 21, Page 7, Line 489
+#. ID 21, Page 12, Line 514
+#. ID 21, Page 12, Line 519
+#. ID 22, Page 6, Line 575
+#. ID 22, Page 6, Line 580
+#. ID 22, Page 7, Line 484
+#. ID 22, Page 7, Line 489
+#. ID 22, Page 12, Line 514
+#. ID 22, Page 12, Line 519
+msgid "\\>오징어가 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 225
+#. ID 15, Page 6, Line 420
+#. ID 16, Page 6, Line 495
+#. ID 16, Page 7, Line 448
+#. ID 16, Page 12, Line 455
+#. ID 17, Page 6, Line 598
+#. ID 17, Page 7, Line 507
+#. ID 17, Page 12, Line 536
+#. ID 21, Page 6, Line 598
+#. ID 21, Page 7, Line 507
+#. ID 21, Page 12, Line 537
+#. ID 22, Page 6, Line 598
+#. ID 22, Page 7, Line 507
+#. ID 22, Page 12, Line 537
+msgid ""
+"\\>천연수가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>천연수포를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 242
+#. ID 15, Page 6, Line 439
+#. ID 16, Page 6, Line 514
+#. ID 16, Page 7, Line 467
+#. ID 16, Page 12, Line 474
+#. ID 17, Page 6, Line 617
+#. ID 17, Page 7, Line 526
+#. ID 17, Page 12, Line 555
+#. ID 21, Page 6, Line 617
+#. ID 21, Page 7, Line 526
+#. ID 21, Page 12, Line 556
+#. ID 22, Page 6, Line 617
+#. ID 22, Page 7, Line 526
+#. ID 22, Page 12, Line 556
+msgid ""
+"\\>매연이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>검은 모래 폭풍을 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 246
+#. ID 15, Page 6, Line 443
+#. ID 16, Page 6, Line 518
+#. ID 16, Page 7, Line 471
+#. ID 16, Page 12, Line 478
+#. ID 17, Page 6, Line 621
+#. ID 17, Page 7, Line 530
+#. ID 17, Page 12, Line 559
+#. ID 21, Page 6, Line 621
+#. ID 21, Page 7, Line 530
+#. ID 21, Page 12, Line 560
+#. ID 22, Page 6, Line 621
+#. ID 22, Page 7, Line 530
+#. ID 22, Page 12, Line 560
+msgid "\\>매연이 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 264
+#. ID 15, Page 6, Line 463
+#. ID 16, Page 6, Line 538
+#. ID 16, Page 7, Line 491
+#. ID 16, Page 12, Line 498
+#. ID 17, Page 6, Line 641
+#. ID 17, Page 7, Line 550
+#. ID 17, Page 12, Line 579
+#. ID 21, Page 6, Line 641
+#. ID 21, Page 7, Line 550
+#. ID 21, Page 12, Line 580
+#. ID 22, Page 6, Line 641
+#. ID 22, Page 7, Line 550
+#. ID 22, Page 12, Line 580
+msgid ""
+"\\>TV-VCR이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>검은 모래 폭풍을 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 268
+#. ID 15, Page 6, Line 467
+#. ID 16, Page 6, Line 542
+#. ID 16, Page 7, Line 495
+#. ID 16, Page 12, Line 502
+#. ID 17, Page 6, Line 645
+#. ID 17, Page 7, Line 554
+#. ID 17, Page 12, Line 583
+#. ID 21, Page 6, Line 645
+#. ID 21, Page 7, Line 554
+#. ID 21, Page 12, Line 584
+#. ID 22, Page 6, Line 645
+#. ID 22, Page 7, Line 554
+#. ID 22, Page 12, Line 584
+msgid "\\>TV-VCR이 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 285
+#. ID 15, Page 6, Line 486
+#. ID 16, Page 6, Line 561
+#. ID 16, Page 7, Line 514
+#. ID 16, Page 12, Line 521
+#. ID 17, Page 6, Line 664
+#. ID 17, Page 7, Line 573
+#. ID 17, Page 12, Line 602
+#. ID 21, Page 6, Line 664
+#. ID 21, Page 7, Line 573
+#. ID 21, Page 12, Line 603
+#. ID 22, Page 6, Line 664
+#. ID 22, Page 7, Line 573
+#. ID 22, Page 12, Line 603
+msgid ""
+"\\>석화가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>간편 빙하기를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 289
+#. ID 15, Page 6, Line 490
+#. ID 16, Page 6, Line 565
+#. ID 16, Page 7, Line 518
+#. ID 16, Page 12, Line 525
+#. ID 17, Page 6, Line 668
+#. ID 17, Page 7, Line 577
+#. ID 17, Page 12, Line 606
+#. ID 21, Page 6, Line 668
+#. ID 21, Page 7, Line 577
+#. ID 21, Page 12, Line 607
+#. ID 22, Page 6, Line 668
+#. ID 22, Page 7, Line 577
+#. ID 22, Page 12, Line 607
+msgid "\\>석화가 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 306
+#. ID 15, Page 6, Line 509
+#. ID 16, Page 6, Line 584
+#. ID 16, Page 7, Line 537
+#. ID 16, Page 12, Line 544
+#. ID 17, Page 6, Line 687
+#. ID 17, Page 7, Line 596
+#. ID 17, Page 12, Line 625
+#. ID 21, Page 6, Line 687
+#. ID 21, Page 7, Line 596
+#. ID 21, Page 12, Line 626
+#. ID 22, Page 6, Line 687
+#. ID 22, Page 7, Line 596
+#. ID 22, Page 12, Line 626
+msgid ""
+"\\>빙결이 몰수되었다!\\<\\.\\.\\.\n"
+"\\>간편 빙하기를 사용할 수 없게 되버렸다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 310
+#. ID 15, Page 6, Line 513
+#. ID 16, Page 6, Line 588
+#. ID 16, Page 7, Line 541
+#. ID 16, Page 12, Line 548
+#. ID 17, Page 6, Line 691
+#. ID 17, Page 7, Line 600
+#. ID 17, Page 12, Line 629
+#. ID 21, Page 6, Line 691
+#. ID 21, Page 7, Line 600
+#. ID 21, Page 12, Line 630
+#. ID 22, Page 6, Line 691
+#. ID 22, Page 7, Line 600
+#. ID 22, Page 12, Line 630
+msgid "\\>빙결이 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 15, Page 6, Line 525
+#. ID 16, Page 6, Line 600
+#. ID 16, Page 7, Line 553
+#. ID 16, Page 12, Line 560
+#. ID 17, Page 6, Line 703
+#. ID 17, Page 7, Line 612
+#. ID 17, Page 12, Line 641
+#. ID 21, Page 6, Line 703
+#. ID 21, Page 7, Line 612
+#. ID 21, Page 12, Line 642
+#. ID 22, Page 6, Line 703
+#. ID 22, Page 7, Line 612
+#. ID 22, Page 12, Line 642
+msgid "\\>모든 룰렛이 모였다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 15, Page 6, Line 526
+#. ID 16, Page 6, Line 601
+#. ID 16, Page 7, Line 554
+#. ID 16, Page 12, Line 561
+#. ID 17, Page 6, Line 704
+#. ID 17, Page 7, Line 613
+#. ID 17, Page 12, Line 642
+#. ID 21, Page 6, Line 704
+#. ID 21, Page 7, Line 613
+#. ID 21, Page 12, Line 643
+#. ID 22, Page 6, Line 704
+#. ID 22, Page 7, Line 613
+#. ID 22, Page 12, Line 643
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"모든 기술을 빼앗았다!\\."
+msgstr ""
+
+#. ID 15, Page 6, Line 529
+#. ID 16, Page 6, Line 604
+#. ID 16, Page 7, Line 557
+#. ID 16, Page 12, Line 564
+#. ID 17, Page 6, Line 707
+#. ID 17, Page 7, Line 616
+#. ID 17, Page 12, Line 645
+#. ID 21, Page 6, Line 707
+#. ID 21, Page 7, Line 616
+#. ID 21, Page 12, Line 646
+#. ID 22, Page 6, Line 707
+#. ID 22, Page 7, Line 616
+#. ID 22, Page 12, Line 646
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"이제 나는 최강이다!"
+msgstr ""
+
+#. ID 15, Page 6, Line 532
+#. ID 16, Page 6, Line 607
+#. ID 16, Page 7, Line 560
+#. ID 16, Page 12, Line 567
+#. ID 17, Page 6, Line 710
+#. ID 17, Page 7, Line 619
+#. ID 17, Page 12, Line 648
+#. ID 21, Page 6, Line 710
+#. ID 21, Page 7, Line 619
+#. ID 21, Page 12, Line 649
+#. ID 22, Page 6, Line 710
+#. ID 22, Page 7, Line 619
+#. ID 22, Page 12, Line 649
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"운명을 받아들이거라!"
+msgstr ""
+
+#. ID 15, Page 6, Line 536
+#. ID 16, Page 6, Line 611
+#. ID 16, Page 7, Line 564
+#. ID 16, Page 12, Line 571
+#. ID 17, Page 6, Line 714
+#. ID 17, Page 7, Line 623
+#. ID 17, Page 12, Line 652
+#. ID 21, Page 6, Line 714
+#. ID 21, Page 7, Line 623
+#. ID 21, Page 12, Line 653
+#. ID 22, Page 6, Line 714
+#. ID 22, Page 7, Line 623
+#. ID 22, Page 12, Line 653
+msgid ""
+"\\>큰일 났다, 큰일이라고!\\<\\|\n"
+"\n"
+"\\>이제 사실상 죽음의 선고나 다름 없어!\\<\\|"
+msgstr ""
+
+#. ID 15, Page 8, Line 3
+#. ID 16, Page 9, Line 6
+#. ID 17, Page 9, Line 6
+#. ID 21, Page 9, Line 6
+#. ID 22, Page 9, Line 6
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"큭... 꽤 하잖아!"
+msgstr ""
+
+#. ID 15, Page 8, Line 6
+#. ID 16, Page 9, Line 9
+#. ID 17, Page 9, Line 9
+#. ID 21, Page 9, Line 9
+#. ID 22, Page 9, Line 9
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"그렇다면, 나는 더욱 더 공격을 하는 수 밖에!"
+msgstr ""
+
+#. ID 15, Page 9, Line 3
+#. ID 16, Page 10, Line 5
+#. ID 17, Page 10, Line 5
+#. ID 21, Page 10, Line 5
+#. ID 22, Page 10, Line 5
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"하하핫!"
+msgstr ""
+
+#. ID 15, Page 9, Line 6
+#. ID 16, Page 10, Line 8
+#. ID 17, Page 10, Line 8
+#. ID 21, Page 10, Line 8
+#. ID 22, Page 10, Line 8
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"나는 아직 전력을 다하지 않았다!"
+msgstr ""
+
+#. ID 15, Page 9, Line 9
+#. ID 16, Page 10, Line 11
+#. ID 17, Page 10, Line 11
+#. ID 21, Page 10, Line 11
+#. ID 22, Page 10, Line 11
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"그러니 지금부터 더 강한 공격을 개시한다!"
+msgstr ""
+
+#. ID 15, Page 10, Line 3
+#. ID 16, Page 11, Line 5
+#. ID 17, Page 11, Line 5
+#. ID 21, Page 11, Line 5
+#. ID 22, Page 11, Line 5
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"뭐, 뭣이?! 강하잖아...!"
+msgstr ""
+
+#. ID 15, Page 10, Line 6
+#. ID 16, Page 11, Line 8
+#. ID 17, Page 11, Line 8
+#. ID 21, Page 11, Line 8
+#. ID 22, Page 11, Line 8
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"그렇다면 더욱 더 강한 공격을 \n"
+"가하는 수 밖에 없군!!"
+msgstr ""
+
+#. ID 15, Page 11, Line 17
+#. ID 16, Page 12, Line 21
+#. ID 17, Page 12, Line 30
+#. ID 21, Page 12, Line 30
+#. ID 22, Page 12, Line 30
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"끄아아아아아아아!!!\\^"
+msgstr ""
+
+#. ID 15, Page 11, Line 23
+#. ID 16, Page 12, Line 27
+#. ID 17, Page 12, Line 36
+#. ID 21, Page 12, Line 36
+#. ID 22, Page 12, Line 36
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"...라고 말할 줄 알았더냐!!!!"
+msgstr ""
+
+#. ID 15, Page 11, Line 30
+#. ID 16, Page 12, Line 34
+#. ID 17, Page 12, Line 43
+#. ID 21, Page 12, Line 43
+#. ID 22, Page 12, Line 43
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"배수진으로써 최후의 수단이다...!"
+msgstr ""
+
+#. ID 15, Page 11, Line 36
+#. ID 16, Page 12, Line 40
+#. ID 17, Page 12, Line 49
+#. ID 21, Page 12, Line 49
+#. ID 22, Page 12, Line 49
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"각오해!"
+msgstr ""
+
+#. ID 15, Page 12, Line 31
+#. ID 16, Page 13, Line 32
+#. ID 17, Page 13, Line 36
+#. ID 21, Page 13, Line 36
+#. ID 22, Page 13, Line 36
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"그런가..."
+msgstr ""
+
+#. ID 15, Page 12, Line 34
+#. ID 16, Page 13, Line 35
+#. ID 17, Page 13, Line 39
+#. ID 21, Page 13, Line 39
+#. ID 22, Page 13, Line 39
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"나의 활약은, 정말로 여기서 끝난 것이구나..."
+msgstr ""
+
+#. ID 16, Page 6, Line 233
+#. ID 17, Page 6, Line 306
+#. ID 21, Page 6, Line 306
+#. ID 22, Page 6, Line 306
+msgid ""
+"\\>AP가 몰수되었다!\\<\\.\\.\\.\n"
+"\\>당첨이 걸렸기 때문에 한 번 더!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 6, Line 241
+#. ID 16, Page 6, Line 248
+#. ID 17, Page 6, Line 316
+#. ID 17, Page 6, Line 325
+#. ID 21, Page 6, Line 316
+#. ID 21, Page 6, Line 325
+#. ID 22, Page 6, Line 316
+#. ID 22, Page 6, Line 325
+msgid "\\>AP가 몰수되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 6, Line 369
+#. ID 16, Page 7, Line 322
+#. ID 17, Page 6, Line 472
+#. ID 17, Page 7, Line 381
+#. ID 21, Page 6, Line 472
+#. ID 21, Page 7, Line 381
+#. ID 22, Page 6, Line 472
+#. ID 22, Page 7, Line 381
+msgid ""
+"\\>위토루는 태양의 가호를 얻었다!\\<\\.\\.\\.\n"
+"\\>위토루의 체력이 2000만큼 회복되었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 7, Line 203
+#. ID 17, Page 7, Line 262
+#. ID 21, Page 7, Line 262
+#. ID 22, Page 7, Line 262
+msgid "\\>AP가 몰수되었다!\\<\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 7
+#. ID 17, Page 13, Line 11
+#. ID 21, Page 13, Line 11
+#. ID 22, Page 13, Line 11
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"...?!\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 15
+#. ID 17, Page 13, Line 19
+#. ID 21, Page 13, Line 19
+#. ID 22, Page 13, Line 19
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"뭣...?!\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 23
+#. ID 17, Page 13, Line 27
+#. ID 21, Page 13, Line 27
+#. ID 22, Page 13, Line 27
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"...\\.\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 14, Line 2
+#. ID 17, Page 14, Line 3
+#. ID 21, Page 14, Line 3
+#. ID 22, Page 14, Line 8
+msgid ""
+"\\>쩔어주게 굉장한 공격이 예상된다...\\<\\|\\.\\.\n"
+"\n"
+"\\>어머무시하게 강력한 공격에 대비하라!\\<\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 6, Line 339
+#. ID 21, Page 6, Line 339
+#. ID 22, Page 6, Line 339
+msgid ""
+"\\>유감! 꽝에 걸렸다!\\<\\.\\.\\.\n"
+"\n"
+"\\>쇼크로 인해 위토루는 1000의 피해를 입었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 6, Line 346
+#. ID 21, Page 6, Line 346
+#. ID 22, Page 6, Line 346
+msgid ""
+"\\>유감! 꽝에 걸렸다!\\<\\.\\.\\.\n"
+"\n"
+"\\>쇼크로 인해 위토루는 500의 피해를 입었다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 18, Page 1, Line 3
+#. ID 20, Page 1, Line 3
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"시작하겠네!!!"
+msgstr ""
+
+#. ID 18, Page 1, Line 18
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"진정한 화염소년이여, 그 실력을 제대로 보여주게나!"
+msgstr ""
+
+#. ID 18, Page 4, Line 13
+#. ID 18, Page 5, Line 13
+#. ID 20, Page 4, Line 13
+#. ID 20, Page 5, Line 13
+msgid ""
+"- 가면의 주인 -\n"
+"\n"
+"나의 손은 날개가 있는 한 몇번이고 되살아난다...!"
+msgstr ""
+
+#. ID 19, Page 1, Line 1
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"아직 멀었네!"
+msgstr ""
+
+#. ID 19, Page 1, Line 4
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"지금부터, 나의 진정한 힘을 보여주겠네!!"
+msgstr ""
+
+#. ID 19, Page 1, Line 19
+msgid ""
+"- 가면의 주인 -\n"
+"\n"
+"어떤가! 이 나를 이길 수 있을까...?"
+msgstr ""
+
+#. ID 19, Page 2, Line 16
+msgid ""
+"\\>지팡이에 힘을 집중시키고 있다...\\<\\|\n"
+"\n"
+"\\>눈에 보이지 않는 강력한 공격에 대비하라!\\<\\|"
+msgstr ""
+
+#. ID 19, Page 3, Line 2
+#. ID 22, Page 14, Line 2
+msgid ""
+"\n"
+"\\>검은 모래 폭풍으로 인해 공격이 재대로 되지 않는다!\\<\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 7, Line 20
+#. ID 21, Page 3, Line 20
+#. ID 22, Page 3, Line 20
+msgid "\\>검은 모래 폭풍이 사그라들고 있다!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 7, Line 52
+#. ID 19, Page 7, Line 60
+#. ID 21, Page 3, Line 52
+#. ID 21, Page 3, Line 60
+#. ID 22, Page 3, Line 52
+#. ID 22, Page 3, Line 60
+msgid "\\>검은 모래가 갑자기 사라져버렸다...\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 10, Line 6
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"\\S[5]제법 잘하시는군...!\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 10, Line 18
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"\\S[3]끄어어어어어어어억!\\.\\.\\^"
+msgstr ""
+
+#. ID 20, Page 1, Line 18
+msgid ""
+"\\>- 가면의 주인 -\n"
+"\n"
+"진정한 화염소년이여, \n"
+"그 실력을 제대로 보여주게나!"
+msgstr ""
+
+#. ID 21, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+#. ID 22, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+msgid ""
+"배리어 당시의 음악\n"
+"일반 전투 당시의 음악\n"
+"화염의 태양.mid"
+msgstr ""
+
+#. ID 21, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 22, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"진심 모드 당시의 음악\n"
+"일반 전투 당시의 음악\n"
+"화염의 태양.mid"
+msgstr ""
+
+#. ID 21, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 22, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"진심 모드 당시의 음악\n"
+"배리어 당시의 음악\n"
+"일반 전투 당시의 음악"
+msgstr ""
+
+#. ID 21, Page 12, Line 39
+#. ID 22, Page 12, Line 39
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"...이제 이렇게 되었다면,\n"
+"수단과 방법을 가리지 않으면 안 되겠지...!"
+msgstr ""
+
+#. ID 21, Page 12, Line 46
+#. ID 22, Page 12, Line 46
+msgid ""
+"\\>- 위토루 -\n"
+"\n"
+"이제 \\c[2]룰렛만 돌리는 것\\c[0] 말고는 방도가 없다!"
+msgstr ""
+

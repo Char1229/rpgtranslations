@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 7, Page 1, Line 3, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"やァやァ、ボクはゴカッ君だもん。"
+msgstr ""
+"\\>    Pentaman\n"
+"\n"
+"I'm Pentaman, maybe."
+
+#. ID 7, Page 1, Line 6, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"シショーのロッカ君様がついにやったもん。"
+msgstr ""
+"\\>    Pentaman\n"
+"\n"
+"My master, Hexaman finally did it, maybe."
+
+#. ID 7, Page 1, Line 9, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"長年の夢、ドリームパークが完成したんだもん。"
+msgstr ""
+"\\>    Pentaman\n"
+"\n"
+"Master's longtime dream, Dream Park\n"
+"construction has finally finished, maybe."
+
+#. ID 7, Page 1, Line 12, Pos (3,21)
+msgid ""
+"\\> 　 ゴカッ君\n"
+"\n"
+"ホント、すごいもん。"
+msgstr ""
+"\\>    Pentaman\n"
+"\n"
+"Really magnificent, maybe."
+
+#. ID 8, Page 1, Line 4, Pos (11,20)
+msgid ""
+"\\>　　　　シンボルキャラクター：ゆめふくろう\n"
+"\n"
+"\\>　　　夢福郎。またの名を【夢の哲学者】と呼ぶ。"
+msgstr ""
+"\\>           Mascot character : Dream Owl\n"
+"\n"
+"\\>      It's also called \"Dream Philosopher\"."
+
+#. ID 8, Page 1, Line 9, Pos (11,20)
+msgid ""
+"\n"
+"\n"
+"\\>　　　『この世界を遠くから観察することだ。』"
+msgstr ""
+"\n"
+"\n"
+"\\>    \"I shall gaze upon a world in a distance.\""
+
+#. ID 9, Page 1, Line 3, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"電車が開通して、ドリームパークも完成した！"
+msgstr ""
+"\\>     Hexaman\n"
+"\n"
+"We now begin subway service as well as\n"
+"finish Dream Park construction!"
+
+#. ID 9, Page 1, Line 6, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"今まで応援ありがとうね！"
+msgstr ""
+"\\>     Hexaman\n"
+"\n"
+"Thank you for your patronage!"
+
+#. ID 9, Page 1, Line 9, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"ちなみに、電車代がそのまま入場料になったよ。"
+msgstr ""
+"\\>     Hexaman\n"
+"\n"
+"Keep in mind that a railway fare\n"
+"is used for admission fee for Dream Park."
+
+#. ID 9, Page 1, Line 12, Pos (30,9)
+msgid ""
+"\\>　　ロッカ君\n"
+"\n"
+"だから好きなだけタダで楽しんでいってね！"
+msgstr ""
+"\\>     Hexaman\n"
+"\n"
+"So, feel \"free\" to enter!"
+

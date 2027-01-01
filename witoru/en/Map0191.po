@@ -1,0 +1,217 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 5, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"持ってきたようだね！"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"You brought something \n"
+"like what I said!"
+
+#. ID 3, Page 1, Line 9, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"さあ、始めようか！\\!\n"
+"私は刺さりにいく、その盾で防ぐのだ！\\.\n"
+"リタイアするなら出口に向かうといい。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"Then let us begin!\\!\n"
+"I'll try to pierce \n"
+"and you'll block me!"
+
+#. ID 4, Page 2, Line 4, Pos (12,7)
+#. ID 4, Page 8, Line 9, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"わたしはジャグおじさん。\\!\n"
+"尖っているからジャグおじさん。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"I'm Uncle Jag.\\!\n"
+"That's because I'm pointy(Jag)\n"
+"and gentleman(Uncle)."
+
+#. ID 4, Page 2, Line 8, Pos (12,7)
+#. ID 4, Page 8, Line 13, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"見ての通り、とても刺さりやすい。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"As you can see, I easily get stuck\n"
+"to some objects."
+
+#. ID 4, Page 2, Line 12, Pos (12,7)
+#. ID 4, Page 8, Line 17, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"だから、\\.防げそうな物を持ってきたら\n"
+"わたしが稽古してやろう。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"So, \\.if you bring me something that\n"
+"is unlikely to be pierced, I'll test\n"
+"whether it's true or not."
+
+#. ID 4, Page 2, Line 16, Pos (12,7)
+#. ID 4, Page 8, Line 21, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"待ってるぞ。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"I'll wait up for you."
+
+#. ID 4, Page 4, Line 12, Pos (12,7)
+#. ID 4, Page 4, Line 48, Pos (12,7)
+#. ID 4, Page 4, Line 84, Pos (12,7)
+#. ID 4, Page 4, Line 120, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"ノーノー、\\.防がなきゃ"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"Nope, \\.You should've guarded yourself \n"
+"better than what you just did."
+
+#. ID 4, Page 4, Line 16, Pos (12,7)
+#. ID 4, Page 4, Line 52, Pos (12,7)
+#. ID 4, Page 4, Line 88, Pos (12,7)
+#. ID 4, Page 4, Line 124, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"もう一度やり直そうか。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"Let's try again."
+
+#. ID 4, Page 6, Line 3, Pos (12,7)
+#. ID 4, Page 7, Line 4, Pos (12,7)
+#. ID 6, Page 1, Line 4, Pos (2,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"どうだい？\\.畳シールドの性能は。\\!\n"
+"これなら全く刺さらないだろう？"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"How was this demonstration of\n"
+"T.Shield?\\! Now you won't be pierced\n"
+"over the shield anymore, am I right?"
+
+#. ID 4, Page 6, Line 7, Pos (12,7)
+#. ID 4, Page 7, Line 8, Pos (12,7)
+#. ID 6, Page 1, Line 8, Pos (2,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"邪魔なストーカーがいたら\n"
+"これで押し倒してやればいい。\\!\n"
+"防げば捕まる心配もないしな！\\.ハッハッハ！"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"As red stalker approaches, all you\n"
+"have to do is just push them.\\!\n"
+"You won't be caught if you block well!\\."
+
+#. ID 4, Page 6, Line 12, Pos (12,7)
+msgid ""
+"\\>　　 ジャグおじさん\n"
+"他にも押し進めることもできるから\\.\n"
+"気になったらわたしを使って\n"
+"是非試してみてほしい。"
+msgstr ""
+
+#. ID 4, Page 6, Line 17, Pos (12,7)
+#. ID 4, Page 7, Line 18, Pos (12,7)
+#. ID 6, Page 1, Line 18, Pos (2,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"ちなみに、盾を構えていても\n"
+"押し進めさえしなければ普通に\n"
+"話しかけることもできるから安心したまえ。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"You can even push forward\\.\n"
+"than walk straight."
+
+#. ID 4, Page 6, Line 22, Pos (12,7)
+#. ID 4, Page 7, Line 23, Pos (12,7)
+#. ID 6, Page 1, Line 23, Pos (2,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"それじゃあがんばれよ、\\.少年！"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"so test me if you are curious as to \n"
+"what I'm talking about."
+
+#. ID 4, Page 7, Line 13, Pos (12,7)
+#. ID 6, Page 1, Line 13, Pos (2,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"他にも押し進めることもできるから\\.\n"
+"気になったらわたしを使って\n"
+"是非試してみてほしい。"
+msgstr ""
+
+#. ID 4, Page 8, Line 5, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"やあ、よく見つけたね。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"Hey, you found me quite well."
+
+#. ID 4, Page 9, Line 4, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"うーん…\\.今日もわたしはハンサムだ。"
+msgstr ""
+"\\>   Uncle Jag\n"
+"\n"
+"Hmm... \\.I'm still handsome today."
+
+#. ID 4, Page 9, Line 8, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"ハッハッハ！"
+msgstr ""
+"\\>   Uncle Jag\n"
+"\n"
+"Ahhaha!"
+
+#. ID 7, Page 1, Line 8, Pos (3,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"リタイアかい？まあ、またおいでよ。"
+msgstr ""
+"\\>       \\_Uncle Jag\n"
+"\n"
+"Are you going to give up?\n"
+"Oh well. Come back anytime you want."
+

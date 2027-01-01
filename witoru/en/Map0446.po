@@ -1,0 +1,226 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 1, Line 4, Pos (4,9)
+#. ID 2, Page 2, Line 4, Pos (4,9)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"陀Ｑ龍茶　おいしいぞ～"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Qoolong Tea is tasty~"
+
+#. ID 2, Page 1, Line 7, Pos (4,9)
+#. ID 2, Page 2, Line 7, Pos (4,9)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"毎日飲んでも　飽きないぞ～"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"It never gets old~"
+
+#. ID 2, Page 2, Line 10, Pos (4,9)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"ブルーをまとうゲソポテト"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Blue Crusted Tentacle Potato"
+
+#. ID 2, Page 2, Line 13, Pos (4,9)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"こいつにも　よく合うぞ～"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Try that as well~"
+
+#. ID 17, Page 1, Line 4, Pos (14,8)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"今時期は静かでいいわぁ～"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"It's nice to be quiet now~"
+
+#. ID 17, Page 1, Line 7, Pos (14,8)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"昔はここももっと騒がしかったんだぜ？"
+msgstr ""
+
+#. ID 17, Page 1, Line 10, Pos (14,8)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"今じゃみんな、南津路でフィーバーさ。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Now everyone is having fever time\n"
+"at Naam Zeon Lou."
+
+#. ID 17, Page 2, Line 4, Pos (14,8)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"イドーハンバイ…？とかいうのが煩いわぁ～"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Moving stall...? That's inconvenient~"
+
+#. ID 17, Page 2, Line 7, Pos (14,8)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"昔はここ、もっと静かだったんだぜ？"
+msgstr ""
+
+#. ID 17, Page 2, Line 10, Pos (14,8)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"でもまあ…美味しいからいいか！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"But well... At least it's tasty\n"
+"so it would be fine, I guess!"
+
+#. ID 18, Page 1, Line 5, Pos (9,11)
+#. ID 18, Page 1, Line 51, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"来たぞ来たぞ！世にも不思議な美味しい食べ物！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"It's now here! Peculiar and tasty food that\n"
+"is very hard to experience in this world!"
+
+#. ID 18, Page 1, Line 8, Pos (9,11)
+#. ID 18, Page 1, Line 54, Pos (9,11)
+msgid ""
+"\\>　　クロイカ\n"
+"今なら我らが大好きＢ級グルメ！\n"
+"ブルーをまとうゲソポテトがたったの８０焔！"
+msgstr ""
+"\\>     P!nbs\n"
+"If you buy it right now, you can purchase\n"
+"the legendary food, Blue Crusted Tentacle Potato \n"
+"just for... oh egads! ONLY 80 KAYENS!"
+
+#. ID 18, Page 1, Line 11, Pos (9,11)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　イカ\\$\n"
+"買ってイッカ～？"
+msgstr ""
+"\\>     P!nbs\\$\n"
+"Wanna buy it?"
+
+#. ID 18, Page 1, Line 13, Pos (9,11)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"買う\n"
+"買わない"
+msgstr ""
+"Yeah.\n"
+"Nah."
+
+#. ID 18, Page 1, Line 20, Pos (9,11)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 18, Page 1, Line 24, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"もう冷えてるけど、美味しいよ！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Eat it while it's warm!"
+
+#. ID 18, Page 1, Line 27, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"もちろん、温めたらもっと美味しいよ～！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Even the food gets cold, it's still tasty~!"
+
+#. ID 18, Page 1, Line 34, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"うそだろ！お金が足りないのか…！！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Oops! What an unlucky boy...!"
+
+#. ID 18, Page 1, Line 37, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"なんて不幸…でも大丈夫！オレたちがいるぜ！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"It seems you are a little bit short of money!\n"
+"It's unfortunate!"
+
+#. ID 18, Page 1, Line 44, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"お腹が空いたらまたおいでね！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Come back later if you are hungry~"
+
+#. ID 18, Page 1, Line 57, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"皆が食いしん坊だから、売り切れちゃったぜ！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"It's now sold out because of your lots of\n"
+"patronage just like flame!"
+
+#. ID 18, Page 1, Line 60, Pos (9,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"食べられなかったそこの君！また…今度だ！"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"Thanks everyone~ See you next time~!"
+

@@ -1,0 +1,1699 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 7, Page 1, Line 4, Pos (12,6)
+#. ID 7, Page 2, Line 4, Pos (12,6)
+#. ID 7, Page 3, Line 4, Pos (12,6)
+#. ID 7, Page 4, Line 4, Pos (12,6)
+#. ID 7, Page 5, Line 4, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"どうぞお越しいただきました。"
+msgstr ""
+
+#. ID 7, Page 1, Line 7, Pos (12,6)
+#. ID 7, Page 2, Line 7, Pos (12,6)
+#. ID 7, Page 3, Line 7, Pos (12,6)
+#. ID 7, Page 4, Line 7, Pos (12,6)
+#. ID 7, Page 5, Line 7, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"わたくし、小面でございます。"
+msgstr ""
+
+#. ID 7, Page 1, Line 10, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 2, Line 10, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 3, Line 10, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\> 　　 小面\n"
+"どういったご用件で？"
+msgstr ""
+"\\>    코오모테\n"
+"어떤 용무로 오셨습니까?"
+
+#. ID 7, Page 1, Line 12, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 2, Line 12, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 3, Line 12, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>何者なのですか？\n"
+"\\>美しいですね！"
+msgstr ""
+
+#. ID 7, Page 1, Line 14, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"知りたいのですね…。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"모르는 것입니까..."
+
+#. ID 7, Page 1, Line 18, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そういえば、貴方には以前お会いした時は\n"
+"何も教えてあげられませんでしたね。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"그러고보니, 이전에 당신과 만날 때는\n"
+"아무것도 가르쳐주지 않았군요."
+
+#. ID 7, Page 1, Line 22, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"大変失礼いたしました…。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"실례했습니다..."
+
+#. ID 7, Page 1, Line 26, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"私達は『御面一族』です。\n"
+"この森を中心に影で活動しています。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"저희들은 \"가면 일족\"입니다.\n"
+"이 숲 중심의 음지에서 활동하고 있습니다."
+
+#. ID 7, Page 1, Line 29, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"更に言えば、\n"
+"この世界を守る存在なのでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"다시 말하자면,\n"
+"이 세계를 지키는 존재라고 할 수 있지요."
+
+#. ID 7, Page 1, Line 33, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"まあ、どう守る存在なのかは\n"
+"正直未だによくわからないのですがね…。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"솔직히, 어떤 방식으로 지키는 존재인지는\n"
+"아직 잘 모르겠습니다만..."
+
+#. ID 7, Page 1, Line 37, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そんな私はこの御面一族の副長です。\n"
+"肩書だけなので、重要ではないですが。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"즉, 제 위로, 가면 일족의\n"
+"위대한 대장이 계신다는 의미입니다."
+
+#. ID 7, Page 1, Line 41, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"つまり、私の上を行く、御面一族の\n"
+"偉大な長もいることになります。"
+msgstr ""
+"\\>    코오모테\n"
+"저는 이 가면 일족의 부장입니다.\n"
+"단지 형식상의 칭호일 뿐이라\n"
+"그다지 중요한 사실은 아니옵니다."
+
+#. ID 7, Page 1, Line 44, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"名前がないので、単純に私達は\n"
+"『御面の主』と呼んでいるだけの存在です。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"이름이 없기 때문에, 단순히 저희는\n"
+"\"가면의 주인\"이라고 부릅니다."
+
+#. ID 7, Page 1, Line 48, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"何をしているのかさっぱりわかりません。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"어떤 일을 하는 것이지는 \n"
+"도저히 모르겠습니다."
+
+#. ID 7, Page 1, Line 52, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…ただ、今はそれ以上に変な様子なのです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"...다만, 지금은 그 이상으로\n"
+"이상한 모습을 하고 있습니다."
+
+#. ID 7, Page 1, Line 56, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"おそらく、また偽物に\n"
+"すり替わっているようなののです。\n"
+"…単刀直入に、気持ち悪い御顔でした。"
+msgstr ""
+"\\>    코오모테\n"
+"추측하자면, 이는 이전에 당신을\n"
+"끌어들인 예전의 사건과\n"
+"같은 것일 수도 있겠습니다."
+
+#. ID 7, Page 1, Line 61, Pos (12,6)
+#. ID 7, Page 2, Line 31, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"本物はどこへ行ってしまったのでしょう？"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"진짜 가면의 주인은 어디로 가신 걸까요?"
+
+#. ID 7, Page 1, Line 65, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"推測にほかなりませんが、これは以前\n"
+"貴方を巻き込んだあの時の出来事と\n"
+"同じ事なのかもしれません。"
+msgstr ""
+"\\>    코오모테\n"
+"아무래도 또 가짜로 바꿔치기를 당한 것 \n"
+"같습니다. ...단도직입적으로 말하자면, \n"
+"기분 나쁜 얼굴을 하고 있었습니다."
+
+#. ID 7, Page 1, Line 70, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 2, Line 40, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\> 　　 小面\n"
+"覚えていなければ説明しましょう。"
+msgstr ""
+"\\>    코오모테\n"
+"기억이 안 나신다면 설명해드리겠습니다."
+
+#. ID 7, Page 1, Line 72, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"覚えてないので説明を聞く\n"
+"覚えているけど説明を聞く"
+msgstr ""
+"\\>누구입니까?\n"
+"\\>아름답군요!"
+
+#. ID 7, Page 1, Line 79, Pos (12,6)
+#. ID 7, Page 2, Line 45, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"良いでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"좋지요."
+
+#. ID 7, Page 1, Line 83, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今では、貴方がアーツと認識している物。\n"
+"それが鍵となっているのでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"이 세계에는 수많은 \"변환 기술\"이\n"
+"곳곳에 존재하고 있습니다."
+
+#. ID 7, Page 1, Line 87, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"その中で最も重要なものが\\C[1]『変化術』\\C[0]です。"
+msgstr ""
+"\\>    코오모테\n"
+"변환 기술이 있다면 꼭\n"
+"[사용한 상태]로 \n"
+"저에게 말을 걸어주세요."
+
+#. ID 7, Page 1, Line 90, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"この世界には数多くの『変化術』が\n"
+"至る所に存在しています。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"분명, 아직 당신이 모르는 그 기술의\n"
+"능력을 알아 낼 수 있을지도 모르니까요..."
+
+#. ID 7, Page 1, Line 93, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"それを出来る限り集めることが\n"
+"本物の『御面の主』を呼び覚ます\n"
+"鍵となっているかもしれないのです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"어라, 전에도 이런 말을 했었지 않았었습니까?"
+
+#. ID 7, Page 1, Line 98, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そんな中、私に出来ることは\n"
+"変化術の扱い方を教えてあげる事と、\n"
+"世界に残る変化術の数の目安ぐらいです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"이런 걸 말하는 경우입니까...?"
+
+#. ID 7, Page 1, Line 103, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"変化術がありましたら、ぜひ\n"
+"使用したまま私に話しかけてください。"
+msgstr ""
+
+#. ID 7, Page 1, Line 107, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"きっと、まだあなたの知らない性能にも\n"
+"気付かされるかもしれませんよ…？"
+msgstr ""
+
+#. ID 7, Page 1, Line 111, Pos (12,6)
+#. ID 7, Page 2, Line 74, Pos (12,6)
+#. ID 7, Page 2, Line 95, Pos (12,6)
+#. ID 7, Page 3, Line 45, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"それでは、検討を祈ります。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"그러면, 검토 부탁드립니다."
+
+#. ID 7, Page 1, Line 121, Pos (12,6)
+#. ID 7, Page 2, Line 107, Pos (12,6)
+#. ID 7, Page 3, Line 55, Pos (12,6)
+#. ID 7, Page 4, Line 729, Pos (12,6)
+#. ID 7, Page 5, Line 701, Pos (12,6)
+msgid ""
+"\\> 　　 四号\n"
+"\n"
+"You look very beautiful!"
+msgstr ""
+
+#. ID 7, Page 1, Line 127, Pos (12,6)
+#. ID 7, Page 2, Line 113, Pos (12,6)
+#. ID 7, Page 3, Line 61, Pos (12,6)
+#. ID 7, Page 4, Line 735, Pos (12,6)
+#. ID 7, Page 5, Line 707, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"Oh! Thank you..."
+msgstr ""
+
+#. ID 7, Page 1, Line 132, Pos (12,6)
+#. ID 7, Page 2, Line 118, Pos (12,6)
+#. ID 7, Page 3, Line 66, Pos (12,6)
+#. ID 7, Page 4, Line 740, Pos (12,6)
+#. ID 7, Page 5, Line 712, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…あら、以前とは言い方が違うんですね？"
+msgstr ""
+
+#. ID 7, Page 1, Line 138, Pos (12,6)
+#. ID 7, Page 2, Line 124, Pos (12,6)
+#. ID 7, Page 3, Line 72, Pos (12,6)
+#. ID 7, Page 4, Line 746, Pos (12,6)
+#. ID 7, Page 5, Line 718, Pos (12,6)
+msgid ""
+"\\> 　　 四号\n"
+"\n"
+"そうなんですか…？\\C[3]（てか初対面…）"
+msgstr ""
+
+#. ID 7, Page 1, Line 145, Pos (12,6)
+#. ID 7, Page 2, Line 131, Pos (12,6)
+#. ID 7, Page 3, Line 79, Pos (12,6)
+#. ID 7, Page 4, Line 753, Pos (12,6)
+#. ID 7, Page 5, Line 725, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"とかやってる場合ですかね…？"
+msgstr ""
+
+#. ID 7, Page 1, Line 151, Pos (12,6)
+#. ID 7, Page 2, Line 137, Pos (12,6)
+#. ID 7, Page 3, Line 85, Pos (12,6)
+#. ID 7, Page 4, Line 759, Pos (12,6)
+#. ID 7, Page 5, Line 731, Pos (12,6)
+msgid ""
+"\\> 　　 四号\n"
+"\n"
+"\\C[3](御面なのに表情変わるんだなぁ…）"
+msgstr ""
+
+#. ID 7, Page 1, Line 162, Pos (12,6)
+#. ID 7, Page 2, Line 148, Pos (12,6)
+#. ID 7, Page 3, Line 96, Pos (12,6)
+#. ID 7, Page 4, Line 770, Pos (12,6)
+#. ID 7, Page 5, Line 742, Pos (12,6)
+msgid ""
+"\\> 　　 四号\n"
+"\n"
+"いえ、大丈夫です。失礼しました。"
+msgstr ""
+
+#. ID 7, Page 1, Line 169, Pos (12,6)
+#. ID 7, Page 2, Line 155, Pos (12,6)
+#. ID 7, Page 3, Line 103, Pos (12,6)
+#. ID 7, Page 4, Line 777, Pos (12,6)
+#. ID 7, Page 5, Line 749, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"あらまぁ…！"
+msgstr ""
+
+#. ID 7, Page 1, Line 173, Pos (12,6)
+#. ID 7, Page 2, Line 159, Pos (12,6)
+#. ID 7, Page 3, Line 107, Pos (12,6)
+#. ID 7, Page 4, Line 781, Pos (12,6)
+#. ID 7, Page 5, Line 753, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"以前と比べて礼儀正しくなったのねぇ…！"
+msgstr ""
+
+#. ID 7, Page 1, Line 179, Pos (12,6)
+#. ID 7, Page 2, Line 165, Pos (12,6)
+#. ID 7, Page 3, Line 113, Pos (12,6)
+#. ID 7, Page 4, Line 787, Pos (12,6)
+#. ID 7, Page 5, Line 759, Pos (12,6)
+msgid ""
+"\\> 　　 四号\n"
+"\n"
+"そ、そうなんですか…？\\C[3]（いや初対面…）"
+msgstr ""
+
+#. ID 7, Page 2, Line 15, Pos (12,6)
+#. ID 7, Page 3, Line 15, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"改めて、私達は『御面一族』です。\n"
+"この森を中心に影で活動しています。"
+msgstr ""
+"\\>    코오모테\n"
+"저희들은 \"가면 일족\"입니다.\n"
+"이 숲 중심의 음지에서 \n"
+"활동하고 있습니다."
+
+#. ID 7, Page 2, Line 19, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そして私はこの御面一族の副長です。\n"
+"つまり、偉大な長もいるのです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"요즘 계속 부재중입니다.\n"
+"그 대신 매우 추악해진 면이 있습니다."
+
+#. ID 7, Page 2, Line 23, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"名前がないので、単純に私達は\n"
+"『御面の主』と呼んでいるのですが…。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"하지만 아마도, 예전에 일어났던 일과\n"
+"같은 일이 일어난 것일 수도 있겠습니다."
+
+#. ID 7, Page 2, Line 27, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ここの所、ずっと不在なのです。\n"
+"代わりに非常に醜い面が佇んでいます。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"아, 그렇습니까."
+
+#. ID 7, Page 2, Line 35, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"しかし、おそらくですが、\n"
+"以前起こった出来事と\n"
+"同じ事なのかもしれません。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"뭐, 당신이라면 분명\n"
+"짐작 하고 계시겠지만요."
+
+#. ID 7, Page 2, Line 42, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"説明を聞く\n"
+"説明を聞かない"
+msgstr ""
+"설명을 듣는다\n"
+"설명을 듣지 않는다"
+
+#. ID 7, Page 2, Line 49, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今では、あなたがアーツと認識している、\n"
+"それが鍵となっているのです。"
+msgstr ""
+"\\>    코오모테\n"
+"하지만, 제가 알고 있는 것이라면\n"
+"힌트라도 드리겠습니다. 막히는 게 \n"
+"있다면 여기로 오는 것도 좋을 것이옵니다."
+
+#. ID 7, Page 2, Line 53, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"そして最も重要なものが\\C[1]『変化術』\\C[0]です。"
+msgstr ""
+
+#. ID 7, Page 2, Line 56, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"それを出来る限り集めることが\n"
+"本物の『御面の主』を呼び戻す\n"
+"鍵となっているのでしょう。"
+msgstr ""
+
+#. ID 7, Page 2, Line 61, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そんな中、私に出来ることは\n"
+"変化術の扱い方を教えてあげる事と、\n"
+"残りの変化術の数の目安ぐらいです。"
+msgstr ""
+
+#. ID 7, Page 2, Line 66, Pos (12,6)
+#. ID 7, Page 3, Line 37, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"気になる変化術がありましたら、\n"
+"使用したまま私に話しかけてください。"
+msgstr ""
+"\\>    코오모테\n"
+"저는 이 가면 일족의 부대장입니다.\n"
+"다시 말해, 위대한 대장도\n"
+"계신다는 의미입니다."
+
+#. ID 7, Page 2, Line 70, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"私の知る限りのヒントなら\n"
+"与えられるでしょう。"
+msgstr ""
+
+#. ID 7, Page 2, Line 82, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"あら、そうですか。"
+msgstr ""
+
+#. ID 7, Page 2, Line 86, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"まあ、貴方でしたら\n"
+"きっと察しもついているでしょう。"
+msgstr ""
+
+#. ID 7, Page 2, Line 90, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ですが、私も知る限りのヒントなら\n"
+"与えられることでしょう。\n"
+"行き詰まったら来てみると良いでしょう。"
+msgstr ""
+
+#. ID 7, Page 3, Line 19, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"私はこの御面一族の副長です。\n"
+"つまり、偉大な長もいるのです。"
+msgstr ""
+
+#. ID 7, Page 3, Line 22, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"名前がないので、単純に私達は\n"
+"『御面の主』と呼んでいる存在ですが…。"
+msgstr ""
+
+#. ID 7, Page 3, Line 26, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"どうやら、貴方は御面の主に\n"
+"認められたようですね。"
+msgstr ""
+
+#. ID 7, Page 3, Line 29, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"でしたら、使命を果たすだけでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"아무래도 당신은 가면의 주인께\n"
+"인정받은 듯 합니다."
+
+#. ID 7, Page 3, Line 33, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そんな中、私に出来ることは変化術の\n"
+"扱い方を教えてあげる事ぐらいです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"그렇다면, 그 사명을 다할 뿐이지요."
+
+#. ID 7, Page 3, Line 41, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"私の知る限りの使い方なら\n"
+"与えられるでしょう。"
+msgstr ""
+
+#. ID 7, Page 4, Line 12, Pos (12,6)
+#. Contains choice at line 2 (3 options)
+#. ID 7, Page 5, Line 12, Pos (12,6)
+#. Contains choice at line 2 (3 options)
+msgid "どういったご用件で？"
+msgstr ""
+
+#. ID 7, Page 4, Line 13, Pos (12,6)
+#. Choice (3 options, embedded in a message)
+#. ID 7, Page 5, Line 13, Pos (12,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>この変化術について\n"
+"\\>見つけていない変化術について\n"
+"\\>美しいですね！"
+msgstr ""
+
+#. ID 7, Page 4, Line 21, Pos (12,6)
+#. ID 7, Page 5, Line 21, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"どうやら、変化術を使用していない時は\n"
+"正座ができるようです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 25, Pos (12,6)
+#. ID 7, Page 5, Line 25, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"これといって効果は無いようですが、\n"
+"時には休憩をするのも大事でしょう。"
+msgstr ""
+
+#. ID 7, Page 4, Line 29, Pos (12,6)
+#. ID 7, Page 5, Line 29, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"それにしても、\n"
+"足が痺れないなんてすごいわねぇ！"
+msgstr ""
+
+#. ID 7, Page 4, Line 33, Pos (12,6)
+#. ID 7, Page 5, Line 33, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"私は足が無いのでよくわかりませんが…。\n"
+"なんで浮いてるんでしょうかね…？"
+msgstr ""
+
+#. ID 7, Page 4, Line 47, Pos (12,6)
+#. ID 7, Page 5, Line 47, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"爆速変化術『ジェット』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 51, Pos (12,6)
+#. ID 7, Page 5, Line 51, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"素早く動けるようになります。\n"
+"別に説明する事もなく、それだけです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 56, Pos (12,6)
+#. ID 7, Page 5, Line 56, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"まあ、それだけではつまらないですよね？"
+msgstr ""
+
+#. ID 7, Page 4, Line 59, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 5, Line 59, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\> 　　 小面\n"
+"ここだけの裏話、聞きたいですか…？"
+msgstr ""
+
+#. ID 7, Page 4, Line 61, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 4, Line 271, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 5, Line 61, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 5, Line 266, Pos (12,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+
+#. ID 7, Page 4, Line 64, Pos (12,6)
+#. ID 7, Page 4, Line 274, Pos (12,6)
+#. ID 7, Page 5, Line 64, Pos (12,6)
+#. ID 7, Page 5, Line 269, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"良いでしょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 68, Pos (12,6)
+#. ID 7, Page 5, Line 68, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに施されいるかもしれませんが、\n"
+"世界のどこかに改造屋を自称する\n"
+"危なそうな人物が存在します。"
+msgstr ""
+
+#. ID 7, Page 4, Line 73, Pos (12,6)
+#. ID 7, Page 5, Line 73, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"彼の手にかかったジェットは、\n"
+"パワーを貯めて更に早く動けるように\n"
+"なるというのです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 78, Pos (12,6)
+#. ID 7, Page 5, Line 78, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ただ、欠点などもあるみたいなので、\n"
+"詳しくは彼自身を見つけて\n"
+"確かめてみてくださいね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 84, Pos (12,6)
+#. ID 7, Page 4, Line 289, Pos (12,6)
+#. ID 7, Page 5, Line 84, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"知らないことも必要でしょう。\n"
+"それも良い判断です。"
+msgstr ""
+
+#. ID 7, Page 4, Line 100, Pos (12,6)
+#. ID 7, Page 5, Line 100, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"抜刀変化術『刀』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 103, Pos (12,6)
+#. ID 7, Page 5, Line 103, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"居合斬りができるようになります。\n"
+"つまり、殺める為の変化術なのです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 108, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"ですがご安心ください。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"아무래도, 변환 기술을 사용하지 않을 때는\n"
+"바르게 앉을 수 있을 듯 합니다."
+
+#. ID 7, Page 4, Line 112, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"何らかの役目を持っている人や物は\n"
+"そもそも斬ることができないのです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"그 이외에는 특별한 효과는 없습니다만,\n"
+"때론 휴식을 취하는 것도 중요하지요."
+
+#. ID 7, Page 4, Line 116, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…さて、なんででしょうね…？"
+msgstr ""
+"\\>    코오모테\n"
+"그건 그렇고, 그렇게 오래 걸었는데\n"
+"다리가 저리지 않으시다니, \n"
+"대단하옵니다!"
+
+#. ID 7, Page 4, Line 130, Pos (12,6)
+#. ID 7, Page 5, Line 121, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"爆音変化術『ドラム』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 133, Pos (12,6)
+#. ID 7, Page 5, Line 124, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"ドラムの音を出せるようになります。\n"
+"別に説明する事もなく、それだけです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 148, Pos (12,6)
+#. ID 7, Page 5, Line 139, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"反転変化術『白黒』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 152, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"白黒の領域でのみ、色を反転させることが\n"
+"できる変化術ですね。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"저는 다리가 없어서 잘 모르겠습니다만...\n"
+"대체 저는 왜 떠있는 것일까요...?"
+
+#. ID 7, Page 4, Line 156, Pos (12,6)
+#. ID 7, Page 5, Line 147, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"反転中は時が止まる他、何かが変化したり\n"
+"する事もあるみたいですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 160, Pos (12,6)
+#. ID 7, Page 4, Line 187, Pos (12,6)
+#. ID 7, Page 5, Line 151, Pos (12,6)
+#. ID 7, Page 5, Line 182, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"とにかく、使えばきっとわかるでしょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 174, Pos (12,6)
+#. ID 7, Page 5, Line 165, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"電脳変化術『デジタル』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 178, Pos (12,6)
+#. ID 7, Page 5, Line 169, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"使用すると画面がデジタル調になり、\n"
+"見えないものが見えたりするようです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 183, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"更に、色々なヒントをを表示してくれたり\n"
+"したりするようです。…進化したわねえ！"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"폭속 변환 기술 \"제트\"에 대해\n"
+"대해 가르쳐 드리지요..."
+
+#. ID 7, Page 4, Line 201, Pos (12,6)
+#. ID 7, Page 5, Line 196, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"消滅変化術『まぼろし』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 205, Pos (12,6)
+#. ID 7, Page 5, Line 200, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"使用すると完全に消えることができます。"
+msgstr ""
+
+#. ID 7, Page 4, Line 209, Pos (12,6)
+#. ID 7, Page 5, Line 204, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"大抵の場合、相手の目をごまかすことが\n"
+"できます。完全に消えるんですからね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 213, Pos (12,6)
+#. ID 7, Page 5, Line 208, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"しかし、中にはそれすら通用しない、\n"
+"厄介な者もいるみたいです…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 217, Pos (12,6)
+#. ID 7, Page 5, Line 212, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そういう者たちには、きっと\n"
+"他に弱点があるのかもしれないですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 231, Pos (12,6)
+#. ID 7, Page 5, Line 226, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"発光変化術『月光』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 235, Pos (12,6)
+#. ID 7, Page 5, Line 230, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"使用するとものすごく光ります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 239, Pos (12,6)
+#. ID 7, Page 5, Line 234, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"光の色も変えられるみたいですが、\n"
+"まあ、それだけでしょうね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 253, Pos (12,6)
+#. ID 7, Page 5, Line 248, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"防御変化術『畳シールド』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 257, Pos (12,6)
+#. ID 7, Page 5, Line 252, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"相手を弾き飛ばす事ができます。"
+msgstr ""
+
+#. ID 7, Page 4, Line 261, Pos (12,6)
+#. ID 7, Page 5, Line 256, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ただし、実態のなさそうなものには\n"
+"全く通用しないのですが…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 265, Pos (12,6)
+#. ID 7, Page 5, Line 260, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"しかし、この畳シールドを、\n"
+"最大限に活かせる場所があるのです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 269, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+#. ID 7, Page 5, Line 264, Pos (12,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\> 　　 小面\n"
+"そんな裏話、聞きたいですか…？"
+msgstr ""
+
+#. ID 7, Page 4, Line 278, Pos (12,6)
+#. ID 7, Page 5, Line 273, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに見つけているかもしれませんが、\n"
+"世界のどこかにハンサムを自称する\n"
+"危なそうな人物が隠れています。"
+msgstr ""
+
+#. ID 7, Page 4, Line 283, Pos (12,6)
+#. ID 7, Page 5, Line 278, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"彼に出会うと、なにかが起こるかも\n"
+"しれませんね。\n"
+"…あまり気は進みませんが。"
+msgstr ""
+
+#. ID 7, Page 4, Line 305, Pos (12,6)
+#. ID 7, Page 5, Line 300, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"跳躍変化術『タコ』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 309, Pos (12,6)
+#. ID 7, Page 5, Line 304, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"完全に姿がタコになるのも特徴ですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 313, Pos (12,6)
+#. ID 7, Page 5, Line 308, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"これは、高いところにジャンプしたり\n"
+"遠くへジャンプしたりできる\n"
+"完全変化術です。"
+msgstr ""
+
+#. ID 7, Page 4, Line 317, Pos (12,6)
+#. ID 7, Page 5, Line 312, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"離れた場所になにかありそうな場合に\n"
+"率先して使ってみてくださいね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 320, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"更に、水中でもスピードを維持できます。"
+msgstr ""
+"\\>    코오모테\n"
+"이미 충분히 경험하셨겠지만,\n"
+"빠르게 움직일 수 있습니다.\n"
+"따로 설명할 것도 없고, 그 뿐이지요."
+
+#. ID 7, Page 4, Line 324, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"まあ、このくらいでしょうかね。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"뭐, 이것만으로는 재미 없는지요?"
+
+#. ID 7, Page 4, Line 338, Pos (12,6)
+#. ID 7, Page 5, Line 326, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"爆走変化術『ヤリ』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 342, Pos (12,6)
+#. ID 7, Page 5, Line 330, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"完全に姿がヤリになるのも特徴ですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 346, Pos (12,6)
+#. ID 7, Page 5, Line 334, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ヤリは左を向いているのが特徴ですが、\n"
+"左方向に関しては神のような速度で\n"
+"走ることができます。"
+msgstr ""
+
+#. ID 7, Page 4, Line 351, Pos (12,6)
+#. ID 7, Page 5, Line 339, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"逆に、右方向にはカタツムリも呆れるほど\n"
+"鈍足になるのです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 355, Pos (12,6)
+#. ID 7, Page 5, Line 343, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"…ただ、ヤリは基本ぎこちないので\n"
+"変な動きになることもあるでしょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 359, Pos (12,6)
+#. ID 7, Page 5, Line 347, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"そういうときは、ご愛嬌ということで…！"
+msgstr ""
+
+#. ID 7, Page 4, Line 373, Pos (12,6)
+#. ID 7, Page 5, Line 361, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"水泳変化術『イカ』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 377, Pos (12,6)
+#. ID 7, Page 5, Line 365, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"完全に姿がイカになるのも特徴ですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 381, Pos (12,6)
+#. ID 7, Page 5, Line 369, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"空中でも十分動きは早いのですが"
+msgstr ""
+
+#. ID 7, Page 4, Line 384, Pos (12,6)
+#. ID 7, Page 5, Line 372, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"イカは水上や水中で\n"
+"初めて本領を発揮します。"
+msgstr ""
+
+#. ID 7, Page 4, Line 388, Pos (12,6)
+#. ID 7, Page 5, Line 376, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"水流に逆らうほどのスピードで\n"
+"瞬間的な移動をすることができます。"
+msgstr ""
+
+#. ID 7, Page 4, Line 392, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"なので、水回りでの移動は基本的に\n"
+"イカでするのが一番いいでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"이미 접촉하셨을 수도 있겠지만,\n"
+"이 세계 어딘가에 개조 상인을 자칭하는\n"
+"위험해 보이는 인물이 존재합니다."
+
+#. ID 7, Page 4, Line 406, Pos (12,6)
+#. ID 7, Page 5, Line 394, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"謎の変化術『0.00』の使い方を\n"
+"お教えしたいのですが…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 410, Pos (12,6)
+#. ID 7, Page 5, Line 398, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"これについては、私はよくわかりません。"
+msgstr ""
+
+#. ID 7, Page 4, Line 414, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ただ、世界が変わって見えたりするのかも\n"
+"しれませんね…。\n"
+"私も少し体に違和感を感じます。"
+msgstr ""
+"\\>    코오모테\n"
+"그 인물의 손을 거친 제트는\n"
+"파워를 모으는 것으로 더 빠르게\n"
+"움직이는 것이 가능해집니다."
+
+#. ID 7, Page 4, Line 429, Pos (12,6)
+#. ID 7, Page 5, Line 416, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"再生変化術『音楽プレイヤー』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 433, Pos (12,6)
+#. ID 7, Page 5, Line 420, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"音楽プレイヤーから音楽を再生できます。\n"
+"ただ、それだけです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 447, Pos (12,6)
+#. ID 7, Page 5, Line 434, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"液状変化術『天然水』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 450, Pos (12,6)
+#. ID 7, Page 5, Line 437, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"見ての通り、天然水になります。\n"
+"完全な液体化もできるみたいですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 453, Pos (12,6)
+#. ID 7, Page 5, Line 440, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"そして、どうやら液体化することで\n"
+"移動できる場所もあるようです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 457, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"主に土など、水が染み込めるような場所に\n"
+"多いみたいです。"
+msgstr ""
+"\\>    코오모테\n"
+"다만, 그로 인한 단점도 있으니,\n"
+"보다 자세한 이야기는 당사자에게\n"
+"직접 들어보시지요."
+
+#. ID 7, Page 4, Line 471, Pos (12,6)
+#. ID 7, Page 5, Line 458, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"闇黒変化術『黒煙』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 475, Pos (12,6)
+#. ID 7, Page 5, Line 462, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"見ての通り、黒煙になります。\n"
+"その影響で、雨も降るみたいです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 479, Pos (12,6)
+#. ID 7, Page 5, Line 466, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…それだけだといいのですが…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 493, Pos (12,6)
+#. ID 7, Page 5, Line 480, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"録画変化術『テレビデオ』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 497, Pos (12,6)
+#. ID 7, Page 5, Line 484, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"場所や場面は限られるようですが、\n"
+"現在位置を記憶して、\n"
+"任意に呼び出す事ができるようです。"
+msgstr ""
+
+#. ID 7, Page 4, Line 501, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"録画とはいっても正直の所、想像よりは\n"
+"確実にそれ以下の性能です。\n"
+"全てを記憶することは不可能みたいです。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"일명 \"발도 무기 [칼]\"\n"
+"변환 기술에 대해 가르쳐 드리지요..."
+
+#. ID 7, Page 4, Line 505, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"あくまでも、場所という情報だけです。\n"
+"なので、戻ってきたときに様子が\n"
+"変わってる事もあるみたいです。"
+msgstr ""
+"\\>    코오모테\n"
+"이미 충분히 경험하셨겠지만,\n"
+"제빠르게 검을 뽑아 들 수 있게 됩니다.\n"
+"누군가를 죽일 수 있는 변환 기술이지요."
+
+#. ID 7, Page 4, Line 510, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"仕組みは非常に単純みたいなので、\n"
+"どう使うかは、あなた次第でしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"단지 그 뿐입니다."
+
+#. ID 7, Page 4, Line 524, Pos (12,6)
+#. ID 7, Page 5, Line 511, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"重量変化術『石化』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 527, Pos (12,6)
+#. ID 7, Page 5, Line 514, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"石化して、非常に重くなります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 531, Pos (12,6)
+#. ID 7, Page 5, Line 518, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ちょっとやそっとのことでは、\n"
+"勝手に動くという事はなくなるでしょう。"
+msgstr ""
+
+#. ID 7, Page 4, Line 535, Pos (12,6)
+#. ID 7, Page 5, Line 522, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"まあ、移動もかなり遅くなるのですが…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 549, Pos (12,6)
+#. ID 7, Page 5, Line 536, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"降雪変化術『氷結』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 552, Pos (12,6)
+#. ID 7, Page 5, Line 539, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"体が凍りついて、滑りやすくなります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 556, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"坂では滑らないようですが、\n"
+"梯子などは滑って登れなくなるでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"폭음 변환 기술 \"드럼\"에 대해\n"
+"가르쳐 드리지요..."
+
+#. ID 7, Page 4, Line 560, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…そんな場面が有るかは分かりませんが。"
+msgstr ""
+"\\>    코오모테\n"
+"이미 충분히 경험하셨겠지만,\n"
+"드럼 소리를 낼 수 있게 됩니다.\n"
+"따로 더 드릴 말씀이 없군요."
+
+#. ID 7, Page 4, Line 574, Pos (12,6)
+#. ID 7, Page 5, Line 561, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"　　変化術『　　』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 578, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"あれ？私、今なんて言いました…？"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"반전 변환 기술 \"흑백\"에 대해\n"
+"가르쳐 드리지요..."
+
+#. ID 7, Page 4, Line 582, Pos (12,6)
+#. ID 7, Page 5, Line 569, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"…どうやら、あまり触れないほうが\n"
+"良さそうな変化術のようですね…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 596, Pos (12,6)
+#. ID 7, Page 5, Line 583, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"究極変化術『御面』の使い方を\n"
+"教えましょう…。"
+msgstr ""
+
+#. ID 7, Page 4, Line 600, Pos (12,6)
+#. ID 7, Page 5, Line 587, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"究極ですので、基本的にこれさえあれば\n"
+"なんでもできることでしょう。"
+msgstr ""
+
+#. ID 7, Page 4, Line 605, Pos (12,6)
+#. ID 7, Page 5, Line 592, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今は『火男』のようですね。\n"
+"これには、何の効果もありません。"
+msgstr ""
+
+#. ID 7, Page 4, Line 608, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"ただ、御面族であるというごまかしには\n"
+"なるかもしれないです。"
+msgstr ""
+"\\>    코오모테\n"
+"이미 충분히 경험하셨겠지만,\n"
+"흑백으로만 된 지역에서만 색을\n"
+"반전시킬 수 있는 변환 기술입니다."
+
+#. ID 7, Page 4, Line 614, Pos (12,6)
+#. ID 7, Page 5, Line 598, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今は『小面』のようですね。\n"
+"これには、寄せ付けの効果があります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 617, Pos (12,6)
+#. ID 7, Page 4, Line 631, Pos (12,6)
+#. ID 7, Page 4, Line 640, Pos (12,6)
+#. ID 7, Page 4, Line 649, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"更に、御面族であるというごまかしにも\n"
+"なるでしょう。"
+msgstr ""
+
+#. ID 7, Page 4, Line 621, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"…流石に無いと信じたいですが、\n"
+"御面族でも小面は私だけなので、\n"
+"みんな勘違いなさるかもしれませんね…。"
+msgstr ""
+"\\>    코오모테\n"
+"색이 반전 될 때는 시간이 멈추는 것\n"
+"이외에도 무언가가 변할 수도\n"
+"있는 것 같군요."
+
+#. ID 7, Page 4, Line 628, Pos (12,6)
+#. ID 7, Page 5, Line 609, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今は『般若』のようですね。\n"
+"これには、遠ざける効果があります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 637, Pos (12,6)
+#. ID 7, Page 5, Line 615, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今は『狐面』のようですね。\n"
+"これには、速度上昇の効果があります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 646, Pos (12,6)
+#. ID 7, Page 5, Line 621, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"今は『河童』のようですね。\n"
+"これには、水中移動に効果があります。"
+msgstr ""
+
+#. ID 7, Page 4, Line 655, Pos (12,6)
+#. ID 7, Page 5, Line 627, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"今は『翁』のようですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 659, Pos (12,6)
+#. ID 7, Page 5, Line 631, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"翁には不思議なパワーがあり、\n"
+"オキナゲートと呼ばれる門を開放する\n"
+"鍵になっています。"
+msgstr ""
+
+#. ID 7, Page 4, Line 664, Pos (12,6)
+#. ID 7, Page 5, Line 636, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"これで、行けなかった場所に行けるように\n"
+"なるかもしれないですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 688, Pos (12,6)
+#. ID 7, Page 5, Line 660, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"おや、もう全種類揃ってるみたいですよ？"
+msgstr ""
+
+#. ID 7, Page 4, Line 692, Pos (12,6)
+#. ID 7, Page 5, Line 664, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"あとは御面の主に従えばよいでしょう。"
+msgstr ""
+
+#. ID 7, Page 4, Line 702, Pos (12,6)
+#. ID 7, Page 5, Line 674, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"おや、20個揃ったようですね。"
+msgstr ""
+
+#. ID 7, Page 4, Line 705, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"でしたら、御面の主もお目覚めでしょう。"
+msgstr ""
+"\\>    코오모테\n"
+"\n"
+"사이버 변환 기술 \"디지털\"에 대해\n"
+"가르쳐 드리지요..."
+
+#. ID 7, Page 4, Line 715, Pos (12,6)
+#. ID 7, Page 5, Line 687, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"残りのアーツは \\C[5]\\V[438]種類 \\C[0]です。"
+msgstr ""
+
+#. ID 7, Page 5, Line 107, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"まあ、それだけですね。"
+msgstr ""
+
+#. ID 7, Page 5, Line 143, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"すでに十分実感されていると思いますが、\n"
+"白黒の世界でのみ、色を反転させることが\n"
+"できる変化術ですね。"
+msgstr ""
+
+#. ID 7, Page 5, Line 174, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"更に、色々なヒントをを表示してくれたり\n"
+"したりするようです。"
+msgstr ""
+
+#. ID 7, Page 5, Line 177, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"しかしヒントが『？』となっているものは\n"
+"今の世界では一切太刀打ちができない。\n"
+"いわば、未定義のデータのようです。"
+msgstr ""
+
+#. ID 7, Page 5, Line 284, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"知らないことも必要でしょう。\n"
+"それはとても良い判断です。"
+msgstr ""
+
+#. ID 7, Page 5, Line 380, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"なので、水回りでの移動は基本的に\n"
+"イカでするのが最適でしょう。"
+msgstr ""
+
+#. ID 7, Page 5, Line 402, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…しかも少し体に違和感を感じますね…。"
+msgstr ""
+
+#. ID 7, Page 5, Line 444, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"主に土など、水が染み込めるような場所が\n"
+"不自然にあったら怪しんでみましょう。"
+msgstr ""
+
+#. ID 7, Page 5, Line 488, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"録画とはいっても正直の所、想像よりは\n"
+"確実にそれ以下の性能です。\n"
+"完全に記憶することは不可能みたいです。"
+msgstr ""
+
+#. ID 7, Page 5, Line 492, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"なので、戻ってきたときに様子が\n"
+"変わってる事もあるみたいです。\n"
+"時空も歪んでいるのかもしれません。"
+msgstr ""
+
+#. ID 7, Page 5, Line 497, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"しかし仕組みは非常に単純みたいなので、\n"
+"どう使うかは、あなた次第でしょう。"
+msgstr ""
+
+#. ID 7, Page 5, Line 543, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"坂では辛うじて滑らないようですが、\n"
+"梯子などは滑って登れなくなるでしょう。"
+msgstr ""
+
+#. ID 7, Page 5, Line 547, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"…有用な場面があるかは分かりませんが。"
+msgstr ""
+
+#. ID 7, Page 5, Line 565, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"あれ？今なんて言ってました…？"
+msgstr ""
+
+#. ID 7, Page 5, Line 602, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"…流石に無いと信じたいですが、\n"
+"御面族で小面は私だけなので、\n"
+"勘違いされなければいいのですが…。"
+msgstr ""
+
+#. ID 7, Page 5, Line 677, Pos (12,6)
+msgid ""
+"\\> 　　 小面\n"
+"\n"
+"御面の主もお帰りになられた頃でしょう。"
+msgstr ""
+

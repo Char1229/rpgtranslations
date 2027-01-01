@@ -1,0 +1,70 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 2, Pos (20,23)
+#. ID 5, Page 2, Line 2, Pos (20,23)
+msgid ""
+"\\>キリカエマン\n"
+"ドモーウ！\n"
+"ワタシハ\"キリカエマン\"ダゼーイ。"
+msgstr ""
+"\\>체인지맨\n"
+"어서와!\n"
+"난 체인지맨이라고 해!"
+
+#. ID 5, Page 1, Line 5, Pos (20,23)
+msgid ""
+"\\>キリカエマン\n"
+"コワイカー！？\n"
+"コワカッタラBGM、カエテアゲルゼーイ！"
+msgstr ""
+"\\>체인지맨\n"
+"무서워?\n"
+"무서운 BGM, 이걸 다른 걸로 바꿔줄게!"
+
+#. ID 5, Page 1, Line 8, Pos (20,23)
+#. Contains choice at line 3 (2 options)
+#. ID 5, Page 2, Line 8, Pos (20,23)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>キリカエマン\n"
+"ドウダイ？"
+msgstr ""
+"\\>체인지맨\n"
+"어때?"
+
+#. ID 5, Page 1, Line 10, Pos (20,23)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ヨロシク\n"
+"コワクネーヨ"
+msgstr ""
+"잘 부탁해\n"
+"안 무서워"
+
+#. ID 5, Page 2, Line 5, Pos (20,23)
+msgid ""
+"\\>キリカエマン\n"
+"ノイジーダナ！！\n"
+"ウルサイナラBGM、カエテアゲルゼーイ！"
+msgstr ""
+"\\>체인지맨\n"
+"노이즈가 많이 끼네!!\n"
+"짜증나는 BGM, 이걸 다른 걸로 바꿔줄게!"
+
+#. ID 5, Page 2, Line 10, Pos (20,23)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ヨロシク\n"
+"ウルサクネーヨ"
+msgstr ""
+"잘 부탁해\n"
+"안 짜증나"
+

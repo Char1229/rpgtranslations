@@ -1,0 +1,390 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 3, Pos (11,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ilo kute?"
+msgstr ""
+
+#. ID 3, Page 1, Line 4, Pos (11,3)
+#. Choice (2 options, embedded in a message)
+#. ID 3, Page 1, Line 24, Pos (11,3)
+#. Choice (2 options, embedded in a message)
+#. ID 9, Page 1, Line 4, Pos (15,3)
+#. Choice (2 options, embedded in a message)
+#. ID 9, Page 1, Line 24, Pos (15,3)
+#. Choice (2 options, embedded in a message)
+#. ID 11, Page 1, Line 3, Pos (9,1)
+#. Choice (2 options, embedded in a message)
+#. ID 12, Page 1, Line 4, Pos (13,3)
+#. Choice (2 options, embedded in a message)
+#. ID 12, Page 1, Line 24, Pos (13,3)
+#. Choice (2 options, embedded in a message)
+#. ID 15, Page 1, Line 5, Pos (17,3)
+#. Choice (2 options, embedded in a message)
+#. ID 15, Page 1, Line 25, Pos (17,3)
+#. Choice (2 options, embedded in a message)
+#. ID 16, Page 1, Line 5, Pos (11,5)
+#. Choice (2 options, embedded in a message)
+#. ID 16, Page 1, Line 25, Pos (11,5)
+#. Choice (2 options, embedded in a message)
+#. ID 18, Page 1, Line 5, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 18, Page 1, Line 25, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 19, Page 1, Line 6, Pos (15,5)
+#. Choice (2 options, embedded in a message)
+#. ID 19, Page 1, Line 26, Pos (15,5)
+#. Choice (2 options, embedded in a message)
+#. ID 21, Page 1, Line 4, Pos (17,5)
+#. Choice (2 options, embedded in a message)
+#. ID 21, Page 1, Line 24, Pos (17,5)
+#. Choice (2 options, embedded in a message)
+#. ID 24, Page 1, Line 5, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 24, Page 1, Line 25, Pos (13,9)
+#. Choice (2 options, embedded in a message)
+#. ID 27, Page 1, Line 4, Pos (11,7)
+#. Choice (2 options, embedded in a message)
+#. ID 27, Page 1, Line 24, Pos (11,7)
+#. Choice (2 options, embedded in a message)
+#. ID 28, Page 1, Line 5, Pos (17,7)
+#. Choice (2 options, embedded in a message)
+#. ID 28, Page 1, Line 25, Pos (17,7)
+#. Choice (2 options, embedded in a message)
+#. ID 31, Page 1, Line 5, Pos (11,9)
+#. Choice (2 options, embedded in a message)
+#. ID 31, Page 1, Line 25, Pos (11,9)
+#. Choice (2 options, embedded in a message)
+#. ID 33, Page 1, Line 5, Pos (13,7)
+#. Choice (2 options, embedded in a message)
+#. ID 33, Page 1, Line 25, Pos (13,7)
+#. Choice (2 options, embedded in a message)
+#. ID 34, Page 1, Line 5, Pos (15,7)
+#. Choice (2 options, embedded in a message)
+#. ID 34, Page 1, Line 25, Pos (15,7)
+#. Choice (2 options, embedded in a message)
+#. ID 35, Page 1, Line 5, Pos (15,9)
+#. Choice (2 options, embedded in a message)
+#. ID 35, Page 1, Line 25, Pos (15,9)
+#. Choice (2 options, embedded in a message)
+#. ID 36, Page 1, Line 5, Pos (11,11)
+#. Choice (2 options, embedded in a message)
+#. ID 36, Page 1, Line 25, Pos (11,11)
+#. Choice (2 options, embedded in a message)
+#. ID 37, Page 1, Line 5, Pos (13,11)
+#. Choice (2 options, embedded in a message)
+#. ID 37, Page 1, Line 25, Pos (13,11)
+#. Choice (2 options, embedded in a message)
+#. ID 38, Page 1, Line 4, Pos (17,9)
+#. Choice (2 options, embedded in a message)
+#. ID 38, Page 1, Line 24, Pos (17,9)
+#. Choice (2 options, embedded in a message)
+#. ID 39, Page 1, Line 4, Pos (15,11)
+#. Choice (2 options, embedded in a message)
+#. ID 39, Page 1, Line 24, Pos (15,11)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 1, Line 4, Pos (17,11)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 1, Line 24, Pos (17,11)
+#. Choice (2 options, embedded in a message)
+#. ID 42, Page 1, Line 4, Pos (11,13)
+#. Choice (2 options, embedded in a message)
+#. ID 42, Page 1, Line 24, Pos (11,13)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 4, Pos (13,13)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 24, Pos (13,13)
+#. Choice (2 options, embedded in a message)
+#. ID 46, Page 1, Line 4, Pos (15,13)
+#. Choice (2 options, embedded in a message)
+#. ID 46, Page 1, Line 24, Pos (15,13)
+#. Choice (2 options, embedded in a message)
+#. ID 47, Page 1, Line 4, Pos (17,13)
+#. Choice (2 options, embedded in a message)
+#. ID 47, Page 1, Line 24, Pos (17,13)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"lon\n"
+"ala"
+msgstr ""
+
+#. ID 3, Page 1, Line 23, Pos (11,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e ilo kute?"
+msgstr ""
+
+#. ID 6, Page 1, Line 2, Pos (12,1)
+msgid "namako ale li weka lon tenpo ni."
+msgstr ""
+
+#. ID 9, Page 1, Line 3, Pos (15,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e poki telo?"
+msgstr ""
+
+#. ID 9, Page 1, Line 23, Pos (15,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e poki telo?"
+msgstr ""
+
+#. ID 11, Page 1, Line 1, Pos (9,1)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"sina wile ken awen e musi lon tenpo ale\n"
+"anu seme?"
+msgstr ""
+
+#. ID 12, Page 1, Line 3, Pos (13,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e palisa?"
+msgstr ""
+
+#. ID 12, Page 1, Line 23, Pos (13,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e palisa?"
+msgstr ""
+
+#. ID 15, Page 1, Line 4, Pos (17,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e oko wan?"
+msgstr ""
+
+#. ID 15, Page 1, Line 24, Pos (17,3)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e oko wan?"
+msgstr ""
+
+#. ID 16, Page 1, Line 4, Pos (11,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e len telo?"
+msgstr ""
+
+#. ID 16, Page 1, Line 24, Pos (11,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e len telo?"
+msgstr ""
+
+#. ID 18, Page 1, Line 4, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e soweli?"
+msgstr ""
+
+#. ID 18, Page 1, Line 24, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e soweli?"
+msgstr ""
+
+#. ID 19, Page 1, Line 5, Pos (15,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ilo weka?"
+msgstr ""
+
+#. ID 19, Page 1, Line 25, Pos (15,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e ilo weka?"
+msgstr ""
+
+#. ID 20, Page 1, Line 36, Pos (10,1)
+#. Choice (3 options)
+msgid ""
+"nanpa loje\n"
+"nanpa uta\n"
+"pini"
+msgstr ""
+
+#. ID 20, Page 1, Line 44, Pos (10,1)
+msgid "lipu nanpa uta"
+msgstr ""
+
+#. ID 21, Page 1, Line 3, Pos (17,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e jan moli?"
+msgstr ""
+
+#. ID 21, Page 1, Line 23, Pos (17,5)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e jan moli?"
+msgstr ""
+
+#. ID 22, Page 1, Line 3, Pos (11,1)
+msgid "sina kama jo e namako ale."
+msgstr ""
+
+#. ID 24, Page 1, Line 4, Pos (13,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e luka?"
+msgstr ""
+
+#. ID 24, Page 1, Line 24, Pos (13,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e luka?"
+msgstr ""
+
+#. ID 25, Page 1, Line 2, Pos (14,1)
+#. Choice (2 options, embedded in a message)
+#. ID 29, Page 1, Line 4, Pos (3,13)
+#. Choice (2 options)
+msgid ""
+"kepeken\n"
+"pini"
+msgstr ""
+
+#. ID 27, Page 1, Line 3, Pos (11,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ilo kalama?"
+msgstr ""
+
+#. ID 27, Page 1, Line 23, Pos (11,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e ilo kalama?"
+msgstr ""
+
+#. ID 28, Page 1, Line 4, Pos (17,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e jan awen?"
+msgstr ""
+
+#. ID 28, Page 1, Line 24, Pos (17,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e jan awen?"
+msgstr ""
+
+#. ID 29, Page 1, Line 12, Pos (3,13)
+msgid "nanpa wan"
+msgstr ""
+
+#. ID 31, Page 1, Line 4, Pos (11,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ko?"
+msgstr ""
+
+#. ID 31, Page 1, Line 24, Pos (11,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e ko?"
+msgstr ""
+
+#. ID 33, Page 1, Line 4, Pos (13,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e len sinpin?"
+msgstr ""
+
+#. ID 33, Page 1, Line 24, Pos (13,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e len sinpin?"
+msgstr ""
+
+#. ID 34, Page 1, Line 4, Pos (15,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ilo?"
+msgstr ""
+
+#. ID 34, Page 1, Line 24, Pos (15,7)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e ilo?"
+msgstr ""
+
+#. ID 35, Page 1, Line 4, Pos (15,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e insa?"
+msgstr ""
+
+#. ID 35, Page 1, Line 24, Pos (15,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e insa?"
+msgstr ""
+
+#. ID 36, Page 1, Line 4, Pos (11,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ilo utala?"
+msgstr ""
+
+#. ID 36, Page 1, Line 24, Pos (11,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e ilo utala?"
+msgstr ""
+
+#. ID 37, Page 1, Line 4, Pos (13,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e sijelo moli?"
+msgstr ""
+
+#. ID 37, Page 1, Line 24, Pos (13,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e sijelo moli?"
+msgstr ""
+
+#. ID 38, Page 1, Line 3, Pos (17,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e nasa?"
+msgstr ""
+
+#. ID 38, Page 1, Line 23, Pos (17,9)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e nasa?"
+msgstr ""
+
+#. ID 39, Page 1, Line 3, Pos (15,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e len pimeja?"
+msgstr ""
+
+#. ID 39, Page 1, Line 23, Pos (15,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e len pimeja?"
+msgstr ""
+
+#. ID 40, Page 1, Line 3, Pos (17,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e len nasin?"
+msgstr ""
+
+#. ID 40, Page 1, Line 23, Pos (17,11)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e len nasin?"
+msgstr ""
+
+#. ID 42, Page 1, Line 3, Pos (11,13)
+#. Contains choice at line 2 (2 options)
+#. ID 42, Page 1, Line 23, Pos (11,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e ilo lukin?"
+msgstr ""
+
+#. ID 44, Page 1, Line 3, Pos (13,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e sitelen selo?"
+msgstr ""
+
+#. ID 44, Page 1, Line 23, Pos (13,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e sitelen selo?"
+msgstr ""
+
+#. ID 46, Page 1, Line 3, Pos (15,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e kasi?"
+msgstr ""
+
+#. ID 46, Page 1, Line 23, Pos (15,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e kasi?"
+msgstr ""
+
+#. ID 47, Page 1, Line 3, Pos (17,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina weka ala weka e len suli?"
+msgstr ""
+
+#. ID 47, Page 1, Line 23, Pos (17,13)
+#. Contains choice at line 2 (2 options)
+msgid "sina wile ala wile e len suli?"
+msgstr ""
+

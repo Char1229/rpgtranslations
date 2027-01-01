@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Line 3
+#. ChangeHeroName (Actor 1)
+#. ID 112, Line 30
+#. ChangeHeroName (Actor 1)
+#. ID 112, Line 52
+#. ChangeHeroName (Actor 1)
+#. ID 137, Line 5
+#. ChangeHeroName (Actor 1)
+#. ID 138, Line 3
+#. ChangeHeroName (Actor 1)
+#. ID 139, Line 3
+#. ChangeHeroName (Actor 1)
+msgctxt "actors.name"
+msgid "4호"
+msgstr ""
+
+#. ID 84, Line 52
+msgid ""
+"\\>      4호\n"
+"\n"
+"이 꿈의 진실을 밝혀내야만 해...!"
+msgstr ""
+
+#. ID 87, Line 73
+#. ID 88, Line 73
+msgid ""
+"\\>\\C[5]1등  상금:2500불  \\C[0](합계:\\V[226]불/앞으로\\V[148]개)\n"
+"\n"
+"\\>\\C[6]\"'대체 무슨 일을 저지른 거야!'상\"\\<\\^"
+msgstr ""
+
+#. ID 235, Line 37
+msgid "\\C[1]$O$P$Q$R$S$T역\\C[0]이라고 불렀었나?"
+msgstr ""
+
+#. ID 235, Line 40
+msgid "\\C[1]$O$P$Q$R$S$T역\\C[0]으로 갈 수 있는 표네."
+msgstr ""
+
+#. ID 235, Line 41
+msgid "\\C[1]$A$B$C$D역\\C[0]이라고 불렀었나?"
+msgstr ""
+

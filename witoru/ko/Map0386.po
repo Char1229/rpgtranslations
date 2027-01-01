@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 382, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 382, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]火焔駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]화염역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 383, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 396, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 409, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 422, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 435, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 448, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 461, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 474, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 383, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 396, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 409, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 422, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 435, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 448, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 461, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 474, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>네\n"
+"\\>아니오"
+
+#. ID 1, Page 1, Line 395, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 395, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]テクノ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]테크노역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 408, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 408, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]新TYIシティ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]뉴 O.S.S. 시티역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 421, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 421, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]アサセ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]여울역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 434, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 434, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]森駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]숲역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 447, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 447, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]商店街駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]상점가역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 460, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 460, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]研究所駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]연구소역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 473, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 473, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]ドリームパーク駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]드림파크역\\C[0]입니다. 맞습니까?"
+
+#. ID 1, Page 1, Line 505, Pos (14,29)
+#. ID 2, Page 1, Line 505, Pos (16,29)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 1, Page 1, Line 516, Pos (14,29)
+#. ID 2, Page 1, Line 516, Pos (16,29)
+msgid "所持金が足りません！"
+msgstr "돈이 모자릅니다!"
+

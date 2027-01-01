@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 24, Page 1, Line 3, Pos (14,15)
+msgid ""
+"\n"
+"\n"
+"ようよう、今日もやってっか～？"
+msgstr ""
+"\n"
+"\n"
+"오우, 오늘도 잘 해냈나?"
+
+#. ID 24, Page 1, Line 6, Pos (14,15)
+msgid ""
+"\n"
+"\n"
+"オイラはDJマーイッカー！"
+msgstr ""
+"\n"
+"\n"
+"나는 DJ 징어!"
+
+#. ID 24, Page 1, Line 9, Pos (14,15)
+msgid ""
+"\n"
+"\n"
+"セカイが震えるトラックメイカー。"
+msgstr ""
+"\n"
+"\n"
+"세계가 전율하는 트랙메이커."
+
+#. ID 24, Page 1, Line 12, Pos (14,15)
+msgid ""
+"\n"
+"\n"
+"そんなことはまぁどうでもイッカー。"
+msgstr ""
+"\n"
+"\n"
+"그런 건 아무래도 상관없겠지-"
+
+#. ID 24, Page 1, Line 17, Pos (14,15)
+msgid ""
+"\\> 　　DJマーイッカー\n"
+"\n"
+"ようやくマイカ楼が完成！\\.DJマーイッカー参戦！"
+msgstr ""
+"\\>        DJ 징어\n"
+"\n"
+"드디어 5징 타워가 완성!\\. DJ 징어도 참가!"
+
+#. ID 24, Page 1, Line 20, Pos (14,15)
+msgid ""
+"\\> 　　DJマーイッカー\n"
+"\n"
+"だがまだ新曲は未完成！\\.このままじゃ流石にいかんぜ！"
+msgstr ""
+"\\>        DJ 징어\n"
+"\n"
+"하지만, 아직 새로운 곡은 미완성!\\.\n"
+"이대로 가면 안 되겠지!"
+
+#. ID 24, Page 1, Line 23, Pos (14,15)
+msgid ""
+"\\> 　　DJマーイッカー\n"
+"\n"
+"\\.イカす作曲！\\.いつかやったる！"
+msgstr ""
+"\\>        DJ 징어\n"
+"\n"
+"\\.맛깔나는 작곡!\\. 언젠가 해봐야지!"
+
+#. ID 24, Page 1, Line 26, Pos (14,15)
+msgid ""
+"\\> 　　DJマーイッカー\n"
+"\n"
+"\\.ならばせっかく！\\.夢はでっかく！"
+msgstr ""
+"\\>        DJ 징어\n"
+"\n"
+"\\.그렇다면 이왕 이리 되었으니!\\. 꿈은 크게!"
+
+#. ID 24, Page 1, Line 29, Pos (14,15)
+msgid ""
+"\\> 　　DJマーイッカー\n"
+"\n"
+"捧げてやるぜ！\\.カハロハカ！"
+msgstr ""
+"\\>        DJ 징어\n"
+"\n"
+"한 곡 뽑아보지!\\. 카하로하카!"
+
+#. ID 24, Page 1, Line 32, Pos (14,15)
+msgid ""
+"\\> 　　DJマーイッカー\n"
+"\n"
+"讃えてやろうぜカクゴしな！"
+msgstr ""
+"\\>        DJ 징어\n"
+"\n"
+"찬양해 주마! 각오해!"
+
+#. ID 25, Page 1, Line 3, Pos (8,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"実にイカしてんねぇー！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"진짜로 멋지네!"
+
+#. ID 25, Page 1, Line 6, Pos (8,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"DJマーイッカー様は最高だ！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"DJ 징어님은 진짜 최고야!"
+
+#. ID 25, Page 1, Line 9, Pos (8,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ヒューヒュー！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"삐슝빠슝!"
+
+#. ID 26, Page 1, Line 3, Pos (20,20)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"DJマーイッカーの魅力は最強なんだ。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"DJ 징어의 매력은 가히 최강이야."
+
+#. ID 26, Page 1, Line 6, Pos (20,20)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"イエーイ！イエーイ！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"예아! 예아!"
+
+#. ID 27, Page 1, Line 3, Pos (20,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"めっちゃ洒落てないか？"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"진짜 멋있지 않아?"
+
+#. ID 27, Page 1, Line 6, Pos (20,11)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"オシャレ…"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"멋쟁이..."
+
+#. ID 28, Page 1, Line 3, Pos (8,20)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"てかカハロハカって誰？"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"그건 그렇고 카하로하카는 대체 누구야?"
+
+#. ID 28, Page 1, Line 6, Pos (8,20)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"きっと、DJマーイッカーの憧れなんだろうなぁ…。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"딱 DJ 징어가 칭송하는 것 같았는데..."
+

@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 2, Line 84, Pos (10,10)
+msgid ""
+"\\>          Pyo\n"
+"\n"
+"Then, I'll disappear!"
+msgstr ""
+
+#. ID 5, Page 3, Line 83, Pos (10,10)
+msgid ""
+"\\>          Sha\n"
+"\n"
+"After that statement,\n"
+"I soon will be eliminated!"
+msgstr ""
+

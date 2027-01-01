@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 3, Line 5, Pos (19,7)
+#. ID 2, Page 4, Line 5, Pos (19,7)
+msgid "\\C[1]　　　　　　　　　$D きつねび $D "
+msgstr "\\C[1]                \\_$c Will'o Wisp $c"
+

@@ -1,0 +1,738 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 5, Pos (66,8)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"やあ、こんにちは。"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"Oh, hey."
+
+#. ID 5, Page 1, Line 8, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"ボクはラッキー王子。ラッキーシティのリーダーさ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"I am Prince Lucky, leader of the Lucky City."
+
+#. ID 5, Page 1, Line 11, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"ラッキーシティって何かって？"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"What happened to the Lucky City, you say?"
+
+#. ID 5, Page 1, Line 14, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"この頃大問題を起こしてる、後のスラム街さ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Recently, something caused huge problems\n"
+"in back slum."
+
+#. ID 5, Page 1, Line 17, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"でも、今は謎の力で妨害されて誰も入れないんだ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"However, due to an unknown force, nobody\n"
+"can enter that place."
+
+#. ID 5, Page 1, Line 20, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"だから、王子がこんなところに居るってわけ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"That's the reason why I, the prince, is here."
+
+#. ID 5, Page 1, Line 23, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"全く、参っちゃうね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Really, I gave up."
+
+#. ID 5, Page 1, Line 26, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"まあ、いずれまた入れるようになるさ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Well, we would be able to enter that place\n"
+"again, someday."
+
+#. ID 5, Page 1, Line 29, Pos (66,8)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"見たことのない世界に変わり果ててるだろうけどね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"It will be changed to a world that\n"
+"we've never seen it before, though."
+
+#. ID 6, Page 1, Line 5, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"やあ、また会ったね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Hey, we meet again."
+
+#. ID 6, Page 1, Line 9, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"ラッキーシティは、かつて平和な場所だったのさ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Lucky City used to a peaceful place."
+
+#. ID 6, Page 1, Line 12, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"悪く言えば、何もない場所だっただけだけどね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"In other words, a desolate place."
+
+#. ID 6, Page 1, Line 15, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"でも、タコとヤリ達が平和に暮らせる都だったんだ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Nevertheless, Octopus and Spear families\n"
+"was able to live peacefully."
+
+#. ID 6, Page 1, Line 18, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"まあ…そんな世界、二度と帰ってこないけどね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Ah, that kind of life will never happen again."
+
+#. ID 6, Page 1, Line 24, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"ああ…名物のタコとヤリのダンスは素晴らしかった。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Ah... Octopus and Spear dance attraction\n"
+"was nothing short of splendor."
+
+#. ID 6, Page 1, Line 27, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"奴らがあんなに仲良く踊る姿は奇跡に等しいんだ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"It was such a miracle that those could\n"
+"dance like that together."
+
+#. ID 6, Page 1, Line 30, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"これこそ、ラッキーシティの偉大な成果だったんだ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"This was the greatest achievement in Lucky City."
+
+#. ID 6, Page 1, Line 36, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"イカはタコとヤリの争いを止めたっていうじゃん？"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Actually I was the one who arrange a meeting with\n"
+"Octopus and Spear families to promote friendship."
+
+#. ID 6, Page 1, Line 39, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"でも、タコとヤリを仲良くさせたのはボクだったのさ。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"You probably heard that someone stopped the fight\n"
+"between Octopus and Spear, right?"
+
+#. ID 6, Page 1, Line 42, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"でも、誰も信じてくれない。そりゃそうだよね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"But, nobody refused to believe me.\n"
+"How tragic."
+
+#. ID 6, Page 1, Line 45, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"追放されるまで、ボクには実体がなかったからね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"I was \"incorporeal\" being, back then. That's why."
+
+#. ID 6, Page 1, Line 48, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"ほんと、変な話だね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Just visiting this place is literally a therapy\n"
+"to me, at this point."
+
+#. ID 6, Page 1, Line 54, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"それにしても、ここは最高の場所だ！"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Really, what a peculiar story."
+
+#. ID 6, Page 1, Line 57, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"タコとヤリ達もいるし、なにより(^o^)がいる！"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"To be honest, I was bored so...\n"
+"Isn't it okay to call it a day as prince?"
+
+#. ID 6, Page 1, Line 60, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"ボクの生きがいは、今やここにしかないようだね。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"Anyway, this is the best place to stay!"
+
+#. ID 6, Page 1, Line 63, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"正直退屈だったし、このまま王子やめてもいいかな？"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"There are Octopus and Spear and most of all,\n"
+"Dream Park has (^0^)!"
+
+#. ID 6, Page 1, Line 66, Pos (20,21)
+msgid ""
+"\\>　ラッキー王子\n"
+"\n"
+"…\\.\\.だめか。"
+msgstr ""
+"\\>  Prince Lucky\n"
+"\n"
+"...\\.\\. Maybe I can't."
+
+#. ID 7, Page 1, Line 3, Pos (65,39)
+#. ID 8, Page 1, Line 3, Pos (66,39)
+#. ID 9, Page 1, Line 3, Pos (59,39)
+#. ID 10, Page 1, Line 3, Pos (60,39)
+#. ID 11, Page 1, Line 3, Pos (54,39)
+#. ID 12, Page 1, Line 3, Pos (53,39)
+#. ID 13, Page 1, Line 3, Pos (71,39)
+#. ID 14, Page 1, Line 3, Pos (72,39)
+#. ID 15, Page 1, Line 3, Pos (77,39)
+#. ID 16, Page 1, Line 3, Pos (78,39)
+msgid ""
+"\\>　　　　　　　　　 トーテムさん\n"
+"\n"
+"\\>　　　 私がトーテムさんです。はい、そうです。"
+msgstr ""
+
+#. ID 7, Page 1, Line 8, Pos (65,39)
+#. ID 8, Page 1, Line 8, Pos (66,39)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　  『はい、大きく成長しました。』"
+msgstr ""
+
+#. ID 9, Page 1, Line 8, Pos (59,39)
+#. ID 10, Page 1, Line 8, Pos (60,39)
+#. ID 13, Page 1, Line 8, Pos (71,39)
+#. ID 14, Page 1, Line 8, Pos (72,39)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 　『はい、有難う御座います。』"
+msgstr ""
+
+#. ID 11, Page 1, Line 8, Pos (54,39)
+#. ID 12, Page 1, Line 8, Pos (53,39)
+#. ID 15, Page 1, Line 8, Pos (77,39)
+#. ID 16, Page 1, Line 8, Pos (78,39)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 　『はい、大きいけど小さいです。』"
+msgstr ""
+
+#. ID 17, Page 1, Line 7, Pos (42,39)
+msgid ""
+"\n"
+"\\S[7]いぇぇぇい！\\.いぇぇぇぁぁぁ！\n"
+"\\.\\.スーパージャンプ祭り！！\n"
+"\\.\\.いえぇぇぁぁぁ！！！\\.\\."
+msgstr ""
+"\n"
+"\\S[7]YiiYaaaaaah \\.Muahahahaha!\n"
+"\\. Super Jump Festival!!\n"
+"\\.YEEEYAAAAAAGHHH!!!\\.\\."
+
+#. ID 18, Page 1, Line 4, Pos (31,39)
+msgid ""
+"\n"
+"\n"
+"ﾁﾞｬｰ･ﾁﾞｮｰ･ﾋﾞｮｰ･ﾂｬｰです！"
+msgstr ""
+"\n"
+"\n"
+"I'm Dza Dzo Byo Tsya!"
+
+#. ID 18, Page 1, Line 7, Pos (31,39)
+msgid ""
+"\n"
+"\n"
+"殺さないでくれ"
+msgstr ""
+"\n"
+"\n"
+"Plz don't kill me"
+
+#. ID 19, Page 1, Line 4, Pos (9,19)
+msgid ""
+"\n"
+"\n"
+"ガラス張りの窓いいな～"
+msgstr ""
+"\n"
+"\n"
+"I can even see my reflection in this mirror~"
+
+#. ID 19, Page 1, Line 7, Pos (9,19)
+msgid ""
+"\n"
+"\n"
+"やっぱ、そのままがいいね～"
+msgstr ""
+"\n"
+"\n"
+"I like things just the way they are~"
+
+#. ID 20, Page 1, Line 4, Pos (34,19)
+msgid ""
+"\n"
+"\n"
+"カミカミ…"
+msgstr ""
+"\n"
+"\n"
+"Kamikami..."
+
+#. ID 20, Page 1, Line 7, Pos (34,19)
+msgid ""
+"\n"
+"\n"
+"999999回…カミカミ…"
+msgstr ""
+"\n"
+"\n"
+"999999 times... Kamikami..."
+
+#. ID 21, Page 1, Line 5, Pos (15,22)
+msgid ""
+"\n"
+"\n"
+"うおおおー！なんて久しぶりの更新なんだ！！"
+msgstr ""
+"\n"
+"\n"
+"Oooh! How long has it been since last update...!"
+
+#. ID 21, Page 1, Line 8, Pos (15,22)
+msgid ""
+"\n"
+"\n"
+"まるで、周りの風景が見違えるようだ！"
+msgstr ""
+"\n"
+"\n"
+"It's like surroundings has changed \n"
+"beyond recognition!"
+
+#. ID 21, Page 1, Line 11, Pos (15,22)
+msgid ""
+"\n"
+"\n"
+"ぼくの体も、なんか変わってるー！！"
+msgstr ""
+"\n"
+"\n"
+"My body was also changed somehow!"
+
+#. ID 21, Page 1, Line 14, Pos (15,22)
+msgid ""
+"\n"
+"\n"
+"ありがとう！ドリームパーク大感謝祭！"
+msgstr ""
+"\n"
+"\n"
+"Thanks! Dream Park Appreciation Festival!"
+
+#. ID 22, Page 1, Line 4, Pos (6,23)
+msgid ""
+"\n"
+"\n"
+"頭飛ばすのって楽しいよねー"
+msgstr ""
+"\n"
+"\n"
+"Throwing my head is fun~"
+
+#. ID 22, Page 1, Line 7, Pos (6,23)
+msgid ""
+"\n"
+"\n"
+"楽しいよね？？"
+msgstr ""
+"\n"
+"\n"
+"Fun...???"
+
+#. ID 23, Page 1, Line 5, Pos (26,22)
+msgid ""
+"\n"
+"\n"
+"うぇ～い！"
+msgstr ""
+"\n"
+"\n"
+"hue-y!"
+
+#. ID 23, Page 1, Line 8, Pos (26,22)
+msgid ""
+"\n"
+"\n"
+"なにもなぁ～い！"
+msgstr ""
+"\n"
+"\n"
+"Duere is nothin' on here~!"
+
+#. ID 23, Page 1, Line 14, Pos (26,22)
+msgid ""
+"\n"
+"\n"
+"って思ってた時代がオイラにもありました。"
+msgstr ""
+"\n"
+"\n"
+"I had a time when I thought about like that"
+
+#. ID 23, Page 1, Line 17, Pos (26,22)
+msgid ""
+"\n"
+"\n"
+"知らない間に、ここはなにもなくない場所になった。"
+msgstr ""
+"\n"
+"\n"
+"Unconsciously, this place has become a place\n"
+"where there \\C[2]isn't\\C[0] nothing."
+
+#. ID 23, Page 1, Line 20, Pos (26,22)
+msgid ""
+"\n"
+"\n"
+"…なにもないのはオイラの方だったみたいだ！"
+msgstr ""
+"\n"
+"\n"
+"I think I was the one who has nothing!"
+
+#. ID 23, Page 1, Line 25, Pos (26,22)
+msgid ""
+"\n"
+"\n"
+"ウワー！！ごめんなさぁぁぁい！！！"
+msgstr ""
+"\n"
+"\n"
+"Whoa~!! I'm SOOOOOORY!!!"
+
+#. ID 24, Page 1, Line 4, Pos (49,15)
+#. ID 24, Page 2, Line 4, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"この先は凄いよ！"
+msgstr ""
+"\n"
+"\n"
+"There is something amazing in front of here!"
+
+#. ID 24, Page 1, Line 7, Pos (49,15)
+#. ID 24, Page 2, Line 7, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"ちょっとしたステージがあるよ！"
+msgstr ""
+"\n"
+"\n"
+"There is a simple stage!"
+
+#. ID 24, Page 1, Line 10, Pos (49,15)
+#. ID 24, Page 2, Line 10, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"すごいよな～"
+msgstr ""
+"\n"
+"\n"
+"It's amazing~"
+
+#. ID 24, Page 1, Line 13, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"でもなんか変な人がいる"
+msgstr ""
+"\n"
+"\n"
+"But there's a odd person on there"
+
+#. ID 24, Page 1, Line 16, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"怖いなー"
+msgstr ""
+"\n"
+"\n"
+"Scary-"
+
+#. ID 24, Page 2, Line 13, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"更に先に行くと『箱の間』だよ！"
+msgstr ""
+"\n"
+"\n"
+"If you go further, there is \"Space of Box\"!"
+
+#. ID 24, Page 2, Line 16, Pos (49,15)
+msgid ""
+"\n"
+"\n"
+"素晴らしいなー"
+msgstr ""
+"\n"
+"\n"
+"Amazing~"
+
+#. ID 25, Page 1, Line 4, Pos (43,20)
+msgid ""
+"\n"
+"\n"
+"飛べ！頭！最終章！"
+msgstr ""
+"\n"
+"\n"
+"Flying Head Quest! Episode final!"
+
+#. ID 25, Page 1, Line 7, Pos (43,20)
+msgid ""
+"\n"
+"\n"
+"そして神話へ…"
+msgstr ""
+"\n"
+"\n"
+"Soshite Densetsu e..."
+
+#. ID 26, Page 1, Line 4, Pos (52,39)
+msgid ""
+"\n"
+"\n"
+"俺を止めるなーーーー！"
+msgstr ""
+"\n"
+"\n"
+"Don't stop me----!"
+
+#. ID 26, Page 1, Line 7, Pos (52,39)
+msgid ""
+"\n"
+"\n"
+"\\C[3]　　(俺はもうだめだ…後の仲間達…たのんだぜ…）"
+msgstr ""
+"\n"
+"\n"
+"\\C[3](I'm doomed... My next generations...\n"
+"I'm counting on you...)"
+
+#. ID 27, Page 1, Line 3, Pos (73,11)
+msgid ""
+"\n"
+"\n"
+"前から思ってたんだけどさ"
+msgstr ""
+"\n"
+"\n"
+"I've been thinking"
+
+#. ID 27, Page 1, Line 6, Pos (73,11)
+msgid ""
+"\n"
+"\n"
+"ここのステージ、狭すぎない？"
+msgstr ""
+"\n"
+"\n"
+"Isn't this stage too small?"
+
+#. ID 27, Page 1, Line 9, Pos (73,11)
+msgid ""
+"\n"
+"\n"
+"ロクな上演できなさそうだなぁ…"
+msgstr ""
+"\n"
+"\n"
+"I don't think people would be able to\n"
+"perform well..."
+
+#. ID 27, Page 2, Line 3, Pos (73,11)
+msgid ""
+"\n"
+"\n"
+"ふと思ったんだけどさ"
+msgstr ""
+"\n"
+"\n"
+"This just came to my mind"
+
+#. ID 27, Page 2, Line 6, Pos (73,11)
+msgid ""
+"\n"
+"\n"
+"ドリパのステージ、狭すぎ…？"
+msgstr ""
+"\n"
+"\n"
+"A stage in Dream Park, isn't it too small?"
+
+#. ID 27, Page 2, Line 9, Pos (73,11)
+msgid ""
+"\n"
+"\n"
+"俺らの劇場のほうが数百倍面白いだろうな…。"
+msgstr ""
+"\n"
+"\n"
+"Our theater would be more fun hundreds times\n"
+"than that..."
+
+#. ID 63, Page 1, Line 4, Pos (11,41)
+msgid ""
+"\n"
+"\n"
+"俺悪いことしたら閉じ込められた…"
+msgstr ""
+"\n"
+"\n"
+"I've been trapped in this place because\n"
+"I did bad things..."
+
+#. ID 63, Page 1, Line 7, Pos (11,41)
+msgid ""
+"\n"
+"\n"
+"お前もそうだろ！"
+msgstr ""
+"\n"
+"\n"
+"And so you must be!"
+
+#. ID 63, Page 1, Line 10, Pos (11,41)
+msgid ""
+"\n"
+"\n"
+"出る方法は知らん！"
+msgstr ""
+"\n"
+"\n"
+"How can I escape from here, you say? I don't know!"
+

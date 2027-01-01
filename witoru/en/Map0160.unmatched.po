@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 38, Page 1, Line 8, Pos (44,7)
+msgid ""
+"\\> Mythical Grass\n"
+"\n"
+"Don't put that look on your face!"
+msgstr ""
+
+#. ID 59, Page 3, Line 239, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>     Digital Graphic\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+
+#. ID 59, Page 3, Line 241, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 59, Page 3, Line 261, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 59, Page 3, Line 281, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 59, Page 3, Line 301, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 59, Page 3, Line 335, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 59, Page 3, Line 387, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 59, Page 3, Line 408, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Yes\n"
+"No"
+msgstr ""
+
+#. ID 59, Page 3, Line 259, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>       Metalic Gray\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+
+#. ID 59, Page 3, Line 279, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>       Cyber White\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+
+#. ID 59, Page 3, Line 299, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>        \\_Obsidian\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+
+#. ID 59, Page 3, Line 333, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>      \\_Family Game\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+
+#. ID 59, Page 3, Line 385, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>        \\_Factory\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+
+#. ID 59, Page 3, Line 406, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>       The Wanderer\n"
+"\\>Do you want to choose this graphic?"
+msgstr ""
+

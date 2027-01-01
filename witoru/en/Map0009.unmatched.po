@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 1, Line 4, Pos (15,8)
+#. Contains choice at line 2 (2 options)
+msgid "\\S[5]I  A M  S P E E D  G R A N D  D A D !"
+msgstr ""
+
+#. ID 3, Page 1, Line 9, Pos (10,12)
+#. ID 3, Page 1, Line 10, Pos (10,12)
+msgid "Help me!!!!!"
+msgstr ""
+
+#. ID 4, Page 1, Line 2, Pos (26,1)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 1, Pos (37,27)
+#. Choice (2 options)
+#. ID 159, Page 1, Line 89, Pos (29,8)
+#. Choice (2 options, embedded in a message)
+#. ID 213, Page 1, Line 2, Pos (38,22)
+#. Choice (2 options, embedded in a message)
+#. ID 223, Page 1, Line 3, Pos (38,56)
+#. Choice (2 options, embedded in a message)
+#. ID 226, Page 1, Line 3, Pos (38,54)
+#. Choice (2 options, embedded in a message)
+#. ID 227, Page 1, Line 3, Pos (40,54)
+#. Choice (2 options, embedded in a message)
+#. ID 228, Page 1, Line 3, Pos (42,54)
+#. Choice (2 options, embedded in a message)
+#. ID 232, Page 1, Line 3, Pos (44,54)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Yes\n"
+"No"
+msgstr ""
+
+#. ID 12, Page 1, Line 10, Pos (8,14)
+#. ID 12, Page 2, Line 10, Pos (8,14)
+msgid "WHAT IS ALL THIS?"
+msgstr ""
+
+#. ID 17, Page 1, Line 72, Pos (25,10)
+#. ID 17, Page 2, Line 72, Pos (25,10)
+msgid ""
+"Huff... Huff... Huff...\n"
+"Anyone who witnessed my true form dislocated\n"
+"their wais...\n"
+"Aah... My waist..."
+msgstr ""
+
+#. ID 159, Page 1, Line 88, Pos (29,8)
+#. Contains choice at line 2 (2 options)
+msgid "*Boost ticket drawing?"
+msgstr ""
+
+#. ID 160, Page 1, Line 3, Pos (19,56)
+#. Choice (2 options, embedded in a message)
+#. ID 161, Page 1, Line 3, Pos (21,56)
+#. Choice (2 options, embedded in a message)
+#. ID 162, Page 1, Line 3, Pos (23,56)
+#. Choice (2 options, embedded in a message)
+#. ID 163, Page 1, Line 6, Pos (25,56)
+#. Choice (2 options, embedded in a message)
+#. ID 164, Page 1, Line 4, Pos (27,56)
+#. Choice (2 options, embedded in a message)
+#. ID 165, Page 1, Line 3, Pos (29,56)
+#. Choice (2 options, embedded in a message)
+#. ID 166, Page 1, Line 3, Pos (19,58)
+#. Choice (2 options, embedded in a message)
+#. ID 167, Page 1, Line 5, Pos (21,58)
+#. Choice (2 options, embedded in a message)
+#. ID 168, Page 1, Line 5, Pos (23,58)
+#. Choice (2 options, embedded in a message)
+#. ID 169, Page 1, Line 6, Pos (25,58)
+#. Choice (2 options, embedded in a message)
+#. ID 170, Page 1, Line 4, Pos (27,58)
+#. Choice (2 options, embedded in a message)
+#. ID 171, Page 1, Line 3, Pos (29,58)
+#. Choice (2 options, embedded in a message)
+#. ID 172, Page 1, Line 3, Pos (19,60)
+#. Choice (2 options, embedded in a message)
+#. ID 188, Page 1, Line 3, Pos (21,60)
+#. Choice (2 options, embedded in a message)
+#. ID 189, Page 1, Line 6, Pos (23,60)
+#. Choice (2 options, embedded in a message)
+#. ID 190, Page 1, Line 6, Pos (25,60)
+#. Choice (2 options, embedded in a message)
+#. ID 191, Page 1, Line 4, Pos (27,60)
+#. Choice (2 options, embedded in a message)
+#. ID 192, Page 1, Line 6, Pos (29,60)
+#. Choice (2 options, embedded in a message)
+#. ID 193, Page 1, Line 6, Pos (19,62)
+#. Choice (2 options, embedded in a message)
+#. ID 194, Page 1, Line 3, Pos (21,62)
+#. Choice (2 options, embedded in a message)
+#. ID 195, Page 1, Line 5, Pos (29,62)
+#. Choice (2 options)
+#. ID 196, Page 1, Line 4, Pos (31,62)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"I want this\n"
+"I don't want this"
+msgstr ""
+
+#. ID 163, Page 1, Line 1, Pos (25,56)
+msgid ""
+"04_1-Bit is Time Stop Transformation Art.\n"
+"Unlike now, making this effect use at\n"
+"monochrome area only was quite appropriate."
+msgstr ""
+
+#. ID 164, Page 1, Line 1, Pos (27,56)
+msgid "05_Digital is Information Transformation Art."
+msgstr ""
+
+#. ID 167, Page 1, Line 1, Pos (21,58)
+msgid ""
+"08_Tatami Shield) is Defence Transformation Art.\n"
+"!! DEFENCE FUNCTION HAS BEEN IMPLEMENTED !!"
+msgstr ""
+
+#. ID 168, Page 1, Line 1, Pos (23,58)
+msgid ""
+"09_Octopus is Jump Transformation Art.\n"
+"Due to shortcuts from various place,"
+msgstr ""
+
+#. ID 169, Page 1, Line 1, Pos (25,58)
+msgid ""
+"10_Spear is Ludicrous Speed Transformation Art.\n"
+"With countless Spear fans nationwide,\n"
+"this has been promoted to its own Trans. Art!"
+msgstr ""
+
+#. ID 170, Page 1, Line 1, Pos (27,58)
+msgid "11_Squid is Swim Transformation Art."
+msgstr ""
+
+#. ID 189, Page 1, Line 1, Pos (23,60)
+msgid ""
+"15_Smoke is Pollution Transformation Art.\n"
+"°­¿ì º¯È¯ ±â¼ú¿¡ µü ¸Â´Â °Ô ÀÖ¾ú´Âµ¥\n"
+"¹º°¡ Àß ¾È¹°·È´Ü ¸»ÀÌÁö."
+msgstr ""
+
+#. ID 190, Page 1, Line 1, Pos (25,60)
+msgid "16_TV-VCR is Record Transformation Art."
+msgstr ""
+
+#. ID 190, Page 1, Line 2, Pos (25,60)
+msgid ""
+"Actually I want to make this Trans. Art\n"
+"record all of event locations. But..."
+msgstr ""
+
+#. ID 191, Page 1, Line 1, Pos (27,60)
+msgid "17_Petrification is Statue Transformation Art."
+msgstr ""
+
+#. ID 192, Page 1, Line 1, Pos (29,60)
+msgid ""
+"18_Freezing is Congelation Transformation Art.\n"
+"Yongou can walk even he's frozen \n"
+"like nothing happens."
+msgstr ""
+
+#. ID 193, Page 1, Line 17, Pos (19,62)
+msgid ""
+"\"(ÆíÁýµÊ)\"ÀÌ¶ó°í ºÒ·ÈÀ¸¸é ÇÏ´Â ¸¶À½Àº\n"
+"³» ¸Ú´ë·Î Á¤ÇÑ °ÍÀÎ°¡.\n"
+"ÀÌ¸§À» ¾ð±ÞÇØ¼­´Â ¾È µÇ´Â ±× º¯È¯ ±â¼úÀÌ¶ó°í\n"
+"ºÒ·¶À¸¸é ÁÁ°Ú´Ù."
+msgstr ""
+
+#. ID 195, Page 1, Line 1, Pos (29,62)
+msgid ""
+"24_Shadow is, Kagerou's Art.\n"
+"It's actually a feature that you are not able to\n"
+"use this Art at all outside of the \n"
+"Shadow Realm this time."
+msgstr ""
+
+#. ID 196, Page 1, Line 1, Pos (31,62)
+msgid "Close(Q)is Force Stop \\C[1]Authority\\C[0]."
+msgstr ""
+
+#. ID 208, Page 1, Line 1, Pos (5,8)
+#. Contains choice at line 2 (2 options)
+msgid "I am Hexaman who's in charge of Debug Mode!"
+msgstr ""
+
+#. ID 208, Page 2, Line 1, Pos (5,8)
+#. Contains choice at line 2 (2 options)
+msgid "I am Hexaman who charges Debug Mode!"
+msgstr ""
+
+#. ID 210, Page 1, Line 4, Pos (44,22)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Do it\n"
+"Don't do it"
+msgstr ""
+
+#. ID 214, Page 1, Line 3, Pos (38,62)
+#. Choice (2 options, embedded in a message)
+#. ID 215, Page 1, Line 3, Pos (40,62)
+#. Choice (2 options, embedded in a message)
+#. ID 216, Page 1, Line 3, Pos (42,62)
+#. Choice (2 options, embedded in a message)
+#. ID 217, Page 1, Line 3, Pos (44,62)
+#. Choice (2 options, embedded in a message)
+#. ID 218, Page 1, Line 3, Pos (38,60)
+#. Choice (2 options, embedded in a message)
+#. ID 219, Page 1, Line 3, Pos (40,60)
+#. Choice (2 options, embedded in a message)
+#. ID 220, Page 1, Line 3, Pos (42,60)
+#. Choice (2 options, embedded in a message)
+#. ID 221, Page 1, Line 3, Pos (44,60)
+#. Choice (2 options, embedded in a message)
+#. ID 222, Page 1, Line 3, Pos (38,58)
+#. Choice (2 options, embedded in a message)
+#. ID 224, Page 1, Line 3, Pos (40,56)
+#. Choice (2 options, embedded in a message)
+#. ID 225, Page 1, Line 3, Pos (42,56)
+#. Choice (2 options, embedded in a message)
+#. ID 229, Page 1, Line 3, Pos (40,58)
+#. Choice (2 options, embedded in a message)
+#. ID 230, Page 1, Line 3, Pos (42,58)
+#. Choice (2 options, embedded in a message)
+#. ID 231, Page 1, Line 3, Pos (44,58)
+#. Choice (2 options, embedded in a message)
+#. ID 233, Page 1, Line 3, Pos (44,56)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"³×\n"
+"¾Æ´Ï¿À"
+msgstr ""
+

@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 24, Page 1, Line 4, Pos (32,16)
+msgid ""
+"\\> 　カラスマン\n"
+"\n"
+"カー！"
+msgstr ""
+"\\> @ƒJƒ‰ƒXƒ}ƒ“\n"
+"\n"
+"ƒJ[I"
+
+#. ID 44, Page 1, Line 377, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]火焔駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]‰Î‰‹‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 378, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 391, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 404, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 417, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 430, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 443, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 456, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 469, Pos (14,25)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>‚Í‚¢\n"
+"\\>‚¢‚¢‚¦"
+
+#. ID 44, Page 1, Line 390, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]テクノ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]ƒeƒNƒm‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 403, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]新TYIシティ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]VTYIƒVƒeƒB‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 416, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]浅瀬駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]ó£‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 429, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]森駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]X‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 442, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]商店街駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]¤“XŠX‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 455, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]研究所駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]Œ¤‹†Š‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 468, Pos (14,25)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]ドリームパーク駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$s‚«æ‚Í\\C[1]ƒhƒŠ[ƒ€ƒp[ƒN‰w\\C[0]‚Å‚·B‚æ‚ë‚µ‚¢‚Å‚·‚©H"
+
+#. ID 44, Page 1, Line 504, Pos (14,25)
+msgid "所持金が足りません！"
+msgstr "ŠŽ‹à‚ª‘«‚è‚Ü‚¹‚ñI"
+
+#. ID 173, Page 1, Line 6, Pos (18,17)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"ピェェェェェィ！！！"
+msgstr ""
+"\\>@@ƒsƒG[ƒ‹\n"
+"\n"
+"ƒsƒFƒFƒFƒFƒFƒBIII"
+

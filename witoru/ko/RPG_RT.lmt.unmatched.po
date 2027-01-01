@@ -1,0 +1,314 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4
+msgid "Real_World_Valcony"
+msgstr ""
+
+#. ID 12
+msgid "Netherworld"
+msgstr ""
+
+#. ID 17
+msgid "Octopus_Tower"
+msgstr ""
+
+#. ID 18
+msgid "Octopus_Tower_2"
+msgstr ""
+
+#. ID 19
+msgid "[E]Octopus_Tower_3"
+msgstr ""
+
+#. ID 25
+msgid "Mr.White_Snake"
+msgstr ""
+
+#. ID 27
+#. ID 63
+msgid "Corridor"
+msgstr ""
+
+#. ID 35
+msgid "Octopus_Tower_4"
+msgstr ""
+
+#. ID 37
+msgid "Japanese_Style_Room"
+msgstr ""
+
+#. ID 40
+msgid "MAP0039_Factory(R.4F)"
+msgstr ""
+
+#. ID 104
+msgid "I'm_Screwed_World"
+msgstr ""
+
+#. ID 118
+msgid "In_Front_of_My_House"
+msgstr ""
+
+#. ID 121
+msgid "NIGU_A"
+msgstr ""
+
+#. ID 122
+#. ID 482
+msgid "NIGU_B"
+msgstr ""
+
+#. ID 126
+msgid "Moonview_Mt._Cave(Upper"
+msgstr ""
+
+#. ID 137
+msgid "Octopus_Spear_Temple"
+msgstr ""
+
+#. ID 140
+msgid "Octopus_Spear_Temple?"
+msgstr ""
+
+#. ID 144
+msgid "Pattern_Character_World"
+msgstr ""
+
+#. ID 160
+msgid "Moonview_Mt._Cave_Upper2"
+msgstr ""
+
+#. ID 161
+msgid "Japanese_Style_Mansion<G"
+msgstr ""
+
+#. ID 171
+msgid "Real_World_My_Room"
+msgstr ""
+
+#. ID 172
+msgid "Real_World_Balcony"
+msgstr ""
+
+#. ID 200
+msgid "NIFU TITLE"
+msgstr ""
+
+#. ID 202
+msgid "Factory"
+msgstr ""
+
+#. ID 220
+msgid "<UNUSED>B.M.S."
+msgstr ""
+
+#. ID 233
+msgid "NIGU_C"
+msgstr ""
+
+#. ID 244
+msgid "In_Front_of_My_House2"
+msgstr ""
+
+#. ID 251
+msgid "Reality_My_Room"
+msgstr ""
+
+#. ID 255
+msgid "S-1-A: Platform"
+msgstr ""
+
+#. ID 257
+msgid "NIFU TITLE(B)"
+msgstr ""
+
+#. ID 258
+msgid "NIGU(SAMPLE)"
+msgstr ""
+
+#. ID 269
+msgid "I'm Screwed World"
+msgstr ""
+
+#. ID 284
+msgid "Road_tofu_park"
+msgstr ""
+
+#. ID 287
+msgid "My_Room"
+msgstr ""
+
+#. ID 289
+msgid "My_Room2"
+msgstr ""
+
+#. ID 299
+msgid "Block_Meteor_Shower"
+msgstr ""
+
+#. ID 302
+msgid "Mr.White_Snake(2)"
+msgstr ""
+
+#. ID 304
+msgid "Abandoned_Tower"
+msgstr ""
+
+#. ID 305
+msgid "Abandoned_Staircase"
+msgstr ""
+
+#. ID 326
+#. ID 329
+#. ID 332
+#. ID 333
+#. ID 452
+msgid "Room"
+msgstr ""
+
+#. ID 346
+msgid "Abandoned_Staircase2"
+msgstr ""
+
+#. ID 347
+msgid "Abandoned_Tower_2"
+msgstr ""
+
+#. ID 348
+msgid "Abandoned_Staircase3"
+msgstr ""
+
+#. ID 385
+msgid "S-8-A: Platform"
+msgstr ""
+
+#. ID 386
+msgid "S-6-A: Platform"
+msgstr ""
+
+#. ID 392
+msgid "S-0_Train_Inside(General"
+msgstr ""
+
+#. ID 393
+msgid "S-0?A_Train_Inside????"
+msgstr ""
+
+#. ID 395
+msgid "S-4-A: Platform"
+msgstr ""
+
+#. ID 396
+msgid "S-5-A: Platform"
+msgstr ""
+
+#. ID 402
+msgid "S-2-A: Platform"
+msgstr ""
+
+#. ID 404
+msgid "Sparkling_Water_World-B"
+msgstr ""
+
+#. ID 406
+msgid "The_Abyss"
+msgstr ""
+
+#. ID 410
+msgid "Underground_Tunnel"
+msgstr ""
+
+#. ID 412
+msgid "Sparkling_Water_World-A"
+msgstr ""
+
+#. ID 413
+msgid "Road_Tofu_Park"
+msgstr ""
+
+#. ID 414
+msgid "Underground_Tunnel2"
+msgstr ""
+
+#. ID 418
+#. ID 419
+msgid "Dead"
+msgstr ""
+
+#. ID 420
+msgid "Deceased"
+msgstr ""
+
+#. ID 427
+msgid "S- ????: Platform"
+msgstr ""
+
+#. ID 429
+msgid "S-3-A: Platform"
+msgstr ""
+
+#. ID 430
+msgid "S-3-B: Platform"
+msgstr ""
+
+#. ID 431
+msgid "S-4-B: Platform"
+msgstr ""
+
+#. ID 432
+msgid "S-2-B: Platform"
+msgstr ""
+
+#. ID 433
+msgid "S-6-B: Platform"
+msgstr ""
+
+#. ID 434
+msgid "S-8-B: Platform"
+msgstr ""
+
+#. ID 435
+msgid "S-1-B: Platform"
+msgstr ""
+
+#. ID 437
+msgid "S-5-B: Platform"
+msgstr ""
+
+#. ID 456
+msgid "Pattern_Character_World2"
+msgstr ""
+
+#. ID 464
+msgid "Space_of_Witoru(Intro)"
+msgstr ""
+
+#. ID 465
+msgid "Space_of_Witoru"
+msgstr ""
+
+#. ID 481
+#. ID 485
+msgid "------------------------"
+msgstr ""
+
+#. ID 483
+msgid "OPTION_Beta(Archived)"
+msgstr ""
+
+#. ID 484
+msgid "Intro(Archived)"
+msgstr ""
+
+#. ID 486
+msgid "OPTION_CACHE"
+msgstr ""
+

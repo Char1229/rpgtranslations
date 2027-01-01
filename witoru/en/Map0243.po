@@ -1,0 +1,1553 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 3, Pos (18,1)
+#. ID 4, Page 1, Line 3, Pos (18,3)
+#. ID 66, Page 1, Line 3, Pos (1,1)
+msgid ""
+"\\>　　 \\C[4]？？？\\C[0]\n"
+"\n"
+"ヘッ…　久しぶりだな、４号"
+msgstr ""
+
+#. ID 3, Page 1, Line 9, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"あれ？お前夢でも散々見かけたよな？\n"
+"本当に俺そっくりだな～…てか赤っ！\n"
+"…リアルではどこかで会いましたっけ？"
+msgstr ""
+"\\>      \\C[4]???\\C[0]\n"
+"\n"
+"Hmph, long time no see, No.4."
+
+#. ID 3, Page 1, Line 16, Pos (18,1)
+#. ID 4, Page 1, Line 18, Pos (18,3)
+#. ID 66, Page 1, Line 18, Pos (1,1)
+msgid ""
+"\\>　　 \\C[4]？？？\\C[0]\n"
+"\n"
+"？？？？？"
+msgstr ""
+
+#. ID 3, Page 1, Line 19, Pos (18,1)
+#. ID 4, Page 1, Line 21, Pos (18,3)
+#. ID 66, Page 1, Line 21, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"…念の為名乗っておくが\n"
+"俺の名は\\C[4]ダーク４号Type.4\\C[0]だ"
+msgstr ""
+
+#. ID 3, Page 1, Line 28, Pos (18,1)
+#. ID 4, Page 1, Line 30, Pos (18,3)
+#. ID 66, Page 1, Line 30, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ダークｗｗｗｗType.4ｗｗｗｗ"
+msgstr ""
+
+#. ID 3, Page 1, Line 34, Pos (18,1)
+#. ID 3, Page 1, Line 183, Pos (18,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\C[3](…え？…え？)"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\C[3] (...Huh? What?)"
+
+#. ID 3, Page 1, Line 40, Pos (18,1)
+#. ID 4, Page 1, Line 33, Pos (18,3)
+#. ID 66, Page 1, Line 33, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"…にしてもお前、夢の中で散々俺のこと\n"
+"追いかけてきたけどなんなんだ？\n"
+"ストーカーかなにかか？"
+msgstr ""
+
+#. ID 3, Page 1, Line 48, Pos (18,1)
+#. ID 4, Page 1, Line 41, Pos (18,3)
+#. ID 66, Page 1, Line 41, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"俺はその程度の事をするために\n"
+"生み出されたわけじゃない！"
+msgstr ""
+
+#. ID 3, Page 1, Line 53, Pos (18,1)
+#. ID 4, Page 1, Line 46, Pos (18,3)
+#. ID 66, Page 1, Line 46, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"お前を…消すッ！！"
+msgstr ""
+
+#. ID 3, Page 1, Line 65, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…\\.…\\.…\\.はッ？！"
+msgstr ""
+"\\>     Yongou\n"
+"Oh wait, haven't I seen this guy on \n"
+"dream to death? He really looks \n"
+"like me... but he's red!"
+
+#. ID 3, Page 1, Line 71, Pos (18,1)
+#. ID 4, Page 1, Line 58, Pos (18,3)
+#. ID 66, Page 1, Line 51, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"俺はお前を消すために作られた！\n"
+"\\C[4]人造人間\\C[0]だ！"
+msgstr ""
+
+#. ID 3, Page 1, Line 77, Pos (18,1)
+#. ID 4, Page 1, Line 64, Pos (18,3)
+#. ID 66, Page 1, Line 57, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"おいおいおいおい！！\n"
+"いくら火焔村だからって\n"
+"やっていい事と悪い事くらいあるぞ！？"
+msgstr ""
+
+#. ID 3, Page 1, Line 81, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…てか、なんか悪いことしてたっけ？"
+msgstr ""
+"\\>     Yongou\n"
+"Haven't we met before?"
+
+#. ID 3, Page 1, Line 89, Pos (18,1)
+#. ID 4, Page 1, Line 76, Pos (18,3)
+#. ID 66, Page 1, Line 69, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"覚悟ーッ！\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 95, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"まったまったまった！！！\n"
+"とりあえずその銃降ろせ！！\n"
+"てかどこで手に入れた！？！？！？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I'm gonna make myself crystal clear.\n"
+"My name is \\C[4]Dark No.4-Type.4\\C[0]."
+
+#. ID 3, Page 1, Line 102, Pos (18,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"　　　　\\^"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+" Hee hee, Dark Pttf... Type.4 AHAHAHA!"
+
+#. ID 3, Page 1, Line 108, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"確かに！\\.確かに俺は\n"
+"ここ数年長い間ぐうたらしてた！\n"
+"でも、ただそれだけじゃないか！"
+msgstr ""
+"\\>     Yongou\n"
+"...Even if you say somethin' \n"
+"like that, you know. \n"
+"You've been tailing me in my dream."
+
+#. ID 3, Page 1, Line 116, Pos (18,1)
+#. ID 4, Page 1, Line 93, Pos (18,3)
+#. ID 66, Page 1, Line 86, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"…憎い…！\\.\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 120, Pos (18,1)
+#. ID 4, Page 1, Line 97, Pos (18,3)
+#. ID 66, Page 1, Line 90, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"消す…！\\.すべて消す…！\\.\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 125, Pos (18,1)
+#. ID 4, Page 1, Line 102, Pos (18,3)
+#. ID 66, Page 1, Line 95, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"覚悟ーッ！\\.\\.\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 131, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ぎえええ！お話が通じない！！"
+msgstr ""
+"\\>     Yongou\n"
+"What the hell are you? A stalker?"
+
+#. ID 3, Page 1, Line 140, Pos (18,1)
+#. ID 4, Page 1, Line 110, Pos (18,3)
+#. ID 66, Page 1, Line 103, Pos (1,1)
+msgid ""
+"\\>　　 ？？？\n"
+"まったぁぁぁ！！！\n"
+"またまた影の山から参上ー！！"
+msgstr ""
+
+#. ID 3, Page 1, Line 151, Pos (18,1)
+#. ID 4, Page 1, Line 121, Pos (18,3)
+#. ID 66, Page 1, Line 114, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ひ…　\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 154, Pos (18,1)
+#. ID 4, Page 1, Line 124, Pos (18,3)
+#. ID 66, Page 1, Line 117, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"か…影朗！？"
+msgstr ""
+
+#. ID 3, Page 1, Line 162, Pos (18,1)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"おかしいじゃん！もういないはずじゃん！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I did NOT born to be such stuff\n"
+"just in order to do something \n"
+"like that!"
+
+#. ID 3, Page 1, Line 165, Pos (18,1)
+#. ID 4, Page 1, Line 132, Pos (18,3)
+#. ID 66, Page 1, Line 125, Pos (1,1)
+msgid ""
+"\\>　　  影朗\n"
+"決着もついたはずなのに！！\n"
+"まだ四号を消す事に執着するの！？"
+msgstr ""
+
+#. ID 3, Page 1, Line 171, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"か、影朗…。\n"
+"いや、俺はまだコイツと会って　　\\^"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"I'll... destroy you...!!"
+
+#. ID 3, Page 1, Line 177, Pos (18,1)
+msgid ""
+"\\>　　  影朗\n"
+"そうやって安心させといて！\n"
+"結局親友を消そうと企んでたんだな！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"... \\.... \\.... \\.What?"
+
+#. ID 3, Page 1, Line 190, Pos (18,1)
+#. ID 4, Page 1, Line 152, Pos (18,3)
+#. ID 66, Page 1, Line 133, Pos (1,1)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"\\S[5]…こんな鉄クズ、早く壊しちゃお…？"
+msgstr ""
+
+#. ID 3, Page 1, Line 201, Pos (18,1)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"\\S[5]四号、手加減しなくていいよ…？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I'm an \\C[4]artificial human\\C[0] and\n"
+"I was designed in order to \n"
+"make you cease to exist!"
+
+#. ID 3, Page 1, Line 205, Pos (18,1)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"\\S[5]どうせ雑魚だもん、すぐに終わるよ…？"
+msgstr ""
+"\\>     Yongou\n"
+"HEY! Even for Kaen Viliage, Aren't you \n"
+"supposed to know what you should do\n"
+"and what you shouldn't?"
+
+#. ID 3, Page 1, Line 213, Pos (18,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"今の俺は、決して雑魚ではない！！！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...Anyway, did I do somethin' wrong\n"
+"that much?"
+
+#. ID 3, Page 1, Line 216, Pos (18,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"俺の最強兵器\\C[6]ミラノカベ\\C[0]も\n"
+"以前よりも改良を続けて進化した！"
+msgstr ""
+"\\>     Yongou\n"
+"JUSTWAITASECNOW!\n"
+"Put that gun down first and talk!\n"
+"Besides, Where did you find that?!?!"
+
+#. ID 3, Page 1, Line 222, Pos (18,1)
+#. ID 4, Page 1, Line 176, Pos (18,3)
+#. ID 66, Page 1, Line 152, Pos (1,1)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"ヨンゴウ\\.　ゼッタイ\\.　タオス！"
+msgstr ""
+
+#. ID 3, Page 1, Line 225, Pos (18,1)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"クロイノモ\\.　ツイデニ\\.　タオス！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"        \\^"
+
+#. ID 3, Page 1, Line 231, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[3](ダークなんちゃらはまあ、おいといて)"
+msgstr ""
+"\\>     Yongou\n"
+"Definitely!\\. Definitely I've been being a\n"
+"lazy-ass as heck for the past few years.\n"
+"However, that's about all!"
+
+#. ID 3, Page 1, Line 234, Pos (18,1)
+#. ID 4, Page 1, Line 185, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[3](影朗ってこんなに怖かったっけ…？)"
+msgstr ""
+
+#. ID 3, Page 1, Line 237, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[3](うーん…！まあ、やるしかないな！)"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...Can't stand the sight of you...\\.\\.\\^"
+
+#. ID 3, Page 1, Line 242, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…\\.…\\.とりあえず、とりあえずな？な？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"AAAAAGH! He doesn't quite catch \n"
+"my drift AT ALL!"
+
+#. ID 3, Page 1, Line 245, Pos (18,1)
+#. ID 4, Page 1, Line 193, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"みんな落ち着こう！うん、そうしよう！"
+msgstr ""
+
+#. ID 3, Page 1, Line 248, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"こんな空気じゃ何も解決しないしな！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"A Shadow...\\^"
+
+#. ID 3, Page 1, Line 260, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"とにかく、そうだな…。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"Ka... Kagerou?!"
+
+#. ID 3, Page 1, Line 263, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"どうにも、俺はお前を倒さなきゃ\n"
+"いけないみたいだな！"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"So strange! You said it won't \n"
+"be happened ever again before!"
+
+#. ID 3, Page 1, Line 266, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"ああ！そうとも！\n"
+"人造人間が何だ？兵器が何だ？銃が何だ？\n"
+"親友の思いがけない怖い一面が何だ！？"
+msgstr ""
+"\\>     Yongou\n"
+"Ka, Kagerou...\n"
+"No, I haven't met that bastard on rea\\^"
+
+#. ID 3, Page 1, Line 270, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"これも火焔少年の運命とやらだ！"
+msgstr ""
+"\\>    Kagerou\n"
+"You just lulled us into a false sense \n"
+"of security and after such a long time\n"
+"..."
+
+#. ID 3, Page 1, Line 273, Pos (18,1)
+#. ID 4, Page 1, Line 223, Pos (18,3)
+#. ID 66, Page 1, Line 177, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"俺は何をやっても大丈夫だ！\n"
+"心に太陽を持って頑張ろう！"
+msgstr ""
+
+#. ID 3, Page 1, Line 276, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…さてと"
+msgstr ""
+"\\>    Kagerou\n"
+"you tried to stab in the back \n"
+"right to our face, huh?"
+
+#. ID 3, Page 1, Line 279, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"そこの赤いの！名乗り遅れたな！\n"
+"俺こそ、火焔村の真の火焔少年！"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"\\S[5]Yongou, we don't have to \n"
+"pull a punch."
+
+#. ID 3, Page 1, Line 284, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"火焔家四代目！火焔四号だ！"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"\\S[5]He's just a scumbag so\n"
+"it will be settled quickly..."
+
+#. ID 3, Page 1, Line 287, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"俺に倒せないものなんていないぜ！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Now I'm NOT a scumbag anymore!!!"
+
+#. ID 3, Page 1, Line 290, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"だから事情がどうであれ、お前を倒す！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"I've even improved my ultimate weapon,\n"
+"\\C[6]Mirrier\\C[0] and it was evolved\n"
+"ever than before!"
+
+#. ID 3, Page 1, Line 297, Pos (18,1)
+#. ID 4, Page 1, Line 230, Pos (18,3)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"すごい！今までで一番眩しいよ！四号！"
+msgstr ""
+
+#. ID 3, Page 1, Line 301, Pos (18,1)
+msgid ""
+"\\>　　  影朗\n"
+"うらァ！錆びついた鉄くずと鏡め！\n"
+"僕の親友の四号の前にひれ伏せーッ！！"
+msgstr ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"I  \\.M U S T  \\.D E F E A T  \\.H I M !"
+
+#. ID 3, Page 1, Line 307, Pos (18,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ハッハッハ、面白くなってきたな！"
+msgstr ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"I ' L L  \\. D E A L  W I T H  \\. B L A C K\\.\n"
+"G U Y  \\.W H I L E  I ' M  A T  I T  !"
+
+#. ID 3, Page 1, Line 310, Pos (18,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"最高の最終決戦が出来そうだな！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"\\C[3](That Dark or whatever thing's \n"
+"called and all things aside...)"
+
+#. ID 3, Page 1, Line 316, Pos (18,1)
+#. ID 4, Page 1, Line 246, Pos (18,3)
+#. ID 66, Page 1, Line 196, Pos (1,1)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"タタカイ！　\\.タタカイ！　\\.タタカイ！"
+msgstr ""
+
+#. ID 3, Page 1, Line 319, Pos (18,1)
+#. ID 4, Page 1, Line 249, Pos (18,3)
+#. ID 66, Page 1, Line 199, Pos (1,1)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"シニナサイ！　　\\^"
+msgstr ""
+
+#. ID 3, Page 1, Line 325, Pos (18,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ああ、それじゃあ始めようか！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"\\C[3](Was Kagerou a frightening \n"
+"character such like this...?)"
+
+#. ID 3, Page 1, Line 332, Pos (18,1)
+#. ID 4, Page 1, Line 262, Pos (18,3)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"うん！"
+msgstr ""
+
+#. ID 3, Page 1, Line 369, Pos (18,1)
+#. Contains choice at line 2 (3 options)
+#. ID 4, Page 1, Line 299, Pos (18,3)
+#. Contains choice at line 2 (3 options)
+#. ID 5, Page 1, Line 8, Pos (0,0)
+#. Contains choice at line 2 (3 options)
+msgid "戦闘が始まります。準備はよろしいですか？"
+msgstr ""
+
+#. ID 3, Page 1, Line 370, Pos (18,1)
+#. Choice (3 options, embedded in a message)
+#. ID 4, Page 1, Line 300, Pos (18,3)
+#. Choice (3 options, embedded in a message)
+#. ID 5, Page 1, Line 9, Pos (0,0)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ\n"
+"戦闘をスキップする"
+msgstr ""
+
+#. ID 3, Page 1, Line 392, Pos (18,1)
+#. ID 4, Page 1, Line 322, Pos (18,3)
+#. ID 5, Page 1, Line 392, Pos (0,0)
+#. ID 5, Page 1, Line 567, Pos (0,0)
+#. ID 66, Page 2, Line 17, Pos (1,1)
+msgid ""
+"\n"
+"　　　　　それでは、一旦自室に戻ります。"
+msgstr ""
+
+#. ID 4, Page 1, Line 9, Pos (18,3)
+#. ID 66, Page 1, Line 9, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"あーッ！夢で散々見かけたヤツだ！\n"
+"本当に俺そっくりだな～…てか赤っ！"
+msgstr ""
+
+#. ID 4, Page 1, Line 12, Pos (18,3)
+#. ID 66, Page 1, Line 12, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…リアルではどこかで会いましたっけ？"
+msgstr ""
+
+#. ID 4, Page 1, Line 68, Pos (18,3)
+#. ID 66, Page 1, Line 61, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…てか、俺なんか悪いことし\\^"
+msgstr ""
+
+#. ID 4, Page 1, Line 82, Pos (18,3)
+#. ID 66, Page 1, Line 75, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"まったまったまった！！！\n"
+"とりあえずその銃降ろせ！！"
+msgstr ""
+
+#. ID 4, Page 1, Line 85, Pos (18,3)
+#. ID 66, Page 1, Line 78, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"確かに！\\.確かに俺は\n"
+"長い間ぐうたらしてた！\n"
+"でも、ただそれだけじゃないか！"
+msgstr ""
+
+#. ID 4, Page 1, Line 138, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"か、影朗…。\n"
+"いや、俺は　　\\^"
+msgstr ""
+
+#. ID 4, Page 1, Line 144, Pos (18,3)
+#. ID 66, Page 1, Line 128, Pos (1,1)
+msgid ""
+"\\>　　  影朗\n"
+"そうやって居なくなったと見せかけて！\n"
+"結局親友を消そうと企んでたんだな！"
+msgstr ""
+
+#. ID 4, Page 1, Line 167, Pos (18,3)
+#. ID 66, Page 1, Line 143, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"なんだと！俺は鉄くずではない！！！"
+msgstr ""
+
+#. ID 4, Page 1, Line 170, Pos (18,3)
+#. ID 66, Page 1, Line 146, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"最強兵器\\C[6]ミラノカベ\\C[0]も\n"
+"以前よりも進化してるんだぞ！"
+msgstr ""
+
+#. ID 4, Page 1, Line 179, Pos (18,3)
+#. ID 66, Page 1, Line 155, Pos (1,1)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"シニサラセ！　　\\^"
+msgstr ""
+
+#. ID 4, Page 1, Line 190, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…\\.…\\.とりあえず、な？な？"
+msgstr ""
+
+#. ID 4, Page 1, Line 205, Pos (18,3)
+#. ID 66, Page 1, Line 166, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"とにかく、俺はお前を倒さなきゃ\n"
+"いけないようだ！"
+msgstr ""
+
+#. ID 4, Page 1, Line 208, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"人造人間？兵器？銃？\n"
+"親友の思いがけない怖い一面？\n"
+"それがどうした！"
+msgstr ""
+
+#. ID 4, Page 1, Line 212, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"これも火焔少年の運命だ！"
+msgstr ""
+
+#. ID 4, Page 1, Line 215, Pos (18,3)
+#. ID 66, Page 1, Line 169, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…さて"
+msgstr ""
+
+#. ID 4, Page 1, Line 220, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"名乗り遅れたな！\n"
+"俺は火焔少年四代目！火焔四号！"
+msgstr ""
+
+#. ID 4, Page 1, Line 234, Pos (18,3)
+msgid ""
+"\\>　　  影朗\n"
+"うらァ！錆びついた鉄くずと鏡！\n"
+"僕の親友、四号の前にひれ伏せーッ！！"
+msgstr ""
+
+#. ID 4, Page 1, Line 240, Pos (18,3)
+#. ID 66, Page 1, Line 190, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"ハッハッハ！！面白い！！\n"
+"最高の最終決戦が出来そうじゃないか！"
+msgstr ""
+
+#. ID 4, Page 1, Line 255, Pos (18,3)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ああ、それじゃあ始めよう！"
+msgstr ""
+
+#. ID 5, Page 1, Line 34, Pos (0,0)
+#. ID 5, Page 1, Line 108, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"くっそ…やっぱり負けたのか…。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Darn... I've lost, no less..."
+
+#. ID 5, Page 1, Line 37, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ミラノも……。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Mirry as well..."
+
+#. ID 5, Page 1, Line 43, Pos (0,0)
+#. ID 5, Page 1, Line 114, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"本当に…本当に決着がついたの…？"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"Is it... Is it really all over...?"
+
+#. ID 5, Page 1, Line 49, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ああ…俺の完全敗北だ。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Yeah... It was a crushing defeat."
+
+#. ID 5, Page 1, Line 55, Pos (0,0)
+#. ID 5, Page 1, Line 126, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"やったー！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"We've won!"
+
+#. ID 5, Page 1, Line 58, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"だがそのミラノってやつはどうした？"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"Then, what happened to that \n"
+"mirror thingy or something?"
+
+#. ID 5, Page 1, Line 64, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"もう、元には戻らないだろう…。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"It is now beyond repair..."
+
+#. ID 5, Page 1, Line 67, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"俺たちはやっぱり鉄くずだったようだ。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"We were just nothing but a pile of\n"
+"scrap metal, after all."
+
+#. ID 5, Page 1, Line 73, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"…もう、僕たちを消さないよね？"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"That means, you won't try to \n"
+"eliminate us ever again, right?"
+
+#. ID 5, Page 1, Line 79, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"ああ、もちろん約束する。\n"
+"お前も相棒はちゃんと大事にしろよ。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Yeah, a promise is a promise.\n"
+"You guys should care for each other."
+
+#. ID 5, Page 1, Line 87, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"さて、俺の役目は終わった。\n"
+"お前達に会うことはもうないだろう。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"My job is done.\n"
+"We won't see each other again."
+
+#. ID 5, Page 1, Line 90, Pos (0,0)
+#. ID 5, Page 1, Line 165, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[3]……じゃあな、４号。"
+msgstr ""
+
+#. ID 5, Page 1, Line 120, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"ああ…今度こそ\n"
+"紛れもなく俺たちの敗北だ。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[3]...Then, farewell, No.4."
+
+#. ID 5, Page 1, Line 132, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"さて、俺の役目は終わった。\n"
+"お前達を消すことはもうないだろう。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Yeah... I admit that\n"
+"you defeated me."
+
+#. ID 5, Page 1, Line 135, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"もう、安心していい。約束する。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"My job is done.\n"
+"I won't eliminate you guys."
+
+#. ID 5, Page 1, Line 144, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"…ミラノ、帰ろう。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Don't worry. A promise is a promise."
+
+#. ID 5, Page 1, Line 148, Pos (0,0)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"……ドコニ？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Hey, Mirry. Let's head back."
+
+#. ID 5, Page 1, Line 152, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"さあな？なんならこれから\n"
+"いろんな場所でも見て回ろうか？"
+msgstr ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+". . . T O  W H E R E ?"
+
+#. ID 5, Page 1, Line 157, Pos (0,0)
+msgid ""
+"\\>　 \\C[6]ミラノカベ\\C[0]\n"
+"\n"
+"ヤッタ！　タノシミ！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"What would you think? Let's bounce\n"
+"around to a bunch of places, shall we?"
+
+#. ID 5, Page 1, Line 162, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[3]……お前らも元気でやれよ。"
+msgstr ""
+"\\>    \\C[6]Mirrier\\C[0]\n"
+"\n"
+"A L L  R I G H T !  I T  M U S T  B E\n"
+"E N T E R T A I N I N G !"
+
+#. ID 5, Page 1, Line 177, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"僕たちも帰ろっか。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[3]...Take care, you guys."
+
+#. ID 5, Page 1, Line 181, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そうだな、今夜はごちそうだ！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[3]...Farewell, No.4."
+
+#. ID 5, Page 1, Line 233, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[5]……ミラノ……？"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"Shall we head back to home as well?"
+
+#. ID 5, Page 1, Line 239, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"爆発しちゃったね、もう動かないのかな？"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"Sure. Today is our cheat day!"
+
+#. ID 5, Page 1, Line 246, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[2]……お前、なぜそこで諦めた……？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[5]...Hey, Mirry..."
+
+#. ID 5, Page 1, Line 249, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[4]…………。"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"Well, it exploded. So... it doesn't \n"
+"moving anymore or something?"
+
+#. ID 5, Page 1, Line 252, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[5]……こうなったら……。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[5]...since it has come to this..."
+
+#. ID 5, Page 1, Line 256, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[4]……一騎打ちだ……。　　\\^"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[2]You... Why did you quit now...?"
+
+#. ID 5, Page 1, Line 259, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[2]……待ったなしだ……。　　　　\\^"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[4]......"
+
+#. ID 5, Page 1, Line 264, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……死にさらせ！！！！！\\|\\^"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[4]Here goes straight fight...\\^"
+
+#. ID 5, Page 1, Line 273, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"くっそ…やっぱり…負けるのか…。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[2]I won't hesitate...\\^"
+
+#. ID 5, Page 1, Line 279, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"なんかいつも以上に凄まじかったけど\n"
+"本当に…本当に決着がついたの…？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"......JUST DIE ALREADY!!!!\\|\\^"
+
+#. ID 5, Page 1, Line 285, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"そうだ、俺は４号には勝てない。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Damn... I've lost, indeed..."
+
+#. ID 5, Page 1, Line 288, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ミラノも…もういない。"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"He was really ghastly, though...\n"
+"Really... Is it really over?"
+
+#. ID 5, Page 1, Line 291, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"お前の完全勝利だ、４号。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Yeah, I couldn't match No.4's power."
+
+#. ID 5, Page 1, Line 297, Pos (0,0)
+msgid ""
+"\\>　　  四号\n"
+"\n"
+"それで、お前はどうするんだ…？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Mirry... is no more..."
+
+#. ID 5, Page 1, Line 303, Pos (0,0)
+#. ID 5, Page 1, Line 457, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……俺はここから出ていく。"
+msgstr ""
+
+#. ID 5, Page 1, Line 306, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……二度と会うこともないだろう。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"This is your triumph, No.4."
+
+#. ID 5, Page 1, Line 309, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……さようなら。"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"So, what are you gonna do?"
+
+#. ID 5, Page 1, Line 319, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"なんか、かわいそうだったな…？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...I'm going to leave this place."
+
+#. ID 5, Page 1, Line 325, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"いやいやいや、これでいいでしょ！？\n"
+"僕たちはもう無事なんだよ！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...We won't see each other ever again."
+
+#. ID 5, Page 1, Line 329, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そっか！火焔村の平和は保たれたぜ！！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...Farewell."
+
+#. ID 5, Page 1, Line 339, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"フン、雑魚め……！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"He looks quite pathetic, huh?"
+
+#. ID 5, Page 1, Line 344, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"もう面倒くせえ！！！"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"Uh huh, all is well that end is well,\n"
+"right? We are all safe now!"
+
+#. ID 5, Page 1, Line 349, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"いっそ村ごと消えてしまえ！！！"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"That must be how it goes! We protected \n"
+"peace on Kaen Village, after all!"
+
+#. ID 5, Page 1, Line 380, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"ヘッ…　逃げる気か？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Hmph, pesky brats...!"
+
+#. ID 5, Page 1, Line 383, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"まあ…いいだろう、何度でも戦ってやる。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"NOW I'VE HAD ENOUGH !!!"
+
+#. ID 5, Page 1, Line 386, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"せいぜい準備でもするがいい。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"YOU'D RATHER BE DESTROYED \n"
+"WITH THIS VILLAGE!"
+
+#. ID 5, Page 1, Line 421, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"くっそー！最後の爆発でやられるとは！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"You wanna give up, huh?"
+
+#. ID 5, Page 1, Line 427, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"…つまりこれは…結局…引きわけ…？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Very well. Try to challenge me \n"
+"over and over."
+
+#. ID 5, Page 1, Line 433, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"なぜだ！なぜいつも決着がつかない…！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"In next time, \n"
+"you would better be prepared."
+
+#. ID 5, Page 1, Line 436, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……だが、俺はもう戦えない。"
+msgstr ""
+"\\>    \\_Yongou\n"
+"Darn, we were collapsed because of\n"
+"that self destruction at the last\n"
+"finest moment, weren't we!"
+
+#. ID 5, Page 1, Line 439, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"\\S[5]……ミラノ……。"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"...eventually that means... \n"
+"It was a tie, right...?"
+
+#. ID 5, Page 1, Line 445, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"……。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...still, technically, I couldn't\n"
+"beat him anyway."
+
+#. ID 5, Page 1, Line 451, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"…戦えないなら\n"
+"もう決着を付ける事もできない。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"WHY! Why is such an indecisive battle\n"
+"far from over...!"
+
+#. ID 5, Page 1, Line 454, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"残念だが、俺はもうだめだ。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"\\S[5]...Mirry..."
+
+#. ID 5, Page 1, Line 460, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……もう消そうとさえ思えない。"
+msgstr ""
+"\\>    Kagerou\n"
+"\n"
+"......"
+
+#. ID 5, Page 1, Line 463, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"……じゃあな、４号。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"We won't have to fight it out \n"
+"with you in the first place \n"
+"if we don't battle ever again."
+
+#. ID 5, Page 1, Line 473, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"えーと、一応勝ったのか…？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"It may be unfortunate news for you,\n"
+"however, I'm gonna quit."
+
+#. ID 5, Page 1, Line 479, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"もう戦えないらしいから\n"
+"実質不戦勝になるのかな？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...I'll leave this place."
+
+#. ID 5, Page 1, Line 483, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"よくわからんけど、なんだかなー……。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...Determination for eliminating you\n"
+"is no more."
+
+#. ID 5, Page 1, Line 486, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"まいっか！平和は保たれたぜ！！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"...Farewell, No.4."
+
+#. ID 5, Page 1, Line 505, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"フン、ミラノを失ったのは痛いが\n"
+"雑魚は雑魚だったな……！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"Hmm... did we win...?"
+
+#. ID 5, Page 1, Line 510, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"\n"
+"フン、雑魚は雑魚だったな……！"
+msgstr ""
+"\\>    Kagerou\n"
+"Since you guys can no longer fight\n"
+"each other, technically, \n"
+"is it an unearned win?"
+
+#. ID 5, Page 1, Line 515, Pos (0,0)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"あ～～～でも面倒くせえ！\n"
+"明日家ごと消滅させてやるからな！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"I don't know, but it seems..."
+
+#. ID 5, Page 1, Line 525, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"いや、明日かよ！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"Anyway, all is well that ends well,\n"
+"right? We protected peace here!"
+
+#. ID 5, Page 1, Line 529, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"ねえ四号…なんなら逃げよ？"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"Hmph, losing Mirry is breaking my\n"
+"heart, though... BUT AFTER ALL,\n"
+"YOU WERE JUST PESKY BRATS...!"
+
+#. ID 5, Page 1, Line 533, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"いや、これも運命かもしれない…！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Hmph, AFTER ALL,\n"
+"YOU WERE JUST PESKY BRATS...!"
+
+#. ID 5, Page 1, Line 537, Pos (0,0)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"ええええええ～～～！！！！！！！！"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"Ugh, I've had enough! I'll destroy \n"
+"you and your house tomorrow!"
+
+#. ID 5, Page 1, Line 547, Pos (0,0)
+msgid ""
+"\n"
+"　　　　　　 すると次の日、家と四号は\n"
+"　　　 完全に跡形もなく消えていたらしい…。"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"No way, tomorrow?!"
+
+#. ID 66, Page 1, Line 162, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…\\.…\\.とりあえず、みんな落ち着こう！"
+msgstr ""
+"\\>      \\C[4]???\\C[0]\n"
+"\n"
+"Hmm, long time no see, No.4."
+
+#. ID 66, Page 1, Line 174, Pos (1,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"俺は火焔少年四代目！火焔四号！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"Huh? It's the guy who I've seen in my\n"
+"dream to death, I presume? He really\n"
+"looks like me... but he's red!"
+
+#. ID 66, Page 1, Line 184, Pos (1,1)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"僕の親友、四号の前にひれ伏せーッ！！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"...Haven't we met before for real?"
+
+#. ID 66, Page 2, Line 3, Pos (1,1)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"戦う気になったか？"
+msgstr ""
+
+#. ID 66, Page 2, Line 5, Pos (1,1)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"戦う\n"
+"戦わない"
+msgstr ""
+
+#. ID 66, Page 2, Line 11, Pos (1,1)
+msgid ""
+"\\>　 \\C[4]ダーク４号\\C[0]\n"
+"まあ…いいだろう。\n"
+"念入りに準備するがいい。"
+msgstr ""
+"\\>   \\C[4]Dark No.4\\C[0]\n"
+"\n"
+"So, did your so called 'sunshine' say\n"
+"'I'm eager to fight' or somethin'?"
+

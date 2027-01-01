@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 11, Page 1, Line 38, Pos (9,5)
+#. Contains choice at line 2 (3 options)
+msgid "\\>これまでのゆめをきろくしますか？"
+msgstr "\\>지금까지의 꿈을 기록하겠습니까?"
+
+#. ID 11, Page 1, Line 39, Pos (9,5)
+#. Choice (3 options, embedded in a message)
+#. ID 11, Page 2, Line 39, Pos (9,5)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ\n"
+"\\>すべてけす"
+msgstr ""
+"\\>네\n"
+"\\>아니오\n"
+"\\>기록 초기화"
+
+#. ID 11, Page 1, Line 50, Pos (9,5)
+#. Contains choice at line 2 (2 options)
+#. ID 11, Page 2, Line 50, Pos (9,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>ほんとうによろしいですか？"
+msgstr ""
+
+#. ID 11, Page 1, Line 51, Pos (9,5)
+#. Choice (2 options, embedded in a message)
+#. ID 11, Page 2, Line 51, Pos (9,5)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>네\n"
+"\\>아니오"
+
+#. ID 11, Page 1, Line 53, Pos (9,5)
+#. Contains choice at line 2 (2 options)
+#. ID 11, Page 2, Line 53, Pos (9,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>ほんとうのほんとうによろしいですか？"
+msgstr ""
+
+#. ID 11, Page 1, Line 54, Pos (9,5)
+#. Choice (2 options, embedded in a message)
+#. ID 11, Page 2, Line 54, Pos (9,5)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>いいえ\n"
+"\\>はい"
+msgstr ""
+"\\>아니오\n"
+"\\>네"
+
+#. ID 11, Page 1, Line 60, Pos (9,5)
+#. Contains choice at line 2 (3 options)
+msgid "\\>もとにはもどりません、ほんとうによろしいですか？"
+msgstr "\\>철회가 불가능합니다. 정말 괜찮겠습니까?"
+
+#. ID 11, Page 1, Line 61, Pos (9,5)
+#. Choice (3 options, embedded in a message)
+#. ID 11, Page 2, Line 61, Pos (9,5)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>いいえ\n"
+"\\>いいえ\n"
+"\\>はい"
+msgstr ""
+"\\>아니오\n"
+"\\>아니오\n"
+"\\>네"
+
+#. ID 11, Page 1, Line 82, Pos (9,5)
+#. ID 11, Page 2, Line 82, Pos (9,5)
+msgid ""
+"\n"
+"\\>[INFO]さまよい日記のデータを削除しました。"
+msgstr ""
+"\n"
+"\\>[INFO]방랑 일기의 데이터를 삭제합니다."
+
+#. ID 11, Page 2, Line 38, Pos (9,5)
+#. Contains choice at line 2 (3 options)
+msgid "\\>きろくしますか？\\C[1]（※クリアデータはきえません）\\C[0]"
+msgstr "\\>기록하시겠습니까? \\C[1](클리어 데이터는 유지)\\C[0]"
+
+#. ID 11, Page 2, Line 60, Pos (9,5)
+#. Contains choice at line 2 (3 options)
+msgid "\\>クリアデータもきえます、ほんとうによろしいですか？"
+msgstr "\\>클리어 데이터도 삭제됩니다. 정말로 괜찮겠습니까?"
+

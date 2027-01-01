@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 14, Pos (14,8)
+#. ID 5, Page 1, Line 14, Pos (15,8)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…いや、あの扉が気になる…。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...No, that door bothers me more than\n"
+"outside now."
+
+#. ID 6, Page 1, Line 6, Pos (1,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…ん、扉が開いてる…？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...Huh? Why is that door opened...?"
+

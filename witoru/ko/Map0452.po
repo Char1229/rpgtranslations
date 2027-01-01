@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 1, Line 3, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"調査隊本部へようこそ！"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"조사단 본부에 어서와!"
+
+#. ID 18, Page 1, Line 6, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"あいにく、他の皆は遠征中なんだ。"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"공교롭게도, 다른 인원은 원정을 간 상태야."
+
+#. ID 18, Page 1, Line 9, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"そしてオレはお留守番！暇でしょうがないぜ！"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"그리고 나는 본부에 남는 경비당번이지!\n"
+"한가할 리가 없잖아!"
+
+#. ID 18, Page 2, Line 3, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"調査隊本部へようこs\\^"
+msgstr ""
+
+#. ID 18, Page 2, Line 6, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"ってタコ！！！！！"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"...잠깐 너 문어잖아!!!!"
+
+#. ID 18, Page 2, Line 9, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"なんだ、タコの侵入が許されてしまったのか！？"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"뭐야, 오징어가 멋대로 들어오게끔 한 건가?!"
+
+#. ID 18, Page 2, Line 12, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"\\S[2]…まあ、ゆっくりしてけよ。トホホ…。"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"\\S[2]뭐... 천천히 즐기라고. 호호."
+
+#. ID 18, Page 3, Line 3, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"調査隊本部へようk\\^"
+msgstr ""
+
+#. ID 18, Page 3, Line 6, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"おっと！\\.ヤリ！？！？"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"이런, 스피어인가!!"
+
+#. ID 18, Page 3, Line 9, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"まさか、ヤリの侵入を許してしまったのか！？"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"설마, 스피어를 들여보내게 한 건가?!"
+
+#. ID 18, Page 3, Line 12, Pos (14,21)
+msgid ""
+"\\>　ケンサキイカ\n"
+"\n"
+"\\S[2]…まあ、壁に気をつけるんだな。トホホ…。"
+msgstr ""
+"\\>    창오징어\n"
+"\n"
+"\\S[2]뭐... 벽을 조심하라고. 호호."
+

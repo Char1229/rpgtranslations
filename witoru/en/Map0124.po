@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Page 1, Line 8, Pos (12,14)
+msgid ""
+"\\>\\S[4]\n"
+"\\>\\_　　　　　　　　　　\\<…ぉーぃ…"
+msgstr ""
+"\\>\\S[4]\n"
+"\\>\\_                   \\<...H...ey..."
+
+#. ID 8, Page 1, Line 15, Pos (12,14)
+msgid ""
+"\\>　　四号\n"
+"\n"
+"…な、なんだ！？…誰の声だ！？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...W- What?! ...What is this voice?!"
+
+#. ID 8, Page 1, Line 18, Pos (12,14)
+msgid ""
+"\\>　　四号\n"
+"\n"
+"…下の方から聞こえたな、行ってみるか。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...I think I heard that voice down \n"
+"there. I should go further."
+

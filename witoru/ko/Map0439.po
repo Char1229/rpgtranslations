@@ -1,0 +1,223 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 17, Page 1, Line 5, Pos (64,13)
+msgid ""
+"\\>　　　　　　　 　 ＴＹＩボックス\n"
+"\n"
+"\\>　　　　　　どうやって浮いているかは謎。"
+msgstr ""
+"\\>                   O.S.S. 박스\n"
+"\n"
+"\\>       어떻게 떠 있을 수 있는 지는 수수께끼."
+
+#. ID 17, Page 1, Line 11, Pos (64,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　   『かわいいで賞、金賞受賞。』"
+msgstr ""
+"\n"
+"\n"
+"\\>         \"귀여워서 상을 수여, 금상 수상작\""
+
+#. ID 18, Page 1, Line 5, Pos (64,33)
+msgid ""
+"\\>　　　　　　　　　 　芸術の色\n"
+"\n"
+"\\>　　　　 秘められた芸術の色を写し出します。"
+msgstr ""
+"\\>                    예술의 색\n"
+"\n"
+"\\>             숨겨진 예술의 색을 새겼다."
+
+#. ID 18, Page 1, Line 11, Pos (64,33)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　  　『芸術は英語でアートだ！』"
+msgstr ""
+"\n"
+"\n"
+"\\>             \"예술은 영어로 \"Art\"다!\""
+
+#. ID 19, Page 1, Line 11, Pos (29,33)
+#. ID 20, Page 1, Line 11, Pos (30,33)
+#. ID 21, Page 1, Line 10, Pos (31,33)
+msgid ""
+"\\>\n"
+"\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\n"
+"\\>"
+
+#. ID 19, Page 1, Line 17, Pos (29,33)
+#. ID 20, Page 1, Line 17, Pos (30,33)
+#. ID 21, Page 1, Line 16, Pos (31,33)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　  　　　 『　　　　　　』"
+msgstr ""
+"\n"
+"\n"
+"\\>                        \"\""
+
+#. ID 24, Page 1, Line 5, Pos (24,13)
+msgid ""
+"\\>　　　　　　　 　  ガーディアン\n"
+"\n"
+"\\>　　　 意味のわからない合言葉で相手を惑わす。"
+msgstr ""
+"\\>                      가디언\n"
+"\n"
+"\\>    의미를 알 수 없는 암호로 상대를 현혹시킨다."
+
+#. ID 24, Page 1, Line 11, Pos (24,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　  　　　　 『通るの？』"
+msgstr ""
+"\n"
+"\n"
+"\\>                  \"통하는 건가?\""
+
+#. ID 25, Page 1, Line 5, Pos (28,13)
+msgid ""
+"\\>　　　　　　　 　踊りのスタチュー\n"
+"\n"
+"\\>　　　　変な格好で踊りたくなってくるらしい。"
+msgstr ""
+"\\>                 순간이동의 석상\n"
+"\n"
+"\\>      이상한 모습으로 춤추고 싶어지는 듯하다."
+
+#. ID 25, Page 1, Line 11, Pos (28,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　    『踊れぇぃ！踊れぇぇぃ！』"
+msgstr ""
+"\n"
+"\n"
+"\\>            \"춤춰라아! 춤추라고오오!\""
+
+#. ID 26, Page 1, Line 5, Pos (43,13)
+#. ID 27, Page 1, Line 5, Pos (47,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　  　　 　 『作品募集中』"
+msgstr ""
+"\n"
+"\n"
+"\\>                  \"작품 모집중\""
+
+#. ID 28, Page 1, Line 3, Pos (15,33)
+msgid ""
+"\n"
+"\n"
+"お？"
+msgstr ""
+"\n"
+"\n"
+"오?"
+
+#. ID 28, Page 1, Line 6, Pos (15,33)
+msgid ""
+"\n"
+"\n"
+"すごい！外の風景不思議だ…"
+msgstr ""
+"\n"
+"\n"
+"굉장해! 밖이 의미심장한 배경으로 되어 있잖아..."
+
+#. ID 28, Page 1, Line 9, Pos (15,33)
+msgid ""
+"\n"
+"\n"
+"立方体かぁ…\\.　\\.…ん？"
+msgstr ""
+"\n"
+"\n"
+"입방체인가...\\.  \\....음?"
+
+#. ID 28, Page 1, Line 12, Pos (15,33)
+msgid ""
+"\n"
+"\n"
+"これ、六角形か…？"
+msgstr ""
+"\n"
+"\n"
+"이거, 육각형인가...?"
+
+#. ID 28, Page 1, Line 15, Pos (15,33)
+msgid ""
+"\n"
+"\n"
+"どっち！？どっちなんだー！？"
+msgstr ""
+"\n"
+"\n"
+"어느 쪽이야?! 어느쪽이냐고?!"
+
+#. ID 29, Page 1, Line 3, Pos (32,13)
+#. ID 29, Page 2, Line 3, Pos (32,13)
+msgid ""
+"\n"
+"\n"
+"俺らの美術館も見習うべきかなー"
+msgstr ""
+
+#. ID 29, Page 1, Line 6, Pos (32,13)
+msgid ""
+"\n"
+"\n"
+"ってか、ここそもそも美術館だっけ？"
+msgstr ""
+"\n"
+"\n"
+"우리의 미술관도 본받아야 하나"
+
+#. ID 29, Page 1, Line 9, Pos (32,13)
+msgid ""
+"\n"
+"\n"
+"え、結局どういうジャンルの施設だったの…？"
+msgstr ""
+"\n"
+"\n"
+"그런데 이거 원래 미술관이었나?"
+
+#. ID 29, Page 2, Line 6, Pos (32,13)
+msgid ""
+"\n"
+"\n"
+"って、ここってそもそもどういう施設なんだ？"
+msgstr ""
+"\n"
+"\n"
+"우리의 미술관도 본받아야 하나."
+
+#. ID 29, Page 2, Line 9, Pos (32,13)
+msgid ""
+"\n"
+"\n"
+"…もしかして、前衛的な美術館ってだけだったの…？"
+msgstr ""
+"\n"
+"\n"
+"근데 여기 원래 무슨 시설이지?"
+

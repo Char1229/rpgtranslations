@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 12, Page 3, Line 3, Pos (4,1)
+msgid ""
+"\n"
+"　　　　　　　　クリアおめでとう！\n"
+"　　　　元の部屋で素敵な景品をプレゼント！"
+msgstr ""
+"\n"
+"         Congrats for beating the course!\n"
+"    You can claim a reward on a previous place!"
+
+#. ID 25, Page 1, Line 7, Pos (1,0)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>リタイアしますか？\n"
+"\\>\\C[2](※いいえの場合、突然ミスが発生する事があります)"
+msgstr ""
+"\\>Do you want to give up?\n"
+"\\>\\C[2](Selecting 'No' counts as 'Miss'.)"
+
+#. ID 25, Page 1, Line 9, Pos (1,0)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>\\C[0]はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>\\C[0]Yes\n"
+"\\>No"
+

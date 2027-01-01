@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 3, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　カクゾンメオ・エメオ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                 ylimaf ksaM  uoY?"
+
+#. ID 4, Page 1, Line 6, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　 カッテッシ・テックゾンメオ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>              ylimaf kasM  wonk  uoY?"
+
+#. ID 4, Page 1, Line 9, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　   ゾイナレート・ツヤイナフウケ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>           \"eraR\"  evah t'nod  ssap oN!"
+
+#. ID 4, Page 1, Line 12, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　ゾンサート・ノモルザタモフウケ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>     ssap on  uoy ekil \"eraR\"  neve  evah oN!"
+
+#. ID 4, Page 1, Line 15, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　ノーモセック・レエカトトット！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>            ecaf  suoicipsus  tuo  teG!"
+
+#. ID 4, Page 2, Line 3, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　オメエ・オメンゾクカ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                 You  Mask family?"
+
+#. ID 4, Page 2, Line 6, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　 オメンゾクッテ・シッテッカ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>              You  know  Mask family?"
+
+#. ID 4, Page 2, Line 9, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　 ケウフナイヤツ・トーレナイゾ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>           No pass  don't have  \"Rare\"!"
+
+#. ID 4, Page 2, Line 12, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　ケウフモタザルモノ・トーサンゾ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>     No have  even  \"Rare\" like you  no pass!"
+
+#. ID 4, Page 2, Line 15, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　トットトカエレ・クッセモノー！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>            Get out  suspicious  face!"
+

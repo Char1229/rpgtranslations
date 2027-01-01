@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 1, Pos (39,33)
+msgid ""
+"SSBhbSBoYXBweSwgSSBhbSBoYXBweSwgSSBhbS\n"
+"BoYXBweQ"
+msgstr ""
+"SSBhbSBoYXBweSwgSSBhbSBoYXBweSwgSSBhbS\n"
+"BoYXBweQ"
+
+#. ID 4, Page 1, Line 1, Pos (112,75)
+msgid "SW0gc3RpbGwgbWUsIEltIHN0aWxsIG1lLgo"
+msgstr "SW0gc3RpbGwgbWUsIEltIHN0aWxsIG1lLgo"
+
+#. ID 5, Page 1, Line 1, Pos (13,80)
+msgid "                  GET TmVnYXRpdmU"
+msgstr "                  GET TmVnYXRpdmU"
+
+#. ID 6, Page 1, Line 1, Pos (58,39)
+msgid ""
+"RGVhdGggaXMgc2NhcnksIGFuZCBJJ20gc2Nhcm\n"
+"VkIHRvbw"
+msgstr ""
+"RGVhdGggaXMgc2NhcnksIGFuZCBJJ20gc2Nhcm\n"
+"VkIHRvbw"
+
+#. ID 7, Page 1, Line 1, Pos (57,105)
+msgid "                  GET U3BsaXR0aW5n"
+msgstr "                  GET U3BsaXR0aW5n"
+
+#. ID 9, Page 1, Line 1, Pos (72,69)
+msgid "V2hhdCBpcyBsb3ZlPw"
+msgstr "V2hhdCBpcyBsb3ZlPw"
+
+#. ID 10, Page 1, Line 1, Pos (104,46)
+msgid "                  GET TW9ub3Rvbnk"
+msgstr "                  GET TW9ub3Rvbnk"
+
+#. ID 11, Page 1, Line 5, Pos (18,107)
+msgid ""
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI\n"
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI\n"
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI\n"
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI"
+msgstr ""
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI\n"
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI\n"
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI\n"
+"SEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhI"
+
+#. ID 12, Page 1, Line 1, Pos (5,10)
+msgid "                 GET dXBzaWRlLWRvd24"
+msgstr "                 GET dXBzaWRlLWRvd24"
+
+#. ID 13, Page 1, Line 1, Pos (92,108)
+msgid "                  GET QnVybmluZw"
+msgstr "                  GET QnVybmluZw"
+
+#. ID 14, Page 1, Line 1, Pos (10,54)
+msgid "                  GET RXhwb3N1cmU"
+msgstr "                  GET RXhwb3N1cmU"
+
+#. ID 15, Page 1, Line 1, Pos (33,74)
+msgid "                   GET Q2hhb3M"
+msgstr "                   GET Q2hhb3M"
+
+#. ID 20, Page 1, Line 10, Pos (61,62)
+msgid "                      IN      STRU CTI ONS"
+msgstr "                   游   戏     指            南"
+
+#. ID 100, Page 1, Line 1, Pos (86,26)
+msgid "                   GET TGluZQ"
+msgstr "                   GET TGluZQ"
+

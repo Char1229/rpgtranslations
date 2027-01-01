@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 86, Page 1, Line 2, Pos (43,48)
+msgid ""
+"\\>　　　火人\n"
+"\\>\n"
+"ここは工事中ネ、\\.まだ入れないヨ！"
+msgstr ""
+"\\>      화인\n"
+"\\>\n"
+"여긴 아직 공사중이ya. \\.아직 들어갈 수 없ji!"
+
+#. ID 87, Page 1, Line 2, Pos (44,48)
+msgid ""
+"\\>　　 ロッカ君\n"
+"火焔ブレイズ工業さん達の協力を得て\n"
+"僕は私鉄を経営することにしたよ！"
+msgstr ""
+"\\>     육각맨\n"
+"\n"
+"난 화염 브레이즈 공업 소속 업자 여럿에게 \n"
+"협력을 구해 민영 철도를 운영하게 되었어!"
+
+#. ID 87, Page 1, Line 5, Pos (44,48)
+msgid ""
+"\\>　　 ロッカ君\n"
+"世界の各地に駅を作って繋げる予定だから\n"
+"楽しみにして待っててね！"
+msgstr ""
+"\\>     육각맨\n"
+"\n"
+"세계 각 지역마다 역을 지어서 연결할 예정이니까,\n"
+"즐겁게 기다려주기 바라!"
+

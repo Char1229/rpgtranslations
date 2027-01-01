@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 1, Line 3, Pos (12,9)
+msgid "ここは冥界市場だよ！"
+msgstr "여기는 저승 시장이야!"
+
+#. ID 2, Page 1, Line 4, Pos (12,9)
+msgid ""
+"って言うだけのバイトしてるのに、時給があまりにも\n"
+"低すぎるから辞めようかなって考えてるんだ。\n"
+"参っちゃうねぇ…(ここまで台詞)"
+msgstr ""
+"...이런 말을 해야 하는 아르바이트를 하고 있는데,\n"
+"시급이 너무 낮아서 그만둘까 생각하고 있었어.\n"
+"곤란하네...(여기까지가 대사)"
+
+#. ID 2, Page 2, Line 4, Pos (12,9)
+msgid ""
+"\\>　　からまる\n"
+"\n"
+"ここは冥界市場だよ！"
+msgstr ""
+"\\>     휘감이\n"
+"\n"
+"여기는 저승 시장이야!"
+
+#. ID 2, Page 2, Line 7, Pos (12,9)
+msgid ""
+"\\>　　からまる\n"
+"って言うだけのバイトしてるのに、時給があまりにも\n"
+"低すぎるから辞めようかなって考えてるんだ。\n"
+"参っちゃうねぇ…(ここまで台詞)"
+msgstr ""
+"\\>     휘감이\n"
+"...이런 말을 해야 하는 아르바이트를 하고 있는데,\n"
+"시급이 너무 낮아서 그만둘까 생각하고 있었어.\n"
+"곤란하네...(여기까지가 대사)"
+

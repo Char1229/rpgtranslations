@@ -1,0 +1,1004 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 4, Pos (13,12)
+#. ID 1, Page 1, Line 23, Pos (13,12)
+msgid ""
+"\\>　　お面の主\n"
+"\n"
+"私がお面の主じゃ。"
+msgstr ""
+"\\> \\_Lord of OHMAN\n"
+"\n"
+"I am Lord of OHMAN."
+
+#. ID 1, Page 1, Line 10, Pos (13,12)
+#. Choice (4 options)
+msgid ""
+"へぇ…\n"
+"は？\n"
+"ひどい顔ですね\n"
+"(沈黙してみる)"
+msgstr ""
+"Oh...\n"
+"Huh?\n"
+"Your face looks quite screwed up\n"
+"(Stay quiet)"
+
+#. ID 1, Page 2, Line 11, Pos (13,12)
+#. ID 1, Page 3, Line 18, Pos (13,12)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"よくぞここまで来たのう！火焔少年よ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"I... Is that so. Maybe that's correct!"
+
+#. ID 1, Page 2, Line 14, Pos (13,12)
+#. ID 1, Page 2, Line 64, Pos (13,12)
+msgid ""
+"\\>　御面の主\n"
+"\n"
+"ワシじゃよ、御面の主じゃ。"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"You somehow managed to get all the way\n"
+"down here, Kaen Yongou."
+
+#. ID 1, Page 2, Line 20, Pos (13,12)
+#. ID 1, Page 3, Line 27, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"顔やb\\^"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Ahem...\\.\\.\\^"
+
+#. ID 1, Page 2, Line 23, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"いやまったまった、いきなり何者！？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"Nonono wait a sec, \n"
+"who is he out of sudden?!"
+
+#. ID 1, Page 2, Line 26, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[3](てか何で俺の事を知ってるんだ？怖っ！)"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"His face looks quite dangero\\^"
+
+#. ID 1, Page 2, Line 32, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"…な、なんじゃ！？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"\\C[3](But how does he know my name? Scary!)"
+
+#. ID 1, Page 2, Line 35, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"…ワシの事、忘れてしまったのかのう…？"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"...Wha, What did you say?!"
+
+#. ID 1, Page 2, Line 41, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"忘れたも何も、初対面ですよね…？"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Did you forget what we did while I was\n"
+"following you?"
+
+#. ID 1, Page 2, Line 47, Pos (13,12)
+#. ID 1, Page 3, Line 49, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"そ…そうか。そうかもしれんのう…！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Let me introduce myself. I am a\n"
+"master of Mask Family. In other words,\n"
+"I am the Lord of Mask."
+
+#. ID 1, Page 2, Line 50, Pos (13,12)
+#. ID 1, Page 3, Line 52, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"ゴッホン…\\.\\.\\^"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"It's true. Indeed, I am not\n"
+"a weird fortuneteller."
+
+#. ID 1, Page 2, Line 53, Pos (13,12)
+#. ID 1, Page 3, Line 55, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"改めてワシは御面族の主、御面の主じゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"...Nonetheless, once my master was\n"
+"possessed, I found no reasons why\n"
+"we shouldn't expel the evil one."
+
+#. ID 1, Page 2, Line 56, Pos (13,12)
+#. ID 1, Page 2, Line 67, Pos (13,12)
+msgid ""
+"\\>　御面の主\n"
+"\n"
+"よろしくたのむぞい。"
+msgstr ""
+
+#. ID 1, Page 2, Line 61, Pos (13,12)
+msgid ""
+"\\> 御面の主？\n"
+"\n"
+"よくぞここまで来たのう！火焔少年よ。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"Forget or not, whatever. I don't even \n"
+"have an acquaintance with you..."
+
+#. ID 1, Page 2, Line 75, Pos (13,12)
+#. ID 1, Page 3, Line 71, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"はい、よろしくおねがいします。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"But, even I and Mask Family do not\n"
+"know how much power \n"
+"did it build up energy."
+
+#. ID 1, Page 2, Line 81, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"ワシら御面族は、悪霊を退治するために\n"
+"この世界に一族の森を築いているのじゃ。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"Yes. Nice to meet you as well."
+
+#. ID 1, Page 2, Line 84, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"おかげで、一時は悪霊も去ったんじゃが…"
+msgstr ""
+"\\>  Lord of Mask\n"
+"We, Mask Family, made this forest \n"
+"for our den in order to exorcise\n"
+"an evil spirit in this world."
+
+#. ID 1, Page 2, Line 87, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"またもや、お主の中に\n"
+"悪霊が憑いてしまっているようじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"It seems my master was possessed by\n"
+"the same evil spirit."
+
+#. ID 1, Page 2, Line 90, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"…全く、懲りない奴じゃわい…。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Can't that get \n"
+"enough of this already..."
+
+#. ID 1, Page 2, Line 96, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"まさかぁ！\\.胡散臭い占い師みたいな事…"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Because of this effort, we successfully\n"
+"did it once, however..."
+
+#. ID 1, Page 2, Line 102, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"本当じゃ。あと、胡散臭くないぞい。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"What!\\. How an odd story \n"
+"like fortuneteller, it is..."
+
+#. ID 1, Page 2, Line 108, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"…で、その悪霊が\n"
+"何か悪い事でもするんですか？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"So, Does that spirit thing do\n"
+"some kinds of bad stuff to me?"
+
+#. ID 1, Page 2, Line 114, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"そうじゃ。お主をこの奇妙な夢の世界に\n"
+"引きずり込もうと企んでおったのじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Besides that, current situation is \n"
+"going klimklow, so I and \n"
+"my subordinates were curious about it."
+
+#. ID 1, Page 2, Line 117, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"じゃが、どうにも今は様子がおかしい。\n"
+"ワシはそれが気になっているのじゃ。"
+msgstr ""
+"\\>     Yongou\n"
+"Wait a sec. You said \"I and \n"
+"my subordinates\", so doesn't that mean\n"
+"they are also residents in this world?"
+
+#. ID 1, Page 2, Line 123, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"…いや、でも御面の主達だって\n"
+"この世界の住民じゃないんですか？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"...By some possibility,\n"
+"Are you a guru or something..."
+
+#. ID 1, Page 2, Line 126, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…ひょっとして、グルなんじゃ…"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"My master has a lot of doubts, I see."
+
+#. ID 1, Page 2, Line 132, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"今のお主はとことん疑い深いのう…。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"That's correct. The evil one \n"
+"concocted tricks to drag master \n"
+"into this strange world."
+
+#. ID 1, Page 2, Line 135, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"ワシらは後から入り込んできたのじゃ。\n"
+"無論、他にもそういうパターンで世界に\n"
+"住み着いている者は他にも沢山おるわい。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"We just followed the evil spirit. \n"
+"Indeed, there're many beings who came\n"
+"into this world with the same method."
+
+#. ID 1, Page 2, Line 142, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"え、つまり御面の主達も取り憑いて…"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Maybe they are, or maybe they aren't.\n"
+"But, I can say for certain sure that\n"
+"all of my Mask Family were possessed."
+
+#. ID 1, Page 2, Line 148, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"そうかもしれんし、\n"
+"そうでないかもしれん。\n"
+"ただ、ワシら御面族はみんな前者じゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Besides that, there's nothing bad\n"
+"about this.\n"
+"...But don't feel easy."
+
+#. ID 1, Page 2, Line 152, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"だからといって、悪いことなどせんぞい。\n"
+"安心するのじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"This is a destiny of I and Mask Family."
+
+#. ID 1, Page 2, Line 155, Pos (13,12)
+#. ID 1, Page 3, Line 113, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"…ただ、悪霊が憑いているからには、\n"
+"お主から追い出さなければならんのじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"At least, if you don't have power\n"
+"enough to defeat me, facing \n"
+"the evil spirit is totally illogical."
+
+#. ID 1, Page 2, Line 158, Pos (13,12)
+#. ID 1, Page 3, Line 116, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"それが、ワシらの宿命じゃからのう。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"But, it does not hinder an importance\n"
+"of proper preparation."
+
+#. ID 1, Page 2, Line 164, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"では、その悪霊を退治するには？"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"Wha, otherwise, aren't you possessed\n"
+"by the same spirit or something...?"
+
+#. ID 1, Page 2, Line 170, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"方法は一つ。実際に会って、\n"
+"ヤツを叩きのめす他ないのじゃ。\n"
+"実力行使というやつじゃ。"
+msgstr ""
+"\\>     Yongou\n"
+"\n"
+"So, what am I supposed to do to\n"
+"exorcise it?"
+
+#. ID 1, Page 2, Line 174, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"…しかし、今のヤツがどれほどの力を\n"
+"残しているのかは、ワシらでもわからん。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"There's only one option. Face it and\n"
+"beat the crap out of it.\n"
+"\"Enforce use of force\", that is."
+
+#. ID 1, Page 2, Line 177, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"最低でも、ワシに勝てる実力がなければ\n"
+"会わせる資格を与えることはできん。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Namely, my master was destined to \n"
+"fight with me. It's okay to \n"
+"challenge me with good preparation."
+
+#. ID 1, Page 2, Line 180, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"つまり、お主はワシと戦う運命なのじゃ。\n"
+"準備ができてからでもいいからのう。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"You said well."
+
+#. ID 1, Page 2, Line 186, Pos (13,12)
+#. Contains choice at line 2 (3 options)
+#. ID 1, Page 3, Line 128, Pos (13,12)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　　　四号"
+msgstr ""
+
+#. ID 1, Page 2, Line 187, Pos (13,12)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"わかりました、戦います。\n"
+"準備してきます。\n"
+"別にいいや。\\C[3](戦いたくない)"
+msgstr ""
+"Okay, I'll challenge you.\n"
+"I'll prepare.\n"
+"Well...\\C[3](Don't wanna fight)"
+
+#. ID 1, Page 2, Line 192, Pos (13,12)
+#. ID 1, Page 3, Line 134, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"良い返事じゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Then, come back here later."
+
+#. ID 1, Page 2, Line 195, Pos (13,12)
+#. ID 1, Page 3, Line 137, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"じゃが、準備を怠ってはならんぞい。\n"
+"最後の確認も大事じゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"...Is that so..."
+
+#. ID 1, Page 2, Line 198, Pos (13,12)
+#. ID 1, Page 3, Line 140, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"そしたら、またここに来るんじゃぞ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"I'll tell you one thing."
+
+#. ID 1, Page 2, Line 207, Pos (13,12)
+#. ID 1, Page 3, Line 149, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"良い返事じゃ。待っておるぞい。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"...At this rate, you'll end up\n"
+"becoming an aimless wanderer \n"
+"in this world, forever."
+
+#. ID 1, Page 2, Line 216, Pos (13,12)
+#. ID 1, Page 3, Line 158, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"…そうかのう…。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"If a battle against me is a concern,\n"
+"alternatively, I can \n"
+"examine your inner strength."
+
+#. ID 1, Page 2, Line 219, Pos (13,12)
+#. ID 1, Page 3, Line 161, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"ただ、これだけは忠告しておくぞい。"
+msgstr ""
+
+#. ID 1, Page 2, Line 222, Pos (13,12)
+#. ID 1, Page 3, Line 164, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"…このままでは、お主は永遠にこの世界で\n"
+"さまようだけの存在になってしまうのじゃ。"
+msgstr ""
+
+#. ID 1, Page 2, Line 225, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"遅れてしまってはどうしようもないのじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"You said well. Come back here later."
+
+#. ID 1, Page 2, Line 228, Pos (13,12)
+#. ID 1, Page 3, Line 167, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"もし、ワシに勝てそうにないという\n"
+"心配があるのなら、お主の力を直々に\n"
+"ワシが診断してやってもよいぞ。"
+msgstr ""
+
+#. ID 1, Page 2, Line 232, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"そうすれば戦う必要もないじゃろう。\n"
+"それでもよかったら、\n"
+"またここに来るといいぞい。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"If you miss an opportunity,\n"
+"then a second chance won't come."
+
+#. ID 1, Page 3, Line 21, Pos (13,12)
+#. ID 1, Page 3, Line 63, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"ワシじゃよ、御面の主じゃ。"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"You somehow managed to get all the way\n"
+"down here, Kaen Yongou!"
+
+#. ID 1, Page 3, Line 30, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"いやまったまった、いきなり何者！？\n"
+"\\C[3](てか何で俺の事を知ってるんだ？怖っ！)"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"His face looks quite dangero\\^"
+
+#. ID 1, Page 3, Line 37, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"…な、なんじゃ！？\n"
+"ワシの事、忘れてしまったのかのう…？"
+msgstr ""
+"\\>    \\_Yongou\n"
+"Nonono wait a sec, \n"
+"who is he out of sudden?!\n"
+"\\C[3](How does he know my name? Scary!)"
+
+#. ID 1, Page 3, Line 43, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[3](忘れたも何も、初対面ですよね…？)"
+msgstr ""
+"\\>  Lord of Mask\n"
+"...Wha, What did you say?!\n"
+"Have you forgotten what we did \n"
+"while I was following you?"
+
+#. ID 1, Page 3, Line 60, Pos (13,12)
+msgid ""
+"\\> 　御面の主？\n"
+"\n"
+"よくぞここまで来たのう！火焔少年よ。"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"\\C[3](Forget or not, whatever. I don't even\n"
+"have an acquaintance with you...)"
+
+#. ID 1, Page 3, Line 77, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"ワシら御面族は、この世界に降り立ち\n"
+"かつて悪霊を撃退したはずじゃったが…"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"Yes. Nice to meet you as well."
+
+#. ID 1, Page 3, Line 80, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"またもや、お主に\n"
+"悪霊が取り憑いてしまっているようじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"We, Mask Family, came down to \n"
+"this world and exorcised \n"
+"an evil spirit before, however..."
+
+#. ID 1, Page 3, Line 86, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そーんな胡散臭い占い師みたいな事…"
+msgstr ""
+"\\>  Lord of Mask\n"
+"It seems my master was possessed by\n"
+"the same evil spirit.\n"
+"Yes, I'm talking about you, master."
+
+#. ID 1, Page 3, Line 92, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"本当じゃ。…別に胡散臭くないぞい。"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"What an odd \n"
+"fortune teller-like story..."
+
+#. ID 1, Page 3, Line 95, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"そして、お主をこの奇妙な夢の世界に\n"
+"引きずり込もうとしているのじゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"And the evil one concocted tricks \n"
+"to drag my master into this \n"
+"strange world."
+
+#. ID 1, Page 3, Line 101, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"…でも御面の主達も\n"
+"この世界の住民じゃないんですか？"
+msgstr ""
+"\\>    \\_Yongou\n"
+"But doesn't that mean member of \n"
+"Mask Family are also \n"
+"residents in this world?"
+
+#. ID 1, Page 3, Line 104, Pos (13,12)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…ひょっとして…"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"...By any chance..."
+
+#. ID 1, Page 3, Line 110, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"なにも、取り憑いているだけじゃ。\n"
+"特に悪いことなどせんぞい！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Nothing, Nothing peculiar\n"
+"happens to you just for being\n"
+"possessed by the evil one, master!"
+
+#. ID 1, Page 3, Line 119, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"…しかし、今のヤツがどれほどの力を\n"
+"持っているのかは、ワシらでもわからん。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"This is the destiny of \n"
+"Mask Family and I."
+
+#. ID 1, Page 3, Line 122, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"ワシに勝てるほどの実力がなければ\n"
+"会わせる資格を与えることはできんのう。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"You have said well."
+
+#. ID 1, Page 3, Line 129, Pos (13,12)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>わかりました、戦います。\n"
+"\\>じゃあ、準備してきます。\n"
+"\\>別にいいや｡\\C[3](戦いたくない)"
+msgstr ""
+"\\>Okay, I'll challenge you.\n"
+"\\>I'll prepare.\n"
+"\\>Well...\\C[3](Don't wanna fight"
+
+#. ID 1, Page 3, Line 171, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"そうすれば戦う必要もなく、平和じゃ。\n"
+"それでもよかったら、\n"
+"またここに来るといいぞい。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"You have said well. \n"
+"Come back here later."
+
+#. ID 1, Page 4, Line 19, Pos (13,12)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　　　　　御面の主：準備はできたかのう？"
+msgstr "\\>         Lord of Mask : Are you prepared?"
+
+#. ID 1, Page 4, Line 20, Pos (13,12)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"戦う\n"
+"戦わない\n"
+"戦闘をスキップ\\C[3](診断する)"
+msgstr ""
+"Challenge him\n"
+"Not yet.\n"
+"Skip the battle \\C[3](Examine)"
+
+#. ID 1, Page 4, Line 47, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"ならば、今回は本気を出そうかのう…。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Then I shall show you\n"
+"my true power..."
+
+#. ID 1, Page 4, Line 50, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"手加減は一切せんぞ！覚悟じゃーッ！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"I won't forgive you if you are \n"
+"pulling any punches. En garde!"
+
+#. ID 1, Page 4, Line 77, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"…うむ、それでこそ真の火焔少年じゃ！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Then, take this first."
+
+#. ID 1, Page 4, Line 80, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"お主の力は確かなものじゃった。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"This is a Transformation Art that\n"
+"contains the Mask Family's power.\n"
+"Don't hesitate to use it."
+
+#. ID 1, Page 4, Line 84, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"それじゃあ、まずはこれを進ぜよう。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"...Hmm, Literally you are \n"
+"the true Kaen Boy!"
+
+#. ID 1, Page 4, Line 152, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"御面族の力から生まれたアーツじゃ。\n"
+"大切に使うんじゃぞ？"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"And!"
+
+#. ID 1, Page 4, Line 155, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"そして――！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"As long as we are going to head to\n"
+"the evil spirit, \n"
+"I am also a companion!"
+
+#. ID 1, Page 4, Line 159, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"悪霊に会うからには、ワシも仲間じゃ！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>       \\_\\<Lord of Mask became your companion!"
+
+#. ID 1, Page 4, Line 166, Pos (13,12)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　 \\<御面の主が仲間になった！"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"This is called \\C[1]Rare Amulet\\C[0]."
+
+#. ID 1, Page 4, Line 172, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"あとは\\C[1]『稀有符』\\C[0]じゃ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"With your capability, as you have this\n"
+"amulet, facing with the evil one\n"
+"won't be a problem."
+
+#. ID 1, Page 4, Line 175, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"お主の力量なら、これさえあれば悪霊に\n"
+"会う事はきっと容易い事じゃろう。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Then I shall watch over you."
+
+#. ID 1, Page 4, Line 178, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"では、ワシは見守っておるとするかのう。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"\\S[5]Hmm... \\|Hmm...!!\\|\\|\\^"
+
+#. ID 1, Page 4, Line 211, Pos (13,12)
+#. ID 1, Page 4, Line 246, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"よいぞよいぞ。何度でも来るとよい。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"Your power is indisputable."
+
+#. ID 1, Page 4, Line 214, Pos (13,12)
+#. ID 1, Page 4, Line 249, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"入念な準備も大事じゃぞ…？"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"You are still a long way to go,\n"
+"aren't you..."
+
+#. ID 1, Page 4, Line 224, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"実戦じゃまだまだじゃのう…。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"\\S[5]Supernatural Power~~! \n"
+"\\|Bawawawa~~\\^"
+
+#. ID 1, Page 4, Line 227, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"しかし、お主の潜在能力が\n"
+"十分強いということもあえりえるぞい。"
+msgstr ""
+"\n"
+"            \\_Several minutes later...?\\|\\|\\^"
+
+#. ID 1, Page 4, Line 230, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"その自信があるならば、\n"
+"ワシの診断を受けてみるのもよいぞ。"
+msgstr ""
+"\\>  Lord of Mask\n"
+"\n"
+"...Literally you are the \n"
+"true Kaen Boy!"
+
+#. ID 1, Page 4, Line 233, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"じゃが、どうしても戦いで示すなら\n"
+"それなりの覚悟はするんじゃぞ…？"
+msgstr ""
+
+#. ID 1, Page 4, Line 259, Pos (13,12)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　御面の主\n"
+"素質が有るか、診断してもよいのかのう？"
+msgstr ""
+"\\>  Lord of Mask\n"
+"Is it okay to examine your strength?"
+
+#. ID 1, Page 4, Line 261, Pos (13,12)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"Yes\n"
+"Not yet"
+
+#. ID 1, Page 4, Line 265, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"\\S[5]…むむ、\\|むむむむ…！！\\|\\|\\^"
+msgstr ""
+
+#. ID 1, Page 4, Line 268, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"\\S[5]神通力ィ～～！\\|パワァァ～～\\^"
+msgstr ""
+
+#. ID 1, Page 4, Line 275, Pos (13,12)
+msgid ""
+"\n"
+"　　　　　　　　　  何分後…？\\|\\|\\^"
+msgstr ""
+
+#. ID 1, Page 4, Line 281, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"うむ、お主の力は確かなものじゃった。"
+msgstr ""
+
+#. ID 1, Page 4, Line 284, Pos (13,12)
+msgid ""
+"\\>　　御面の主\n"
+"\n"
+"…それでこそ真の火焔少年じゃ！"
+msgstr ""
+

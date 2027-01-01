@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 15, Page 1, Line 18, Pos (12,30)
+msgid ""
+"\\>     Qraqen\n"
+"\n"
+"Fear us! Hahaha!"
+msgstr ""
+
+#. ID 15, Page 2, Line 20, Pos (12,30)
+msgid ""
+"\\>     Qraqen\n"
+"\n"
+"I- It's... It's the most \n"
+"extensive street in the world!"
+msgstr ""
+
+#. ID 15, Page 2, Line 24, Pos (12,30)
+msgid ""
+"\\>     Qraqen\n"
+"\n"
+"Fe... Fear us! Hahaha...$n"
+msgstr ""
+
+#. ID 17, Page 1, Line 4, Pos (41,30)
+msgid ""
+"\\>     P!nbs\n"
+"\n"
+"If the shutter is closed in this street,\n"
+"it means \"Open for Business\"."
+msgstr ""
+
+#. ID 29, Page 1, Line 5, Pos (61,35)
+msgid ""
+"\n"
+"\n"
+"         \\_Huh? You have no physical defect."
+msgstr ""
+
+#. ID 29, Page 1, Line 8, Pos (61,35)
+msgid ""
+"\n"
+"\n"
+"                 It's okay, then~"
+msgstr ""
+
+#. ID 36, Page 2, Line 23, Pos (16,30)
+msgid ""
+"\\>     Qraqen\n"
+"\n"
+"O U R  S Q U I D S '  S E Q R E T !"
+msgstr ""
+
+#. ID 43, Page 1, Line 5, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>                \\_\\<Huh...? Congrats!"
+msgstr ""
+
+#. ID 43, Page 1, Line 9, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>           \\_\\<You are a 10000th customer!"
+msgstr ""
+
+#. ID 43, Page 1, Line 12, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"          For a special person like you,\n"
+"   \\_I'd like to introduce a special product...!"
+msgstr ""
+
+#. ID 43, Page 1, Line 16, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>           \\<Oh wow! Just for \\C[2]1000KaYens\\C[0]!"
+msgstr ""
+
+#. ID 43, Page 1, Line 21, Pos (82,13)
+#. Contains choice at line 2 (3 options)
+#. ID 43, Page 1, Line 89, Pos (82,13)
+#. Contains choice at line 2 (2 options)
+msgid "\\>     \\_This isn't something you see every day!"
+msgstr ""
+
+#. ID 43, Page 1, Line 22, Pos (82,13)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>Purchase it\n"
+"\\>Don't purchase it\n"
+"\\>What is this"
+msgstr ""
+
+#. ID 43, Page 1, Line 29, Pos (82,13)
+#. ID 43, Page 1, Line 97, Pos (82,13)
+msgid "\\$\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 43, Page 1, Line 37, Pos (82,13)
+#. ID 43, Page 1, Line 105, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>      \\_\\<Huh? You don't have money, do you...?"
+msgstr ""
+
+#. ID 43, Page 1, Line 40, Pos (82,13)
+#. ID 43, Page 1, Line 56, Pos (82,13)
+#. ID 43, Page 1, Line 108, Pos (82,13)
+#. ID 43, Page 1, Line 145, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>          \\_\\<Is that so~ That's too bad..."
+msgstr ""
+
+#. ID 43, Page 1, Line 64, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>          \\_\\<Ooh! Thank you for listening!"
+msgstr ""
+
+#. ID 43, Page 1, Line 67, Pos (82,13)
+#. ID 43, Page 1, Line 118, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>          \\_\\<There were lot's of customers\n"
+"\\>         \\<who just left without listening~"
+msgstr ""
+
+#. ID 43, Page 1, Line 71, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>                 \\<Well, anyway..."
+msgstr ""
+
+#. ID 43, Page 1, Line 74, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\> \\<This is a cure-all \"TaQ Hon Fong(DarQ Medicine)\"\n"
+"\\>       \\_\\<that handed down from P!nbs Family!"
+msgstr ""
+
+#. ID 43, Page 1, Line 78, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>       \\<You will feel rejuvenated with this!"
+msgstr ""
+
+#. ID 43, Page 1, Line 81, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>     \\<It's not enough to say thank you, but..."
+msgstr ""
+
+#. ID 43, Page 1, Line 84, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\> \\_\\<Oh, right! I'll discount for you at \\C[2]500 KaYens\\C[0]!"
+msgstr ""
+
+#. ID 43, Page 1, Line 90, Pos (82,13)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>Purchase it\n"
+"\\>Don't purchase it"
+msgstr ""
+
+#. ID 43, Page 1, Line 122, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>       \\_\\<Phew~ That was long-winded! Thanks!"
+msgstr ""
+
+#. ID 43, Page 1, Line 126, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>       \\<You don't have to buy a final stock!"
+msgstr ""
+
+#. ID 43, Page 1, Line 129, Pos (82,13)
+msgid ""
+"\n"
+"\n"
+"\\>            \\<So let's... call it a day!"
+msgstr ""
+

@@ -1,0 +1,284 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1
+#. ID 8
+#. ID 11
+#. ID 12
+msgctxt "actors.name"
+msgid "Yongou"
+msgstr ""
+
+#. ID 1
+#. ID 6
+msgctxt "actors.skill_name"
+msgid "•Ï‰»p(S)"
+msgstr ""
+
+#. ID 2
+msgctxt "actors.name"
+msgid "-Yongou-"
+msgstr ""
+
+#. ID 6
+msgctxt "actors.name"
+msgid "BetaTesterN4"
+msgstr ""
+
+#. ID 6
+msgctxt "actors.title"
+msgid "Kaen Boi"
+msgstr ""
+
+#. ID 9
+msgctxt "actors.name"
+msgid "No.4"
+msgstr ""
+
+#. ID 1
+#. ID 5
+msgctxt "skills.name"
+msgid "Wake Up(W)"
+msgstr ""
+
+#. ID 3
+msgctxt "skills.name"
+msgid "[X]Wake Up(W)"
+msgstr ""
+
+#. ID 13
+msgctxt "skills.name"
+msgid "- F4 -"
+msgstr ""
+
+#. ID 23
+msgctxt "skills.name"
+msgid "SMG - Wild Fire -"
+msgstr ""
+
+#. ID 27
+msgctxt "skills.name"
+msgid "SMG -- Wild Fire --"
+msgstr ""
+
+#. ID 37
+msgctxt "skills.name"
+msgid "Music Changer"
+msgstr ""
+
+#. ID 38
+msgctxt "skills.name"
+msgid "Music Changer(X)"
+msgstr ""
+
+#. ID 40
+msgctxt "skills.name"
+msgid "Dark Sand Storm"
+msgstr ""
+
+#. ID 41
+msgctxt "skills.name"
+msgid "Dark Sand Storm-Used"
+msgstr ""
+
+#. ID 49
+msgctxt "skills.name"
+msgid "F4"
+msgstr ""
+
+#. ID 6
+#. ID 103
+#. ID 113
+#. ID 144
+#. ID 179
+#. ID 183
+#. ID 187
+#. ID 193
+#. ID 247
+#. ID 251
+#. ID 262
+#. ID 281
+#. ID 301
+msgctxt "items.name"
+msgid "--------------------"
+msgstr ""
+
+#. ID 43
+#. ID 88
+msgctxt "items.description"
+msgid "[Trans. Art]Change into an old appearance of me."
+msgstr ""
+
+#. ID 49
+#. ID 90
+msgctxt "items.description"
+msgid "[Trn. Art]Become N. Water. I can go fast in water."
+msgstr ""
+
+#. ID 58
+msgctxt "items.description"
+msgid "[Trans. Art]Petrified like a stone."
+msgstr ""
+
+#. ID 93
+msgctxt "items.description"
+msgid "[Trans. Art]I petrified."
+msgstr ""
+
+#. ID 100
+#. ID 250
+msgctxt "items.name"
+msgid "Shadow"
+msgstr ""
+
+#. ID 101
+msgctxt "items.name"
+msgid "24_Friendship"
+msgstr ""
+
+#. ID 108
+#. ID 109
+#. ID 110
+#. ID 111
+msgctxt "items.description"
+msgid "An orb that might hold a power. It looks pretty."
+msgstr ""
+
+#. ID 186
+msgctxt "items.name"
+msgid "24_FriendshipBtwU/Me"
+msgstr ""
+
+#. ID 188
+msgctxt "items.description"
+msgid "[Instructions]It includes How to Play and Control."
+msgstr ""
+
+#. ID 190
+msgctxt "items.description"
+msgid "[!]Version information couldn't be loaded."
+msgstr ""
+
+#. ID 191
+#. ID 192
+msgctxt "items.name"
+msgid "Quit(Q)Old$r$r$r$r"
+msgstr ""
+
+#. ID 191
+msgctxt "items.description"
+msgid "[Permission]X key to close, Shift key to cancel."
+msgstr ""
+
+#. ID 192
+msgctxt "items.description"
+msgid "[!]The command couldn't be executed."
+msgstr ""
+
+#. ID 197
+#. ID 199
+#. ID 203
+#. ID 205
+msgctxt "items.description"
+msgid "It was manufactured by an unknown company."
+msgstr ""
+
+#. ID 248
+msgctxt "items.name"
+msgid "Shadow(Re)"
+msgstr ""
+
+#. ID 252
+msgctxt "items.description"
+msgid "[Instructions]How to Play and Control is included."
+msgstr ""
+
+#. ID 254
+msgctxt "items.description"
+msgid "[!]Ver.information couldn't be loaded.(Real world)"
+msgstr ""
+
+#. ID 255
+msgctxt "items.description"
+msgid "[Permission]Press X to close, Shift key to cancel."
+msgstr ""
+
+#. ID 256
+msgctxt "items.description"
+msgid "[!]The command couldn't be executed. (Real world)"
+msgstr ""
+
+#. ID 259
+#. ID 260
+msgctxt "items.name"
+msgid "Clothes"
+msgstr ""
+
+#. ID 302
+msgctxt "items.name"
+msgid "Metal Plate"
+msgstr ""
+
+#. ID 302
+msgctxt "items.description"
+msgid "It's a plate made by Metal. What usage is this?"
+msgstr ""
+
+#. ID 303
+msgctxt "items.name"
+msgid "Inofers Ore"
+msgstr ""
+
+#. ID 303
+msgctxt "items.description"
+msgid "It looks like busting flame. It bears Fire power."
+msgstr ""
+
+#. ID 7
+msgctxt "enemies.name"
+msgid "Dark No.4"
+msgstr ""
+
+#. ID 11
+msgctxt "enemies.name"
+msgid "Lord of Mask"
+msgstr ""
+
+#. ID 20
+msgctxt "enemies.name"
+msgid "Lord of Mask     "
+msgstr ""
+
+#. ID 27
+msgctxt "enemies.name"
+msgid "Dark Dark No.4"
+msgstr ""
+
+#. ID 24
+msgctxt "states.name"
+msgid "???"
+msgstr ""
+
+msgctxt "terms.battle_start"
+msgid "Adversaries draw near!"
+msgstr ""
+
+msgctxt "terms.shop_sell_select2"
+msgid "\"What item you wanna sell?\""
+msgstr ""
+
+msgctxt "terms.shop_sell_number2"
+msgid "\"How many?\""
+msgstr ""
+
+msgctxt "terms.shop_sold2"
+msgid "\"Thanks!\""
+msgstr ""
+

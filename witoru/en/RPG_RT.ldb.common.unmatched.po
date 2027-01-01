@@ -1,0 +1,159 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 84, Line 54
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"I must seek the truth of this dream...!"
+msgstr ""
+
+#. ID 87, Line 11
+#. ID 87, Line 16
+#. ID 88, Line 11
+#. ID 88, Line 16
+#. ID 89, Line 12
+#. ID 89, Line 17
+msgid ""
+"\\>\\C[5]8th. Prize money: 10 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\"[Participation] prize\"\\<\\^"
+msgstr ""
+
+#. ID 87, Line 28
+#. ID 87, Line 33
+#. ID 88, Line 28
+#. ID 88, Line 33
+#. ID 89, Line 32
+#. ID 89, Line 37
+msgid ""
+"\\>\\C[5]7th. Prize money: 25 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\"[It is that sort of] prize\"\\<\\^"
+msgstr ""
+
+#. ID 87, Line 45
+#. ID 87, Line 50
+#. ID 88, Line 45
+#. ID 88, Line 50
+#. ID 89, Line 52
+#. ID 89, Line 57
+msgid ""
+"\\>\\C[5]6th. Prize money: 50 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\\C[1]\"[Nice] prize\"\\<\\^"
+msgstr ""
+
+#. ID 87, Line 62
+#. ID 87, Line 67
+#. ID 88, Line 62
+#. ID 88, Line 67
+#. ID 89, Line 72
+#. ID 89, Line 77
+msgid ""
+"\\>\\C[5]5th. Prize money: 100 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\\C[1]\"[Nice] prize\"\\<\\^"
+msgstr ""
+
+#. ID 87, Line 79
+#. ID 87, Line 84
+#. ID 88, Line 79
+#. ID 88, Line 84
+#. ID 89, Line 92
+#. ID 89, Line 97
+msgid ""
+"\\>\\C[5]4th. Prize money: 250 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\\C[6]\"[Noice] prize\"\\<\\^"
+msgstr ""
+
+#. ID 87, Line 96
+#. ID 87, Line 101
+#. ID 88, Line 96
+#. ID 88, Line 101
+#. ID 89, Line 112
+#. ID 89, Line 117
+msgid ""
+"\\>\\C[5]3rd. Prize money: 500 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\\C[6]\"[It can't be] prize\"\\<\\^"
+msgstr ""
+
+#. ID 87, Line 113
+#. ID 88, Line 113
+#. ID 89, Line 132
+msgid ""
+"\\>\\C[5]2nd. Prize money: 1000 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\\C[6]\"[How did I end up like this] prize\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 118
+#. ID 88, Line 118
+#. ID 89, Line 137
+msgid ""
+"\\>\\C[5]2nd. Prize money: 1000 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen\\. \\V[148] left)\\<\n"
+"\\>\\C[6]\"[How did I end up like this] prize\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 130
+#. ID 87, Line 135
+#. ID 88, Line 130
+#. ID 88, Line 135
+#. ID 89, Line 152
+#. ID 89, Line 157
+msgid ""
+"\\>\\C[5]1st. Prize money: 2500 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen \\V[148] left)\\<\n"
+"\\>\\C[6]\"[How did I come to this] prize\"\\<\\.\\^"
+msgstr ""
+
+#. ID 87, Line 146
+#. ID 87, Line 151
+#. ID 88, Line 146
+#. ID 88, Line 151
+#. ID 89, Line 171
+#. ID 89, Line 176
+msgid ""
+"\\>\\C[5]0th. Prize money: 5000 KaYen \\<\n"
+"\\>\\C[0](Total:\\V[226]KaYen\\. \\V[148] left)\\<\n"
+"\\>\\C[4]\"[S U S P I C I O U S] p r i z e\"\\<\\.\\.\\^"
+msgstr ""
+
+#. ID 97, Line 16
+#. Contains choice at line 3 (2 options)
+msgid ""
+"Here, let's return to the place where\n"
+"we've been in last time."
+msgstr ""
+
+#. ID 235, Line 38
+msgid "Or... Should I call it as \\C[1]$O$P$Q$R$S$T Station\\C[0]?"
+msgstr ""
+
+#. ID 235, Line 41
+msgid "I can go to \\C[1]$O$P$Q$R$S$T Station\\C[0] with this ticket."
+msgstr ""
+
+#. ID 235, Line 42
+msgid "Or... Should I call it as \\C[1]$A$B$C$D Station\\C[0]?"
+msgstr ""
+
+#. ID 394, Line 125
+#. Contains choice at line 4 (1 options)
+#. ID 394, Line 143
+msgid ""
+"\\S[3][CAUTION]To quit Wandering Diary, on menu screen,\n"
+"you have to select \"Wake Up(W)\"->\"To Title Screen\"\n"
+"instead of \"Exit(X)\".\\|"
+msgstr ""
+

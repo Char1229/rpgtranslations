@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 35, Page 1, Line 4, Pos (30,170)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"私はピエールです。"
+msgstr ""
+"\\>     Pierre\n"
+"\n"
+"I am Pierre."
+
+#. ID 35, Page 1, Line 7, Pos (30,170)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"私は全長３メートルあります。"
+msgstr ""
+"\\>     Pierre\n"
+"\n"
+"I am 3M tall."
+
+#. ID 35, Page 1, Line 10, Pos (30,170)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"私はあなたをどこかに飛ばします。"
+msgstr ""
+"\\>     Pierre\n"
+"\n"
+"I will teleport you to somewhere else."
+
+#. ID 35, Page 1, Line 13, Pos (30,170)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"私はネタバレ注意である事を警告します。"
+msgstr ""
+"\\>     Pierre\n"
+"I must notify precautions for\n"
+"doing teleportaion. It may\n"
+"reveal spoilers."
+
+#. ID 35, Page 1, Line 17, Pos (30,170)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　ピエール\n"
+"私はあなたを飛ばしますか？"
+msgstr ""
+"\\>     Pierre\n"
+"Proceed?"
+
+#. ID 35, Page 1, Line 19, Pos (30,170)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"Yes\n"
+"No"
+
+#. ID 35, Page 1, Line 23, Pos (30,170)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"ピェェェェェィ！！！"
+msgstr ""
+"\\>     Pierre\n"
+"\n"
+"Teleportaion sequence will begin."
+
+#. ID 35, Page 1, Line 76, Pos (30,170)
+msgid ""
+"\\>　　ピエール\n"
+"\n"
+"私は悲しいです。"
+msgstr ""
+"\\>     Pierre\n"
+"\n"
+"pieeeeeeeeeeeeeeeeeeei!!!"
+

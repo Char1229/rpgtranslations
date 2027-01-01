@@ -1,0 +1,1584 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 5, Pos (13,3)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[2]とんでもない桃が入荷したよ！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"\\S[2]A wrong peach was stocked!"
+
+#. ID 3, Page 1, Line 10, Pos (13,3)
+msgid ""
+"\\>　　 ギョー\n"
+"\n"
+"\\S[3]きんぴか！おもい！でっかい！"
+msgstr ""
+"\\>      \\_Gyo\n"
+"\n"
+"\\S[3]It shines like a gold! And gigantic!"
+
+#. ID 3, Page 1, Line 15, Pos (13,3)
+msgid ""
+"\\>　　 ピョー\n"
+"\n"
+"でも、入荷ゑすつりもはなかった！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"But ter wur no rifunde 4 stok!"
+
+#. ID 3, Page 1, Line 20, Pos (13,3)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[4]かって～"
+msgstr ""
+"\\>      \\_Sha\n"
+"\n"
+"\\S[4]Purchase it~!"
+
+#. ID 3, Page 1, Line 25, Pos (13,3)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 ギャー\n"
+"\\>\\$\\S[3]5000焔だよ。買ってく？"
+msgstr ""
+"\\>      \\_Gya\n"
+"\\>\\$\\S[3]It costs 5000 KaYens. Wanna buy it?"
+
+#. ID 3, Page 1, Line 27, Pos (13,3)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>買う\n"
+"\\>買わない"
+msgstr ""
+"\\>Purchase\n"
+"\\>Nah"
+
+#. ID 3, Page 1, Line 35, Pos (13,3)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 3, Page 1, Line 40, Pos (13,3)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[2]まいどー！助かったよ！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"\\S[2]Thanks again! You saved us!"
+
+#. ID 3, Page 1, Line 53, Pos (13,3)
+msgid ""
+"\\>　　 ギャー\n"
+"\n"
+"\\S[2]そっかー…高いもんね。いいのいいの。"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"\\S[2]Is that so... It's quite expensive.\n"
+"It's okay, it's okay."
+
+#. ID 3, Page 1, Line 58, Pos (13,3)
+msgid ""
+"\\>　　 シャー\n"
+"\n"
+"\\S[4]いつでもまってるよ～"
+msgstr ""
+"\\>      \\_Sha\n"
+"\n"
+"\\S[4]Anytime I will wait for you~"
+
+#. ID 3, Page 2, Line 5, Pos (13,3)
+msgid ""
+"\\>　　 ピョー\n"
+"\n"
+"技打飯店へよこうそ！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"Welcome to GIDA Restaurant!"
+
+#. ID 4, Page 1, Line 4, Pos (11,3)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"技打飯店、テイクアウトへようこそー！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"Welcome to GIDA Restaurant - \n"
+"Take Out Store(tm)!"
+
+#. ID 4, Page 1, Line 11, Pos (11,3)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"ありがとうございましたー！"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"Thank you for your patronage!"
+
+#. ID 5, Page 1, Line 9, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"よう、技打飯店へよく来たな！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Oh, welcome to GIDA Restaurant!"
+
+#. ID 5, Page 1, Line 12, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"ここで食べる事になるから、\n"
+"食いきれない分まで頼むなよ？\n"
+"\\C[3](…まあ、夢だからいくらでも食べれるか)"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"You MUST eat what you order in here,\n"
+"so don't do beyond your capacity."
+
+#. ID 5, Page 1, Line 135, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"お、のどが渇いたのか？いいぞいいぞ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"\\C[3](Well, it's a dream so he would be \n"
+"able to eat them as much as he want)"
+
+#. ID 5, Page 1, Line 143, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"水はいいよな！ここのは一層美味しいぞ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Ah, are you thirsty? Alright."
+
+#. ID 5, Page 1, Line 151, Pos (15,3)
+#. ID 5, Page 1, Line 177, Pos (15,3)
+#. ID 5, Page 1, Line 197, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"オイオイ、いくら無料だからって\n"
+"どんだけお冷飲むんだよ…？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hey, even if it's free, how much\n"
+"cold water do you wanna drink?"
+
+#. ID 5, Page 1, Line 155, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"ちょっと心配になってきちまったぜ…"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Water is always right!\n"
+"It's even more tasty on here."
+
+#. ID 5, Page 1, Line 159, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"だからってカンストするまで頼むか！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"I am concerned about you..."
+
+#. ID 5, Page 1, Line 162, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"本ッ当、最高にクールなヤツだぜ！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Huh? Can't believe it.\n"
+"THESE ARE ALL JUST COLD WATER!"
+
+#. ID 5, Page 1, Line 170, Pos (15,3)
+#. ID 5, Page 1, Line 200, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"まあいいか。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"How 'cool' this guy is! Geez."
+
+#. ID 5, Page 1, Line 180, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"って…嘘だろ？全部お冷じゃねーか！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Oh, yakitori! Actually, chicken meat\n"
+"is not included, though,"
+
+#. ID 5, Page 1, Line 183, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"全く、クールなヤツだぜ！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Yakitori is tasty! I understand."
+
+#. ID 5, Page 1, Line 241, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"おお、やきとりか！鶏肉じゃないけどな？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"But shouldn't you also try\n"
+"other menu? Just a suggestion."
+
+#. ID 5, Page 1, Line 249, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"やきとりはうめーよな！わかるわかる。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Are you okay?! \n"
+"Haven't you addicted or something...?!"
+
+#. ID 5, Page 1, Line 257, Pos (15,3)
+#. ID 5, Page 1, Line 304, Pos (15,3)
+#. ID 5, Page 1, Line 318, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"いくらでも食えそうだよな！わかるぜ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"You would be able to eat\n"
+"as many as you want! I understand."
+
+#. ID 5, Page 1, Line 262, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"でも他のもちゃんと食おうな？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Maybe these were consisted of\n"
+"some kinda weird meats or something?!"
+
+#. ID 5, Page 1, Line 267, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…でもカンストするまで普通頼むか！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hey! Are these okay to eat?!"
+
+#. ID 5, Page 1, Line 270, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"大丈夫か！？なんかの中毒か…！？"
+msgstr ""
+"\\>      \\_Gyo\n"
+"\n"
+"All-Natural!\\.\\.\\^"
+
+#. ID 5, Page 1, Line 273, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…もしかしてこれ、変な肉使ってる！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"It can't be...\\.\\.\\^"
+
+#. ID 5, Page 1, Line 277, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"おい！このやきとり本当に大丈夫か？！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"What a mischievous boy, you are!"
+
+#. ID 5, Page 1, Line 285, Pos (15,3)
+msgid ""
+"\\>　   ギョー\n"
+"\n"
+"天然由来の素材100%使用！\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hiyayatko, huh. \n"
+"Pleasantly simple."
+
+#. ID 5, Page 1, Line 292, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"うそだろ…\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"\"Tofu is good.\"(tm)\n"
+"It's one of 'healthy food', you know."
+
+#. ID 5, Page 1, Line 325, Pos (15,3)
+#. ID 5, Page 1, Line 449, Pos (15,3)
+#. ID 5, Page 1, Line 577, Pos (15,3)
+#. ID 5, Page 1, Line 696, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"てか水は飲まないのか？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"But, don't you wanna drink water?"
+
+#. ID 5, Page 1, Line 328, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"全く、やんちゃなヤツだぜ！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Surprisingly, it has a lot of\n"
+"lipid, so be aware, okay?"
+
+#. ID 5, Page 1, Line 365, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"冷奴か、シブいな。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"10 blocks surpasses the recommended \n"
+"daily calorie intake a little..."
+
+#. ID 5, Page 1, Line 373, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"豆腐はヘルシーでいいぜ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Next is... recall...?\n"
+"...Ah I forgot!"
+
+#. ID 5, Page 1, Line 381, Pos (15,3)
+#. ID 5, Page 1, Line 428, Pos (15,3)
+#. ID 5, Page 1, Line 442, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"確かにヘルシーだけど食い過ぎは毒だぜ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"You may gain in health, however, too\n"
+"much is as bad as too little, ya know."
+
+#. ID 5, Page 1, Line 386, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"意外と脂質も多いんだから気をつけろよ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hey! Are there any side effect for this?!"
+
+#. ID 5, Page 1, Line 391, Pos (15,3)
+#. ID 5, Page 1, Line 517, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…ってカンストするまで頼んだのか！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Well, anyway."
+
+#. ID 5, Page 1, Line 394, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"10丁でも一日分のカロリーを上回るのに…"
+msgstr ""
+"\\>      \\_Gyo\n"
+"\n"
+"You get fat\\.\\.\\^"
+
+#. ID 5, Page 1, Line 397, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"あとは…リコール…？…うがー！忘れた！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"That's not what \n"
+"I'm talking about~~!\\.\\.\\^"
+
+#. ID 5, Page 1, Line 401, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"なあ！どんな悪影響があったっけ！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Well, technically, tofu is\n"
+"also water-like food!"
+
+#. ID 5, Page 1, Line 409, Pos (15,3)
+msgid ""
+"\\>　   シャー\n"
+"\n"
+"ふとるよ\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Takoyaki, right? It's the best!"
+
+#. ID 5, Page 1, Line 416, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"違うそうじゃねぇ～～！\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"But didn't it shape quite odd?"
+
+#. ID 5, Page 1, Line 452, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"まあ、豆腐は水分みたいなもんだからな！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"It just delivered just like brochette."
+
+#. ID 5, Page 1, Line 485, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"たこ焼きか！最高じゃん！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Maybe these are some kinda\n"
+"special takoyaki."
+
+#. ID 5, Page 1, Line 493, Pos (15,3)
+#. ID 5, Page 1, Line 501, Pos (15,3)
+#. ID 5, Page 1, Line 556, Pos (15,3)
+#. ID 5, Page 1, Line 570, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"たこ焼きはうまいよな！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Takoyaki is tasty!"
+
+#. ID 5, Page 1, Line 504, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"てか、このたこ焼き形状が珍しいよな？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"There are 594 pieces of takoyaki!\n"
+"Oh dear!"
+
+#. ID 5, Page 1, Line 507, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"最初から串に刺さってるなんてな。"
+msgstr ""
+"\\>    A Igamme\n"
+"But, in order to secure so many \n"
+"supplies to prepare of \n"
+"unexpected order like what you did..."
+
+#. ID 5, Page 1, Line 512, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…なにか特別なたこ焼きかもしれないな。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Where did those octopuses come from?!"
+
+#. ID 5, Page 1, Line 520, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"なんとたこ焼きの総数594個！やべえ！"
+msgstr ""
+"\\>      \\_Gyo\n"
+"We get those supplies from fish farms,\n"
+"so there's nothing in particular \n"
+"that bothers us.\\.\\.\\^"
+
+#. ID 5, Page 1, Line 523, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"てかこんな量、どこから来た蛸なんだ…？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...What?!\\.\\.\\^"
+
+#. ID 5, Page 1, Line 527, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"一体どこから食材を輸入してるんだ！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"No matter. It's tasty, so \n"
+"that must be the most important thing!"
+
+#. ID 5, Page 1, Line 534, Pos (15,3)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"あのね、蛸じゃなくてタコなんだよ。\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hiyashi chuka is a summer\n"
+"exclusive menu, so try it right now."
+
+#. ID 5, Page 1, Line 537, Pos (15,3)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"養殖もしてるし、特に困らないよ。\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Did I get caught up in a plot\n"
+"or something...?"
+
+#. ID 5, Page 1, Line 544, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…はいィ！？\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"What is it now?\n"
+"Are you THAT desperate?!"
+
+#. ID 5, Page 1, Line 580, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"まあ、美味しいなら別にいいか！"
+msgstr ""
+"\\>    A Igamme\n"
+"Even I want to eat hiyashi chuka\n"
+"on other seasons.\n"
+"Do you even know that?"
+
+#. ID 5, Page 1, Line 602, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"Hehe...冷やし中華はじめたんだぜ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hey, why is it summer-exclusive?"
+
+#. ID 5, Page 1, Line 610, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"冷やし中華は夏限定。今のうちに食えよ？"
+msgstr ""
+"\\>     Snoddy\n"
+"\n"
+"You can purchase it anytime\n"
+"you want at a convenience store. \\.\\.\\^"
+
+#. ID 5, Page 1, Line 618, Pos (15,3)
+#. ID 5, Page 1, Line 669, Pos (15,3)
+#. ID 5, Page 1, Line 686, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"なんで冷やし中華は夏だけなんだろうな？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Why is hiyashi chuka \n"
+"summer-exclusive?"
+
+#. ID 5, Page 1, Line 621, Pos (15,3)
+#. ID 5, Page 1, Line 672, Pos (15,3)
+#. ID 5, Page 1, Line 689, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"一年中食べれてもいいと思うんだけどな。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"I don't think it would matter if\n"
+"we eat this 24/7."
+
+#. ID 5, Page 1, Line 626, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…なにか陰謀でもあるのか…？"
+msgstr ""
+"\\>    A Igamme\\\n"
+"\n"
+"IS THAT SO?!\\.\\.\\^"
+
+#. ID 5, Page 1, Line 631, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"…だからって\n"
+"カンストするまで頼んだのか！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Its sause is quite salty, so\n"
+"don't drink all of them."
+
+#. ID 5, Page 1, Line 634, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"なんだ、そこまで必死だったのか！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Hehe... We recentely added\n"
+"hiyashi chuka on menu."
+
+#. ID 5, Page 1, Line 637, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"俺だって夏以外も冷やし中華食べたいぜ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"But well... think about it."
+
+#. ID 5, Page 1, Line 641, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"おい、なんで夏しか食べられないんだ！？"
+msgstr ""
+"\\>    A Igamme\n"
+"In Taiyoken, your stat increases\n"
+"even if you eat less \n"
+"then here, right? "
+
+#. ID 5, Page 1, Line 649, Pos (15,3)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"コンビニなら冬も売ってるんですよ\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"Same thing also goes to a situation\n"
+"that you set all orders maxed out\n"
+"on HERE."
+
+#. ID 5, Page 1, Line 657, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…そうなの！？\\.\\.\\^"
+msgstr ""
+"\\>    A Igamme\n"
+"In other words, this is a restaurant\n"
+"that only changes dialogues when you\n"
+"do that. Do you understand?"
+
+#. ID 5, Page 1, Line 699, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"タレは塩分が多いから飲み干すなよ？"
+msgstr ""
+"\\>    A Igamme\n"
+"Then again, if you REALLY want to\n"
+"earn money in this world, you could\n"
+"get those INFINITELY."
+
+#. ID 5, Page 1, Line 712, Pos (15,3)
+#. ID 5, Page 1, Line 750, Pos (15,3)
+#. ID 5, Page 1, Line 788, Pos (15,3)
+#. ID 5, Page 1, Line 837, Pos (15,3)
+#. ID 5, Page 1, Line 881, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"おい、全カンストとか本気か！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Apart from that, WHY DID YOU\n"
+"ORDER MAXIMUM AMOUNT OF THEM?"
+
+#. ID 5, Page 1, Line 715, Pos (15,3)
+#. ID 5, Page 1, Line 753, Pos (15,3)
+#. ID 5, Page 1, Line 791, Pos (15,3)
+#. ID 5, Page 1, Line 884, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"合計\\C[5]118800焔\\C[0]もするんだぞ！？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"\\C[5]118800 KaYens\\C[0] in total,\n"
+"DO YOU EVEN KNOW THAT?!"
+
+#. ID 5, Page 1, Line 718, Pos (15,3)
+#. ID 5, Page 1, Line 756, Pos (15,3)
+#. ID 5, Page 1, Line 887, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"…でも、まあ…その意思があるから\n"
+"注文してくれたんだろうしな。"
+msgstr ""
+"\\>    A Igamme\n"
+"...But well... \n"
+"Since you decided to\n"
+"eat all of that, SO."
+
+#. ID 5, Page 1, Line 721, Pos (15,3)
+#. ID 5, Page 1, Line 759, Pos (15,3)
+#. ID 5, Page 1, Line 890, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"そこはきっかり尊重してやる。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"I definitely respect your decision."
+
+#. ID 5, Page 1, Line 724, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"しかし…まあ、よく考えてみるんだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"Despite that, your time is finite,\n"
+"am I right? Consider what you've done.\n"
+"\"Was that really worth it?\"."
+
+#. ID 5, Page 1, Line 727, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"太陽軒で食べれば\n"
+"少ないながらもステータスが上がるだろ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Wait, this is your\n"
+"second time, already."
+
+#. ID 5, Page 1, Line 730, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"それに対して、オレらの店で食べても\n"
+"何の恩恵も受けられない。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"I was almost immersed in acting..."
+
+#. ID 5, Page 1, Line 733, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"もちろん、それは全カンストでも同じだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"But, seriously.\n"
+"You get nothing for doing this."
+
+#. ID 5, Page 1, Line 736, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"つまり、言ってしまえば演出だけの店だ。"
+msgstr ""
+"\\>    A Igamme\n"
+"... If you invested your money at \n"
+"meaningful place or something, you\n"
+"would escape from this world faster."
+
+#. ID 5, Page 1, Line 739, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"確かに、この世界はお金は得ろうとすれば\n"
+"無限に得られる世界だ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Anyway, packing those foods \n"
+"are actually more convinient."
+
+#. ID 5, Page 1, Line 742, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"しかし、お前の時間はきっと有限だろう？\n"
+"だから、よく考えてみてほしいぜ。"
+msgstr ""
+"\\>    A Igamme\n"
+"Due to system limitation,\n"
+"I'm afraid to say you will not\n"
+"get any refund for this..."
+
+#. ID 5, Page 1, Line 762, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…ってまて、これは２回目だ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Wait, this is your\n"
+"third time, already."
+
+#. ID 5, Page 1, Line 765, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"演出に飲まれるところだったぜ…。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"HOW MANY MORE TIMES DO I HAVE TO SAY?!"
+
+#. ID 5, Page 1, Line 768, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"本当に、ここにはなにもないぞ。"
+msgstr ""
+"\\>    A Igamme\n"
+"But, one of reasons behind your\n"
+"action must lie from endless\n"
+"curiosity, hmm?"
+
+#. ID 5, Page 1, Line 771, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"…そのお金、もっと有用に使えば、早く\n"
+"この世界からも出られるはずなのにな。"
+msgstr ""
+"\\>    A Igamme\n"
+"Even you will just hear mundane \n"
+"conversations if you order just\n"
+"one less than the maximum amount."
+
+#. ID 5, Page 1, Line 774, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"テイクアウトしたほうが\n"
+"はっきり言って有用なんだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Really, why is that?"
+
+#. ID 5, Page 1, Line 777, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"注文のシステム上、もうこのお金を\n"
+"返してあげられないのが残念だぜ…。"
+msgstr ""
+"\\>    A Igamme\n"
+"As an entity who can't get out of \n"
+"beyond this counter, maybe there is\n"
+"a world that I can't get involve in."
+
+#. ID 5, Page 1, Line 780, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…まあ、とりあえず。"
+msgstr ""
+"\\>    A Igamme\n"
+"In contrast, there's ABSOLUTELY NO\n"
+"BENEFITS WHATSOEVER for eatting food\n"
+"in this restaurant."
+
+#. ID 5, Page 1, Line 794, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…ってまて、これは３回目だ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Are we bound by a someone, or even\n"
+"the absolute being?"
+
+#. ID 5, Page 1, Line 797, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"いくら言ったらわかるんだ？！"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...But hey."
+
+#. ID 5, Page 1, Line 800, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"でも、これもきっと\n"
+"飽くなき好奇心からなんだろうな。"
+msgstr ""
+"\\>    A Igamme\n"
+"As a person who managed to get this\n"
+"far, I'm absolutely sure you'll\n"
+"disclose the truth of this dream."
+
+#. ID 5, Page 1, Line 803, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"でもまあ、オレだってよくわかるよ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"You must be a veteran of the world."
+
+#. ID 5, Page 1, Line 806, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"このカンスト注文、1つでも98個以下だと\n"
+"オレは普通のセリフしか言えないんだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Wait, HOW MANY TIME\n"
+"DID YOU ORDER LIKE THIS?!"
+
+#. ID 5, Page 1, Line 809, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"本当、なんでなんだろな？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Dang, I started to get scared."
+
+#. ID 5, Page 1, Line 812, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"このカウンターの向こうにしか居られない\n"
+"オレには関わることのできない世界が\n"
+"あるのかもしれないな。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Does this world even exist?"
+
+#. ID 5, Page 1, Line 816, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"オレたちは、何者かに縛られてるのか？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Besides that, does my face\n"
+"always look like this...?"
+
+#. ID 5, Page 1, Line 819, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…でもよ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"I can't even know my\n"
+"current emotion anymore."
+
+#. ID 5, Page 1, Line 822, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"ここまでしてくれたお前ならきっと\n"
+"この夢の世界の真相を暴いてくれそうに\n"
+"他ならないんだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"But, there is one thing \n"
+"that is definite."
+
+#. ID 5, Page 1, Line 826, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"きっと、この世界のベテランだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"At this point, even if you order\n"
+"like this, ABSOLUTELY NOTHING\n"
+"WILL HAPPEN."
+
+#. ID 5, Page 1, Line 829, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"だから、その気持ちを忘れるな！\n"
+"オレだは信じてるよ！"
+msgstr ""
+"\\>    A Igamme\n"
+"Even for me, a moment that\n"
+"bickers about these things\n"
+"may become completely non-existent."
+
+#. ID 5, Page 1, Line 840, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…ってまて、これは何回目だ？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Now I'm just a dummy who\n"
+"recites standardized sentences."
+
+#. ID 5, Page 1, Line 843, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…くそ！なんか怖くなってきたぞ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"At least for now."
+
+#. ID 5, Page 1, Line 846, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"この世界は本当に存在するのか？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Is this the truth of this world...?"
+
+#. ID 5, Page 1, Line 849, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"というか、オレはこんな顔だったか…？"
+msgstr ""
+"\\>    A Igamme\n"
+"To be honest, I have no desire for\n"
+"orders from you. I'm afraid that\n"
+"I don't know what is going on."
+
+#. ID 5, Page 1, Line 852, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"自分の感情さえわからない。"
+msgstr ""
+"\\>    A Igamme\n"
+"...But, if I really do that,\n"
+"this whole world will be stopped,\n"
+"indefinitely."
+
+#. ID 5, Page 1, Line 855, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"でも、きっとこの先、お前が\n"
+"カンストさせ続けても…なにも起きない。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"...Sorry."
+
+#. ID 5, Page 1, Line 858, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"オレもそろそろ、\n"
+"二度と抗えなくなるかもしれない。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Gya, we got an order."
+
+#. ID 5, Page 1, Line 861, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"もはや、定型文を喋るだけのカンバンだ。"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Thank you always!\\.\\.\\^"
+
+#. ID 5, Page 1, Line 864, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"これがこの世界の真相だったのか…？"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Huh? Did you change your mind?"
+
+#. ID 5, Page 1, Line 867, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"正直、もはやお前の注文は承りたくない。\n"
+"どうなるかわからなくて、怖いんだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Please come visit us again!"
+
+#. ID 5, Page 1, Line 870, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"…だが、そうでもしなければ、この世界は\n"
+"永遠に動かなくなってしまうんだ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Well yeah, I can understand\n"
+"your feeling."
+
+#. ID 5, Page 1, Line 873, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"…すまない。"
+msgstr ""
+
+#. ID 5, Page 1, Line 899, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"ギャー、注文入ったぞ。"
+msgstr ""
+"\\>    A Igamme\n"
+"\n"
+"Do not lose your faith!\n"
+"I believe you!"
+
+#. ID 5, Page 1, Line 907, Pos (15,3)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"まいどー！\\.\\.\\^"
+msgstr ""
+
+#. ID 5, Page 1, Line 920, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"お？気が変わったか？"
+msgstr ""
+
+#. ID 5, Page 1, Line 923, Pos (15,3)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"まーいつでも来いよ！"
+msgstr ""
+
+#. ID 6, Page 1, Line 15, Pos (0,0)
+msgid ""
+"\\>　   ピョー\n"
+"\n"
+"やときり \\V[444]Ж おまち！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"Yakitori \\V[444] pices com!"
+
+#. ID 6, Page 1, Line 24, Pos (0,0)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"やきとり \\V[444]本 おまち！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Yakitori \\V[444] sticks, \n"
+"here you are!"
+
+#. ID 6, Page 1, Line 52, Pos (0,0)
+msgid ""
+"\\>　   ピョー\n"
+"\n"
+"夕コ暁き \\V[446]丹 おまち！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"Fraid Oktops \\V[446] bloks com!"
+
+#. ID 6, Page 1, Line 61, Pos (0,0)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"タコ焼き \\V[446]舟 おまち！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Takoyaki \\V[446] set, \n"
+"here you are!"
+
+#. ID 6, Page 1, Line 87, Pos (0,0)
+msgid ""
+"\\>　   ピョー\n"
+"\n"
+"伶双 \\V[445]凅 おまち！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"Coldu Topu \\V[445] pices com!"
+
+#. ID 6, Page 1, Line 96, Pos (0,0)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"冷奴 \\V[445]個 おまち！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Hiyayakko \\V[445] blocks,\n"
+"here you are!"
+
+#. ID 6, Page 1, Line 122, Pos (0,0)
+msgid ""
+"\\>　   ピョー\n"
+"\n"
+"伶やし中苹 \\V[447]血 おまち！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"Coldu ramen \\V[447] strips com!"
+
+#. ID 6, Page 1, Line 131, Pos (0,0)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"冷やし中華 \\V[447]皿 おまち！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Hiyashi chuka \\V[447] dishes, \n"
+"here you are!"
+
+#. ID 6, Page 1, Line 157, Pos (0,0)
+msgid ""
+"\\>　   ピョー\n"
+"\n"
+"お伶 \\V[443]林 おまち！"
+msgstr ""
+"\\>      \\_Pyo\n"
+"\n"
+"Plane Watar \\V[443] units com!"
+
+#. ID 6, Page 1, Line 166, Pos (0,0)
+msgid ""
+"\\>　   ギャー\n"
+"\n"
+"お冷 \\V[443]杯 おまち！"
+msgstr ""
+"\\>      \\_Gya\n"
+"\n"
+"Cold water \\V[443] bottles,\n"
+"here you are!"
+
+#. ID 6, Page 1, Line 194, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　 おいしい水を飲んで心が満足した！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"     You felt satisfied with drinking water!"
+
+#. ID 6, Page 1, Line 200, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　 おいしい水で心にウォーターを持った！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"        You had tasty water in your heart!\n"
+"\\>"
+
+#. ID 6, Page 1, Line 207, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　 溺れるほど水を飲んで大満足！"
+msgstr ""
+"\\>\n"
+"        \\_You drank all of those water like\n"
+"       \\_struggling in the water, therefore,\n"
+"          you were completely satisfied!"
+
+#. ID 6, Page 1, Line 213, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　熱々の焼き鳥を食べて心が満足した！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"         \\_Since you were able to eat a lot,\n"
+"                 \\_you felt happy!"
+
+#. ID 6, Page 1, Line 219, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　　　たくさん食べられて幸せだ！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"You were satisfied with eatting\n"
+"hot Yakitori!"
+
+#. ID 6, Page 1, Line 225, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　何の肉なのかわからないが、大満足！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"      \\_You didn't know what those meats were\n"
+"   \\_made of, but you were completely satisfied!"
+
+#. ID 6, Page 1, Line 231, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　　 ひえひえ豆腐で心が満足した！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"          You were satisfied with eating\n"
+"                 \\_very cold tofu!"
+
+#. ID 6, Page 1, Line 238, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　 豆腐はデザート！ヘルシーで美味しい！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"             \\_Tofu is just a dessert!\n"
+"              Healthy food is tasty!"
+
+#. ID 6, Page 1, Line 245, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　　ヘルシー通り越したけど大満足！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"      This is beyond a mere 'healthy' stuff,\n"
+"   \\_but, anyway! You were completely satisfied!"
+
+#. ID 6, Page 1, Line 252, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　 栄養の事まで気にしてたら満足できないぜ！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"        You won't be satisfied if you care\n"
+"              healthy stuff so much!"
+
+#. ID 6, Page 1, Line 259, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　　ほくほくのたこ焼きで満足した！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"          You were satisfied with eating\n"
+"                  \\_hot takoyaki!"
+
+#. ID 6, Page 1, Line 266, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　串団子状で不思議だがおいしいなら良し！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"      \\_This skewered Takoyaki was stung with\n"
+"      rice ball shape so it was quite novel.\n"
+"   You didn't care as long as it was delicious!"
+
+#. ID 6, Page 1, Line 273, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　どうやら知っているたこ焼きではないようだ！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"    \\_You started to realize that this takoyaki\n"
+"  looked quite different comparing ordinary one!"
+
+#. ID 6, Page 1, Line 280, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　 タコって美味しいんだね！とにかく大満足！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"          \\_Octopus was tasty, after all!\n"
+"        \\_So you were completely satisfied!"
+
+#. ID 6, Page 1, Line 287, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　 冷やし中華で、心の満足はじめました！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"        With hiyashi chuka, you started to\n"
+"                satisfy your mind!"
+
+#. ID 6, Page 1, Line 294, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　夏限定！今のうちに冷やし中華を食べまくれ！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"       Summer only food! Have hiyashi chuka\n"
+"             \\_in your body right now!"
+
+#. ID 6, Page 1, Line 301, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　食べられるだけ幸せだと思う、四号であった…\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"          \\_As long as Yongou was eating,\n"
+"                 he felt happy..."
+
+#. ID 6, Page 1, Line 308, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　 夏限定じゃなくても無限に食べられて、大満足！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"   \\_Even if they are not summer-exclusive food,\n"
+"  you ate them infinetely so you were satisfied!"
+
+#. ID 6, Page 1, Line 315, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\>\n"
+"　　　　　 無限にたべすぎた！でも満足！\n"
+"\\>"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"     \\_You ate infinitely! That's quite a lot!\n"
+"      Anyway, you were completely satisfied!"
+

@@ -1,0 +1,1917 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 2, Line 6
+msgid ""
+"A sort of switch has turned on!\n"
+"It's about to blow!"
+msgstr ""
+
+#. ID 13, Page 1, Line 1
+#. ID 14, Page 1, Line 4
+#. ID 15, Page 1, Line 4
+#. ID 16, Page 1, Line 4
+#. ID 17, Page 1, Line 4
+#. ID 22, Page 1, Line 4
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"È­¿°¼Ò³âÀÌ¿©! ÀÌ°ÍÀÌ ÁøÁ¤ÇÑ\n"
+"ÃÖÈÄÀÇ ÀüÅõ°¡ µÉ °ÍÀÌ´Ù!"
+msgstr ""
+
+#. ID 13, Page 1, Line 5
+#. ID 14, Page 1, Line 8
+#. ID 15, Page 1, Line 8
+#. ID 16, Page 1, Line 8
+#. ID 17, Page 1, Line 8
+#. ID 22, Page 1, Line 8
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·¯³ª... ¿À´ÃÀº ¿¹ÀüÃ³·³ µÇÁø ¾ÊÀ» °ÍÀÌ´Ù!"
+msgstr ""
+
+#. ID 13, Page 1, Line 8
+#. ID 14, Page 1, Line 11
+#. ID 15, Page 1, Line 11
+#. ID 16, Page 1, Line 11
+#. ID 17, Page 1, Line 11
+#. ID 22, Page 1, Line 11
+msgid ""
+"\\>- 4È£ -\n"
+"\n"
+"¿À! ¹ºÁø ¸ð¸£°ÚÁö¸¸ ´ýº­¶ó!"
+msgstr ""
+
+#. ID 13, Page 1, Line 95
+#. ID 14, Page 1, Line 98
+#. ID 15, Page 1, Line 98
+#. ID 16, Page 1, Line 98
+#. ID 17, Page 1, Line 98
+#. ID 22, Page 1, Line 99
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¹è¸®¾î!!!"
+msgstr ""
+
+#. ID 13, Page 1, Line 101
+#. ID 14, Page 1, Line 104
+#. ID 15, Page 1, Line 104
+#. ID 16, Page 1, Line 104
+#. ID 17, Page 1, Line 104
+#. ID 22, Page 1, Line 106
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÁÁ¾Ò¾î! ÀÌÁ¦ ³ª¿¡°Õ \n"
+"±× ¾î¶² °ø°Ýµµ ÅëÇÏÁö ¾Ê´Â´Ù!"
+msgstr ""
+
+#. ID 13, Page 1, Line 105
+#. ID 14, Page 1, Line 108
+#. ID 15, Page 1, Line 108
+#. ID 16, Page 1, Line 108
+#. ID 17, Page 1, Line 108
+#. ID 22, Page 1, Line 110
+msgid ""
+"\\>- 4È£ -\n"
+"\n"
+"¹è¸®¾î¶ó°í¿À¿À¿À¿À¿À?!?!?!"
+msgstr ""
+
+#. ID 13, Page 1, Line 108
+#. ID 13, Page 2, Line 31
+#. ID 14, Page 1, Line 111
+#. ID 14, Page 2, Line 31
+#. ID 15, Page 1, Line 111
+#. ID 16, Page 1, Line 111
+#. ID 17, Page 1, Line 111
+#. ID 22, Page 1, Line 113
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÀÚ, °¢¿ÀÇÏ°Å¶ó!"
+msgstr ""
+
+#. ID 13, Page 2, Line 5
+#. ID 14, Page 2, Line 5
+#. ID 15, Page 2, Line 6
+#. ID 16, Page 2, Line 5
+#. ID 17, Page 2, Line 5
+#. ID 22, Page 2, Line 8
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¹½...! ³» ¹è¸®¾î°¡...!!"
+msgstr ""
+
+#. ID 13, Page 2, Line 8
+#. ID 14, Page 2, Line 8
+#. ID 15, Page 2, Line 9
+#. ID 16, Page 2, Line 8
+#. ID 17, Page 2, Line 8
+#. ID 22, Page 2, Line 11
+msgid ""
+"\\>- 4È£ -\n"
+"\n"
+"ÀÌ °ø°ÝÀº ¹è¸®¾î¸¦ ¸» ±×´ë·Î\n"
+"Âõ¾î¹ö¸± ¼ö ÀÖ´ä´Ï´Ù~~~ ¤»¤»¤»¤»¤»¤»¤»¤»¤»¤»"
+msgstr ""
+
+#. ID 13, Page 2, Line 12
+#. ID 14, Page 2, Line 12
+#. ID 15, Page 2, Line 13
+#. ID 16, Page 2, Line 12
+#. ID 17, Page 2, Line 12
+#. ID 22, Page 2, Line 15
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"(4È£¶ó´Â Àú ³à¼®Àº Á¤¸»ÀÌÁö Â¥Áõ³ª°Ô ÇÏ´Â±º...)"
+msgstr ""
+
+#. ID 13, Page 2, Line 28
+#. ID 14, Page 2, Line 28
+msgid ""
+"\\>- °¡¸éÀÇ ÁÖÀÎ -\n"
+"\n"
+"¹¹!? ºÎÇÏ¶ó°í?! ¾î´À Æ´¿¡...!"
+msgstr ""
+
+#. ID 13, Page 3, Line 91
+#. ID 14, Page 10, Line 101
+#. ID 15, Page 2, Line 104
+#. ID 16, Page 2, Line 103
+#. ID 17, Page 2, Line 103
+#. ID 22, Page 2, Line 106
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·¯¸é ¾îÂ¿ ¼ö ¾øÁö. ´õ ÀÌ»ó ºÁÁÖÁø ¾Ê°Ú´Ù!"
+msgstr ""
+
+#. ID 14, Page 11, Line 2
+#. ID 14, Page 11, Line 16
+#. ID 15, Page 3, Line 2
+#. ID 15, Page 3, Line 16
+#. ID 16, Page 3, Line 2
+#. ID 16, Page 3, Line 16
+#. ID 17, Page 3, Line 2
+#. ID 17, Page 3, Line 16
+#. ID 22, Page 3, Line 5
+msgid "\\>°ËÀº ¸ð·¡ ÆøÇ³ÀÌ ÈÖ¸ô¾ÆÄ¡°í ÀÖ´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 11, Line 25
+#. ID 15, Page 3, Line 25
+#. ID 16, Page 3, Line 25
+#. ID 17, Page 3, Line 25
+#. ID 22, Page 3, Line 27
+msgid "\\>°ËÀº ¸ð·¡ ÆøÇ³ÀÌ »ç¶óÁ³´Ù...\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 12, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 14, Page 12, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 15, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 16, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 17, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 22, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+msgid "¾î´À ÀüÅõ À½¾ÇÀ¸·Î º¯°æÇÏ°Ú½À´Ï±î?"
+msgstr ""
+
+#. ID 14, Page 12, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Áø½É ¸ðµå ´ç½ÃÀÇ À½¾Ç\n"
+"½´ÆÛ ¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"È­¿°ÀÇ ÅÂ¾ç.mid"
+msgstr ""
+
+#. ID 14, Page 12, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+#. ID 22, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Áø½É ¸ðµå ´ç½ÃÀÇ À½¾Ç\n"
+"¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"È­¿°ÀÇ ÅÂ¾ç.mid"
+msgstr ""
+
+#. ID 14, Page 12, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 15, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 16, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+#. ID 17, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Áø½É ¸ðµå ´ç½ÃÀÇ À½¾Ç\n"
+"¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"½´ÆÛ ¹è¸®¾î ´ç½ÃÀÇ À½¾Ç"
+msgstr ""
+
+#. ID 14, Page 14, Line 5
+#. ID 15, Page 6, Line 5
+#. ID 16, Page 6, Line 13
+#. ID 17, Page 6, Line 6
+#. ID 22, Page 6, Line 6
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"Á» ºü¸£±ä ÇÏÁö¸¸, ³» Â÷·Ê´Ù!"
+msgstr ""
+
+#. ID 14, Page 14, Line 8
+#. ID 14, Page 14, Line 11
+#. ID 15, Page 6, Line 8
+#. ID 16, Page 6, Line 16
+#. ID 17, Page 6, Line 9
+#. ID 22, Page 6, Line 9
+msgid "\\>À§Åä·çÀÇ ¸ô¼ö ·ê·¿!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 22
+#. ID 15, Page 6, Line 195
+#. ID 16, Page 6, Line 260
+#. ID 16, Page 7, Line 213
+#. ID 16, Page 12, Line 230
+#. ID 17, Page 6, Line 363
+#. ID 17, Page 7, Line 272
+#. ID 17, Page 12, Line 311
+#. ID 22, Page 6, Line 363
+#. ID 22, Page 7, Line 272
+#. ID 22, Page 12, Line 312
+msgid ""
+"\\>Á¦Æ®°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>È­¿°È¥À» »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 27
+#. ID 15, Page 6, Line 200
+#. ID 16, Page 6, Line 265
+#. ID 16, Page 7, Line 218
+#. ID 16, Page 12, Line 235
+#. ID 17, Page 6, Line 368
+#. ID 17, Page 7, Line 277
+#. ID 17, Page 12, Line 316
+#. ID 22, Page 6, Line 368
+#. ID 22, Page 7, Line 277
+#. ID 22, Page 12, Line 317
+msgid "\\>ÀÌ¹Ì ¸ô¼ö µÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 37
+#. ID 15, Page 6, Line 212
+#. ID 16, Page 6, Line 277
+#. ID 16, Page 7, Line 230
+#. ID 16, Page 12, Line 247
+#. ID 17, Page 6, Line 380
+#. ID 17, Page 7, Line 289
+#. ID 17, Page 12, Line 328
+#. ID 22, Page 6, Line 380
+#. ID 22, Page 7, Line 289
+#. ID 22, Page 12, Line 329
+msgid ""
+"\\>Ä®ÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>È­¿°Ä® ÀÏ°ÝÀ» »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 42
+#. ID 14, Page 14, Line 57
+#. ID 14, Page 14, Line 73
+#. ID 14, Page 14, Line 89
+#. ID 14, Page 14, Line 104
+#. ID 14, Page 14, Line 119
+#. ID 14, Page 14, Line 134
+#. ID 14, Page 14, Line 161
+#. ID 14, Page 14, Line 188
+#. ID 14, Page 14, Line 215
+#. ID 14, Page 14, Line 230
+#. ID 14, Page 14, Line 252
+#. ID 14, Page 14, Line 274
+#. ID 14, Page 14, Line 295
+#. ID 14, Page 14, Line 316
+#. ID 15, Page 6, Line 217
+#. ID 15, Page 6, Line 234
+#. ID 15, Page 6, Line 252
+#. ID 15, Page 6, Line 270
+#. ID 15, Page 6, Line 287
+#. ID 15, Page 6, Line 304
+#. ID 15, Page 6, Line 321
+#. ID 15, Page 6, Line 350
+#. ID 15, Page 6, Line 379
+#. ID 15, Page 6, Line 408
+#. ID 15, Page 6, Line 425
+#. ID 15, Page 6, Line 449
+#. ID 15, Page 6, Line 473
+#. ID 15, Page 6, Line 496
+#. ID 15, Page 6, Line 519
+#. ID 16, Page 6, Line 282
+#. ID 16, Page 6, Line 299
+#. ID 16, Page 6, Line 317
+#. ID 16, Page 6, Line 335
+#. ID 16, Page 6, Line 352
+#. ID 16, Page 6, Line 379
+#. ID 16, Page 6, Line 396
+#. ID 16, Page 6, Line 425
+#. ID 16, Page 6, Line 454
+#. ID 16, Page 6, Line 483
+#. ID 16, Page 6, Line 500
+#. ID 16, Page 6, Line 524
+#. ID 16, Page 6, Line 548
+#. ID 16, Page 6, Line 571
+#. ID 16, Page 6, Line 594
+#. ID 16, Page 7, Line 235
+#. ID 16, Page 7, Line 252
+#. ID 16, Page 7, Line 270
+#. ID 16, Page 7, Line 288
+#. ID 16, Page 7, Line 305
+#. ID 16, Page 7, Line 332
+#. ID 16, Page 7, Line 349
+#. ID 16, Page 7, Line 378
+#. ID 16, Page 7, Line 407
+#. ID 16, Page 7, Line 436
+#. ID 16, Page 7, Line 453
+#. ID 16, Page 7, Line 477
+#. ID 16, Page 7, Line 501
+#. ID 16, Page 7, Line 524
+#. ID 16, Page 7, Line 547
+#. ID 16, Page 12, Line 252
+#. ID 16, Page 12, Line 269
+#. ID 16, Page 12, Line 287
+#. ID 16, Page 12, Line 305
+#. ID 16, Page 12, Line 322
+#. ID 16, Page 12, Line 339
+#. ID 16, Page 12, Line 356
+#. ID 16, Page 12, Line 385
+#. ID 16, Page 12, Line 414
+#. ID 16, Page 12, Line 443
+#. ID 16, Page 12, Line 460
+#. ID 16, Page 12, Line 484
+#. ID 16, Page 12, Line 508
+#. ID 16, Page 12, Line 531
+#. ID 16, Page 12, Line 554
+#. ID 17, Page 6, Line 385
+#. ID 17, Page 6, Line 402
+#. ID 17, Page 6, Line 420
+#. ID 17, Page 6, Line 438
+#. ID 17, Page 6, Line 455
+#. ID 17, Page 6, Line 482
+#. ID 17, Page 6, Line 499
+#. ID 17, Page 6, Line 528
+#. ID 17, Page 6, Line 557
+#. ID 17, Page 6, Line 586
+#. ID 17, Page 6, Line 603
+#. ID 17, Page 6, Line 627
+#. ID 17, Page 6, Line 651
+#. ID 17, Page 6, Line 674
+#. ID 17, Page 6, Line 697
+#. ID 17, Page 7, Line 294
+#. ID 17, Page 7, Line 311
+#. ID 17, Page 7, Line 329
+#. ID 17, Page 7, Line 347
+#. ID 17, Page 7, Line 364
+#. ID 17, Page 7, Line 391
+#. ID 17, Page 7, Line 408
+#. ID 17, Page 7, Line 437
+#. ID 17, Page 7, Line 466
+#. ID 17, Page 7, Line 495
+#. ID 17, Page 7, Line 512
+#. ID 17, Page 7, Line 536
+#. ID 17, Page 7, Line 560
+#. ID 17, Page 7, Line 583
+#. ID 17, Page 7, Line 606
+#. ID 17, Page 12, Line 333
+#. ID 17, Page 12, Line 350
+#. ID 17, Page 12, Line 368
+#. ID 17, Page 12, Line 386
+#. ID 17, Page 12, Line 403
+#. ID 17, Page 12, Line 420
+#. ID 17, Page 12, Line 437
+#. ID 17, Page 12, Line 466
+#. ID 17, Page 12, Line 495
+#. ID 17, Page 12, Line 524
+#. ID 17, Page 12, Line 541
+#. ID 17, Page 12, Line 565
+#. ID 17, Page 12, Line 589
+#. ID 17, Page 12, Line 612
+#. ID 17, Page 12, Line 635
+#. ID 22, Page 6, Line 385
+#. ID 22, Page 6, Line 402
+#. ID 22, Page 6, Line 420
+#. ID 22, Page 6, Line 438
+#. ID 22, Page 6, Line 455
+#. ID 22, Page 6, Line 482
+#. ID 22, Page 6, Line 499
+#. ID 22, Page 6, Line 528
+#. ID 22, Page 6, Line 557
+#. ID 22, Page 6, Line 586
+#. ID 22, Page 6, Line 603
+#. ID 22, Page 6, Line 627
+#. ID 22, Page 6, Line 651
+#. ID 22, Page 6, Line 674
+#. ID 22, Page 6, Line 697
+#. ID 22, Page 7, Line 294
+#. ID 22, Page 7, Line 311
+#. ID 22, Page 7, Line 329
+#. ID 22, Page 7, Line 347
+#. ID 22, Page 7, Line 364
+#. ID 22, Page 7, Line 391
+#. ID 22, Page 7, Line 408
+#. ID 22, Page 7, Line 437
+#. ID 22, Page 7, Line 466
+#. ID 22, Page 7, Line 495
+#. ID 22, Page 7, Line 512
+#. ID 22, Page 7, Line 536
+#. ID 22, Page 7, Line 560
+#. ID 22, Page 7, Line 583
+#. ID 22, Page 7, Line 606
+#. ID 22, Page 12, Line 334
+#. ID 22, Page 12, Line 351
+#. ID 22, Page 12, Line 369
+#. ID 22, Page 12, Line 387
+#. ID 22, Page 12, Line 404
+#. ID 22, Page 12, Line 421
+#. ID 22, Page 12, Line 438
+#. ID 22, Page 12, Line 467
+#. ID 22, Page 12, Line 496
+#. ID 22, Page 12, Line 525
+#. ID 22, Page 12, Line 542
+#. ID 22, Page 12, Line 566
+#. ID 22, Page 12, Line 590
+#. ID 22, Page 12, Line 613
+#. ID 22, Page 12, Line 636
+msgid "\\>ÀÌ¹Ì ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 52
+#. ID 15, Page 6, Line 229
+#. ID 16, Page 6, Line 294
+#. ID 16, Page 7, Line 247
+#. ID 16, Page 12, Line 264
+#. ID 17, Page 6, Line 397
+#. ID 17, Page 7, Line 306
+#. ID 17, Page 12, Line 345
+#. ID 22, Page 6, Line 397
+#. ID 22, Page 7, Line 306
+#. ID 22, Page 12, Line 346
+msgid ""
+"\\>µå·³ÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>ÇÏ´ÃÀÇ ¿ÜÄ§À» »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 67
+#. ID 15, Page 6, Line 246
+#. ID 16, Page 6, Line 311
+#. ID 16, Page 7, Line 264
+#. ID 16, Page 12, Line 281
+#. ID 17, Page 6, Line 414
+#. ID 17, Page 7, Line 323
+#. ID 17, Page 12, Line 362
+#. ID 22, Page 6, Line 414
+#. ID 22, Page 7, Line 323
+#. ID 22, Page 12, Line 363
+msgid ""
+"\\>Èæ¹éÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>¼¶±¤¾È -ÅëÂûÀÇ ¼¶±¤-À» \n"
+"»ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 83
+#. ID 15, Page 6, Line 264
+#. ID 16, Page 6, Line 329
+#. ID 16, Page 7, Line 282
+#. ID 16, Page 12, Line 299
+#. ID 17, Page 6, Line 432
+#. ID 17, Page 7, Line 341
+#. ID 17, Page 12, Line 380
+#. ID 22, Page 6, Line 432
+#. ID 22, Page 7, Line 341
+#. ID 22, Page 12, Line 381
+msgid ""
+"\\>µðÁöÅÐÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>¼¶±¤°Ý -±¤¼ÓÀÇ ÀÏ°Ý-À» \n"
+"»ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 99
+#. ID 15, Page 6, Line 282
+#. ID 16, Page 6, Line 347
+#. ID 16, Page 7, Line 300
+#. ID 16, Page 12, Line 317
+#. ID 17, Page 6, Line 450
+#. ID 17, Page 7, Line 359
+#. ID 17, Page 12, Line 398
+#. ID 22, Page 6, Line 450
+#. ID 22, Page 7, Line 359
+#. ID 22, Page 12, Line 399
+msgid ""
+"\\>Åõ¸íÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>È¯¿µÀÇ ÀÏ°ÝÀ» »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 114
+#. ID 15, Page 6, Line 299
+#. ID 16, Page 6, Line 364
+#. ID 16, Page 7, Line 317
+#. ID 16, Page 12, Line 334
+#. ID 17, Page 6, Line 467
+#. ID 17, Page 7, Line 376
+#. ID 17, Page 12, Line 415
+#. ID 22, Page 6, Line 467
+#. ID 22, Page 7, Line 376
+#. ID 22, Page 12, Line 416
+msgid ""
+"\\>´ÞºûÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>ÅÂ¾çÀÇ °¡È£¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 129
+#. ID 15, Page 6, Line 316
+#. ID 16, Page 6, Line 391
+#. ID 16, Page 7, Line 344
+#. ID 16, Page 12, Line 351
+#. ID 17, Page 6, Line 494
+#. ID 17, Page 7, Line 403
+#. ID 17, Page 12, Line 432
+#. ID 22, Page 6, Line 494
+#. ID 22, Page 7, Line 403
+#. ID 22, Page 12, Line 433
+msgid ""
+"\\>´Ù´Ù¹Ì ½Çµå°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>´Ù´Ù¹Ì ¼¼¿ö ¸·±â¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 146
+#. ID 15, Page 6, Line 335
+#. ID 16, Page 6, Line 410
+#. ID 16, Page 7, Line 363
+#. ID 16, Page 12, Line 370
+#. ID 17, Page 6, Line 513
+#. ID 17, Page 7, Line 422
+#. ID 17, Page 12, Line 451
+#. ID 22, Page 6, Line 513
+#. ID 22, Page 7, Line 422
+#. ID 22, Page 12, Line 452
+msgid ""
+"\\>¹®¾î°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>½ºÇ¶µå¿ÁÅäÇÇ¾îÈ£¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 150
+#. ID 14, Page 14, Line 155
+#. ID 15, Page 6, Line 339
+#. ID 15, Page 6, Line 344
+#. ID 16, Page 6, Line 414
+#. ID 16, Page 6, Line 419
+#. ID 16, Page 7, Line 367
+#. ID 16, Page 7, Line 372
+#. ID 16, Page 12, Line 374
+#. ID 16, Page 12, Line 379
+#. ID 17, Page 6, Line 517
+#. ID 17, Page 6, Line 522
+#. ID 17, Page 7, Line 426
+#. ID 17, Page 7, Line 431
+#. ID 17, Page 12, Line 455
+#. ID 17, Page 12, Line 460
+#. ID 22, Page 6, Line 517
+#. ID 22, Page 6, Line 522
+#. ID 22, Page 7, Line 426
+#. ID 22, Page 7, Line 431
+#. ID 22, Page 12, Line 456
+#. ID 22, Page 12, Line 461
+msgid "\\>¹®¾î°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 173
+#. ID 15, Page 6, Line 364
+#. ID 16, Page 6, Line 439
+#. ID 16, Page 7, Line 392
+#. ID 16, Page 12, Line 399
+#. ID 17, Page 6, Line 542
+#. ID 17, Page 7, Line 451
+#. ID 17, Page 12, Line 480
+#. ID 22, Page 6, Line 542
+#. ID 22, Page 7, Line 451
+#. ID 22, Page 12, Line 481
+msgid ""
+"\\>½ºÇÇ¾î°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>½ºÇ¶µå¿ÁÅäÇÇ¾îÈ£¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 177
+#. ID 14, Page 14, Line 182
+#. ID 15, Page 6, Line 368
+#. ID 15, Page 6, Line 373
+#. ID 16, Page 6, Line 443
+#. ID 16, Page 6, Line 448
+#. ID 16, Page 7, Line 396
+#. ID 16, Page 7, Line 401
+#. ID 16, Page 12, Line 403
+#. ID 16, Page 12, Line 408
+#. ID 17, Page 6, Line 546
+#. ID 17, Page 6, Line 551
+#. ID 17, Page 7, Line 455
+#. ID 17, Page 7, Line 460
+#. ID 17, Page 12, Line 484
+#. ID 17, Page 12, Line 489
+#. ID 22, Page 6, Line 546
+#. ID 22, Page 6, Line 551
+#. ID 22, Page 7, Line 455
+#. ID 22, Page 7, Line 460
+#. ID 22, Page 12, Line 485
+#. ID 22, Page 12, Line 490
+msgid "\\>½ºÇÇ¾î°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 200
+#. ID 15, Page 6, Line 393
+#. ID 16, Page 6, Line 468
+#. ID 16, Page 7, Line 421
+#. ID 16, Page 12, Line 428
+#. ID 17, Page 6, Line 571
+#. ID 17, Page 7, Line 480
+#. ID 17, Page 12, Line 509
+#. ID 22, Page 6, Line 571
+#. ID 22, Page 7, Line 480
+#. ID 22, Page 12, Line 510
+msgid ""
+"\\>¿ÀÂ¡¾î°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>½ºÇ¶µå¿ÁÅäÇÇ¾îÈ£¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 204
+#. ID 14, Page 14, Line 209
+#. ID 15, Page 6, Line 397
+#. ID 15, Page 6, Line 402
+#. ID 16, Page 6, Line 472
+#. ID 16, Page 6, Line 477
+#. ID 16, Page 7, Line 425
+#. ID 16, Page 7, Line 430
+#. ID 16, Page 12, Line 432
+#. ID 16, Page 12, Line 437
+#. ID 17, Page 6, Line 575
+#. ID 17, Page 6, Line 580
+#. ID 17, Page 7, Line 484
+#. ID 17, Page 7, Line 489
+#. ID 17, Page 12, Line 513
+#. ID 17, Page 12, Line 518
+#. ID 22, Page 6, Line 575
+#. ID 22, Page 6, Line 580
+#. ID 22, Page 7, Line 484
+#. ID 22, Page 7, Line 489
+#. ID 22, Page 12, Line 514
+#. ID 22, Page 12, Line 519
+msgid "\\>¿ÀÂ¡¾î°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 225
+#. ID 15, Page 6, Line 420
+#. ID 16, Page 6, Line 495
+#. ID 16, Page 7, Line 448
+#. ID 16, Page 12, Line 455
+#. ID 17, Page 6, Line 598
+#. ID 17, Page 7, Line 507
+#. ID 17, Page 12, Line 536
+#. ID 22, Page 6, Line 598
+#. ID 22, Page 7, Line 507
+#. ID 22, Page 12, Line 537
+msgid ""
+"\\>Ãµ¿¬¼ö°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>Ãµ¿¬¼öÆ÷¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 242
+#. ID 15, Page 6, Line 439
+#. ID 16, Page 6, Line 514
+#. ID 16, Page 7, Line 467
+#. ID 16, Page 12, Line 474
+#. ID 17, Page 6, Line 617
+#. ID 17, Page 7, Line 526
+#. ID 17, Page 12, Line 555
+#. ID 22, Page 6, Line 617
+#. ID 22, Page 7, Line 526
+#. ID 22, Page 12, Line 556
+msgid ""
+"\\>¸Å¿¬ÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>°ËÀº ¸ð·¡ ÆøÇ³À» »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 246
+#. ID 15, Page 6, Line 443
+#. ID 16, Page 6, Line 518
+#. ID 16, Page 7, Line 471
+#. ID 16, Page 12, Line 478
+#. ID 17, Page 6, Line 621
+#. ID 17, Page 7, Line 530
+#. ID 17, Page 12, Line 559
+#. ID 22, Page 6, Line 621
+#. ID 22, Page 7, Line 530
+#. ID 22, Page 12, Line 560
+msgid "\\>¸Å¿¬ÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 264
+#. ID 15, Page 6, Line 463
+#. ID 16, Page 6, Line 538
+#. ID 16, Page 7, Line 491
+#. ID 16, Page 12, Line 498
+#. ID 17, Page 6, Line 641
+#. ID 17, Page 7, Line 550
+#. ID 17, Page 12, Line 579
+#. ID 22, Page 6, Line 641
+#. ID 22, Page 7, Line 550
+#. ID 22, Page 12, Line 580
+msgid ""
+"\\>TV-VCRÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>°ËÀº ¸ð·¡ ÆøÇ³À» »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 268
+#. ID 15, Page 6, Line 467
+#. ID 16, Page 6, Line 542
+#. ID 16, Page 7, Line 495
+#. ID 16, Page 12, Line 502
+#. ID 17, Page 6, Line 645
+#. ID 17, Page 7, Line 554
+#. ID 17, Page 12, Line 583
+#. ID 22, Page 6, Line 645
+#. ID 22, Page 7, Line 554
+#. ID 22, Page 12, Line 584
+msgid "\\>TV-VCRÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 285
+#. ID 15, Page 6, Line 486
+#. ID 16, Page 6, Line 561
+#. ID 16, Page 7, Line 514
+#. ID 16, Page 12, Line 521
+#. ID 17, Page 6, Line 664
+#. ID 17, Page 7, Line 573
+#. ID 17, Page 12, Line 602
+#. ID 22, Page 6, Line 664
+#. ID 22, Page 7, Line 573
+#. ID 22, Page 12, Line 603
+msgid ""
+"\\>¼®È­°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>°£Æí ºùÇÏ±â¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 289
+#. ID 15, Page 6, Line 490
+#. ID 16, Page 6, Line 565
+#. ID 16, Page 7, Line 518
+#. ID 16, Page 12, Line 525
+#. ID 17, Page 6, Line 668
+#. ID 17, Page 7, Line 577
+#. ID 17, Page 12, Line 606
+#. ID 22, Page 6, Line 668
+#. ID 22, Page 7, Line 577
+#. ID 22, Page 12, Line 607
+msgid "\\>¼®È­°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 306
+#. ID 15, Page 6, Line 509
+#. ID 16, Page 6, Line 584
+#. ID 16, Page 7, Line 537
+#. ID 16, Page 12, Line 544
+#. ID 17, Page 6, Line 687
+#. ID 17, Page 7, Line 596
+#. ID 17, Page 12, Line 625
+#. ID 22, Page 6, Line 687
+#. ID 22, Page 7, Line 596
+#. ID 22, Page 12, Line 626
+msgid ""
+"\\>ºù°áÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>°£Æí ºùÇÏ±â¸¦ »ç¿ëÇÒ ¼ö ¾ø°Ô µÇ¹ö·È´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 14, Page 14, Line 310
+#. ID 15, Page 6, Line 513
+#. ID 16, Page 6, Line 588
+#. ID 16, Page 7, Line 541
+#. ID 16, Page 12, Line 548
+#. ID 17, Page 6, Line 691
+#. ID 17, Page 7, Line 600
+#. ID 17, Page 12, Line 629
+#. ID 22, Page 6, Line 691
+#. ID 22, Page 7, Line 600
+#. ID 22, Page 12, Line 630
+msgid "\\>ºù°áÀÌ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 15, Page 6, Line 525
+#. ID 16, Page 6, Line 600
+#. ID 16, Page 7, Line 553
+#. ID 16, Page 12, Line 560
+#. ID 17, Page 6, Line 703
+#. ID 17, Page 7, Line 612
+#. ID 17, Page 12, Line 641
+#. ID 22, Page 6, Line 703
+#. ID 22, Page 7, Line 612
+#. ID 22, Page 12, Line 642
+msgid "\\>¸ðµç ·ê·¿ÀÌ ¸ð¿´´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 15, Page 6, Line 526
+#. ID 16, Page 6, Line 601
+#. ID 16, Page 7, Line 554
+#. ID 16, Page 12, Line 561
+#. ID 17, Page 6, Line 704
+#. ID 17, Page 7, Line 613
+#. ID 17, Page 12, Line 642
+#. ID 22, Page 6, Line 704
+#. ID 22, Page 7, Line 613
+#. ID 22, Page 12, Line 643
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¸ðµç ±â¼úÀ» »©¾Ñ¾Ò´Ù!\\."
+msgstr ""
+
+#. ID 15, Page 6, Line 529
+#. ID 16, Page 6, Line 604
+#. ID 16, Page 7, Line 557
+#. ID 16, Page 12, Line 564
+#. ID 17, Page 6, Line 707
+#. ID 17, Page 7, Line 616
+#. ID 17, Page 12, Line 645
+#. ID 22, Page 6, Line 707
+#. ID 22, Page 7, Line 616
+#. ID 22, Page 12, Line 646
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÀÌÁ¦ ³ª´Â ÃÖ°­ÀÌ´Ù!"
+msgstr ""
+
+#. ID 15, Page 6, Line 532
+#. ID 16, Page 6, Line 607
+#. ID 16, Page 7, Line 560
+#. ID 16, Page 12, Line 567
+#. ID 17, Page 6, Line 710
+#. ID 17, Page 7, Line 619
+#. ID 17, Page 12, Line 648
+#. ID 22, Page 6, Line 710
+#. ID 22, Page 7, Line 619
+#. ID 22, Page 12, Line 649
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¿î¸íÀ» ¹Þ¾ÆµéÀÌ°Å¶ó!"
+msgstr ""
+
+#. ID 15, Page 6, Line 536
+#. ID 16, Page 6, Line 611
+#. ID 16, Page 7, Line 564
+#. ID 16, Page 12, Line 571
+#. ID 17, Page 6, Line 714
+#. ID 17, Page 7, Line 623
+#. ID 17, Page 12, Line 652
+#. ID 22, Page 6, Line 714
+#. ID 22, Page 7, Line 623
+#. ID 22, Page 12, Line 653
+msgid ""
+"\\>Å«ÀÏ ³µ´Ù, Å«ÀÏÀÌ¶ó°í!\\<\\|\n"
+"\n"
+"\\>ÀÌÁ¦ »ç½Ç»ó Á×À½ÀÇ ¼±°í³ª ´Ù¸§ ¾ø¾î!\\<\\|"
+msgstr ""
+
+#. ID 15, Page 8, Line 3
+#. ID 16, Page 9, Line 6
+#. ID 17, Page 9, Line 6
+#. ID 22, Page 9, Line 6
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"Åª... ²Ï ÇÏÀÝ¾Æ!"
+msgstr ""
+
+#. ID 15, Page 8, Line 6
+#. ID 16, Page 9, Line 9
+#. ID 17, Page 9, Line 9
+#. ID 22, Page 9, Line 9
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·¸´Ù¸é, ³ª´Â ´õ¿í ´õ °ø°ÝÀ» ÇÏ´Â ¼ö ¹Û¿¡!"
+msgstr ""
+
+#. ID 15, Page 9, Line 3
+#. ID 16, Page 10, Line 5
+#. ID 17, Page 10, Line 5
+#. ID 22, Page 10, Line 5
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÇÏÇÏÇÖ!"
+msgstr ""
+
+#. ID 15, Page 9, Line 6
+#. ID 16, Page 10, Line 8
+#. ID 17, Page 10, Line 8
+#. ID 22, Page 10, Line 8
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"³ª´Â ¾ÆÁ÷ Àü·ÂÀ» ´ÙÇÏÁö ¾Ê¾Ò´Ù!"
+msgstr ""
+
+#. ID 15, Page 9, Line 9
+#. ID 16, Page 10, Line 11
+#. ID 17, Page 10, Line 11
+#. ID 22, Page 10, Line 11
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·¯´Ï Áö±ÝºÎÅÍ ´õ °­ÇÑ °ø°ÝÀ» °³½ÃÇÑ´Ù!"
+msgstr ""
+
+#. ID 15, Page 10, Line 3
+#. ID 16, Page 11, Line 5
+#. ID 17, Page 11, Line 5
+#. ID 22, Page 11, Line 5
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¹¹, ¹½ÀÌ?! °­ÇÏÀÝ¾Æ...!"
+msgstr ""
+
+#. ID 15, Page 10, Line 6
+#. ID 16, Page 11, Line 8
+#. ID 17, Page 11, Line 8
+#. ID 22, Page 11, Line 8
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·¸´Ù¸é ´õ¿í ´õ °­ÇÑ °ø°ÝÀ» \n"
+"°¡ÇÏ´Â ¼ö ¹Û¿¡ ¾ø±º!!"
+msgstr ""
+
+#. ID 15, Page 11, Line 17
+#. ID 16, Page 12, Line 21
+#. ID 17, Page 12, Line 30
+#. ID 22, Page 12, Line 30
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"²ô¾Æ¾Æ¾Æ¾Æ¾Æ¾Æ¾Æ!!!\\^"
+msgstr ""
+
+#. ID 15, Page 11, Line 23
+#. ID 16, Page 12, Line 27
+#. ID 17, Page 12, Line 36
+#. ID 22, Page 12, Line 36
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"...¶ó°í ¸»ÇÒ ÁÙ ¾Ë¾Ò´õ³Ä!!!!"
+msgstr ""
+
+#. ID 15, Page 11, Line 30
+#. ID 16, Page 12, Line 34
+#. ID 17, Page 12, Line 43
+#. ID 22, Page 12, Line 43
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¹è¼öÁøÀ¸·Î½á ÃÖÈÄÀÇ ¼ö´ÜÀÌ´Ù...!"
+msgstr ""
+
+#. ID 15, Page 11, Line 36
+#. ID 16, Page 12, Line 40
+#. ID 17, Page 12, Line 49
+#. ID 22, Page 12, Line 49
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"°¢¿ÀÇØ!"
+msgstr ""
+
+#. ID 15, Page 12, Line 31
+#. ID 16, Page 13, Line 32
+#. ID 17, Page 13, Line 36
+#. ID 22, Page 13, Line 36
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"±×·±°¡..."
+msgstr ""
+
+#. ID 15, Page 12, Line 34
+#. ID 16, Page 13, Line 35
+#. ID 17, Page 13, Line 39
+#. ID 22, Page 13, Line 39
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"³ªÀÇ È°¾àÀº, Á¤¸»·Î ¿©±â¼­ ³¡³­ °ÍÀÌ±¸³ª..."
+msgstr ""
+
+#. ID 16, Page 6, Line 233
+#. ID 17, Page 6, Line 306
+#. ID 22, Page 6, Line 306
+msgid ""
+"\\>AP°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>´çÃ·ÀÌ °É·È±â ¶§¹®¿¡ ÇÑ ¹ø ´õ!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 6, Line 241
+#. ID 16, Page 6, Line 248
+#. ID 17, Page 6, Line 316
+#. ID 17, Page 6, Line 325
+#. ID 22, Page 6, Line 316
+#. ID 22, Page 6, Line 325
+msgid "\\>AP°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 6, Line 369
+#. ID 16, Page 7, Line 322
+#. ID 17, Page 6, Line 472
+#. ID 17, Page 7, Line 381
+#. ID 22, Page 6, Line 472
+#. ID 22, Page 7, Line 381
+msgid ""
+"\\>À§Åä·ç´Â ÅÂ¾çÀÇ °¡È£¸¦ ¾ò¾ú´Ù!\\<\\.\\.\\.\n"
+"\\>À§Åä·çÀÇ Ã¼·ÂÀÌ 2000¸¸Å­ È¸º¹µÇ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 16, Page 7, Line 203
+#. ID 17, Page 7, Line 262
+#. ID 22, Page 7, Line 262
+msgid "\\>AP°¡ ¸ô¼öµÇ¾ú´Ù!\\<\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 7
+#. ID 17, Page 13, Line 11
+#. ID 22, Page 13, Line 11
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"...?!\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 15
+#. ID 17, Page 13, Line 19
+#. ID 22, Page 13, Line 19
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"¹½...?!\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 13, Line 23
+#. ID 17, Page 13, Line 27
+#. ID 22, Page 13, Line 27
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"...\\.\\.\\.\\."
+msgstr ""
+
+#. ID 16, Page 14, Line 2
+#. ID 17, Page 14, Line 3
+#. ID 22, Page 14, Line 8
+msgid ""
+"\\>Â¿¾îÁÖ°Ô ±²ÀåÇÑ °ø°ÝÀÌ ¿¹»óµÈ´Ù...\\<\\|\\.\\.\n"
+"\n"
+"\\>¾î¸Ó¹«½ÃÇÏ°Ô °­·ÂÇÑ °ø°Ý¿¡ ´ëºñÇÏ¶ó!\\<\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 6, Line 339
+#. ID 22, Page 6, Line 339
+msgid ""
+"\\>À¯°¨! ²Î¿¡ °É·È´Ù!\\<\\.\\.\\.\n"
+"\n"
+"\\>¼îÅ©·Î ÀÎÇØ À§Åä·ç´Â 1000ÀÇ ÇÇÇØ¸¦ ÀÔ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 17, Page 6, Line 346
+#. ID 22, Page 6, Line 346
+msgid ""
+"\\>À¯°¨! ²Î¿¡ °É·È´Ù!\\<\\.\\.\\.\n"
+"\n"
+"\\>¼îÅ©·Î ÀÎÇØ À§Åä·ç´Â 500ÀÇ ÇÇÇØ¸¦ ÀÔ¾ú´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 18, Page 1, Line 3
+#. ID 20, Page 1, Line 3
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"I shall begin!!!"
+msgstr ""
+
+#. ID 18, Page 1, Line 18
+#. ID 20, Page 1, Line 18
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"True Kaen Boy, show me what you got!"
+msgstr ""
+
+#. ID 18, Page 4, Line 13
+#. ID 18, Page 5, Line 13
+msgid ""
+"- Lord of Mask -\n"
+"\n"
+"My hands regenerate if my wings\n"
+"are still here...!"
+msgstr ""
+
+#. ID 18, Page 8, Line 5
+#. ID 19, Page 7, Line 5
+#. ID 20, Page 9, Line 5
+#. ID 21, Page 3, Line 5
+msgid "\\>Dark Sand Storm is hitting on here!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 18, Page 8, Line 20
+#. ID 19, Page 7, Line 20
+#. ID 20, Page 9, Line 20
+#. ID 21, Page 3, Line 20
+msgid "\\>Dark Sand Storm is getting weakening!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 18, Page 8, Line 27
+#. ID 19, Page 7, Line 27
+#. ID 20, Page 9, Line 27
+#. ID 21, Page 3, Line 27
+msgid "\\>Dark Sand Storm is now gone...\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 18, Page 8, Line 52
+#. ID 18, Page 8, Line 60
+#. ID 19, Page 7, Line 52
+#. ID 19, Page 7, Line 60
+#. ID 20, Page 9, Line 52
+#. ID 20, Page 9, Line 60
+#. ID 21, Page 3, Line 52
+#. ID 21, Page 3, Line 60
+msgid "\\>Dark Sand Storm was suddenly disappeared...\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 1, Line 1
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"We are not done yet!"
+msgstr ""
+
+#. ID 19, Page 1, Line 4
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"As of now, I shall show my TRUE power!!"
+msgstr ""
+
+#. ID 19, Page 1, Line 19
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"How about it? Do you really think\n"
+"you can defeat me...?"
+msgstr ""
+
+#. ID 19, Page 2, Line 16
+msgid ""
+"\\>He is gathering power at his Wand-Dajo...\\<\\|\n"
+"\n"
+"\\>Prepare for unseen attack!\\<\\|"
+msgstr ""
+
+#. ID 19, Page 3, Line 2
+msgid ""
+"\n"
+"\\>Its attack was weakened due to Black Sand Storm!\\<\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 10, Line 6
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"\\S[5]You are doing quite good, master...!\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 19, Page 10, Line 18
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"\\S[3]Uwaaaaaaaaaaaa!\\.\\.\\^"
+msgstr ""
+
+#. ID 20, Page 4, Line 13
+#. ID 20, Page 5, Line 13
+msgid ""
+"\\>- Lord of Mask -\n"
+"\n"
+"My hands regenerate if my wings\n"
+"are still here...!"
+msgstr ""
+
+#. ID 21, Page 1, Line 4
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Kaen Boy! This will be our\n"
+"TRUE final fight!"
+msgstr ""
+
+#. ID 21, Page 1, Line 8
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"But... I won't be defeated like before today!"
+msgstr ""
+
+#. ID 21, Page 1, Line 11
+msgid ""
+"\\>- Yongou -\n"
+"\n"
+"Oh! I don't know what are you saying but\n"
+"fight me!"
+msgstr ""
+
+#. ID 21, Page 1, Line 100
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Barrier!!!"
+msgstr ""
+
+#. ID 21, Page 1, Line 107
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"YES! Now you can't hurt me anymore!"
+msgstr ""
+
+#. ID 21, Page 1, Line 110
+msgid ""
+"\\>- Yongou -\n"
+"\n"
+"BARRIEEEEEEEER?!?!?!"
+msgstr ""
+
+#. ID 21, Page 1, Line 113
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"En garde!"
+msgstr ""
+
+#. ID 21, Page 2, Line 8
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Wha...! My barrier...!!"
+msgstr ""
+
+#. ID 21, Page 2, Line 11
+msgid ""
+"\\>- Yongou -\n"
+"\n"
+"This attack can slice your barrier\n"
+"like a paper~~~ ROFL"
+msgstr ""
+
+#. ID 21, Page 2, Line 15
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"(Yongou really pisses me off...)"
+msgstr ""
+
+#. ID 21, Page 2, Line 106
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Then I can't help it.\n"
+"I won't pull any punches!"
+msgstr ""
+
+#. ID 21, Page 4, Line 2
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 20
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 38
+#. Contains choice at line 2 (3 options)
+#. ID 21, Page 4, Line 56
+#. Contains choice at line 2 (3 options)
+msgid "Which battle music do you want to choose?"
+msgstr ""
+
+#. ID 21, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Barrier phase\n"
+"Normal battle Phase\n"
+"Flame_Sun.mid"
+msgstr ""
+
+#. ID 21, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Serious battle phase\n"
+"Normal battle phase\n"
+"Flame_Sun.mid"
+msgstr ""
+
+#. ID 21, Page 4, Line 39
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Serious battle phase\n"
+"Barrier phase\n"
+"Flame_Sun.mid"
+msgstr ""
+
+#. ID 21, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Serious battle phase\n"
+"Barrier phase\n"
+"Normal battle phase"
+msgstr ""
+
+#. ID 21, Page 6, Line 6
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"This moment has come faster than I expected,\n"
+"but take this!"
+msgstr ""
+
+#. ID 21, Page 6, Line 10
+msgid "\\>Witoru's Confiscate Roulette!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 307
+msgid ""
+"\\>Your AP were confiscated!\\<\\.\\.\\.\n"
+"\\>Witoru won jackpot! One more chance!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 317
+#. ID 21, Page 6, Line 326
+#. ID 21, Page 7, Line 262
+msgid "\\>Your AP were confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 340
+msgid ""
+"\\>Too bad! Witoru won \"Epic Fail\"!\\<\\.\\.\\.\n"
+"\n"
+"\\>Witoru took 1000 damage due to mental shock!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 347
+msgid ""
+"\\>Too bad! Witoru won \"Epic Fail\"!\\<\\.\\.\\.\n"
+"\n"
+"\\>Witoru took 500 damage due to mental shock!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 364
+#. ID 21, Page 7, Line 272
+#. ID 21, Page 12, Line 314
+msgid ""
+"\\>Jet was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Kaen Spirit!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 370
+#. ID 21, Page 6, Line 388
+#. ID 21, Page 6, Line 406
+#. ID 21, Page 6, Line 424
+#. ID 21, Page 6, Line 442
+#. ID 21, Page 6, Line 460
+#. ID 21, Page 6, Line 488
+#. ID 21, Page 6, Line 506
+#. ID 21, Page 6, Line 536
+#. ID 21, Page 6, Line 566
+#. ID 21, Page 6, Line 596
+#. ID 21, Page 6, Line 614
+#. ID 21, Page 6, Line 639
+#. ID 21, Page 6, Line 664
+#. ID 21, Page 6, Line 688
+#. ID 21, Page 6, Line 712
+#. ID 21, Page 7, Line 278
+#. ID 21, Page 7, Line 296
+#. ID 21, Page 7, Line 314
+#. ID 21, Page 7, Line 332
+#. ID 21, Page 7, Line 350
+#. ID 21, Page 7, Line 368
+#. ID 21, Page 7, Line 396
+#. ID 21, Page 7, Line 414
+#. ID 21, Page 7, Line 444
+#. ID 21, Page 7, Line 474
+#. ID 21, Page 7, Line 504
+#. ID 21, Page 7, Line 522
+#. ID 21, Page 7, Line 547
+#. ID 21, Page 7, Line 572
+#. ID 21, Page 7, Line 596
+#. ID 21, Page 7, Line 620
+#. ID 21, Page 12, Line 320
+#. ID 21, Page 12, Line 338
+#. ID 21, Page 12, Line 356
+#. ID 21, Page 12, Line 374
+#. ID 21, Page 12, Line 392
+#. ID 21, Page 12, Line 410
+#. ID 21, Page 12, Line 428
+#. ID 21, Page 12, Line 446
+#. ID 21, Page 12, Line 476
+#. ID 21, Page 12, Line 506
+#. ID 21, Page 12, Line 536
+#. ID 21, Page 12, Line 554
+#. ID 21, Page 12, Line 579
+#. ID 21, Page 12, Line 604
+#. ID 21, Page 12, Line 628
+#. ID 21, Page 12, Line 652
+msgid "\\>It was already confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 382
+#. ID 21, Page 7, Line 290
+#. ID 21, Page 12, Line 332
+msgid ""
+"\\>Sword was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Kaen Spirit!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 400
+#. ID 21, Page 7, Line 308
+#. ID 21, Page 12, Line 350
+msgid ""
+"\\>Drum was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Roar of Sky!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 418
+#. ID 21, Page 7, Line 326
+#. ID 21, Page 12, Line 368
+msgid ""
+"\\>1-Bit was confiscated\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Insightful Eyesight!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 436
+#. ID 21, Page 7, Line 344
+#. ID 21, Page 12, Line 386
+msgid ""
+"\\>Digital was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>Slash-o'-Flash!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 454
+#. ID 21, Page 7, Line 362
+#. ID 21, Page 12, Line 404
+msgid ""
+"\\>Vision was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>Phantom Slash!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 472
+#. ID 21, Page 7, Line 380
+#. ID 21, Page 12, Line 422
+msgid ""
+"\\>Moonlight was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>Grace of The Sun!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 478
+#. ID 21, Page 7, Line 386
+msgid ""
+"\\>Witoru gained Grace of The Sun!\\<\\.\\.\\.\n"
+"\\>Witoru replenished 2000 HP!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 500
+#. ID 21, Page 7, Line 408
+#. ID 21, Page 12, Line 440
+msgid ""
+"\\>Tatami shield was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>Tatami Flip!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 520
+#. ID 21, Page 7, Line 428
+#. ID 21, Page 12, Line 460
+msgid ""
+"\\>Octopus was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>S.O.Speed!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 525
+#. ID 21, Page 6, Line 530
+#. ID 21, Page 7, Line 433
+#. ID 21, Page 7, Line 438
+#. ID 21, Page 12, Line 465
+#. ID 21, Page 12, Line 470
+msgid "\\>Octopus was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 550
+#. ID 21, Page 7, Line 458
+#. ID 21, Page 12, Line 490
+msgid ""
+"\\>Spear was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>S.O.Speed!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 555
+#. ID 21, Page 6, Line 560
+#. ID 21, Page 7, Line 463
+#. ID 21, Page 7, Line 468
+#. ID 21, Page 12, Line 495
+#. ID 21, Page 12, Line 500
+msgid "\\>Spear was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 580
+#. ID 21, Page 7, Line 488
+#. ID 21, Page 12, Line 520
+msgid ""
+"\\>Squid was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use\\<\n"
+"\\>S.O.Speed!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 585
+#. ID 21, Page 6, Line 590
+#. ID 21, Page 7, Line 493
+#. ID 21, Page 7, Line 498
+#. ID 21, Page 12, Line 525
+#. ID 21, Page 12, Line 530
+msgid "\\>Squid was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 608
+#. ID 21, Page 7, Line 516
+#. ID 21, Page 12, Line 548
+msgid ""
+"\\>Natural Water was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Natural Water Gun!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 628
+#. ID 21, Page 7, Line 536
+#. ID 21, Page 12, Line 568
+msgid ""
+"\\>Smoke was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Dark Sand Storm!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 633
+#. ID 21, Page 7, Line 541
+#. ID 21, Page 12, Line 573
+msgid "\\>Smoke was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 653
+#. ID 21, Page 7, Line 561
+#. ID 21, Page 12, Line 593
+msgid ""
+"\\>TV-VCR was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Dark Sand Storm!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 658
+#. ID 21, Page 7, Line 566
+#. ID 21, Page 12, Line 598
+msgid "\\>TV-VCR was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 677
+#. ID 21, Page 7, Line 585
+#. ID 21, Page 12, Line 617
+msgid ""
+"\\>Petrification was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Instant Ice Age!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 682
+#. ID 21, Page 7, Line 590
+#. ID 21, Page 12, Line 622
+msgid "\\>Petrification was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 701
+#. ID 21, Page 7, Line 609
+#. ID 21, Page 12, Line 641
+msgid ""
+"\\>Freezing was confiscated!\\<\\.\\.\\.\n"
+"\\>Now you are not able to use \\<\n"
+"\\>Instant Ice Age!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 706
+#. ID 21, Page 7, Line 614
+#. ID 21, Page 12, Line 646
+msgid "\\>Freezing was confiscated!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 718
+#. ID 21, Page 7, Line 626
+#. ID 21, Page 12, Line 658
+msgid "\\>All roulettes were gathered!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 21, Page 6, Line 719
+#. ID 21, Page 7, Line 627
+#. ID 21, Page 12, Line 659
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"I took all of your Arts!\\."
+msgstr ""
+
+#. ID 21, Page 6, Line 722
+#. ID 21, Page 7, Line 630
+#. ID 21, Page 12, Line 662
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Now I'm the strongest being in the world!"
+msgstr ""
+
+#. ID 21, Page 6, Line 725
+#. ID 21, Page 7, Line 633
+#. ID 21, Page 12, Line 665
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"ACCEPT THE FATE!"
+msgstr ""
+
+#. ID 21, Page 6, Line 729
+#. ID 21, Page 7, Line 637
+#. ID 21, Page 12, Line 669
+msgid ""
+"\\>Oh no, YOU WERE NOW SCREWED!\\<\\|\n"
+"\n"
+"\\>This is literally \"Sentenced to Death\"!!\\<\\|"
+msgstr ""
+
+#. ID 21, Page 9, Line 6
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Urk... You're struggling well!"
+msgstr ""
+
+#. ID 21, Page 9, Line 9
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Then, I shall deploy stronger attacks!"
+msgstr ""
+
+#. ID 21, Page 10, Line 5
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Hahaha!"
+msgstr ""
+
+#. ID 21, Page 10, Line 8
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"I haven't done everything in my power!"
+msgstr ""
+
+#. ID 21, Page 10, Line 11
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"I shall deploy EVEN stronger attacks!"
+msgstr ""
+
+#. ID 21, Page 11, Line 5
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Wh, WHAT?! You are strong...!"
+msgstr ""
+
+#. ID 21, Page 11, Line 8
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Then, I can't help but deploying\n"
+"EVEN MORE stronger attacks!"
+msgstr ""
+
+#. ID 21, Page 12, Line 30
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Giyaaaaaaaaaaaa!!!\\^"
+msgstr ""
+
+#. ID 21, Page 12, Line 36
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"...Do you though I would say like that, HUH!!!!"
+msgstr ""
+
+#. ID 21, Page 12, Line 39
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"...Since it has come to this,\n"
+"by any means necessary...!"
+msgstr ""
+
+#. ID 21, Page 12, Line 43
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"This is the last straw as \n"
+"putting all upon a battle...!"
+msgstr ""
+
+#. ID 21, Page 12, Line 47
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"Now I have no choice but to\n"
+"\\c[2]roll the roulette\\c[0] over and over again!"
+msgstr ""
+
+#. ID 21, Page 12, Line 51
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"HAVE AT YOU!"
+msgstr ""
+
+#. ID 21, Page 13, Line 11
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"...?!\\.\\."
+msgstr ""
+
+#. ID 21, Page 13, Line 19
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"What...?!\\.\\.\\."
+msgstr ""
+
+#. ID 21, Page 13, Line 27
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"...\\.\\.\\.\\."
+msgstr ""
+
+#. ID 21, Page 13, Line 36
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"I see..."
+msgstr ""
+
+#. ID 21, Page 13, Line 39
+msgid ""
+"\\>- Witoru -\n"
+"\n"
+"My activities, really ends here..."
+msgstr ""
+
+#. ID 21, Page 14, Line 3
+msgid ""
+"\\>Attack that may give you\\<\n"
+"\\>mortal damage is incoming...\\<\\|\\.\\.\n"
+"\n"
+"\\>Prepare for extremely powerful attack!\\<\\|\\.\\.\\^"
+msgstr ""
+
+#. ID 22, Page 3, Line 20
+msgid "\\>°ËÀº ¸ð·¡ ÆøÇ³ÀÌ »ç±×¶óµé°í ÀÖ´Ù!\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 22, Page 3, Line 52
+#. ID 22, Page 3, Line 60
+msgid "\\>°ËÀº ¸ð·¡°¡ °©ÀÚ±â »ç¶óÁ®¹ö·È´Ù...\\<\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 22, Page 4, Line 3
+#. Choice (3 options, embedded in a message)
+msgid ""
+"¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"ÀÏ¹Ý ÀüÅõ ´ç½ÃÀÇ À½¾Ç\n"
+"È­¿°ÀÇ ÅÂ¾ç.mid"
+msgstr ""
+
+#. ID 22, Page 4, Line 21
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Áø½É ¸ðµå ´ç½ÃÀÇ À½¾Ç\n"
+"ÀÏ¹Ý ÀüÅõ ´ç½ÃÀÇ À½¾Ç\n"
+"È­¿°ÀÇ ÅÂ¾ç.mid"
+msgstr ""
+
+#. ID 22, Page 4, Line 57
+#. Choice (3 options, embedded in a message)
+msgid ""
+"Áø½É ¸ðµå ´ç½ÃÀÇ À½¾Ç\n"
+"¹è¸®¾î ´ç½ÃÀÇ À½¾Ç\n"
+"ÀÏ¹Ý ÀüÅõ ´ç½ÃÀÇ À½¾Ç"
+msgstr ""
+
+#. ID 22, Page 12, Line 39
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"...ÀÌÁ¦ ÀÌ·¸°Ô µÇ¾ú´Ù¸é,\n"
+"¼ö´Ü°ú ¹æ¹ýÀ» °¡¸®Áö ¾ÊÀ¸¸é ¾È µÇ°ÚÁö...!"
+msgstr ""
+
+#. ID 22, Page 12, Line 46
+msgid ""
+"\\>- À§Åä·ç -\n"
+"\n"
+"ÀÌÁ¦ \\c[2]·ê·¿¸¸ µ¹¸®´Â °Í\\c[0] ¸»°í´Â ¹æµµ°¡ ¾ø´Ù!"
+msgstr ""
+
+#. ID 22, Page 14, Line 2
+msgid ""
+"\n"
+"\\>°ËÀº ¸ð·¡ ÆøÇ³À¸·Î ÀÎÇØ °ø°ÝÀÌ Àç´ë·Î µÇÁö ¾Ê´Â´Ù!\\<\\|\\.\\.\\^"
+msgstr ""
+

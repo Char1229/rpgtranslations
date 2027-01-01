@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 14, Page 1, Line 6, Pos (83,55)
+#. ID 14, Page 2, Line 5, Pos (83,55)
+msgid ""
+"\\>     크라켄\n"
+"\n"
+"다크 시티가 자랑하는 바다야!"
+msgstr ""
+
+#. ID 21, Page 1, Line 13, Pos (25,51)
+#. Contains choice at line 3 (2 options)
+#. ID 21, Page 2, Line 7, Pos (25,51)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>  선장 크랭크\n"
+"어때? 500불이면 날라다 줄 수 있다만?"
+msgstr ""
+
+#. ID 21, Page 1, Line 26, Pos (25,51)
+#. ID 21, Page 2, Line 19, Pos (25,51)
+msgid ""
+"\\>  선장 크랭크\n"
+"\n"
+"좋았어, 이대로 결정했으면 가즈아!"
+msgstr ""
+
+#. ID 21, Page 1, Line 49, Pos (25,51)
+#. ID 21, Page 2, Line 41, Pos (25,51)
+msgid ""
+"\\>  선장 크랭크\n"
+"\n"
+"돈이 없으면 태워다 줄 수 없다만..."
+msgstr ""
+
+#. ID 21, Page 1, Line 52, Pos (25,51)
+#. ID 21, Page 2, Line 44, Pos (25,51)
+msgid ""
+"\\>  선장 크랭크\n"
+"\n"
+"미안허이! 이것도 장사니까..."
+msgstr ""
+
+#. ID 21, Page 1, Line 59, Pos (25,51)
+#. ID 21, Page 2, Line 51, Pos (25,51)
+msgid ""
+"\\>  선장 크랭크\n"
+"\n"
+"어이, 그런가. 다음에 또 오세!"
+msgstr ""
+

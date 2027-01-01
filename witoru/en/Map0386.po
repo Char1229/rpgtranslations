@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 382, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 382, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]火焔駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Kaen Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 383, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 396, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 409, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 422, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 435, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 448, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 461, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 1, Page 1, Line 474, Pos (14,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 383, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 396, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 409, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 422, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 435, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 448, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 461, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+#. ID 2, Page 1, Line 474, Pos (16,29)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>Yes\n"
+"\\>No"
+
+#. ID 1, Page 1, Line 395, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 395, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]テクノ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Techno Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 408, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 408, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]新TYIシティ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]New O.S.S. Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 421, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 421, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]アサセ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Shoal Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 434, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 434, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]森駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Forest Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 447, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 447, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]商店街駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Chineat Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 460, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 460, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]研究所駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Jingauzungsam Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 473, Pos (14,29)
+#. Contains choice at line 2 (2 options)
+#. ID 2, Page 1, Line 473, Pos (16,29)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]ドリームパーク駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$Your destination : \\C[1]Dream Park Station\\C[0]. Confirm?"
+
+#. ID 1, Page 1, Line 505, Pos (14,29)
+#. ID 2, Page 1, Line 505, Pos (16,29)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 1, Page 1, Line 516, Pos (14,29)
+#. ID 2, Page 1, Line 516, Pos (16,29)
+msgid "所持金が足りません！"
+msgstr "Insufficient money!"
+

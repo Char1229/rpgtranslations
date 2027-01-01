@@ -1,0 +1,680 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 6, Pos (6,43)
+#. ID 5, Page 2, Line 5, Pos (6,43)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ここは、中殿路(チュウテンロ)だ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Here is Zung Din Lou(Chu_Teng_Road) \n"
+"of DarQowloon!"
+
+#. ID 5, Page 1, Line 9, Pos (6,43)
+#. ID 5, Page 2, Line 8, Pos (6,43)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"街の中心地であり、色んな所に繋がってるのさ！"
+msgstr ""
+"\\>     Qraqen\n"
+"Beqause this is the central area of the street,\n"
+"this street worqs as a hub that is connected\n"
+"to many other streets!"
+
+#. ID 5, Page 1, Line 12, Pos (6,43)
+#. ID 5, Page 2, Line 17, Pos (6,43)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"迷う前に、先にある案内所に寄ってみるといいかもな。"
+msgstr ""
+"\\>     Qraqen\n"
+"Before you get lost, stopping by \n"
+"the information desk over there\n"
+"would be a wise move."
+
+#. ID 5, Page 2, Line 11, Pos (6,43)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"って、あーっ！シロイカー！！！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"But, Ah! A white Squid!"
+
+#. ID 5, Page 2, Line 14, Pos (6,43)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"お前らの所と違って、ここはひどく入り組んでる。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Unliqe your place, this street is\n"
+"structurally complicated."
+
+#. ID 62, Page 1, Line 5, Pos (36,40)
+msgid ""
+"\n"
+"\n"
+"案内所へようこそ！"
+msgstr ""
+"\n"
+"\n"
+"Welcome to the information desk!"
+
+#. ID 62, Page 1, Line 8, Pos (36,40)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\n"
+"迷子ですか？"
+msgstr ""
+"\n"
+"Are you lost?"
+
+#. ID 62, Page 1, Line 10, Pos (36,40)
+#. Choice (2 options, embedded in a message)
+#. ID 62, Page 1, Line 28, Pos (36,40)
+#. Choice (2 options, embedded in a message)
+#. ID 74, Page 2, Line 18, Pos (64,36)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+
+#. ID 62, Page 1, Line 14, Pos (36,40)
+msgid ""
+"\n"
+"ここから北(上方向)に進んでいくと\n"
+"地上に出られる階段があります。"
+msgstr ""
+"\n"
+"As you go straight to north(Hoh), You can \n"
+"find a staircase that leads you to the ground."
+
+#. ID 62, Page 1, Line 17, Pos (36,40)
+msgid ""
+"\n"
+"もしくは、西(左方向)に進んでいくと、地上へ出る\n"
+"大きなエレベータがあります。"
+msgstr ""
+"\n"
+"Or, as you head to west(Shang), You can find \n"
+"a giant elevator that leads you to the ground."
+
+#. ID 62, Page 1, Line 20, Pos (36,40)
+msgid ""
+"\n"
+"ちなみに、あなたは迷子ではありません！\n"
+"この街が広すぎるだけです。ご参考までに！"
+msgstr ""
+"\n"
+"For your guidance, you are not lost!\n"
+"This street is just enormous! That's the point!"
+
+#. ID 62, Page 1, Line 26, Pos (36,40)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\n"
+"陀Ｑ龍(ダーＱロン)地下街は初めてですか？"
+msgstr ""
+"\n"
+"Is this your first time to visit here?"
+
+#. ID 62, Page 1, Line 32, Pos (36,40)
+msgid ""
+"\n"
+"陀Ｑ龍(ダーＱロン)地下街は、クロイカ族が築き上げた\n"
+"世界最大規模のでっかい街です"
+msgstr ""
+"Here's a term for directions:\n"
+"East: Dung(Tong)        South: Naam(Nang)\n"
+"West: Sai(Shang)        North: Bak(Hoh)\n"
+"Central: Zung Din(Chu Ten)"
+
+#. ID 62, Page 1, Line 35, Pos (36,40)
+msgid ""
+"\n"
+"この街では、\\C[1]シャッターが完全に閉まっている\\C[0]事が\n"
+"営業中の証です。気軽にノックしてみましょう。"
+msgstr ""
+"\n"
+"DarQowloon underground passage is the largest\n"
+"street in the world. p!nbs Family made the street."
+
+#. ID 62, Page 1, Line 38, Pos (36,40)
+msgid ""
+"\n"
+"まあ、この案内所に来れているので\n"
+"その辺の文化の理解は大丈夫そうですね。"
+msgstr ""
+"\n"
+"In this street, \\C[1]completely closed shutter\\C[0]\n"
+"means \"Open for Business\". Feel free to knock."
+
+#. ID 62, Page 1, Line 41, Pos (36,40)
+msgid ""
+"\n"
+"中殿路を中心に東西南北へと街が伸びているのが特徴で\n"
+"それぞれのエリアによって特色が違います。"
+msgstr ""
+"\n"
+"Well, successfully visiting this desk\n"
+"must mean that you know a culture of this region."
+
+#. ID 62, Page 1, Line 44, Pos (36,40)
+msgid ""
+"\n"
+"…まあ、シャッター越しで会話もなんですから\n"
+"実際に訪れてみるのがおすすめです。"
+msgstr ""
+"\n"
+"Well, you successfully visited this very place. it\n"
+"must mean that you know a culture of this region."
+
+#. ID 62, Page 1, Line 47, Pos (36,40)
+msgid ""
+"\n"
+"さらに、地上には陀Ｑ市街(ダーＱシティ)があります。\n"
+"でっかい港とでっかい門があるのが特徴です。"
+msgstr ""
+"\n"
+"Around Zung Din Lou, streets stretch in all \n"
+"directions. All four streets \n"
+"have distinctive feature."
+
+#. ID 62, Page 1, Line 50, Pos (36,40)
+msgid ""
+"\n"
+"迷子になったからって死ぬわけじゃありませんし、\n"
+"どうせならラフな感情でぶらぶらしてみては？"
+msgstr ""
+"\n"
+"You can do conversation with shopkeepers over\n"
+"the shutter, so we recommend you try it out."
+
+#. ID 62, Page 1, Line 56, Pos (36,40)
+msgid ""
+"\n"
+"\n"
+"なら安心、大丈夫でしょう。"
+msgstr ""
+"\n"
+"Also, on ground, there's Taku Cheng(DarQ City).\n"
+"It has a giant harbor and lots of doors."
+
+#. ID 62, Page 1, Line 59, Pos (36,40)
+msgid ""
+"\n"
+"\n"
+"陀Ｑ龍地下街はあなたたちを歓迎します！"
+msgstr ""
+"\n"
+"You don't die even if you get lost.\n"
+"Why don't you idle away with frustration?"
+
+#. ID 71, Page 1, Line 6, Pos (72,128)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こらこらー、ここから先は通行止めだよ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"There are so many Squids on there.\n"
+"We almost reached its maximum qapacity."
+
+#. ID 71, Page 1, Line 9, Pos (72,128)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"娯楽を求めて南津路(ナンシンロ)に集まるもんだから"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Everyone gathered at Naam Zeon Lou(Nang Shin Road)\n"
+"to seeq their own amusement."
+
+#. ID 71, Page 1, Line 12, Pos (72,128)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"街中にイカが多すぎて定員オーバー寸前なんだ。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Sorry! Qome back some other day!"
+
+#. ID 71, Page 1, Line 15, Pos (72,128)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"すまない！またこんど、日を改めて来てくれ！"
+msgstr ""
+
+#. ID 72, Page 1, Line 6, Pos (142,58)
+msgid ""
+"\\>　 　 凬人\n"
+"\n"
+"よう少年！元気かい？"
+msgstr ""
+"\\>    \\_Mr. Air\n"
+"\n"
+"Oh, Yongou. Are you doing well?"
+
+#. ID 72, Page 1, Line 9, Pos (142,58)
+msgid ""
+"\\>　 　 凬人\n"
+"\n"
+"ボクらは凬人(フェンジン)。しがないエンジニアさ。"
+msgstr ""
+"\\>    \\_Mr. Air\n"
+"\n"
+"I'm Mr. Air. A trivial jet mania."
+
+#. ID 72, Page 1, Line 12, Pos (142,58)
+msgid ""
+"\\>　 　 凬人\n"
+"\n"
+"今はみんな、東城路(トンジョウロ)で仕事中なのさ！"
+msgstr ""
+"\\>    \\_Mr. Air\n"
+"\n"
+"Everyone is working at \n"
+"Dung Sing Lou(Tong Joh Road)!"
+
+#. ID 72, Page 1, Line 15, Pos (142,58)
+msgid ""
+"\\>　 　 凬人\n"
+"\n"
+"あと数ヶ月もしたら、最高傑作の船が完成する！"
+msgstr ""
+"\\>    \\_Mr. Air\n"
+"\n"
+"In a few months, the best plane\n"
+"will be constructed!"
+
+#. ID 72, Page 1, Line 18, Pos (142,58)
+msgid ""
+"\\>　 　 凬人\n"
+"\n"
+"楽しみに待っててくれよ～！"
+msgstr ""
+"\\>    \\_Mr. Air\n"
+"\n"
+"Look forward to it!"
+
+#. ID 72, Page 2, Line 6, Pos (142,58)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こらこらー、ここから先は立入禁止だよ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"So I qan't let you pass... Sorry!"
+
+#. ID 72, Page 2, Line 9, Pos (142,58)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"東城路(トンジョウロ)はオレたちの最後の城…砦だ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Dung Sing Lou(Tong Joh Road) is our final\n"
+"qastle... I mean, bastion!"
+
+#. ID 72, Page 2, Line 12, Pos (142,58)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"だから入れてやることはできないんだ…すまない！"
+msgstr ""
+
+#. ID 74, Page 1, Line 6, Pos (64,36)
+#. ID 74, Page 2, Line 6, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"よう少年！元気かい？"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Oh, Yongou. Are you doing well?"
+
+#. ID 74, Page 1, Line 9, Pos (64,36)
+#. ID 74, Page 2, Line 9, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"ボクは趣味で改造をやってる凬人(フェンジン)さ。"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"I am Mr. Hack who is working on\n"
+"machine modification as a hobby."
+
+#. ID 74, Page 1, Line 12, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"ほう…君は上質なジェットを持っているようだね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Oh... I think you have a modified jet!"
+
+#. ID 74, Page 1, Line 15, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"興味がもしあったら、\n"
+"ボクの考えた\\C[4]『最強のジェット』\\C[0]に改造してあげるよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"If you are interested, I'll modify it into\n"
+"\\C[4]the powerful jet in the world\\C[0] I just come up with!"
+
+#. ID 74, Page 1, Line 18, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"もちろん、非認可で危険な改造だけどね。\n"
+"ここなら大抵は何をやっても許されるから大丈夫さ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"Indeed, because it's unauthorized, a risk\n"
+"must follow. BUT, I feel forgiven no matter \n"
+"what I do on here, so I don't care!"
+
+#. ID 74, Page 1, Line 21, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\\C[5]『充電速度上昇』\\.『バッテリーの容量改善』\\.\n"
+"『ＭＡＸパワーの爆速ブースター』\\.『完全防水機能』\\.\n"
+"\\C[0]どうだいどうだい？興味出てきたでしょ？"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\\C[5]Increased boost charge rate, \\.increased capacity,\\.\n"
+"tremendous power of MAXIMUM boost and even \n"
+"\\.it's waterproof.\\. \\C[0]So, NOW are you interested?"
+
+#. ID 74, Page 1, Line 25, Pos (64,36)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　 改造屋凬人\\$\n"
+"今ならたったの\\C[5]10000焔\\C[0]！完全返金対応だよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"Right now, just for \\C[5]10K KaYens\\C[0]!"
+
+#. ID 74, Page 1, Line 27, Pos (64,36)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"改造してもらう\n"
+"改造しない"
+msgstr ""
+"It's a deal.\n"
+"I refuse."
+
+#. ID 74, Page 1, Line 30, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"オーケー！…あ、最後に確認しておくね。"
+msgstr ""
+"\\>    Mr. Hack\n"
+"It means you agreed with \\C[4]losing money-back \n"
+"guarantee at where you requested to modify\n"
+"your original jet\\C[0]."
+
+#. ID 74, Page 1, Line 33, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"君は既にジェットの改造を施してるみたいだし\n"
+"十分リスクは分かってると思うけど、この改造によって\n"
+"\\C[4]元の改造屋の保証は受けられなくなる\\C[0]よ。"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Okay! Oh, to make sure to get your\n"
+"agreement..."
+
+#. ID 74, Page 1, Line 37, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"ウチみたいに、完全返品対応の所だとしても\n"
+"１円も返してもらえなくなっちゃうんだ。"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"You've already had a modified jet and you also\n"
+"know a risk of this."
+
+#. ID 74, Page 1, Line 40, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"まあ、先にウチで返金してもらえば、\n"
+"完全に元通りに戻せるから、ちょっとグレーだけど\n"
+"また元の改造屋の保証を受けることは出来るよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Even if we also do 100% money-back guarantee\n"
+"policy, you WILL NOT GET ANY REFUND FROM THERE."
+
+#. ID 74, Page 1, Line 44, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"つまり、ジェットの改造やめたいな～って思ったら\n"
+"ウチに先に来てから、元の改造屋に行けば\n"
+"改造費用は全部帰ってくるってわけ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"To get refund, try to ask refund from there first.\n"
+"Your modified jet will be reverted to its original\n"
+"state. Now you can regain the guarantee!"
+
+#. ID 74, Page 1, Line 48, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"もし、不具合があるようなら、すぐに元に戻してね。\n"
+"ボクからの約束だよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"In layman's terms, if you changed your mind, visit\n"
+"here first with possessing unauthorized modified\n"
+"jet in order to revert to \"Modified Jet\" state."
+
+#. ID 74, Page 1, Line 51, Pos (64,36)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　 改造屋凬人\n"
+"じゃあ、本当に始めるね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"Well, that was quite mouthful. Shall we begin!"
+
+#. ID 74, Page 1, Line 53, Pos (64,36)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"お願いします\n"
+"やっぱやめます"
+msgstr ""
+"Okay\n"
+"Please stop that"
+
+#. ID 74, Page 1, Line 59, Pos (64,36)
+#. ID 74, Page 2, Line 63, Pos (64,36)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 74, Page 1, Line 62, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"サンキュー！じゃあ、しばらく待っててくれよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"After that, while holding your \"Modified Jet\", \n"
+"visit to a store where you asked for jet\n"
+"modification, then revert to its original state."
+
+#. ID 74, Page 1, Line 103, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"無事に終わったよ！名付けて\\C[5]『Ｆジェット』\\C[0]さ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"This is the way to return all of your money\n"
+"that was invested into jet modification!"
+
+#. ID 74, Page 1, Line 106, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"ボクはここにいるから、何かあったらまた来てね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"If something goes wrong with unauthorized\n"
+"modified jet, I'll revert them to \"Modified Jet\".\n"
+"That's my promise!"
+
+#. ID 74, Page 1, Line 116, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"うん、気持ちはありがたい！\n"
+"でもお金が足りないみたいだね…"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Thank you! Wait patiently!"
+
+#. ID 74, Page 1, Line 119, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"特注の部品とかもたくさん使うから、\n"
+"お金がないと十分な改造ができないんだ。\n"
+"値段設定高くてごめんね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"It's done! This jet is so called \n"
+"\\C[5]F Jet\\C[0]!"
+
+#. ID 74, Page 1, Line 133, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"そうかー…\n"
+"あ、いいよいいよ！あくまで趣味だから！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Since I'm always here, if something happens,\n"
+"please come back again!"
+
+#. ID 74, Page 1, Line 136, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"気が向いたらまた来てね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"I appreciate your offer, \n"
+"but you are short of money..."
+
+#. ID 74, Page 2, Line 12, Pos (64,36)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　 改造屋凬人\n"
+"何かあったのかい？"
+msgstr ""
+"\\>    Mr. Hack\n"
+"What gives?"
+
+#. ID 74, Page 2, Line 14, Pos (64,36)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"ジェットを戻してほしい\n"
+"なんでもない"
+msgstr ""
+"Revert F-Jet\n"
+"I'm just passing by"
+
+#. ID 74, Page 2, Line 16, Pos (64,36)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　 改造屋凬人\n"
+"何かあったみたいだね。じゃあ、もとに戻すよ？"
+msgstr ""
+"\\>    Mr. Hack\n"
+"It seems something happened. Can I revert it?"
+
+#. ID 74, Page 2, Line 20, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"オーケー！じゃあ、しばらく待っててくれよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Okay! Wait patiently!"
+
+#. ID 74, Page 2, Line 66, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"見分けがつかないほど完璧に元通りになったよ！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"I reverted it perfectly beyond recognition!"
+
+#. ID 74, Page 2, Line 69, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"そんじゃ、気をつけてね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Then, see ya! Be careful!"
+
+#. ID 74, Page 2, Line 74, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"気が変わったのかい？気をつけてね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Oh, you changed your mind, right?\n"
+"Then, see ya! Be careful!"
+
+#. ID 74, Page 2, Line 81, Pos (64,36)
+msgid ""
+"\\>　 改造屋凬人\n"
+"\n"
+"そうかい、気をつけてね！"
+msgstr ""
+"\\>    Mr. Hack\n"
+"\n"
+"Is that so?\n"
+"Then, see ya! Be careful!"
+

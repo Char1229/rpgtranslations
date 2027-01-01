@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 11, Page 1, Line 4, Pos (7,7)
+#. ID 15, Page 1, Line 4, Pos (10,7)
+msgid ""
+"\\>デジタル君\n"
+"\\S[2]これは数値加算装置だよ。\\!\n"
+"真ん中にある部分を調べると、\\.オンとオフ\n"
+"の切り替えができるよ。"
+msgstr ""
+"\\>   Digitalian\n"
+"\\S[2]But, \\.who knows what will happen\n"
+"to you in your life?\\! \\S[3]MAYBE \n"
+"there's something special, hmm?"
+
+#. ID 11, Page 1, Line 9, Pos (7,7)
+#. ID 15, Page 1, Line 9, Pos (10,7)
+msgid ""
+"\\>デジタル君\n"
+"\\S[2]だからと言って、\\.何かが有るという訳では\n"
+"ないっぽいねぇ。"
+msgstr ""
+"\\>   Digitalian\n"
+"\\S[2]Nevertheless,\\. I couldn't tell\n"
+"whether there are some more features \n"
+"I didn't mention or not."
+
+#. ID 11, Page 1, Line 13, Pos (7,7)
+#. ID 15, Page 1, Line 13, Pos (10,7)
+msgid ""
+"\\>デジタル君\n"
+"\\S[2]でも、\\.世の中何が起こるか分からないから\n"
+"ね！\\!\n"
+"\\S[3]なにかが起こるかもしれないよ…？"
+msgstr ""
+
+#. ID 14, Page 1, Line 2, Pos (12,7)
+msgid "\\$\\.\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\.\\^"
+

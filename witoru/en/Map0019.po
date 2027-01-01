@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 55, Page 1, Line 3, Pos (12,11)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 非常口\n"
+"そこの君！１００円くれたらヒントをやるよ？"
+msgstr ""
+"\\> Emergency Exit\n"
+"Hey you! I'll give you a hint if you pay 100."
+
+#. ID 55, Page 1, Line 5, Pos (12,11)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"いいよ\n"
+"やだ"
+msgstr ""
+"Okay\n"
+"Nay"
+
+#. ID 55, Page 1, Line 8, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"１００円も持ってないのかい！"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"YOU DON'T EVEN HAVE 100 KAYENS?"
+
+#. ID 55, Page 1, Line 11, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"お先真っ暗だねぇ～"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"As I gaze at your future,\n"
+"I can only see darkness!"
+
+#. ID 55, Page 1, Line 21, Pos (12,11)
+msgid "\\$\\|\\^"
+msgstr "\\$\\|\\^"
+
+#. ID 55, Page 1, Line 23, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"確かに、いただいたよ。"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"I definitely got money."
+
+#. ID 55, Page 1, Line 26, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"とりあえず、この世界の入り口の扉から\n"
+"右手法を使って探索してみよう。"
+msgstr ""
+"\\> Emergency Exit\n"
+"First, starting at the entrance(door)\n"
+"of this world, try to explore this area \n"
+"by using \"Right Hand Strat\"."
+
+#. ID 55, Page 1, Line 29, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"右手法を知らない人は調べてみよう！"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"Find out for yourself \n"
+"if you don't know what it is!"
+
+#. ID 55, Page 1, Line 32, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"だが、左手法はだめだぞ！絶対！得しないぞ！"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"NEVER! Do not use \"Left Hand Strat\"!\n"
+"It only brings more misery to your life!"
+
+#. ID 55, Page 2, Line 3, Pos (12,11)
+#. ID 55, Page 3, Line 3, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"明るかったら俺の存在意義ないよね。"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"Since this place has been lightened,\n"
+"I don't have any reason to exist anymore."
+
+#. ID 55, Page 2, Line 6, Pos (12,11)
+#. ID 55, Page 3, Line 6, Pos (12,11)
+msgid ""
+"\\>　　 非常口\n"
+"\n"
+"まあ、がんばって。"
+msgstr ""
+"\\> Emergency Exit\n"
+"\n"
+"Good luck, then."
+

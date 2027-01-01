@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 5, Pos (0,0)
+msgid ""
+"\\>\n"
+"\\> 　　\\C[6]※　　　　　一瞬見えた青い人は　　　　　※\n"
+"\\> 　　※　　うぃとるとは全く関係ありません　　※"
+msgstr ""
+"\\>\n"
+"\\>         \\C[6]*   순간 보였던 파란 사람은   *\n"
+"\\>     *   위토루와 아무런 관계가 없습니다.   *"
+
+#. ID 1, Page 1, Line 12, Pos (0,0)
+msgid ""
+"すみません、このセーブデータでは\n"
+"プレイできないんです。"
+msgstr ""
+"죄송합니다. 이 세이브 데이터로는\n"
+"플레이가 불가능합니다."
+
+#. ID 1, Page 1, Line 15, Pos (0,0)
+msgid "火焔村プロジェクトＦＴＶの報告"
+msgstr "에도우라FTV의 보고"
+
+#. ID 1, Page 1, Line 17, Pos (0,0)
+msgid ""
+"今回のバージョンからは完全に作り直しているので\n"
+"R.4F以前のセーブデータではプレイできません。"
+msgstr ""
+"이번 버전부턴 완전히 새로 만들고 있기 때문에,\n"
+"R.4F 버전의 세이브 데이터로는 \n"
+"플레이할 수 없습니다."
+
+#. ID 1, Page 1, Line 19, Pos (0,0)
+msgid ""
+"なので、最初からプレイしてね！\n"
+"きっと君の中でも面白いことになると思うよ！"
+msgstr ""
+"그러니 처음부터 다시 플레이하세요!!\n"
+"분명 마음속으로도 재미있을 거라고 \n"
+"생각하고 있을 테니!"
+
+#. ID 1, Page 1, Line 21, Pos (0,0)
+msgid ""
+"そんな、全く新しく、よりグレードアップした\n"
+"今までをひっくり返す世界が待っています！"
+msgstr "하지만, 잊지 마세요."
+
+#. ID 1, Page 1, Line 23, Pos (0,0)
+msgid ""
+"もちろん、\n"
+"以前のバージョンで遊んでくれても嬉しいです。\n"
+"まあ、それは人それぞれの自由です。"
+msgstr ""
+"완전히 새롭고 업그레이드된,\n"
+"지금까지와 완전히 다른 새로운 세계가 \n"
+"기다리고 있어요!"
+
+#. ID 1, Page 1, Line 26, Pos (0,0)
+msgid "ですが、忘れないでください。"
+msgstr ""
+"물론,\n"
+"이전 버전으로 플레이하셔도 됩니다.\n"
+"그건 자유니까요."
+
+#. ID 1, Page 1, Line 27, Pos (0,0)
+msgid "「心に太陽を持て！」の一言を！！"
+msgstr "'마음 속에 태양을 가져라!'를."
+
+#. ID 1, Page 1, Line 28, Pos (0,0)
+msgid "それでは、終わります。"
+msgstr "그럼, 이걸로 끝내겠습니다."
+

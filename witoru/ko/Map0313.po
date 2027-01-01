@@ -1,0 +1,995 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 15, Page 1, Line 6, Pos (12,30)
+#. ID 15, Page 2, Line 5, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"ようこそ！ここは陀Ｑ龍(ダーＱロン)地下街だ。"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"어서와! 이쪽은 타쿠룽(다크룡)의 지하거리야."
+
+#. ID 15, Page 1, Line 9, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"この街の自慢は、なんといってもこの広さ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"이 거리의 자랑거리는 뭐니뭐니해도\n"
+"바로 넓이!"
+
+#. ID 15, Page 1, Line 12, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"なんと世界で最も広い規模を誇るのだ！！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"이 얼마나 세상에서 제일 넓은\n"
+"규모를 자랑하는 거리인가!"
+
+#. ID 15, Page 1, Line 15, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"恐れるが良い！ハッハッハ！！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"두려워하라! 하하핫!"
+
+#. ID 15, Page 2, Line 8, Pos (12,30)
+#. ID 36, Page 2, Line 14, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ハッ！お前は白い方のイカ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"...핫! 너는 흰 오징어!"
+
+#. ID 15, Page 2, Line 11, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"よくも世界一\"高い\"建物を建ててくれたな…！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"잘도 세상에서 제일 \"높은\" 건물을\n"
+"지었겠다...!"
+
+#. ID 15, Page 2, Line 14, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こ…この街の自慢は、なんといってもこの広大さ…！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"이...이 거리의 자랑거리는 \n"
+"뭐니 뭐니 해도 바로 넓이!"
+
+#. ID 15, Page 2, Line 17, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"せせ…せ…世界で最も\"広い\"のだ…！！！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"세 세... 세상에서 제일 \"넓은\"\n"
+"거리다...!!"
+
+#. ID 15, Page 2, Line 20, Pos (12,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"こ…怖がれー…！ハッハッハ…$e"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"두... 두려워하라...! 하하하...$e"
+
+#. ID 16, Page 1, Line 4, Pos (68,11)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"ここ、西明路(シャンメイロ)は屈指の医者街だ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"여기 타쿠룽(다크룡)의 시밍루(서명로)는\n"
+"손가락에 꼽을 정도로 \n"
+"유명한 의사의 거리야."
+
+#. ID 16, Page 1, Line 7, Pos (68,11)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"つまりこの街に居る限りは安全なんだな！ハッハッハ！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"다시 말해서, 이 거리에 있는 한,\n"
+"너는 안전하다는 말인 것이지! 하하핬!"
+
+#. ID 17, Page 1, Line 4, Pos (41,30)
+#. ID 17, Page 2, Line 6, Pos (41,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"この街ではシャッターが閉じているなら営業している。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"이 거리에서 셔터가 닫혀 있으면\n"
+"영업중이라는 의미야."
+
+#. ID 17, Page 1, Line 7, Pos (41,30)
+#. ID 17, Page 2, Line 9, Pos (41,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"用があるならシャッターを\\C[5]叩いて\\C[0]知らせるんだな。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"용무가 있으면 셔터를 \\C[5]두들겨서\\C[0]\n"
+"알려줘야 해."
+
+#. ID 17, Page 1, Line 10, Pos (41,30)
+#. ID 17, Page 2, Line 12, Pos (41,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"ちなみに、全開になっていたら自由に出入りＯＫだ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"참고로, 셔터 없이 완전히 열려 있으면\n"
+"자유롭게 드나들어도 돼."
+
+#. ID 17, Page 1, Line 13, Pos (41,30)
+#. ID 17, Page 2, Line 15, Pos (41,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"逆にちょっとだけ空いてる場合は休業している証だ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"어때? 꽤 안전하지?"
+
+#. ID 17, Page 1, Line 16, Pos (41,30)
+#. ID 17, Page 2, Line 18, Pos (41,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"な？すごく安全だろ？"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"다르게 말하자면, 셔터가 조금만\n"
+"열려 있으면 그 가계는 쉰다는 의미지."
+
+#. ID 17, Page 2, Line 3, Pos (41,30)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"よっ、シロイカ。ここは初めてか？"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"이봐, 흰 오징어. 여긴 처음이지?"
+
+#. ID 18, Page 1, Line 4, Pos (80,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"地味にここはこの世界で唯一の病院らしい。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"초라해 보이지만, 여긴 이 세계에서\n"
+"유일한 병원인 것 같네."
+
+#. ID 18, Page 1, Line 7, Pos (80,39)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"入院した人数は今まででたったの０人らしいがな！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"지금까지 입원한 환자 수는\n"
+"0명이라고 하더라!"
+
+#. ID 20, Page 1, Line 4, Pos (62,35)
+#. ID 27, Page 1, Line 4, Pos (63,35)
+#. ID 28, Page 1, Line 4, Pos (64,35)
+#. ID 29, Page 1, Line 5, Pos (61,35)
+msgid ""
+"\n"
+"\n"
+"　　　　 　　おや？あんた五体満足だね。"
+msgstr ""
+
+#. ID 20, Page 1, Line 7, Pos (62,35)
+#. ID 27, Page 1, Line 7, Pos (63,35)
+#. ID 28, Page 1, Line 7, Pos (64,35)
+#. ID 29, Page 1, Line 8, Pos (61,35)
+msgid ""
+"\n"
+"\n"
+"　　　　　　 　　なら、大丈夫だよー。"
+msgstr ""
+
+#. ID 21, Page 1, Line 5, Pos (36,18)
+#. Contains choice at line 2 (3 options)
+msgid "　　　　こんにちは！どのような御用ですか？"
+msgstr "       안녕하세요! 어떤 용무가 있으십니까?"
+
+#. ID 21, Page 1, Line 6, Pos (36,18)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"健康状態の診断\n"
+"今日のラッキーアイテム\n"
+"なんでもないです"
+msgstr ""
+"건강 상태를 진단해주세요\n"
+"오늘의 행운의 물건\n"
+"아무것도 아닙니다"
+
+#. ID 21, Page 1, Line 10, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"　 　　　 　　診断するからまってね…。"
+msgstr ""
+"\n"
+"\n"
+"            진단해줄테니 기다려주세요..."
+
+#. ID 21, Page 1, Line 24, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"  　　　　　　　あなたは健康です！"
+msgstr ""
+"\n"
+"\n"
+"                 아주 건강합니다!"
+
+#. ID 21, Page 1, Line 30, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"  　　　　　　　あなたは元気です！"
+msgstr ""
+"\n"
+"\n"
+"                 아주 헬시합니다!"
+
+#. ID 21, Page 1, Line 36, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"  　　　　　　　あなたは健全です！"
+msgstr ""
+"\n"
+"\n"
+"                건강 이상없습니다!"
+
+#. ID 21, Page 1, Line 42, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"　　　　　　 あなたは病気知らずです！"
+msgstr ""
+"\n"
+"\n"
+"                  질병 없습니다!"
+
+#. ID 21, Page 1, Line 48, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+" 　　　　　　　あなたは大丈夫です！"
+msgstr ""
+"\n"
+"\n"
+"                 몸은 괜찮습니다!"
+
+#. ID 21, Page 1, Line 54, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+" 　 　　　　　あなたは問題ないです！"
+msgstr ""
+"\n"
+"\n"
+"                몸에 이상 없습니다!"
+
+#. ID 21, Page 1, Line 66, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]思い出\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]추억\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 72, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]蜃気楼\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]신기루\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 78, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]大気圏\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]대기권\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 84, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 　今日のラッキーアイテムは\\C[5]太陽\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]태양\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 90, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]笑い事\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>       오늘 행운의 한마디는 \\C[5]웃을 일\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 96, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 　今日のラッキーアイテムは\\C[5]日陰\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]음지\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 102, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　 　今日のラッキーアイテムは\\C[5]ふきだし\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>      오늘 행운의 한마디는 \\C[5]바람의 전조\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 108, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　 　今日のラッキーアイテムは\\C[5]澄んだ空\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>       오늘 행운의 한마디는 \\C[5]맑은 하늘\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 114, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\> 　　 　今日のラッキーアイテムは\\C[5]別れ道\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]사별\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 120, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 　今日のラッキーアイテムは\\C[5]時間\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]시간\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 126, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]きのこ\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]버섯\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 132, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　今日のラッキーアイテムは\\C[5]木\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]나무\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 138, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 　今日のラッキーアイテムは\\C[5]境内\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]경내지\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 144, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　今日のラッキーアイテムは\\C[5]山\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>         오늘 행운의 한마디는 \\C[5]산\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 150, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]溶鉱炉\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]용광로\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 156, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　 　今日のラッキーアイテムは\\C[5]黄金味噌\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>    오늘 행운의 한마디는 \\C[5]황금 미소 시루\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 162, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　今日のラッキーアイテムは\\C[5]あなた\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]당신\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 168, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 今日のラッキーアイテムは\\C[5]正夢\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>       오늘 행운의 한마디는 \\C[5]맞는 꿈\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 174, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　 　 今日のラッキーアイテムは\\C[5]二度寝\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>    오늘 행운의 한마디는 \\C[5]깼다가 다시 잠\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 180, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 今日のラッキーアイテムは\\C[5]自由\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]자유\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 186, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 今日のラッキーアイテムは\\C[5]金色の犬\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>       오늘 행운의 한마디는 \\C[5]황금 개\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 189, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　　　 ワンワンいうな！"
+msgstr ""
+"\n"
+"\n"
+"\\>                   멍멍거리지 마!"
+
+#. ID 21, Page 1, Line 195, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 今日のラッキーアイテムは\\C[5]唐傘\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]지우산\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 201, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 今日のラッキーアイテムは\\C[5]天窓\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>        오늘 행운의 한마디는 \\C[5]채광창\\C[0]입니다!"
+
+#. ID 21, Page 1, Line 207, Pos (36,18)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　  今日のラッキーアイテムは\\C[5]無\\C[0]です!"
+msgstr ""
+"\n"
+"\n"
+"\\>         오늘 행운의 한마디는 \\C[5]없\\C[0]습니다!"
+
+#. ID 23, Page 1, Line 7, Pos (36,29)
+#. ID 24, Page 1, Line 7, Pos (37,29)
+msgid ""
+"\n"
+"\n"
+"\\> 　　　 　　\\C[6]♪ヒーリングミュージック♪"
+msgstr ""
+"\n"
+"\n"
+"\\>                   \\C[6]힐 링 음 악 ~"
+
+#. ID 36, Page 1, Line 6, Pos (16,30)
+#. ID 36, Page 2, Line 5, Pos (16,30)
+#. ID 36, Page 3, Line 5, Pos (16,30)
+#. ID 36, Page 4, Line 5, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺達はダークケンサキイカ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"우리 이름은 다크 창오징어!"
+
+#. ID 36, Page 1, Line 9, Pos (16,30)
+#. ID 36, Page 2, Line 8, Pos (16,30)
+#. ID 36, Page 3, Line 8, Pos (16,30)
+#. ID 36, Page 4, Line 8, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"いや…違う！暗い剣！即ち、クラーケン様だ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"잠깐... 아니지! 검은 창! 즉, 크라켄님이다!"
+
+#. ID 36, Page 1, Line 12, Pos (16,30)
+#. ID 36, Page 2, Line 11, Pos (16,30)
+#. ID 36, Page 3, Line 11, Pos (16,30)
+#. ID 36, Page 4, Line 11, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺達は、今日よりイカの文明を超える！"
+msgstr ""
+"\\>     크라켄\n"
+"우리는 오늘부터 과거의 \n"
+"오징어의 문명을 뛰어 넘겠다!"
+
+#. ID 36, Page 1, Line 15, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"全員震えろ！ハッハッハ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"모두 전율하라! 하하하!"
+
+#. ID 36, Page 2, Line 17, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"すまない！この話は秘密にしておいてくれないか！？"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"미안해! 이 이야기는 비밀로 해주지 않을텐가?!"
+
+#. ID 36, Page 2, Line 21, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"イ　カ　だ　け　に　！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"오 징 어 만 의  비 밀 로 !"
+
+#. ID 36, Page 3, Line 14, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ハッ！お前は青いヤツ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"...핫! 너는 파란 스피어!"
+
+#. ID 36, Page 3, Line 17, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"なんか凄そうな遺跡なんて建てやがって！\n"
+"お前たちなんかには負けないぞ…！"
+msgstr ""
+"\\>     크라켄\n"
+"뭔가 대단해보이는 유적같은 걸 만들어 뒀다지!\n"
+"너희들 따위에게 뒤쳐지지 않을 것이니...!"
+
+#. ID 36, Page 4, Line 14, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"…ハッ！お前は赤いヤツ！"
+msgstr ""
+"\\>     크라켄\n"
+"\n"
+"...핫! 너는 붉은 오징어!"
+
+#. ID 36, Page 4, Line 17, Pos (16,30)
+msgid ""
+"\\>　 クラーケン\n"
+"こんなとこにいたら鮮度が落ちる！\n"
+"俺達のことは良いから早く帰りな！"
+msgstr ""
+"\\>     크라켄\n"
+"이런 곳에 있으면 신선도가 떨어진다!\n"
+"우리 신선도는 너 따위보다 좋으니 저리 가버려!"
+
+#. ID 43, Page 1, Line 5, Pos (82,13)
+#. ID 44, Page 1, Line 5, Pos (83,13)
+#. ID 45, Page 1, Line 5, Pos (84,13)
+#. ID 46, Page 1, Line 5, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　\\<おや…？おめでとうございます！"
+msgstr ""
+"\n"
+"\n"
+"\\>               \\<어라...? 축하합니다!"
+
+#. ID 43, Page 1, Line 9, Pos (82,13)
+#. ID 44, Page 1, Line 9, Pos (83,13)
+#. ID 45, Page 1, Line 9, Pos (84,13)
+#. ID 46, Page 1, Line 9, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 \\<あなたは１００００人目のお客様です！"
+msgstr ""
+"\n"
+"\n"
+"\\>           \\<당신은 10000명째 손님입니다!"
+
+#. ID 43, Page 1, Line 12, Pos (82,13)
+#. ID 44, Page 1, Line 12, Pos (83,13)
+#. ID 45, Page 1, Line 12, Pos (84,13)
+#. ID 46, Page 1, Line 12, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"　そんなトクベツなあなたには、この限定商品を…！"
+msgstr ""
+"\n"
+"\n"
+"    이런 특별한 당신에게, 이 한정 상품을...!"
+
+#. ID 43, Page 1, Line 15, Pos (82,13)
+#. ID 44, Page 1, Line 15, Pos (83,13)
+#. ID 45, Page 1, Line 15, Pos (84,13)
+#. ID 46, Page 1, Line 15, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　\\<…なんと！たったの\\C[2]１０００焔\\C[0]でご提供！"
+msgstr ""
+"\n"
+"\n"
+"\\>      \\<이럴 수가! 단돈 \\C[2]1000불\\C[0]로 드리는 해택!"
+
+#. ID 43, Page 1, Line 20, Pos (82,13)
+#. Contains choice at line 2 (3 options)
+#. ID 44, Page 1, Line 20, Pos (83,13)
+#. Contains choice at line 2 (3 options)
+#. ID 45, Page 1, Line 20, Pos (84,13)
+#. Contains choice at line 2 (3 options)
+#. ID 46, Page 1, Line 20, Pos (85,13)
+#. Contains choice at line 2 (3 options)
+msgid "\\> 　 滅多に無い大チャンス！買わないと損だよ～！"
+msgstr ""
+
+#. ID 43, Page 1, Line 21, Pos (82,13)
+#. Choice (3 options, embedded in a message)
+#. ID 44, Page 1, Line 21, Pos (83,13)
+#. Choice (3 options, embedded in a message)
+#. ID 45, Page 1, Line 21, Pos (84,13)
+#. Choice (3 options, embedded in a message)
+#. ID 46, Page 1, Line 21, Pos (85,13)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>買う\n"
+"\\>買わない\n"
+"\\>なにそれ？"
+msgstr ""
+"\\>산다\n"
+"\\>사지 않는다\n"
+"\\>이게 뭔데?"
+
+#. ID 43, Page 1, Line 28, Pos (82,13)
+#. ID 43, Page 1, Line 95, Pos (82,13)
+#. ID 44, Page 1, Line 28, Pos (83,13)
+#. ID 44, Page 1, Line 95, Pos (83,13)
+#. ID 45, Page 1, Line 28, Pos (84,13)
+#. ID 45, Page 1, Line 95, Pos (84,13)
+#. ID 46, Page 1, Line 28, Pos (85,13)
+#. ID 46, Page 1, Line 95, Pos (85,13)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 43, Page 1, Line 36, Pos (82,13)
+#. ID 43, Page 1, Line 103, Pos (82,13)
+#. ID 44, Page 1, Line 36, Pos (83,13)
+#. ID 44, Page 1, Line 103, Pos (83,13)
+#. ID 45, Page 1, Line 36, Pos (84,13)
+#. ID 45, Page 1, Line 103, Pos (84,13)
+#. ID 46, Page 1, Line 36, Pos (85,13)
+#. ID 46, Page 1, Line 103, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　\\<…おや？お金が足りない…？"
+msgstr ""
+"\n"
+"\n"
+"\\>          \\<어라? 돈이 모자르지 않나요...?"
+
+#. ID 43, Page 1, Line 39, Pos (82,13)
+#. ID 43, Page 1, Line 55, Pos (82,13)
+#. ID 43, Page 1, Line 106, Pos (82,13)
+#. ID 43, Page 1, Line 142, Pos (82,13)
+#. ID 44, Page 1, Line 39, Pos (83,13)
+#. ID 44, Page 1, Line 55, Pos (83,13)
+#. ID 44, Page 1, Line 106, Pos (83,13)
+#. ID 44, Page 1, Line 142, Pos (83,13)
+#. ID 45, Page 1, Line 39, Pos (84,13)
+#. ID 45, Page 1, Line 55, Pos (84,13)
+#. ID 45, Page 1, Line 106, Pos (84,13)
+#. ID 45, Page 1, Line 142, Pos (84,13)
+#. ID 46, Page 1, Line 39, Pos (85,13)
+#. ID 46, Page 1, Line 55, Pos (85,13)
+#. ID 46, Page 1, Line 106, Pos (85,13)
+#. ID 46, Page 1, Line 142, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　 \\<そうですか～非常に残念です…"
+msgstr ""
+"\n"
+"\n"
+"\\>           \\<그렇습니까~ 정말 아쉽네요..."
+
+#. ID 43, Page 1, Line 63, Pos (82,13)
+#. ID 44, Page 1, Line 63, Pos (83,13)
+#. ID 45, Page 1, Line 63, Pos (84,13)
+#. ID 46, Page 1, Line 63, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　 \\<おーっと！よくぞ聞いてくれました！"
+msgstr ""
+"\n"
+"\n"
+"\\>           \\<어이쿠! 잘 들어주셨습니다!"
+
+#. ID 43, Page 1, Line 66, Pos (82,13)
+#. ID 44, Page 1, Line 66, Pos (83,13)
+#. ID 45, Page 1, Line 66, Pos (84,13)
+#. ID 46, Page 1, Line 66, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　 \\<聞かずに帰っちゃうお客様が多いんですよ～"
+msgstr ""
+"\n"
+"\n"
+"\\>         \\<한번 복용하면 금세 활력이 가득!"
+
+#. ID 43, Page 1, Line 69, Pos (82,13)
+#. ID 44, Page 1, Line 69, Pos (83,13)
+#. ID 45, Page 1, Line 69, Pos (84,13)
+#. ID 46, Page 1, Line 69, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　　　　\\<それはさておき"
+msgstr ""
+"\n"
+"\n"
+"\\>                \\<일단 그건 둘째치고..."
+
+#. ID 43, Page 1, Line 72, Pos (82,13)
+#. ID 44, Page 1, Line 72, Pos (83,13)
+#. ID 45, Page 1, Line 72, Pos (84,13)
+#. ID 46, Page 1, Line 72, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"　これはクロイカ族に伝わる万能藥、『陀Ｑ漢方』！"
+msgstr ""
+"\n"
+"\n"
+"    이건 검은 오징어 일족에게 전해져 내려오는\n"
+"       만병통지약인 \"타쿠혼퐁(다크한약)\"!"
+
+#. ID 43, Page 1, Line 75, Pos (82,13)
+#. ID 44, Page 1, Line 75, Pos (83,13)
+#. ID 45, Page 1, Line 75, Pos (84,13)
+#. ID 46, Page 1, Line 75, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　\\<服用すればたちまち力強くなれるよ！"
+msgstr ""
+"\n"
+"\n"
+"\\>  \\<들어준 것에 대한 감사라고 하기엔 부족하지만..."
+
+#. ID 43, Page 1, Line 78, Pos (82,13)
+#. ID 44, Page 1, Line 78, Pos (83,13)
+#. ID 45, Page 1, Line 78, Pos (84,13)
+#. ID 46, Page 1, Line 78, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\> 　　\\<聞いてくれたお礼といっちゃあなんですが…"
+msgstr ""
+"\n"
+"\n"
+"\\>          \\<그렇지! \\C[2]500불\\C[0]로 깍아 드립니다!"
+
+#. ID 43, Page 1, Line 81, Pos (82,13)
+#. ID 44, Page 1, Line 81, Pos (83,13)
+#. ID 45, Page 1, Line 81, Pos (84,13)
+#. ID 46, Page 1, Line 81, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　 \\<…そうだ！\\C[2]５００焔\\C[0]にまけてあげよう！"
+msgstr ""
+
+#. ID 43, Page 1, Line 86, Pos (82,13)
+#. Contains choice at line 3 (2 options)
+#. ID 44, Page 1, Line 86, Pos (83,13)
+#. Contains choice at line 3 (2 options)
+#. ID 45, Page 1, Line 86, Pos (84,13)
+#. Contains choice at line 3 (2 options)
+#. ID 46, Page 1, Line 86, Pos (85,13)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\n"
+"\\> 　滅多に無い大チャンス！買わないと大損だよ～！"
+msgstr ""
+
+#. ID 43, Page 1, Line 88, Pos (82,13)
+#. Choice (2 options, embedded in a message)
+#. ID 44, Page 1, Line 88, Pos (83,13)
+#. Choice (2 options, embedded in a message)
+#. ID 45, Page 1, Line 88, Pos (84,13)
+#. Choice (2 options, embedded in a message)
+#. ID 46, Page 1, Line 88, Pos (85,13)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>買う\n"
+"\\>買わない"
+msgstr ""
+"\\>산다\n"
+"\\>사지 않는다"
+
+#. ID 43, Page 1, Line 116, Pos (82,13)
+#. ID 44, Page 1, Line 116, Pos (83,13)
+#. ID 45, Page 1, Line 116, Pos (84,13)
+#. ID 46, Page 1, Line 116, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　 \\<聞いても帰っちゃうお客様が多いんですよ～"
+msgstr ""
+
+#. ID 43, Page 1, Line 119, Pos (82,13)
+#. ID 44, Page 1, Line 119, Pos (83,13)
+#. ID 45, Page 1, Line 119, Pos (84,13)
+#. ID 46, Page 1, Line 119, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　\\<いや～ほんと長かった！ありがとう！"
+msgstr ""
+"\n"
+"\n"
+"\\>          \\<와~ 정말 길었네요! 고마워요!"
+
+#. ID 43, Page 1, Line 123, Pos (82,13)
+#. ID 44, Page 1, Line 123, Pos (83,13)
+#. ID 45, Page 1, Line 123, Pos (84,13)
+#. ID 46, Page 1, Line 123, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　\\<最終在庫、お買い上げまいどありー！"
+msgstr ""
+"\n"
+"\n"
+"\\>          \\<마지막 재고, 사지 않아도 돼요!"
+
+#. ID 43, Page 1, Line 126, Pos (82,13)
+#. ID 44, Page 1, Line 126, Pos (83,13)
+#. ID 45, Page 1, Line 126, Pos (84,13)
+#. ID 46, Page 1, Line 126, Pos (85,13)
+msgid ""
+"\n"
+"\n"
+"\\>　　　　　　 \\<それではこれにて…閉店！"
+msgstr ""
+"\n"
+"\n"
+"\\>          \\<그럼 오늘은 이걸로... 폐점!"
+

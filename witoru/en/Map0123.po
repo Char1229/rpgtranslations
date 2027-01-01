@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 2, Line 21, Pos (32,14)
+#. ID 20, Page 2, Line 21, Pos (39,30)
+#. ID 26, Page 6, Line 54, Pos (39,29)
+#. ID 43, Page 6, Line 54, Pos (48,31)
+#. ID 55, Page 2, Line 15, Pos (72,27)
+#. ID 60, Page 4, Line 15, Pos (72,20)
+#. ID 60, Page 6, Line 38, Pos (72,20)
+#. ID 67, Page 6, Line 54, Pos (32,12)
+msgid ""
+"\n"
+"　　　　　　　　　残念！もう一回"
+msgstr ""
+"\n"
+"               Too bad! Reverting..."
+
+#. ID 68, Page 1, Line 3, Pos (7,30)
+msgid ""
+"\\>\\_　　　　　　― 月見岳(つきみだけ) ―\n"
+"\\>\\_　　　　　 長い間丘だと思われていたが\n"
+"\\>\\_　　　ヤーリー博士による二年もの観測の結果\n"
+"\\>\\_　　　 この地域は岳であることが証明された"
+msgstr ""
+"\\>             \\_- Moonlight Mountain -\n"
+"\\>\\_ It has previously been called 'Moonlight Hill',\n"
+"\\>\\_     however, after two years of observation\n"
+"\\>Dr. Speader proved that this is a mountainous area"
+
+#. ID 69, Page 1, Line 3, Pos (16,18)
+msgid ""
+"\\> 　　　　　　　　 ！　注意　！\n"
+"\\> 　 この岳は非常に険しいため死者が出ております\n"
+"\\> 　　 　登山の際には十分気をつけてください\\!\n"
+"\\> 　　 \\<\\S[4]この看板を読む前に亡くなった方もいます"
+msgstr ""
+"\\>                   !! WARNING !!\n"
+"\\>\\_  Due to craggy terrain, climbing this mountain\n"
+"\\> caused many casualties. Please be extra careful.\\!\n"
+"\\>\\<\\S[4]There's even a person who died before reading this"
+
+#. ID 70, Page 1, Line 3, Pos (70,17)
+msgid ""
+"\\> 　　　　　　　　　！　危険　！\n"
+"\\> 　　 一部梯子が続いていない箇所がございます\n"
+"\\> 　　　　 落下死する危険性がありますので\n"
+"\\> 　　　 十分気をつけて上り下りしてください"
+msgstr ""
+"\\>                   !! WARNING !!\n"
+"\\>           Some ladders lead you nowhere\n"
+"\\>    Death from a fall is likely to happen here\n"
+"\\>     Be extra careful as you ascend or descend"
+

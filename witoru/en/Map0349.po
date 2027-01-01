@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 95, Page 2, Line 10, Pos (1,0)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"長旅お疲れさん。ここが孤島だ、ゆっくりしていけよ。"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Good job on your long trip.\n"
+"Here's Gudao. Have fun."
+
+#. ID 95, Page 2, Line 13, Pos (1,0)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"帰りたくなったら、気軽に話しかけてくれよな。"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Talk to me if you wanna go bacq."
+
+#. ID 95, Page 2, Line 16, Pos (1,0)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"…まあ、ここからあんな所に帰るのもあんまりか！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"...Well, you probably don't wanna go bacq\n"
+"to that place compared to here!"
+
+#. ID 95, Page 2, Line 19, Pos (1,0)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"はっはっは！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Hahaha!"
+
+#. ID 100, Page 1, Line 4, Pos (27,22)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　舟守クランク\n"
+"…え、もう帰るのか？"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"Hmm? Wanna go bacq?"
+
+#. ID 100, Page 1, Line 6, Pos (27,22)
+#. Choice (2 options, embedded in a message)
+#. ID 100, Page 1, Line 10, Pos (27,22)
+#. Choice (2 options, embedded in a message)
+#. ID 100, Page 1, Line 14, Pos (27,22)
+#. Choice (2 options, embedded in a message)
+#. ID 100, Page 2, Line 6, Pos (27,22)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"帰る\n"
+"帰らない"
+msgstr ""
+"Yeah\n"
+"Nah"
+
+#. ID 100, Page 1, Line 8, Pos (27,22)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　舟守クランク\n"
+"本当にいいのか？こんな綺麗な島、もう帰るのか？"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"Wanna get off this beautiful island already?"
+
+#. ID 100, Page 1, Line 12, Pos (27,22)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　舟守クランク\n"
+"思い残すこと、本当に無いんだな…？"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"No remorse?"
+
+#. ID 100, Page 1, Line 17, Pos (27,22)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"わかったよ…なら仕方ない。…出発だ！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Really?"
+
+#. ID 100, Page 1, Line 37, Pos (27,22)
+#. ID 100, Page 1, Line 44, Pos (27,22)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"よしよし。楽しんでこーい！"
+msgstr ""
+
+#. ID 100, Page 1, Line 51, Pos (27,22)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"うむ。楽しんでこいよ！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Alright... It is what it is...\n"
+"We are leaving!"
+
+#. ID 100, Page 2, Line 4, Pos (27,22)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　舟守クランク\n"
+"…よう、そろそろ帰るか？"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"Hey. Shall we head bacq now?"
+
+#. ID 100, Page 2, Line 9, Pos (27,22)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"よし、そうと決まればすぐ出発だ！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Alright. Let's go bacq."
+
+#. ID 100, Page 2, Line 29, Pos (27,22)
+msgid ""
+"\\>　舟守クランク\n"
+"\n"
+"おう、そうかい。楽しめよ！"
+msgstr ""
+"\\> \\_Qaptain Qrank\n"
+"\n"
+"Oh, right. I hope you enjoy this place more!"
+

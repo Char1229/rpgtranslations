@@ -1,0 +1,1764 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2
+msgid "イントロ"
+msgstr "Intro"
+
+#. ID 3
+msgid "現実自室(旧)"
+msgstr "My_Room(old)"
+
+#. ID 4
+#. ID 172
+msgid "現実ベランダ"
+msgstr ""
+
+#. ID 5
+msgid "火焔村"
+msgstr "Kaen_Village"
+
+#. ID 6
+#. ID 174
+msgid "夢ベランダ"
+msgstr "Dream_Valcony"
+
+#. ID 7
+msgid "夢自室(旧)"
+msgstr "Dream_My_Room(Old)"
+
+#. ID 8
+#. ID 61
+msgid "エントランス"
+msgstr "Entrance"
+
+#. ID 9
+msgid "タコヤリイカ世界"
+msgstr "O.S.S. World"
+
+#. ID 10
+msgid "DeBug"
+msgstr "DeBug"
+
+#. ID 11
+msgid "飛鳥世界"
+msgstr "Flying_Bird_World"
+
+#. ID 12
+#. ID 406
+msgid "冥界"
+msgstr ""
+
+#. ID 13
+msgid "足音世界"
+msgstr "Footstep_Sound_World"
+
+#. ID 14
+msgid "地上世界(火焔村側)"
+msgstr "SurfaceWorld(ToKaenVil.)"
+
+#. ID 15
+msgid "内部1F"
+msgstr "Inside_1F"
+
+#. ID 16
+msgid "MAP0015"
+msgstr "MAP0015"
+
+#. ID 17
+#. ID 18
+#. ID 19
+#. ID 35
+msgid "タコタワー"
+msgstr ""
+
+#. ID 20
+msgid "停電の世界"
+msgstr "Blackout_World"
+
+#. ID 21
+msgid "01"
+msgstr "01"
+
+#. ID 22
+msgid "デジタル水晶世界"
+msgstr "Digital_Crystal_World"
+
+#. ID 23
+msgid "湖"
+msgstr "Lake"
+
+#. ID 24
+msgid "LSD"
+msgstr "LSD"
+
+#. ID 25
+#. ID 302
+msgid "白蛇様"
+msgstr ""
+
+#. ID 26
+msgid "モノクロモアイ"
+msgstr "[E]Monochrome_MOAI"
+
+#. ID 27
+msgid "通路"
+msgstr ""
+
+#. ID 28
+msgid "地底世界(髑髏側)"
+msgstr "Underground_World(ToSkul"
+
+#. ID 29
+msgid "MAP0028"
+msgstr "MAP0028"
+
+#. ID 30
+msgid "◆メインマップ"
+msgstr "¡ßMain_MAP"
+
+#. ID 31
+msgid "現実自室（狭）"
+msgstr "My_Room(Small)"
+
+#. ID 32
+msgid "ベッド確率"
+msgstr "Bed_Odds"
+
+#. ID 33
+msgid "通路エントランス"
+msgstr "Corridor_Entrance"
+
+#. ID 34
+msgid "湯mれ"
+msgstr "“’m‚ê"
+
+#. ID 36
+msgid "ヤリンバ"
+msgstr "SPEARIMBA"
+
+#. ID 37
+#. ID 161
+msgid "和風屋敷"
+msgstr ""
+
+#. ID 38
+#. ID 203
+msgid "タコ遺跡"
+msgstr "Octopus_Ruins"
+
+#. ID 39
+msgid "畳回廊"
+msgstr "Tatami_Corridor"
+
+#. ID 40
+#. ID 202
+msgid "工場"
+msgstr ""
+
+#. ID 41
+msgid "数値加算装置"
+msgstr "Value_Summation_System "
+
+#. ID 42
+msgid "デジタル君保管室"
+msgstr "Digitalian_Storage"
+
+#. ID 43
+msgid "線の世界"
+msgstr "[E]Line_World"
+
+#. ID 44
+msgid "RDMP"
+msgstr "RDMP"
+
+#. ID 45
+msgid "YORODU"
+msgstr "YORODU"
+
+#. ID 46
+msgid "１２"
+msgstr "[E]12"
+
+#. ID 47
+msgid "冥界市場入口"
+msgstr "TheAbyss_Market_Entrance"
+
+#. ID 48
+msgid "MAP0047"
+msgstr "MAP0047"
+
+#. ID 49
+msgid "やおよろず屋"
+msgstr "Numerous_Rooms"
+
+#. ID 50
+msgid "クロモノの間"
+msgstr "InvertedMonochrome_Space"
+
+#. ID 51
+msgid "名言草の間"
+msgstr "Mythical_Grass_Space"
+
+#. ID 52
+msgid "振動波世界"
+msgstr "Oscillating_Wave_World"
+
+#. ID 53
+msgid "駅"
+msgstr "Station"
+
+#. ID 54
+msgid "飛び石世界"
+msgstr "[E]Flying_Stone_World"
+
+#. ID 55
+msgid "◆テストマップ"
+msgstr "<>Test_Room"
+
+#. ID 56
+msgid "湖の世界(破)"
+msgstr "Lake_World(Phase_2)"
+
+#. ID 57
+msgid "AREA 1"
+msgstr "AREA 1"
+
+#. ID 58
+msgid "MUSIC PLAYER"
+msgstr "MUSIC PLAYER"
+
+#. ID 59
+msgid "B1"
+msgstr "B1"
+
+#. ID 60
+msgid "F"
+msgstr "F"
+
+#. ID 62
+msgid "倉庫"
+msgstr "Storage"
+
+#. ID 63
+msgid "廊下"
+msgstr ""
+
+#. ID 64
+msgid "イ室"
+msgstr "A_Room"
+
+#. ID 65
+msgid "ロ室"
+msgstr "B_Room"
+
+#. ID 66
+msgid "ハ室"
+msgstr "[E]C_Room"
+
+#. ID 67
+msgid "真っ赤っ赤っ赤世界"
+msgstr "Red_Crimson_ScarletWorld"
+
+#. ID 68
+msgid "ハズレ倉庫"
+msgstr "Storage_Outskirts"
+
+#. ID 69
+msgid "電波の世界"
+msgstr "Radio_Wave_World<G>"
+
+#. ID 70
+msgid "電波の世界２"
+msgstr "Radio_Wave_World2"
+
+#. ID 71
+msgid "MAP0070"
+msgstr "MAP0070"
+
+#. ID 72
+msgid "裏世界"
+msgstr "Hidden_World"
+
+#. ID 73
+msgid "裏世界２"
+msgstr "Hidden_World_2"
+
+#. ID 74
+msgid "裏世界３"
+msgstr "Hidden_World_3"
+
+#. ID 75
+msgid "裏世界　最深部"
+msgstr "Hidden_World_Depth"
+
+#. ID 76
+msgid "END"
+msgstr "END"
+
+#. ID 77
+msgid "MAP0076"
+msgstr "MAP0076"
+
+#. ID 78
+msgid "◆サブマップ"
+msgstr "<>Sub_Map"
+
+#. ID 79
+msgid "ブロック流星群？"
+msgstr "Block_Meteor_Shower?"
+
+#. ID 80
+msgid "湖の世界(序)"
+msgstr "Lake_World(Prelude)"
+
+#. ID 81
+msgid "af-2000"
+msgstr "af-2000"
+
+#. ID 82
+msgid "MAP0081"
+msgstr "MAP0081"
+
+#. ID 83
+msgid "エントランスＦ"
+msgstr "Entrance_F"
+
+#. ID 84
+msgid "MAP0083"
+msgstr "MAP0083"
+
+#. ID 85
+msgid "MAP0084"
+msgstr "MAP0084"
+
+#. ID 86
+msgid "エフの間"
+msgstr "Space_of_F<F>"
+
+#. ID 87
+msgid "核《コア》"
+msgstr "CORE"
+
+#. ID 88
+msgid "ドリパ　奥の間"
+msgstr "Dream_Park_DeepSpace"
+
+#. ID 89
+msgid "彩懐"
+msgstr "Revisiting..."
+
+#. ID 90
+msgid "彩懐A"
+msgstr "Revisiting_A"
+
+#. ID 91
+msgid "彩懐B"
+msgstr "Revisiting_B"
+
+#. ID 92
+msgid "彩懐C"
+msgstr "Revisiting_C"
+
+#. ID 93
+msgid "たこ焼き好きの間"
+msgstr "Mr.Octophilia's_Place"
+
+#. ID 94
+msgid "白黒死神世界"
+msgstr "Monochrome_Reaper_World<"
+
+#. ID 95
+msgid "アルゴンのひらめき"
+msgstr "Argon's_Inspiration"
+
+#. ID 96
+msgid "アルゴンのひらめき２"
+msgstr "Argon's_Inspiration2"
+
+#. ID 97
+msgid "アルゴンのひらめき３"
+msgstr "Argon's_Inspiration3"
+
+#. ID 98
+msgid "塩鷹公園"
+msgstr "[E]Tidal_Heights_Park"
+
+#. ID 99
+msgid "月見蛸"
+msgstr "Moonview_Mt._Octopus"
+
+#. ID 100
+msgid "エフの遺跡"
+msgstr "Ruins_of_F"
+
+#. ID 101
+msgid "アルゴンのひらめきＺ"
+msgstr "Argon's_InspirationZ"
+
+#. ID 102
+msgid "ヤリの森"
+msgstr "Spear_Forest"
+
+#. ID 103
+msgid "唐辛子世界"
+msgstr "Dried_Red_Pepper_World"
+
+#. ID 104
+#. ID 269
+msgid "オワタ世界"
+msgstr ""
+
+#. ID 105
+msgid "内部B"
+msgstr "Inside_B"
+
+#. ID 106
+msgid "SAIZAN"
+msgstr "SAIZAN"
+
+#. ID 107
+msgid "MAP0106"
+msgstr "MAP0106"
+
+#. ID 108
+msgid "無の世界"
+msgstr "[E]Sincerity_World"
+
+#. ID 109
+msgid "廃墟街"
+msgstr "Ruined_Street<G>"
+
+#. ID 110
+msgid "サイバー空間"
+msgstr "Cyber_Space"
+
+#. ID 111
+msgid "雪国世界"
+msgstr "Snowy_Country"
+
+#. ID 112
+msgid "目扉通路"
+msgstr "Eye_Door_Passage"
+
+#. ID 113
+msgid "ラッキーシティ"
+msgstr "The_Lucky_City"
+
+#. ID 114
+msgid "TYI通路"
+msgstr "OSS_Passage"
+
+#. ID 115
+msgid "PC世界"
+msgstr "PC_World"
+
+#. ID 116
+msgid "MAP0115"
+msgstr "MAP0115"
+
+#. ID 117
+msgid "現実ベランダ(横)"
+msgstr "Real_World_Valcony(Hrizn"
+
+#. ID 118
+#. ID 244
+msgid "家の前"
+msgstr ""
+
+#. ID 119
+msgid "中華街方面"
+msgstr "To_Chineat_Town"
+
+#. ID 120
+msgid "汚染王国"
+msgstr "Pollution_Kingdom"
+
+#. ID 121
+#. ID 122
+#. ID 233
+#. ID 258
+msgid "NIGU"
+msgstr ""
+
+#. ID 123
+msgid "新タコヤリイカ世界"
+msgstr "New_O.S.S._World"
+
+#. ID 124
+msgid "月見岳の洞窟"
+msgstr "Moonview_Mountain_Cave"
+
+#. ID 125
+msgid "月見岳の洞窟(下ルート)"
+msgstr "Moonview_Mt._Cave(Lower"
+
+#. ID 126
+#. ID 160
+msgid "月見岳の洞窟(上ルート)"
+msgstr ""
+
+#. ID 127
+msgid "月見嶽　イ"
+msgstr "Moonview_High_Mountains"
+
+#. ID 128
+msgid "◆鉱石マップ"
+msgstr "<>Ore_Map"
+
+#. ID 129
+msgid "電脳ハコニワ"
+msgstr "Cyber_Sandbox"
+
+#. ID 130
+msgid "MAP0129"
+msgstr "MAP0129"
+
+#. ID 131
+msgid "金色の世界"
+msgstr "Golden_World"
+
+#. ID 132
+#. ID 310
+msgid "ヤリ遺跡"
+msgstr "Spear_Ruins"
+
+#. ID 133
+msgid "遺跡世界"
+msgstr "Ruins_World"
+
+#. ID 134
+msgid "ピラミッドＡ"
+msgstr "Pyramid_A"
+
+#. ID 135
+msgid "ピラミッドＢ"
+msgstr "Pyramid_B"
+
+#. ID 136
+msgid "大階段"
+msgstr "Large_Staircase"
+
+#. ID 137
+#. ID 140
+msgid "タコヤリ神殿"
+msgstr ""
+
+#. ID 138
+msgid "氷の通路"
+msgstr "Frozen_Passage"
+
+#. ID 139
+msgid "B"
+msgstr "B"
+
+#. ID 141
+msgid "温泉"
+msgstr "Hot_Spring"
+
+#. ID 142
+msgid "R.4F以前のセーブデータ"
+msgstr "Save_Data_Prior_R.4F"
+
+#. ID 143
+msgid "神社"
+msgstr "Witoru_Shrine"
+
+#. ID 144
+#. ID 456
+msgid "模様文字世界"
+msgstr ""
+
+#. ID 145
+msgid "繋ぎ浅瀬"
+msgstr "Connected_Shallow_Shoal"
+
+#. ID 146
+msgid "カステラ砂漠"
+msgstr "Castella_Desert"
+
+#. ID 147
+msgid "飛空船艇イカロス２号"
+msgstr "Flying_Ship_Icarus_MK_II"
+
+#. ID 148
+msgid "タベチャイナタウン"
+msgstr "Chineat_Town "
+
+#. ID 149
+msgid "中華街開通"
+msgstr "Chineat_Opened"
+
+#. ID 150
+msgid "廃墟街方面"
+msgstr "To_Tyoko_City(?)"
+
+#. ID 151
+msgid "エメラルド遺跡"
+msgstr "Emerald_Ruins"
+
+#. ID 152
+msgid "エメラルド遺跡　入口"
+msgstr "Emerald_Ruins_Entrance"
+
+#. ID 153
+msgid "偽エメラルド遺跡"
+msgstr "Emerald_Ruins_Hidden"
+
+#. ID 154
+msgid "アメジスト遺跡"
+msgstr "Amethyst_Maze"
+
+#. ID 155
+msgid "氷結"
+msgstr "[E]Freezing"
+
+#. ID 156
+msgid "MAP0155"
+msgstr "MAP0155"
+
+#. ID 157
+msgid "MAP0156"
+msgstr "MAP0156"
+
+#. ID 158
+msgid "くだらん場所の"
+msgstr "Dull_Place"
+
+#. ID 159
+msgid "夢工場"
+msgstr "Dream_Factory"
+
+#. ID 162
+msgid "廊下テスト"
+msgstr "Corridor_Test"
+
+#. ID 163
+msgid "部屋テスト"
+msgstr "Room_Test"
+
+#. ID 164
+msgid "シノビの森-A『般若』"
+msgstr "Ninja_Forest-A:Hanya"
+
+#. ID 165
+msgid "デバッグ神社"
+msgstr "Debug_Shrine"
+
+#. ID 166
+msgid "シノビの森-Ｈ『御独』"
+msgstr "Ninja_Forest-H:Noh_Sole"
+
+#. ID 167
+msgid "おひとりさま"
+msgstr "Mr.The_LONERY"
+
+#. ID 168
+msgid "こどくし"
+msgstr "Kodokushi"
+
+#. ID 169
+msgid "石の森"
+msgstr "Stone_Forest"
+
+#. ID 170
+msgid "マイカ楼前"
+msgstr "SquidSkySqraper_Front"
+
+#. ID 171
+#. ID 251
+msgid "現実自室"
+msgstr ""
+
+#. ID 173
+msgid "左側"
+msgstr "Left_Side"
+
+#. ID 175
+msgid "夢自室"
+msgstr "My_Room[DREAM]"
+
+#. ID 176
+msgid "◆通路系"
+msgstr "<>Passage/Corridor_Maps"
+
+#. ID 177
+msgid "◆没マップ"
+msgstr "<>Unused_Maps"
+
+#. ID 178
+msgid "湖の世界(急)"
+msgstr "Lake_World(Finale)"
+
+#. ID 179
+msgid "イカベーター"
+msgstr "Cuttlift"
+
+#. ID 180
+msgid "MAP0179"
+msgstr "MAP0179"
+
+#. ID 181
+msgid "モアイ洞"
+msgstr "MOAI_Statue"
+
+#. ID 182
+msgid "ネオンモアイ"
+msgstr "NEOMOAI(Neon_Moai)"
+
+#. ID 183
+msgid "冥界(三途側)"
+msgstr "The_Abyss(Styx_Side)"
+
+#. ID 184
+msgid "冥界(此岸側)"
+msgstr "Abyss(Mundanity_Side)<G>"
+
+#. ID 185
+msgid "無限ループ"
+msgstr "Infinite_Loop"
+
+#. ID 186
+msgid "下水梯子"
+msgstr "Sewage_Ladder"
+
+#. ID 187
+msgid "下水"
+msgstr "Sewage"
+
+#. ID 188
+msgid "モノクロの間"
+msgstr "Monochrome_Space"
+
+#. ID 189
+msgid "◆ゲープレマップ"
+msgstr "<>Game_Player_Map"
+
+#. ID 190
+msgid "冥界(彼岸側)"
+msgstr "The_Abyss(Higan_Side)"
+
+#. ID 191
+msgid "ぶーしゃんぺー"
+msgstr "Bu_Xiang_Pei"
+
+#. ID 192
+msgid "稽古部屋"
+msgstr "Practice_Room"
+
+#. ID 193
+msgid "廃屋"
+msgstr "Dilapidated_House"
+
+#. ID 194
+msgid "月見岳　頂上"
+msgstr "Moonview_Mountain_Summit"
+
+#. ID 195
+msgid "夜空と天の川"
+msgstr "Night_Sky_and_Milky_Way"
+
+#. ID 196
+msgid "月光"
+msgstr "[E]Moonlight"
+
+#. ID 197
+msgid "DEBUG"
+msgstr "DEBUG"
+
+#. ID 198
+msgid "PC"
+msgstr "PC"
+
+#. ID 199
+msgid "◆自室いろいろ"
+msgstr "<>MyDream_Various"
+
+#. ID 200
+#. ID 257
+msgid "NIFU TITLE"
+msgstr ""
+
+#. ID 201
+msgid "改造屋"
+msgstr "Enhancement_Store(Room)"
+
+#. ID 204
+msgid "閉じ込め"
+msgstr "Trapped"
+
+#. ID 205
+msgid "影の山"
+msgstr "Shadow_Mountain"
+
+#. ID 206
+msgid "影の山 奥地"
+msgstr "Shadow_MountainBackwoods"
+
+#. ID 207
+msgid "影朗の家"
+msgstr "Kagerou_House"
+
+#. ID 208
+msgid "影界ハウス"
+msgstr "Shadows_Dimension_House"
+
+#. ID 209
+msgid "浅瀬"
+msgstr "Shallow_Shoal"
+
+#. ID 210
+msgid "影朗の部屋"
+msgstr "Kagerou_Room(old)"
+
+#. ID 211
+msgid "影界２：刀"
+msgstr "Sha.Dimension2:Sword"
+
+#. ID 212
+msgid "影界４：ジェット"
+msgstr "Sha.Dimension4:Jet"
+
+#. ID 213
+msgid "影界７：ドラム"
+msgstr "Sha.Dimension7:Drum"
+
+#. ID 214
+msgid "影界３：白黒"
+msgstr "Sha.Dimension3:Mono."
+
+#. ID 215
+msgid "影界６：まぼろし"
+msgstr "Sha.Dimension6:Vision"
+
+#. ID 216
+msgid "影界１：月光"
+msgstr "Sha.Dimension1:Moonlight"
+
+#. ID 217
+msgid "影界５：畳シールド"
+msgstr "Sha.Dimension5:Shield"
+
+#. ID 218
+msgid "影界８：デジタル"
+msgstr "Sha.Dimension8:Digital"
+
+#. ID 219
+msgid "イベントパレット"
+msgstr "<>Event_Palette"
+
+#. ID 220
+#. ID 299
+msgid "ブロック流星群"
+msgstr ""
+
+#. ID 221
+msgid "雪国ルームA"
+msgstr "Snowy_Country_Room_A"
+
+#. ID 222
+msgid "雪国ルームB"
+msgstr "Snowy_Country_Room_B"
+
+#. ID 223
+msgid "雪国ルーム 浅瀬行"
+msgstr "SnowCountry2ShallowShoal"
+
+#. ID 224
+msgid "火焔駅"
+msgstr "Kaen_Station"
+
+#. ID 225
+msgid "駅構内"
+msgstr "[E]Platform"
+
+#. ID 226
+msgid "OMEN"
+msgstr "OMEN"
+
+#. ID 227
+msgid "下水右"
+msgstr "Sewage_Right"
+
+#. ID 228
+msgid "下水左"
+msgstr "Sewage_Left"
+
+#. ID 229
+msgid "レベル１"
+msgstr "Level_1"
+
+#. ID 230
+msgid "GIDAパーク"
+msgstr "GIDA_Entrance"
+
+#. ID 231
+msgid "2歩伝説"
+msgstr "Two_Step_Legend"
+
+#. ID 232
+msgid "gameobera"
+msgstr "gameobera"
+
+#. ID 234
+msgid "光階段"
+msgstr "Color_Staircase"
+
+#. ID 235
+msgid "色階段"
+msgstr "Color_Staircase_Upper"
+
+#. ID 236
+msgid "◆エンディング"
+msgstr "<>Ending"
+
+#. ID 237
+msgid "骨折エンド"
+msgstr "Fracture_End"
+
+#. ID 238
+msgid "滝"
+msgstr "Waterfall"
+
+#. ID 239
+msgid "二歩伝説 タイトル"
+msgstr "Two_Step_Legend_Title"
+
+#. ID 240
+msgid "海底昆布"
+msgstr "Ocean_Floor_Kelp"
+
+#. ID 241
+#. ID 273
+msgid "ベランダ"
+msgstr "Valcony"
+
+#. ID 242
+msgid "NIFU(ハードコア)"
+msgstr "NIFU(HARDCORE)"
+
+#. ID 243
+msgid "ONIBI"
+msgstr "ONIBI"
+
+#. ID 245
+msgid "影界９：影"
+msgstr "[E]Sha.Dimension9:Shadow"
+
+#. ID 246
+msgid "Ｄ４祭り"
+msgstr "D4_Festival"
+
+#. ID 247
+msgid "マイカ楼　エントランス"
+msgstr "SquidSkySqraper_Entrance"
+
+#. ID 248
+msgid "マイカ楼　展示場"
+msgstr "SkySqraper_Exhibition"
+
+#. ID 249
+msgid "サイ(カ)バー空間"
+msgstr "Cyber_Space<G>"
+
+#. ID 250
+msgid "α版エンディング"
+msgstr "Alpha_End"
+
+#. ID 252
+msgid "２階廊下"
+msgstr "2nd_floor_Corridor"
+
+#. ID 253
+msgid "隣の部屋"
+msgstr "Adjacent_Room"
+
+#. ID 254
+msgid "◆光快線"
+msgstr "Optical_Line"
+
+#. ID 255
+#. ID 385
+#. ID 386
+#. ID 395
+#. ID 396
+#. ID 402
+#. ID 427
+#. ID 429
+#. ID 430
+#. ID 431
+#. ID 432
+#. ID 433
+#. ID 434
+#. ID 435
+#. ID 437
+msgid "ホーム"
+msgstr ""
+
+#. ID 256
+msgid "S-1 火焔駅"
+msgstr "S-1 Kaen_Station"
+
+#. ID 259
+msgid "ダーＱシティ"
+msgstr "DarQ_City"
+
+#. ID 260
+msgid "忘れられた世界"
+msgstr "Forgotten_World"
+
+#. ID 261
+msgid "ちぎれた世界"
+msgstr "Tear_World"
+
+#. ID 262
+msgid "デジタルシティ"
+msgstr "Digital_City"
+
+#. ID 263
+msgid "湖底"
+msgstr "Under_the_Lake"
+
+#. ID 264
+msgid "墓場世界"
+msgstr "Gravestone_World"
+
+#. ID 265
+msgid "最強の場所"
+msgstr "The_Greatest_Place"
+
+#. ID 266
+msgid "GAME CLEAR"
+msgstr "GAME CLEAR"
+
+#. ID 267
+msgid "ヤリ・コンプレックス"
+msgstr "Spear_Complex"
+
+#. ID 268
+msgid "さまよい日記"
+msgstr "Wandering Dream"
+
+#. ID 270
+msgid "自宅"
+msgstr "My Room"
+
+#. ID 271
+msgid "ワープゾーン"
+msgstr "Warp_Zone"
+
+#. ID 272
+msgid "夢自宅"
+msgstr "Dreem_my-room"
+
+#. ID 274
+msgid "墓場"
+msgstr "Cemertry"
+
+#. ID 275
+msgid "墓場の誌"
+msgstr "Cemetry_Archive"
+
+#. ID 276
+msgid "墓道"
+msgstr "Cemetry_Road"
+
+#. ID 277
+msgid "墓園"
+msgstr "Cemetry_Park"
+
+#. ID 278
+msgid "箱音世界"
+msgstr "Box_Sound_World"
+
+#. ID 279
+msgid "封じ込め"
+msgstr "SEALED"
+
+#. ID 280
+msgid "あど"
+msgstr "Undertake"
+
+#. ID 281
+msgid "高速道路"
+msgstr "Highway"
+
+#. ID 282
+#. ID 283
+msgid "魯道"
+msgstr "Rodo"
+
+#. ID 284
+#. ID 413
+msgid "えんどう豆公園"
+msgstr ""
+
+#. ID 285
+msgid "MAP0284"
+msgstr "MAP0284"
+
+#. ID 286
+msgid "eoorm"
+msgstr "eoorm"
+
+#. ID 287
+#. ID 289
+msgid "自室"
+msgstr ""
+
+#. ID 288
+msgid "さまよい日記 Re:VISION"
+msgstr "WanderingDreamDefinitive"
+
+#. ID 290
+msgid "扉部屋"
+msgstr "Nexus"
+
+#. ID 291
+msgid "墓場の世界"
+msgstr "Cemetery_World"
+
+#. ID 292
+msgid "終焉の世界"
+msgstr "Deathbed_World"
+
+#. ID 293
+msgid "土の世界"
+msgstr "Ground_World"
+
+#. ID 294
+msgid "夜道の世界"
+msgstr "Night_Road_World"
+
+#. ID 295
+msgid "音箱民族の世界"
+msgstr "Music_Boxians_World"
+
+#. ID 296
+msgid "枯山水の世界"
+msgstr "Dry_Garden_World"
+
+#. ID 297
+msgid "小面"
+msgstr "Koomote"
+
+#. ID 298
+msgid "忘れられた領域"
+msgstr "Forgotten_Realm"
+
+#. ID 300
+msgid "北の主"
+msgstr "Lord_of_North"
+
+#. ID 301
+msgid "北の屋敷"
+msgstr "Northern_Mansion"
+
+#. ID 303
+msgid "北の屋敷Z"
+msgstr "Northern_MansionZ"
+
+#. ID 304
+#. ID 347
+msgid "廃塔"
+msgstr ""
+
+#. ID 305
+#. ID 346
+#. ID 348
+msgid "廃階段"
+msgstr ""
+
+#. ID 306
+msgid "新下水"
+msgstr "New_Sewage"
+
+#. ID 307
+msgid "廃塔エントランス"
+msgstr "Abandoned_Tower_Entrance"
+
+#. ID 308
+msgid "新下水梯子"
+msgstr "New_Sewage_Ladder"
+
+#. ID 309
+msgid "裏道"
+msgstr "Hidden_Street"
+
+#. ID 311
+msgid "北城路(ホウジョウロ)"
+msgstr "Hoh_Joh_Road(North_Area)"
+
+#. ID 312
+msgid "槍龍道（ヤリュウドウ)"
+msgstr "QiangLoonDianSpear_Loon)"
+
+#. ID 313
+msgid "◆陀Ｑ龍地下街"
+msgstr "<>DarQowloon_Underground"
+
+#. ID 314
+msgid "西明路(シャンメイロ)"
+msgstr "Shang_Mei_Road(Western)"
+
+#. ID 315
+msgid "オープニング"
+msgstr "Opening"
+
+#. ID 316
+msgid "大勾路(ダイコウロ)"
+msgstr "Dai_Kou_Road(TheaterArea"
+
+#. ID 317
+msgid "中殿路(チュウテンロ)"
+msgstr "Chu_Teng_Road(CentralAre"
+
+#. ID 318
+msgid "斑電梯(イカベーター)"
+msgstr "Cutlift"
+
+#. ID 319
+msgid "悪い夢"
+msgstr "Bad_Dream"
+
+#. ID 320
+msgid "良い夢"
+msgstr "Good_Dream"
+
+#. ID 321
+msgid "変な夢"
+msgstr "Weird_Dream"
+
+#. ID 322
+msgid "２進数世界"
+msgstr "Binary_World"
+
+#. ID 323
+msgid "B2a"
+msgstr "B2a"
+
+#. ID 324
+msgid "B2b"
+msgstr "B2b"
+
+#. ID 325
+msgid "B3a"
+msgstr "B3a"
+
+#. ID 326
+#. ID 329
+#. ID 332
+#. ID 333
+msgid "Room"
+msgstr ""
+
+#. ID 327
+msgid "B4a"
+msgstr "B4a"
+
+#. ID 328
+msgid "B5"
+msgstr "B5"
+
+#. ID 330
+msgid "B3b"
+msgstr "B3b"
+
+#. ID 331
+msgid "B4b"
+msgstr "B4b"
+
+#. ID 334
+msgid "B4c"
+msgstr "B4c"
+
+#. ID 335
+msgid "内部F"
+msgstr "Inside_F_Room"
+
+#. ID 336
+msgid "A"
+msgstr "A"
+
+#. ID 337
+msgid "C"
+msgstr "C"
+
+#. ID 338
+msgid "D"
+msgstr "D"
+
+#. ID 339
+msgid "E"
+msgstr "E"
+
+#. ID 340
+msgid "遺跡入口"
+msgstr "Ruins_Entrance"
+
+#. ID 341
+msgid "地上世界(遺跡側)"
+msgstr "SurfaceWorld(To_Ruins)"
+
+#. ID 342
+msgid "タコの間"
+msgstr "Space_of_Octopus"
+
+#. ID 343
+msgid "MAP0342"
+msgstr "MAP0342"
+
+#. ID 344
+msgid "大草原"
+msgstr "ROFL_Grassland"
+
+#. ID 345
+msgid "文字"
+msgstr "Characters"
+
+#. ID 349
+msgid "製鉄所が見える"
+msgstr "I_Can_See_a_Steelworks"
+
+#. ID 350
+msgid "孤島駅"
+msgstr "Solitary_Island_Station"
+
+#. ID 351
+msgid "孤島"
+msgstr "Solitary_Island"
+
+#. ID 352
+msgid "孤島へ…"
+msgstr "To_Solitary_Island..."
+
+#. ID 353
+msgid "ダーＱシティより"
+msgstr "From_DarQ_City..."
+
+#. ID 354
+msgid "ダーＱシティへ…"
+msgstr "To_DarQ_City..."
+
+#. ID 355
+msgid "孤島より"
+msgstr "From_Solitary_Island..."
+
+#. ID 356
+msgid "クロタイヤ社"
+msgstr "B.O.S.S._Company"
+
+#. ID 357
+msgid "氷山"
+msgstr "Frozen_Mountain"
+
+#. ID 358
+msgid "御面の間"
+msgstr "Space_of_OH_MAN"
+
+#. ID 359
+msgid "御面祭"
+msgstr "Space_of_Masks"
+
+#. ID 360
+msgid "シノビの森-B『石化』"
+msgstr "Ninja_Forest-B:Petrifi."
+
+#. ID 361
+msgid "シノビの森-C『嘘偽』"
+msgstr "N.Forest-C:r/technically"
+
+#. ID 362
+msgid "シノビの森-Ｄ『喧噪』"
+msgstr "Ninja_Forest-D:Uproar"
+
+#. ID 363
+msgid "シノビの森-Ｅ『静寂』"
+msgstr "Ninja_Forest-E:Static"
+
+#. ID 364
+msgid "シノビの森-Ｆ『御祭』"
+msgstr "Ninja_Forest-F:Mask-Fest"
+
+#. ID 365
+msgid "シノビの森-Ｇ『小面』"
+msgstr "Ninja_Forest-G:Koomote"
+
+#. ID 366
+msgid "シノビの森-Ｉ『休処』"
+msgstr "Ninja_Forest: Recreation"
+
+#. ID 367
+msgid "シノビの森-Ｊ『ﾀｺﾃｸ』"
+msgstr "Ninja_Forest-J:Octo-Tech"
+
+#. ID 368
+msgid "シノビの森-Ｋ『森駅』"
+msgstr "Ninja_Forest-K:ForestSt."
+
+#. ID 369
+msgid "御面祭入口"
+msgstr "Mask_Festival_Entrance"
+
+#. ID 370
+msgid "シノビの森"
+msgstr "Ninja_Forest_maptree"
+
+#. ID 371
+msgid "シノビの森-　『夢男』"
+msgstr "Ninja_Forest: Mudan"
+
+#. ID 372
+msgid "タコテクの木"
+msgstr "Octo-Tech_Forest"
+
+#. ID 373
+msgid "魔方陣"
+msgstr "Magic_Circle"
+
+#. ID 374
+msgid "ダーＱシティ　門側"
+msgstr "DarQ_City-GATE"
+
+#. ID 375
+msgid "有為取神社　内部"
+msgstr "Inside_of_WITORU_SHRINE"
+
+#. ID 376
+msgid "境内"
+msgstr "Precincts of a Shrine"
+
+#. ID 377
+msgid "鳥居2"
+msgstr "Torii_2"
+
+#. ID 378
+msgid "鳥居1"
+msgstr "Torii"
+
+#. ID 379
+msgid "夜庭世界"
+msgstr "Night_Garden_World"
+
+#. ID 380
+msgid "蜩"
+msgstr "Tanna japonensis"
+
+#. ID 381
+msgid "S-2 テクノ駅"
+msgstr "S-2 TECHNO_STATION"
+
+#. ID 382
+msgid "S-3 新TYIシティ駅"
+msgstr "S-3 NEW_O.S.S._City St."
+
+#. ID 383
+msgid "S-5 森駅"
+msgstr "S-5 Forest_Station"
+
+#. ID 384
+msgid "S-6 商店街駅"
+msgstr "S-6 Chineat_Town_St."
+
+#. ID 387
+msgid "S-8 ドリパ駅"
+msgstr "S-8 Dream_Park_St."
+
+#. ID 388
+msgid "S-0 電車内(bak)"
+msgstr "S-0 Train_Inside(backup)"
+
+#. ID 389
+msgid "S-4 アサセ駅"
+msgstr "S-4 Shallow_Shoal_St."
+
+#. ID 390
+msgid "S-7 研究所駅"
+msgstr "S-7 Research_Center_St."
+
+#. ID 391
+msgid "S-0 電車内 test"
+msgstr "S-0 Train_Inside(test)"
+
+#. ID 392
+#. ID 393
+msgid "S-0 電車内"
+msgstr ""
+
+#. ID 394
+msgid "双柱"
+msgstr "Coupled_Column"
+
+#. ID 397
+#. ID 401
+msgid "エレベーター"
+msgstr "Elevator"
+
+#. ID 398
+msgid "地下通路"
+msgstr "Underground_Corridor"
+
+#. ID 399
+msgid "ダークテウティス"
+msgstr "DarQ_Providence"
+
+#. ID 400
+msgid "養殖場"
+msgstr "Farm"
+
+#. ID 403
+msgid "タコイカ海"
+msgstr "Octopus_Squid_Sea"
+
+#. ID 404
+#. ID 412
+msgid "炭酸水世界"
+msgstr ""
+
+#. ID 405
+msgid "ヤリ・ステイタス"
+msgstr "Spear_Status"
+
+#. ID 407
+msgid "ムオンの集落"
+msgstr "Muted_Village"
+
+#. ID 408
+msgid "閉じ込め冥界"
+msgstr "Trapped_World"
+
+#. ID 409
+msgid "コロコロ"
+msgstr "Tumble"
+
+#. ID 410
+#. ID 414
+msgid "地下トンネル"
+msgstr ""
+
+#. ID 411
+msgid "せつめいしょ"
+msgstr "Instructions"
+
+#. ID 415
+msgid "山道"
+msgstr "Mountain_Path"
+
+#. ID 416
+msgid "ドーム"
+msgstr "Dome"
+
+#. ID 417
+msgid "ドゥーム"
+msgstr "DOOM"
+
+#. ID 418
+#. ID 419
+#. ID 420
+msgid "遺影"
+msgstr ""
+
+#. ID 421
+msgid "外"
+msgstr "Outside"
+
+#. ID 422
+msgid "エンド自室"
+msgstr "Ending_My_Room"
+
+#. ID 423
+msgid "イカルーム"
+msgstr "Squid_Room"
+
+#. ID 424
+msgid "飛行場"
+msgstr "Flying_Field"
+
+#. ID 425
+msgid "イカッとび"
+msgstr "Squid_Flying"
+
+#. ID 426
+msgid "S-  　　　　駅"
+msgstr "S- ???? Station"
+
+#. ID 428
+msgid "S-  電車内"
+msgstr "S-0?B_Train_Inside????"
+
+#. ID 436
+msgid "ドリパ入り口"
+msgstr "Dream_Park_Entrance"
+
+#. ID 438
+msgid "ドリパ　窓の間"
+msgstr "Dream_Park_WindowSpace"
+
+#. ID 439
+msgid "ドリパ　変の間"
+msgstr "Dream_Park_WeirdSpace"
+
+#. ID 440
+msgid "ドリパ　箱の間"
+msgstr "Dream_Park_BoxSpace"
+
+#. ID 441
+msgid "ドリパ　遊の間"
+msgstr "<GDreamParkEntrtainSpace"
+
+#. ID 442
+msgid "ドリパ　動の間"
+msgstr "Dream_Park_MovementSpace"
+
+#. ID 443
+msgid "ドリパ　心の間"
+msgstr "Dream_Park_MindSpace"
+
+#. ID 444
+msgid "ハープ橋"
+msgstr "Harp_Bridge"
+
+#. ID 445
+msgid "展望台"
+msgstr "Observation"
+
+#. ID 446
+msgid "ゴミ箱"
+msgstr "Trash_Can"
+
+#. ID 447
+msgid "寛場"
+msgstr "Resting_Area"
+
+#. ID 448
+msgid "本部"
+msgstr "HQ"
+
+#. ID 449
+msgid "タコイカ海エントランス"
+msgstr "Octopus_Squid_Sea_Enter"
+
+#. ID 450
+msgid "マイカ楼　くつろぎ場"
+msgstr "SkySqraper_RestArea"
+
+#. ID 451
+msgid "マイカ楼　ホテルロビー"
+msgstr "SkySqraper_Hotel_Lobby"
+
+#. ID 452
+msgid "部屋"
+msgstr ""
+
+#. ID 453
+msgid "マイカ楼　調査隊本部"
+msgstr "SkySqraper_ResearchGroup"
+
+#. ID 454
+msgid "教会入り口"
+msgstr "Church_Entrance"
+
+#. ID 455
+msgid "ヤヤ神"
+msgstr "Yaya_God"
+
+#. ID 457
+msgid "太陽軒"
+msgstr "Taiyo-Ken"
+
+#. ID 458
+msgid "技打飯店"
+msgstr "GIDA_Restaurant"
+
+#. ID 459
+msgid "１階廊下"
+msgstr "1st_floor_Corridor"
+
+#. ID 460
+msgid "LDK"
+msgstr "LDK"
+
+#. ID 461
+msgid "右側"
+msgstr "Right_Side"
+
+#. ID 462
+msgid "右下側"
+msgstr "Lower_Right_Side"
+
+#. ID 463
+msgid "稀有為門"
+msgstr "WITORU_DOOR"
+
+#. ID 464
+#. ID 465
+msgid "うぃとるの間"
+msgstr ""
+
+#. ID 466
+msgid "間"
+msgstr "Space of ---"
+
+#. ID 467
+msgid "砂嵐"
+msgstr "Sand_Storm"
+
+#. ID 468
+msgid "MAP0467"
+msgstr "MAP0467"
+
+#. ID 469
+msgid "稽古部屋(β)"
+msgstr "Practice_Room(BETA)"
+
+#. ID 470
+msgid "ブロック流星群(ダミー)"
+msgstr "Block_Meteor_ShowerDUMMY"
+
+#. ID 471
+msgid "有為取神社の裏"
+msgstr "Rear_of_WITORU_SHRINE"
+
+#. ID 472
+msgid "手前の部屋"
+msgstr "Next_room"
+
+#. ID 473
+msgid "エンドクレジット"
+msgstr "End_Credit"
+
+#. ID 474
+msgid "エラー画面"
+msgstr "Error_Screen"
+
+#. ID 475
+msgid "葬式エンド"
+msgstr "Ritual_End"
+
+#. ID 476
+msgid "OPTION"
+msgstr "OPTION"
+
+#. ID 477
+msgid "レベル２"
+msgstr "Level_2"
+
+#. ID 478
+msgid " "
+msgstr " "
+
+#. ID 479
+msgid "さまよい日記 -ORIGIN-"
+msgstr "Wandering Dream -ORIGIN-"
+
+#. ID 480
+msgid "ビントロ"
+msgstr "Beantro"
+

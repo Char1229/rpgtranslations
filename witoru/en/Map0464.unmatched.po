@@ -1,0 +1,421 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 1, Line 190, Pos (0,0)
+#. ID 18, Page 3, Line 189, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"No matter what challenge I face,\n"
+"everything will be alright!"
+msgstr ""
+
+#. ID 18, Page 1, Line 194, Pos (0,0)
+#. ID 18, Page 3, Line 193, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"All I have to do is to have sunshine\n"
+"in my heart and endure!"
+msgstr ""
+
+#. ID 18, Page 1, Line 201, Pos (0,0)
+#. ID 18, Page 3, Line 200, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"So you finally squared up,\n"
+"Kaen Boy!"
+msgstr ""
+
+#. ID 18, Page 1, Line 205, Pos (0,0)
+#. ID 18, Page 3, Line 204, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"Then, I'll pull no punches!!"
+msgstr ""
+
+#. ID 18, Page 1, Line 208, Pos (0,0)
+#. ID 18, Page 3, Line 207, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"HAVE AT YOU!"
+msgstr ""
+
+#. ID 18, Page 1, Line 221, Pos (0,0)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Yes\n"
+"(Skip battle)"
+msgstr ""
+
+#. ID 18, Page 1, Line 396, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"\\C[3](This boy lacks of feeling \n"
+"the sense of crisis...)"
+msgstr ""
+
+#. ID 18, Page 1, Line 425, Pos (0,0)
+#. ID 18, Page 3, Line 375, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Take this, the most POWERFUL\n"
+"skill in the world!"
+msgstr ""
+
+#. ID 18, Page 1, Line 429, Pos (0,0)
+#. ID 18, Page 3, Line 379, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"\\C[4]    [Factory Final Fire Flash!!]"
+msgstr ""
+
+#. ID 18, Page 1, Line 441, Pos (0,0)
+#. ID 18, Page 3, Line 391, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"?!\\.\\."
+msgstr ""
+
+#. ID 18, Page 1, Line 448, Pos (0,0)
+#. ID 18, Page 3, Line 398, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"What...?!\\.\\.\\."
+msgstr ""
+
+#. ID 18, Page 1, Line 455, Pos (0,0)
+#. ID 18, Page 3, Line 405, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"...\\.\\.\\.\\."
+msgstr ""
+
+#. ID 18, Page 1, Line 472, Pos (0,0)
+#. ID 18, Page 3, Line 422, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"What's the matter? Is this the best\n"
+"thing you can do?"
+msgstr ""
+
+#. ID 18, Page 1, Line 476, Pos (0,0)
+#. ID 18, Page 3, Line 426, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"Where is your \\C[2]\"F4\"\\C[0] that is a\n"
+"source of indulge in self-flattery?"
+msgstr ""
+
+#. ID 18, Page 1, Line 480, Pos (0,0)
+#. ID 18, Page 3, Line 430, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"No matter. Since you lost, \n"
+"nothing's going to make anything \n"
+"better now."
+msgstr ""
+
+#. ID 18, Page 2, Line 37, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Y... You are...!!"
+msgstr ""
+
+#. ID 18, Page 2, Line 41, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"...Aren't you at Wandering Diary...?"
+msgstr ""
+
+#. ID 18, Page 2, Line 59, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"...Who are YOU, then???"
+msgstr ""
+
+#. ID 18, Page 2, Line 74, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"'Ui'toru?"
+msgstr ""
+
+#. ID 18, Page 2, Line 77, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Hmm... that name does not\n"
+"ring a bell, though..."
+msgstr ""
+
+#. ID 18, Page 2, Line 96, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"'Ui'toru...?\n"
+"An odd fella came out again..."
+msgstr ""
+
+#. ID 18, Page 2, Line 122, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Ah...! So you are so called \n"
+"\"Failure\" or somrthing?!"
+msgstr ""
+
+#. ID 18, Page 2, Line 138, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Dream... \\.\\.In this case, Rare Dream..."
+msgstr ""
+
+#. ID 18, Page 2, Line 141, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"You are THE FAILURE which was told\n"
+"from a letter from D4!"
+msgstr ""
+
+#. ID 18, Page 2, Line 155, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"\"The reason why I should fight you\n"
+"is that it is that kind of game!\""
+msgstr ""
+
+#. ID 18, Page 2, Line 162, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"Wrong! \\.\\. I said  \"Because I've been \n"
+"having very dangerous dream, \n"
+"so I have got to defeat you!\"."
+msgstr ""
+
+#. ID 18, Page 2, Line 184, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"I don't know what's even going on,\n"
+"but... oh well."
+msgstr ""
+
+#. ID 18, Page 2, Line 190, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"I'm forth generation of Kaen Families,\n"
+"Kaen Yongou!"
+msgstr ""
+
+#. ID 18, Page 2, Line 194, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"No matter what challenge I face,\n"
+"everything will be alright!"
+msgstr ""
+
+#. ID 18, Page 2, Line 198, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"All I have to do is to have sunshine\n"
+"in my heart and endure!"
+msgstr ""
+
+#. ID 18, Page 2, Line 205, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"If you wanna fight, I'll pull\n"
+"no punches!!"
+msgstr ""
+
+#. ID 18, Page 2, Line 209, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"I shall prove myself that I'm\n"
+"NOT THE FAILURE!"
+msgstr ""
+
+#. ID 18, Page 2, Line 213, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"Have at you!"
+msgstr ""
+
+#. ID 18, Page 2, Line 234, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Yeah. That is absolutely right, \n"
+"and I have long said that, failure."
+msgstr ""
+
+#. ID 18, Page 2, Line 248, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Then what are you gonna do?\n"
+"Will you get out of my dream or what?"
+msgstr ""
+
+#. ID 18, Page 2, Line 262, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Is that so? Good luck, then."
+msgstr ""
+
+#. ID 18, Page 2, Line 287, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Does that mean I'm not going to see\n"
+"sunlight ever again?"
+msgstr ""
+
+#. ID 18, Page 2, Line 308, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"\n"
+"Is that so...? Come to think of it,\n"
+"you are a failure."
+msgstr ""
+
+#. ID 18, Page 2, Line 312, Pos (0,0)
+msgid ""
+"\\>     Yongou\n"
+"Shuld I accept this fate for me\n"
+"in consequence of dealing with\n"
+"this failure?"
+msgstr ""
+
+#. ID 18, Page 3, Line 117, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Ah...! So you are the so-called \n"
+"\"failure\" or something?!"
+msgstr ""
+
+#. ID 18, Page 3, Line 133, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Dream... \\.\\.In this case, Rare Dream..."
+msgstr ""
+
+#. ID 18, Page 3, Line 136, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"You are THE FAILURE which was \n"
+"mentioned in D4's letter!"
+msgstr ""
+
+#. ID 18, Page 3, Line 150, Pos (0,0)
+msgid ""
+"\\>     Witoru\n"
+"\n"
+"\"The reason why I should fight you\n"
+"is that this is that kind of game!\""
+msgstr ""
+
+#. ID 18, Page 3, Line 157, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"Wrong! \\.\\. I said  \"Because I've been \n"
+"having very dangerous dream, \n"
+"so I have got to defeat you!\"."
+msgstr ""
+
+#. ID 18, Page 3, Line 220, Pos (0,0)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"Yes\n"
+"(Skip Battle)"
+msgstr ""
+
+#. ID 18, Page 3, Line 259, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Yeah. That is absolutely right, \n"
+"and I have long said that, failure."
+msgstr ""
+
+#. ID 18, Page 3, Line 273, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Then what are you gonna do?\n"
+"Will you get out of my dream or what?"
+msgstr ""
+
+#. ID 18, Page 3, Line 287, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Is that what you are gonna do?\n"
+"Good luck, then."
+msgstr ""
+
+#. ID 18, Page 3, Line 314, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Does that mean I'm not going to see\n"
+"sunlight ever again?"
+msgstr ""
+
+#. ID 18, Page 3, Line 335, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"\n"
+"Is that so...? Come to think of it,\n"
+"you are a failure."
+msgstr ""
+
+#. ID 18, Page 3, Line 339, Pos (0,0)
+msgid ""
+"\\>    \\_Yongou\n"
+"Should I accept this fate for me\n"
+"in consequence of dealing with\n"
+"this failure?"
+msgstr ""
+
+#. ID 20, Page 1, Line 37, Pos (0,1)
+#. ChangeHeroTitle (Actor 1)
+msgctxt "actors.title"
+msgid "    Boy"
+msgstr ""
+

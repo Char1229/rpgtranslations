@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2, Page 1, Line 3, Pos (12,9)
+msgid "ここは冥界市場だよ！"
+msgstr "Here is Abyss Market!"
+
+#. ID 2, Page 1, Line 4, Pos (12,9)
+msgid ""
+"って言うだけのバイトしてるのに、時給があまりにも\n"
+"低すぎるから辞めようかなって考えてるんだ。\n"
+"参っちゃうねぇ…(ここまで台詞)"
+msgstr ""
+"...I'm doing part-time job saying like that. But,\n"
+"I was thinking about throwing away my job because\n"
+"The hourly wage was so low. (Line ends here)"
+
+#. ID 2, Page 2, Line 4, Pos (12,9)
+msgid ""
+"\\>　　からまる\n"
+"\n"
+"ここは冥界市場だよ！"
+msgstr ""
+"\\>     Coiler\n"
+"\n"
+"Here is Abyss Market!"
+
+#. ID 2, Page 2, Line 7, Pos (12,9)
+msgid ""
+"\\>　　からまる\n"
+"って言うだけのバイトしてるのに、時給があまりにも\n"
+"低すぎるから辞めようかなって考えてるんだ。\n"
+"参っちゃうねぇ…(ここまで台詞)"
+msgstr ""
+"\\>     Coiler\n"
+"...I'm doing part-time job saying like that. But,\n"
+"I was thinking about throwing away my job because\n"
+"The hourly wage was so low. (Line ends here)"
+

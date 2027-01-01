@@ -1,0 +1,714 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 2
+msgid "ƒeƒXƒgƒ}ƒbƒv1"
+msgstr "eXg}bv1"
+
+#. ID 3
+msgid "ƒQ[ƒ€ƒXƒ^[ƒg"
+msgstr "Q[€X^[g"
+
+#. ID 4
+msgid "Œ»ŽÀ‚Ì•”‰®"
+msgstr "Ś»ŽŔ‚Ě•”‰®"
+
+#. ID 5
+msgid "00000016"
+msgstr "00000016"
+
+#. ID 6
+msgid "–²‚Ì•”‰®"
+msgstr "–˛‚Ě•”‰®"
+
+#. ID 7
+msgid "–²ƒxƒ‰ƒ“ƒ_A"
+msgstr "–˛x‰“_A"
+
+#. ID 8
+msgid "–²ƒxƒ‰ƒ“ƒ_B"
+msgstr "–˛x‰“_B"
+
+#. ID 9
+msgid "”à•”‰®"
+msgstr "”ŕ•”‰®"
+
+#. ID 10
+msgid "¡01‚©‚¦‚é"
+msgstr "ˇ01‚©‚¦‚é"
+
+#. ID 11
+msgid "¡02–XŽqƒ}ƒt"
+msgstr "ˇ02–XŽq}t"
+
+#. ID 12
+msgid "¡03‚©‚³"
+msgstr "ˇ03‚©‚ł"
+
+#. ID 13
+msgid "¡04•ï’š"
+msgstr "ˇ04•ď’š"
+
+#. ID 14
+msgid "¡05á—"
+msgstr "ˇ05áŹ—"
+
+#. ID 15
+msgid "¡06”¯Œ^"
+msgstr "ˇ06”ŻŚ^"
+
+#. ID 16
+msgid "¡07Ž©“]ŽÔ"
+msgstr "ˇ07Ž©“]ŽÔ"
+
+#. ID 17
+msgid "¡08–Ú‹Ê˜r"
+msgstr "ˇ08–Ú‹Ęr"
+
+#. ID 18
+msgid "¡09¬l"
+msgstr "ˇ09Ź¬l"
+
+#. ID 19
+msgid "¡10”LŽ¨"
+msgstr "ˇ10”LŽ¨"
+
+#. ID 20
+msgid "¡11ƒlƒIƒ“"
+msgstr "ˇ11lI“"
+
+#. ID 21
+msgid "¡12“d“•"
+msgstr "ˇ12“d“•"
+
+#. ID 22
+msgid "‚©‚Ü‚­‚ç‚P"
+msgstr "‚©‚Ü‚­‚ç‚P"
+
+#. ID 23
+msgid "‚©‚Ü‚­‚ç‚Q"
+msgstr "‚©‚Ü‚­‚ç‚Q"
+
+#. ID 24
+msgid "‚©‚Ü‚­‚ç‚R"
+msgstr "‚©‚Ü‚­‚ç‚R"
+
+#. ID 25
+msgid "‚©‚Ü‚­‚ç‚S"
+msgstr "‚©‚Ü‚­‚ç‚S"
+
+#. ID 26
+msgid "‚©‚Ü‚­‚ç‚T"
+msgstr "‚©‚Ü‚­‚ç‚T"
+
+#. ID 27
+msgid "‚©‚Ü‚­‚ç‚U"
+msgstr "‚©‚Ü‚­‚ç‚U"
+
+#. ID 28
+msgid "‚©‚Ü‚­‚ç‚V"
+msgstr "‚©‚Ü‚­‚ç‚V"
+
+#. ID 29
+msgid "“d“•¬•”‰®‚P"
+msgstr "“d“•Ź¬•”‰®‚P"
+
+#. ID 30
+msgid "“d“•¬•”‰®‚Q"
+msgstr "“d“•Ź¬•”‰®‚Q"
+
+#. ID 31
+msgid "“d“•¬•”‰®‚R"
+msgstr "“d“•Ź¬•”‰®‚R"
+
+#. ID 32
+msgid "“d“•¬•”‰®‚S"
+msgstr "“d“•Ź¬•”‰®‚S"
+
+#. ID 33
+msgid "“d“•¬•”‰®‚T"
+msgstr "“d“•Ź¬•”‰®‚T"
+
+#. ID 34
+msgid "‰f‘œ"
+msgstr "‰f‘ś"
+
+#. ID 35
+msgid "Ž‡‚`"
+msgstr "Ž‡‚`"
+
+#. ID 36
+msgid "Ž‡‚a"
+msgstr "Ž‡‚a"
+
+#. ID 37
+msgid "ƒlƒIƒ“ƒ^ƒCƒ‹‚`"
+msgstr "lI“^C‹‚`"
+
+#. ID 38
+msgid "ƒlƒIƒ“ƒ^ƒCƒ‹‚a"
+msgstr "lI“^C‹‚a"
+
+#. ID 39
+msgid "ƒ`ƒFƒbƒN‚`"
+msgstr "`FbN‚`"
+
+#. ID 40
+msgid "ƒ`ƒFƒbƒN‚a"
+msgstr "`FbN‚a"
+
+#. ID 41
+msgid "‚Æ‚°"
+msgstr "‚Ć‚°"
+
+#. ID 42
+msgid "“¹˜H"
+msgstr "“ąH"
+
+#. ID 43
+msgid "“¹˜H‚`"
+msgstr "“ąH‚`"
+
+#. ID 44
+msgid "“¹˜H‚a"
+msgstr "“ąH‚a"
+
+#. ID 45
+msgid "“¹˜H‚b"
+msgstr "“ąH‚b"
+
+#. ID 46
+msgid "“¹˜H‚c"
+msgstr "“ąH‚c"
+
+#. ID 47
+msgid "Ô‚`"
+msgstr "Ô‚`"
+
+#. ID 48
+msgid "‘«‚ ‚Æ‚`"
+msgstr "‘«‚ ‚Ć‚`"
+
+#. ID 49
+msgid "‘«‚ ‚Æ‚a"
+msgstr "‘«‚ ‚Ć‚a"
+
+#. ID 50
+msgid "28"
+msgstr "28"
+
+#. ID 51
+msgid "»‚`"
+msgstr "Ť»‚`"
+
+#. ID 52
+msgid "»‚a"
+msgstr "Ť»‚a"
+
+#. ID 53
+msgid "»‚b"
+msgstr "Ť»‚b"
+
+#. ID 54
+msgid "»‚c"
+msgstr "Ť»‚c"
+
+#. ID 55
+msgid "»‚d"
+msgstr "Ť»‚d"
+
+#. ID 56
+msgid "»‚e"
+msgstr "Ť»‚e"
+
+#. ID 57
+msgid "»‚f"
+msgstr "Ť»‚f"
+
+#. ID 58
+msgid "»‚g"
+msgstr "Ť»‚g"
+
+#. ID 59
+msgid "»‚h"
+msgstr "Ť»‚h"
+
+#. ID 60
+msgid "»‚i"
+msgstr "Ť»‚i"
+
+#. ID 61
+msgid "»‚j"
+msgstr "Ť»‚j"
+
+#. ID 62
+msgid "»‚k"
+msgstr "Ť»‚k"
+
+#. ID 63
+msgid "»‚l"
+msgstr "Ť»‚l"
+
+#. ID 64
+msgid "»ŠK’i"
+msgstr "Ť»ŠK’i"
+
+#. ID 65
+msgid "¬‰®‚Ì’†‚`"
+msgstr "Ź¬‰®‚Ě’†‚`"
+
+#. ID 66
+msgid "39"
+msgstr "39"
+
+#. ID 67
+msgid "Ô‚a"
+msgstr "Ô‚a"
+
+#. ID 68
+msgid "“y‚`"
+msgstr "“y‚`"
+
+#. ID 69
+msgid "“y‚a"
+msgstr "“y‚a"
+
+#. ID 70
+msgid "‚Ç‚Ô_001"
+msgstr "‚Ç‚Ô_001"
+
+#. ID 71
+msgid "‚Ç‚Ô_002"
+msgstr "‚Ç‚Ô_002"
+
+#. ID 72
+msgid "‚Ç‚Ô_003"
+msgstr "‚Ç‚Ô_003"
+
+#. ID 73
+msgid "‚Ç‚Ô_004"
+msgstr "‚Ç‚Ô_004"
+
+#. ID 74
+msgid "‚Ç‚Ô_005"
+msgstr "‚Ç‚Ô_005"
+
+#. ID 75
+msgid "‚Ç‚Ô_006"
+msgstr "‚Ç‚Ô_006"
+
+#. ID 76
+msgid "ƒfƒp[ƒg‚`"
+msgstr "fp[g‚`"
+
+#. ID 77
+msgid "ƒfƒp[ƒg‚a"
+msgstr "fp[g‚a"
+
+#. ID 78
+msgid "ƒGƒ“ƒgƒ‰ƒ“ƒX‚`"
+msgstr "G“g‰“X‚`"
+
+#. ID 79
+msgid "ƒGƒ“ƒgƒ‰ƒ“ƒX‚a"
+msgstr "G“g‰“X‚a"
+
+#. ID 80
+msgid "ƒGƒ“ƒgƒ‰ƒ“ƒX‚b"
+msgstr "G“g‰“X‚b"
+
+#. ID 81
+msgid "Ô‚¢•”‰®"
+msgstr "Ô‚˘•”‰®"
+
+#. ID 82
+msgid "ƒfƒp[ƒg‚b"
+msgstr "fp[g‚b"
+
+#. ID 83
+msgid "000029"
+msgstr "000029"
+
+#. ID 84
+msgid "Ž÷ŠC‚P"
+msgstr "Ž÷ŠC‚P"
+
+#. ID 85
+msgid "ƒTƒuƒ}ƒbƒv"
+msgstr "Tu}bv"
+
+#. ID 86
+msgid "Ž÷ŠC‚Q"
+msgstr "Ž÷ŠC‚Q"
+
+#. ID 87
+msgid "Ž÷ŠC“dŽÔ‚`"
+msgstr "Ž÷ŠC“dŽÔ‚`"
+
+#. ID 88
+msgid "“dŽÔŽÔ“à"
+msgstr "“dŽÔŽÔ“ŕ"
+
+#. ID 89
+msgid "Ž÷ŠC“dŽÔ‚a"
+msgstr "Ž÷ŠC“dŽÔ‚a"
+
+#. ID 90
+msgid "Ž÷ŠC‚R"
+msgstr "Ž÷ŠC‚R"
+
+#. ID 91
+msgid "Ž÷ŠC‚S"
+msgstr "Ž÷ŠC‚S"
+
+#. ID 92
+msgid "50"
+msgstr "50"
+
+#. ID 93
+msgid "ŠÝ"
+msgstr "ŠÝ"
+
+#. ID 94
+msgid "ƒ‚ƒm"
+msgstr "‚m"
+
+#. ID 95
+msgid "ƒ‚ƒm001"
+msgstr "‚m001"
+
+#. ID 96
+msgid "ƒ‚ƒm002"
+msgstr "‚m002"
+
+#. ID 97
+msgid "ƒ‚ƒm003"
+msgstr "‚m003"
+
+#. ID 98
+msgid "ƒ‚ƒm004"
+msgstr "‚m004"
+
+#. ID 99
+msgid "ƒ‚ƒm005"
+msgstr "‚m005"
+
+#. ID 100
+msgid "ƒ‚ƒm006"
+msgstr "‚m006"
+
+#. ID 101
+msgid "ƒ‚ƒm007"
+msgstr "‚m007"
+
+#. ID 102
+msgid "ƒ‚ƒm008"
+msgstr "‚m008"
+
+#. ID 103
+msgid "ƒ‚ƒm009"
+msgstr "‚m009"
+
+#. ID 104
+msgid "ƒ‚ƒm010"
+msgstr "‚m010"
+
+#. ID 105
+msgid "ƒ‚ƒm011"
+msgstr "‚m011"
+
+#. ID 106
+msgid "ƒ‚ƒm012"
+msgstr "‚m012"
+
+#. ID 107
+msgid "ƒ‚ƒm013"
+msgstr "‚m013"
+
+#. ID 108
+msgid "0034"
+msgstr "0034"
+
+#. ID 109
+msgid "ó£‚Ì‰Æ"
+msgstr "óŁ‚Ě‰Ć"
+
+#. ID 110
+msgid "0025"
+msgstr "0025"
+
+#. ID 111
+msgid "000026"
+msgstr "000026"
+
+#. ID 112
+msgid "0027"
+msgstr "0027"
+
+#. ID 113
+msgid "Œö‰€ŠR"
+msgstr "Śö‰€ŠR"
+
+#. ID 114
+msgid "•»"
+msgstr "•»"
+
+#. ID 115
+msgid "ƒŒƒ“ƒK‚Ì’†‚`"
+msgstr "Ś“K‚Ě’†‚`"
+
+#. ID 116
+msgid "ƒŒƒ“ƒK‚Ì’†‚a"
+msgstr "Ś“K‚Ě’†‚a"
+
+#. ID 117
+msgid "ƒŒƒ“ƒK‚Ì’†‚b"
+msgstr "Ś“K‚Ě’†‚b"
+
+#. ID 118
+msgid "‚e‚b“ü‚èŒû‚`"
+msgstr "‚e‚b“ü‚čŚű‚`"
+
+#. ID 119
+msgid "‚e‚bƒ}ƒbƒv"
+msgstr "‚e‚b}bv"
+
+#. ID 120
+msgid "‚e‚b‰Æ"
+msgstr "‚e‚b‰Ć"
+
+#. ID 121
+msgid "‚e‚b‰Æ‚Ì’†"
+msgstr "‚e‚b‰Ć‚Ě’†"
+
+#. ID 122
+msgid "‚e‚b’n‰º001"
+msgstr "‚e‚b’n‰ş001"
+
+#. ID 123
+msgid "‚e‚b’n‰º002"
+msgstr "‚e‚b’n‰ş002"
+
+#. ID 124
+msgid "‚e‚b’n‰º003"
+msgstr "‚e‚b’n‰ş003"
+
+#. ID 125
+msgid "‚e‚b’n‰º004"
+msgstr "‚e‚b’n‰ş004"
+
+#. ID 126
+msgid "‚e‚b’n‰º005"
+msgstr "‚e‚b’n‰ş005"
+
+#. ID 127
+msgid "‚e‚b’n‰º006"
+msgstr "‚e‚b’n‰ş006"
+
+#. ID 128
+msgid "‚e‚b’n‰º007"
+msgstr "‚e‚b’n‰ş007"
+
+#. ID 129
+msgid "‚e‚b’n‰º008"
+msgstr "‚e‚b’n‰ş008"
+
+#. ID 130
+msgid "‚e‚b’n‰º009"
+msgstr "‚e‚b’n‰ş009"
+
+#. ID 131
+msgid "‚e‚b’n‰º010"
+msgstr "‚e‚b’n‰ş010"
+
+#. ID 132
+msgid "‚e‚b’n‰º011"
+msgstr "‚e‚b’n‰ş011"
+
+#. ID 133
+msgid "‚e‚b’n‰º012"
+msgstr "‚e‚b’n‰ş012"
+
+#. ID 134
+msgid "‚e‚b’n‰º013"
+msgstr "‚e‚b’n‰ş013"
+
+#. ID 135
+msgid "‚e‚b’n‰º014"
+msgstr "‚e‚b’n‰ş014"
+
+#. ID 136
+msgid "‚e‚b’n‰º015"
+msgstr "‚e‚b’n‰ş015"
+
+#. ID 137
+msgid "‚e‚b’n‰º016"
+msgstr "‚e‚b’n‰ş016"
+
+#. ID 138
+msgid "‚e‚b’n‰º017"
+msgstr "‚e‚b’n‰ş017"
+
+#. ID 139
+msgid "‚e‚b’n‰º018"
+msgstr "‚e‚b’n‰ş018"
+
+#. ID 140
+msgid "‚e‚b’n‰º019"
+msgstr "‚e‚b’n‰ş019"
+
+#. ID 141
+msgid "‚e‚b’n‰º020"
+msgstr "‚e‚b’n‰ş020"
+
+#. ID 142
+msgid "‚e‚b’n‰º021"
+msgstr "‚e‚b’n‰ş021"
+
+#. ID 143
+msgid "‚e‚b’n‰º022"
+msgstr "‚e‚b’n‰ş022"
+
+#. ID 144
+msgid "‚e‚b“ü‚èŒû‚a"
+msgstr "‚e‚b“ü‚čŚű‚a"
+
+#. ID 145
+msgid "‚e‚b¬ƒ}ƒbƒv001"
+msgstr "‚e‚bŹ¬}bv001"
+
+#. ID 146
+msgid "‚e‚b¬ƒ}ƒbƒv002"
+msgstr "‚e‚bŹ¬}bv002"
+
+#. ID 147
+msgid "‚e‚b‘º001"
+msgstr "‚e‚b‘ş001"
+
+#. ID 148
+msgid "‚e‚bÀÞÝ¼Þ®Ý001"
+msgstr "‚e‚bŔŢÝĽŢ®Ý001"
+
+#. ID 149
+msgid "‚e‚bÀÞÝ¼Þ®Ý002"
+msgstr "‚e‚bŔŢÝĽŢ®Ý002"
+
+#. ID 150
+msgid "‚e‚bÀÞÝ¼Þ®Ý003"
+msgstr "‚e‚bŔŢÝĽŢ®Ý003"
+
+#. ID 151
+msgid "‚e‚b‘º002"
+msgstr "‚e‚b‘ş002"
+
+#. ID 152
+msgid "‚e‚b‘º’n‰º"
+msgstr "‚e‚b‘ş’n‰ş"
+
+#. ID 153
+msgid "‚e‚b¬ƒ}ƒbƒv003"
+msgstr "‚e‚bŹ¬}bv003"
+
+#. ID 154
+msgid "‚e‚b‘º003"
+msgstr "‚e‚b‘ş003"
+
+#. ID 155
+msgid "ƒtƒ@ƒ~ƒQ[‚P"
+msgstr "t@~Q[‚P"
+
+#. ID 156
+msgid "ƒGƒ“ƒfƒBƒ“ƒO"
+msgstr "G“fB“O"
+
+#. ID 157
+msgid "‚e‚bÀÞÝ¼Þ®Ý002?"
+msgstr "‚e‚bŔŢÝĽŢ®Ý002?"
+
+#. ID 158
+msgid "‚e‚b‘S‘Ì"
+msgstr "‚e‚b‘S‘Ě"
+
+#. ID 159
+msgid "ƒxƒbƒh‚Ì’†‚ÌŠK’i"
+msgstr "xbh‚Ě’†‚ĚŠK’i"
+
+#. ID 160
+msgid "‘qŒÉ‘O’Ê˜H"
+msgstr "‘qŚÉ‘O’ĘH"
+
+#. ID 161
+msgid "‘qŒÉ‘O’Ê˜Hi‰Šj"
+msgstr "‘qŚÉ‘O’ĘHi‰Šj"
+
+#. ID 162
+msgid "0036"
+msgstr "0036"
+
+#. ID 163
+msgid "‰F’ˆ‘D“ü‚èŒû"
+msgstr "‰F’‘D“ü‚čŚű"
+
+#. ID 164
+msgid "000000164"
+msgstr "000000164"
+
+#. ID 165
+msgid "000000165"
+msgstr "000000165"
+
+#. ID 166
+msgid "000000166"
+msgstr "000000166"
+
+#. ID 167
+msgid "‰F’ˆ‘DoŒû"
+msgstr "‰F’‘DŹoŚű"
+
+#. ID 168
+msgid "‰Î¯_01"
+msgstr "‰ÎŻ_01"
+
+#. ID 169
+msgid "‰Î¯_02"
+msgstr "‰ÎŻ_02"
+
+#. ID 170
+msgid "‰Î¯_03"
+msgstr "‰ÎŻ_03"
+
+#. ID 171
+msgid "‰Î¯_04"
+msgstr "‰ÎŻ_04"
+
+#. ID 172
+msgid "‰Î¯_05"
+msgstr "‰ÎŻ_05"
+
+#. ID 173
+msgid "‰Î¯’n‰º_01"
+msgstr "‰ÎŻ’n‰ş_01"
+
+#. ID 174
+msgid "‰Î¯’n‰º_02"
+msgstr "‰ÎŻ’n‰ş_02"
+
+#. ID 175
+msgid "ƒfƒp[ƒg‚c"
+msgstr "fp[g‚c"
+
+#. ID 176
+msgid "000000000013"
+msgstr "000000000013"
+
+#. ID 177
+msgid "‚Ù‚¤‚«‚Å”òs"
+msgstr "‚Ů‚¤‚«‚Ĺ”ňŤs"
+

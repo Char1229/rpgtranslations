@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 5, Pos (0,0)
+msgid ""
+"\n"
+"プレイ、ありがとうございました。\n"
+"エンド演出は今後実装予定です。"
+msgstr ""
+"\n"
+"I really appreciate you playing the game.\n"
+"Ending presentation will be implemented later."
+
+#. ID 1, Page 1, Line 8, Pos (0,0)
+msgid ""
+"\n"
+"なお、このバージョンは事実上のα版です。\n"
+"バグなどを発見しましたら、ぜひご報告ください。"
+msgstr ""
+"\n"
+"This is actually 'Alpha Stage' of development.\n"
+"Any report of glitches would be appreciated."
+
+#. ID 1, Page 1, Line 11, Pos (0,0)
+msgid ""
+"\n"
+"それでは、音楽だけでもお楽しみください。\n"
+"やめたくなったらF12キーで！それでは！"
+msgstr ""
+"\n"
+"Then, enjoy this music, instead!\n"
+"If you want to quit, press Alt and F12 keys\n"
+"simultaneously! Farewell!"
+

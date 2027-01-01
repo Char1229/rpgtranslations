@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 1, Pos (0,0)
+msgid ""
+"ちょっと原因不明のバグが多いです\n"
+"すみません"
+msgstr ""
+"좀처럼 원인을 알 수 없는 버그가 많아요.\n"
+"미안해요"
+
+#. ID 1, Page 1, Line 4, Pos (0,0)
+#. Choice (3 options)
+msgid ""
+"はじめから\n"
+"つづきから\n"
+"おわる"
+msgstr ""
+"시작\n"
+"계속\n"
+"종료"
+
+#. ID 1, Page 1, Line 9, Pos (0,0)
+msgid ""
+"---注意---\n"
+"一応主人公は4号にしておきます\n"
+"すみません！"
+msgstr ""
+"---주의---\n"
+"일단 주인공 이름은 4호로 하겠습니다.\n"
+"죄송합니다!"
+
+#. ID 1, Page 1, Line 12, Pos (0,0)
+#. Contains choice at line 2 (2 options)
+msgid "ＢＧＭを選んでください"
+msgstr "BGM을 골라주세요"
+
+#. ID 1, Page 1, Line 13, Pos (0,0)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"オリジナル\n"
+"アレンジ"
+msgstr ""
+"오리지널\n"
+"어레인지"
+
+#. ID 1, Page 1, Line 16, Pos (0,0)
+msgid ""
+"オリジナルを選びましたね～\n"
+"元のままのＢＧＭもいいね～"
+msgstr ""
+"오리지널을 선택하셨네요~\n"
+"원본 BGM도 좋네요~"
+
+#. ID 1, Page 1, Line 18, Pos (0,0)
+#. ID 1, Page 1, Line 27, Pos (0,0)
+msgid "では　レッツゴー！"
+msgstr "그럼, 레츠고!"
+
+#. ID 1, Page 1, Line 25, Pos (0,0)
+msgid ""
+"アレンジを選びましたね～\n"
+"ドラムがすごいよこれ～"
+msgstr ""
+"어레인지를 고르셨네요~\n"
+"드럼이 아주 끝내줘요 이거~"
+
+#. ID 1, Page 1, Line 35, Pos (0,0)
+msgid ""
+"つづきからはうぃとるのタイトル画面で行ってください\n"
+"さまよい日記のセーブはうぃとるのｾｰﾌﾞﾃﾞｰﾀとなります\n"
+"うぃとるのｾｰﾌﾞﾃﾞｰﾀと別のところでセーブして\n"
+"うぃとるのタイトルで続きからやってください"
+msgstr ""
+"다음부터는 위토루 타이틀 화면에서 해주세요.\n"
+"방랑 일기의 세이브는 위토루의 세이브 데이터와\n"
+"연동됩니다. 위토루 세이브 데이터와 별개의\n"
+"세이브를 해주시고, 위토루 화면에서 불러오세요."
+

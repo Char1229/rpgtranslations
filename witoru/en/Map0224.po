@@ -1,0 +1,272 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 2, Line 9, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"いやいやいや、どこいくねーん！！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"Where ARE you goin'? Come back!"
+
+#. ID 1, Page 2, Line 15, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"おっと！ボーッとしてた！"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"Oof! I was totally spacing out!"
+
+#. ID 1, Page 2, Line 18, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"やりなおすね！"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"Let me do it again!"
+
+#. ID 1, Page 2, Line 32, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"なにこれめっちゃおっそい！！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"What is it now?\n"
+"You are slow as a snail!"
+
+#. ID 1, Page 2, Line 38, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"最近のヤツ、ちょっと自信なくてなあ…"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"Recently I've lost my confidence..."
+
+#. ID 1, Page 2, Line 44, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"大丈夫だ！なんとかなるって！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"That's alright!\n"
+"You can do it somehow!"
+
+#. ID 1, Page 2, Line 50, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"うん、がんばってみるわー"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"Uh... I'll try!"
+
+#. ID 1, Page 2, Line 69, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"ちょちょちょちょちょちょちょ\\^"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"I- \\.I think doing the way as the\n"
+"Effect is just too much for me..."
+
+#. ID 1, Page 2, Line 72, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"なにしてんの！？！？"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"You are... \\.huh...\\|"
+
+#. ID 1, Page 2, Line 78, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"張り切りすぎた！\\.うわー…どうしよ…"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\n"
+"Well then, \\.Why don't you try\n"
+"\"Doing Things The Easy Way\"?"
+
+#. ID 1, Page 2, Line 81, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"俺、\\.やっぱエフェクト無理なのかなあ…"
+msgstr ""
+"\\>     Effect\n"
+"Eh, is it really okay to do? \\.\n"
+"Won't you give me\n"
+"criticism or something?"
+
+#. ID 1, Page 2, Line 87, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"そっかあ…\\.うーん…\\|"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"HEYHEYHEYHEY WA- WAIT\\^"
+
+#. ID 1, Page 2, Line 90, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"なら、\\.一番やりやすい方法で\n"
+"やってみればいいんじゃないか？"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"What ARE you doing?"
+
+#. ID 1, Page 2, Line 96, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"え、いいの！？\\.ツッコんだりしない？"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"I overstrained myself! \\.\n"
+"Hmm... What should I do..."
+
+#. ID 1, Page 2, Line 102, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"もちろん！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"Of course!"
+
+#. ID 1, Page 2, Line 108, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"やったあ！\\.じゃあやってるね！"
+msgstr "$h Digital Mo\\^"
+
+#. ID 1, Page 2, Line 116, Pos (18,13)
+msgid "☆デジタルモーｄ\\^"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"That's your style giving me an effect!"
+
+#. ID 1, Page 2, Line 120, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"おっと、\\.間違えた！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"You did well. \\.Nailed it!"
+
+#. ID 1, Page 2, Line 127, Pos (18,13)
+msgid "★デジタル★"
+msgstr ""
+"\\>     Effect\n"
+"Woah!\\. I've never been complimented\n"
+"by another person like this \n"
+"till right now!"
+
+#. ID 1, Page 2, Line 130, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"…\\.\\.…\\.\\.そうなのか！\\.うん！"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"All right! \\.Let me give it a shot!"
+
+#. ID 1, Page 2, Line 133, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"それが君の本当のやり方なんだね！"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"Ahaha!\n"
+"\\C[3](But, what is an 'Effect'?)"
+
+#. ID 1, Page 2, Line 136, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"よくがんばったな！\\.偉いぞ！"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"I did it!"
+
+#. ID 1, Page 2, Line 142, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"わあい！\\.\n"
+"前はこんなに褒めてもらえなかったのに！"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"Oops! \\.That's a mistake!"
+
+#. ID 1, Page 2, Line 149, Pos (18,13)
+msgid "★デジタル★\\.\\^"
+msgstr ""
+
+#. ID 1, Page 2, Line 152, Pos (18,13)
+msgid ""
+"\\>　　　四号\n"
+"\\>\n"
+"ハッハッハ！\n"
+"\\C[3](エフェクトってなんだ…？)"
+msgstr ""
+"\\>    \\_Yongou\n"
+"\\>\n"
+"... \\.\\.... \\.\\.That must be how it goes!"
+
+#. ID 1, Page 2, Line 159, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"やったあー！！"
+msgstr ""
+
+#. ID 1, Page 3, Line 4, Pos (18,13)
+msgid ""
+"\\>　 エフェクト\n"
+"\\>\n"
+"いつかちゃんとできるように頑張るね！"
+msgstr ""
+"\\>     Effect\n"
+"\\>\n"
+"I'll try to give it to you\n"
+"appropriately someday."
+

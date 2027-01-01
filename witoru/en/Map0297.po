@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 5, Pos (38,38)
+msgid ""
+"\\>　弐箇月乃惷佑\n"
+"\n"
+"我能名波!!弐箇月乃惷佑!!"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"MYNAMEIS!!NIKAGETSUNOSHUNSUKE!!"
+
+#. ID 5, Page 1, Line 8, Pos (38,38)
+msgid ""
+"\\>　弐箇月乃惷佑\n"
+"\n"
+"我許曾許能地袁守流大量能神傳阿流!"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"IAMAGODOFMAGNANIMITYWHOPROTECTTHISLAND!"
+
+#. ID 5, Page 1, Line 11, Pos (38,38)
+msgid ""
+"\\>　弐箇月乃惷佑\n"
+"\n"
+"許能地袁荒良須母能波登都登登帰禮!"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"SHALLLEAVEANYBEINGSWHOCORRUPTSTHISLAND!"
+
+#. ID 5, Page 1, Line 14, Pos (38,38)
+msgid ""
+"\\>　弐箇月乃惷佑\n"
+"\n"
+"游前那无弖一瞬傳入理口邇戻斯弖夜流!"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"WORTHLESSBEINGLIKEYOUSHALL\n"
+"BERETURNEDTOANENTRANCE!"
+
+#. ID 5, Page 1, Line 18, Pos (38,38)
+msgid ""
+"\\>　弐箇月乃惷佑\n"
+"\n"
+"覚悟都!"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"HAVEATYOU!"
+
+#. ID 5, Page 2, Line 5, Pos (38,38)
+msgid ""
+"\\> 　二ヶ月のシュンスケ\n"
+"\n"
+"我の名は！！二ヶ月のシュンスケ！！"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"MY NAME IS!! NIKAGETSU NO SHUNSUKE!!"
+
+#. ID 5, Page 2, Line 8, Pos (38,38)
+msgid ""
+"\\> 　二ヶ月のシュンスケ\n"
+"\n"
+"我こそこの地を守る大量の神である！"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"I AM A GOD OF MAGNANIMITY WHO PROTECT THIS LAND!"
+
+#. ID 5, Page 2, Line 11, Pos (38,38)
+msgid ""
+"\\> 　二ヶ月のシュンスケ\n"
+"\n"
+"この地を荒らすものはとっとと帰れ！"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"SHALL LEAVE ANY BEINGS WHO CORRUPTS THIS LAND!"
+
+#. ID 5, Page 2, Line 14, Pos (38,38)
+msgid ""
+"\\> 　二ヶ月のシュンスケ\n"
+"\n"
+"お前なんて一瞬で入り口に戻してやる！"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"WORTHLESS BEING LIKE YOU SHALL\n"
+"BE RETURNED TO AN ENTRANCE!"
+
+#. ID 5, Page 2, Line 17, Pos (38,38)
+msgid ""
+"\\> 　二ヶ月のシュンスケ\n"
+"\n"
+"覚悟ッ！"
+msgstr ""
+"\\> \\_Nikagetsu no Shunsuke\n"
+"\n"
+"HAVE AT YOU!"
+
+#. ID 5, Page 3, Line 1, Pos (38,38)
+msgid "我能名波!!弐箇月乃惷佑(ﾆｶｹﾞﾂﾉｼｭﾝｽｹ)!!"
+msgstr "MYNAMEIS!!NIKAGETSUNOSHUNSUKE!!"
+
+#. ID 5, Page 3, Line 2, Pos (38,38)
+msgid ""
+"我許曾許能地袁守流大量能神傳阿流!\n"
+"許能地袁荒良須母能波登都登登帰禮!"
+msgstr ""
+"IAMAGODOFMAGNANIMITYWHOPROTECTTHISLAND!\n"
+"SHALLLEAVEANYBEINGSWHOCORRUPTSTHISLAND!"
+
+#. ID 5, Page 3, Line 4, Pos (38,38)
+msgid "游前那无弖一瞬傳入理口邇戻斯弖夜流!"
+msgstr ""
+"WORTHLESSBEINGLIKEYOUSHALL\n"
+"BERETURNEDTOANENTRANCE!"
+
+#. ID 5, Page 3, Line 5, Pos (38,38)
+msgid "覚悟都!"
+msgstr "HAVEATYOU!"
+

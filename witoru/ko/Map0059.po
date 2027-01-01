@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 14, Pos (9,8)
+msgid ""
+"\\S[2]\\>　　　　　　 \\<\\C[2]エフの欠片\\C[0]を手に入れた！\\.\n"
+"\n"
+"　何か凄く力を感じる欠片。\\.\\C[2]『Ｆ』\\C[0]の形をしている。"
+msgstr ""
+"\\S[2]\\>                \\<\\C[2]F의 파편\\C[0]을 얻었다!\\.\n"
+"\n"
+"          무언가 굉장한 힘이 느껴지는 조각.\\.\n"
+"              \\C[2]F\\C[0]의 형태를 유지하고 있다."
+

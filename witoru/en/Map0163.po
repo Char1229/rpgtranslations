@@ -1,0 +1,271 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 3, Pos (11,6)
+msgid ""
+"\\>　　 ひょっとこ仮面\n"
+"\n"
+"Hey!!!オイラはひょっとこ仮面！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"If you want to know more about this forest,\n"
+"I'll teach you!"
+
+#. ID 1, Page 1, Line 6, Pos (11,6)
+#. ID 1, Page 2, Line 26, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"通称『ひょっとこダンサー』だぜ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"Hey!!! We are Hyottoko Man!"
+
+#. ID 1, Page 1, Line 9, Pos (11,6)
+#. ID 1, Page 2, Line 29, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"この森はずっとお祭り騒ぎさ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"So called \"Hyottoko Dancer\"!"
+
+#. ID 1, Page 1, Line 12, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"オイラ達の仲間にも挨拶しておいてくれよーぅ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"\\S[5] B U T !"
+
+#. ID 1, Page 1, Line 15, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"ちなみにオイラはこの森の案内役なんだ。"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"By the way, I'm taking a role of \n"
+"guide for visitors."
+
+#. ID 1, Page 1, Line 18, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"この森について知りたかったら教えてやるぜ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"\\S[4]\\C[4]Do not stare my dance and\n"
+"the eye socket on my mask that much..."
+
+#. ID 1, Page 1, Line 21, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"\\S[5]た　だ　し　！"
+msgstr ""
+
+#. ID 1, Page 1, Line 24, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"\\S[4]\\C[4]踊りと見た目は突っ込んではならんぞ…。"
+msgstr ""
+
+#. ID 1, Page 2, Line 3, Pos (11,6)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　　　ひょっとこ仮面：森について教えてやるぜ！"
+msgstr "\\>        \\_I'll teach you about this forest!"
+
+#. ID 1, Page 2, Line 4, Pos (11,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>どういう森なんだ？\n"
+"\\>お前は誰だ\n"
+"\\>お面の下ってどうなってるの？"
+msgstr ""
+"\\>What is this forest?\n"
+"\\>Who are you?\n"
+"\\>Show your face behind a mask"
+
+#. ID 1, Page 2, Line 8, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"この森は通称「シノビの森」"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"This forest is so called [Memory Forest]."
+
+#. ID 1, Page 2, Line 11, Pos (11,6)
+msgid ""
+"\\>　　 ひょっとこ仮面\n"
+"\n"
+"複雑怪奇で、迷路のような森だ。"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"It's some kinda maze-like forest,\n"
+"so you may get lost quite easily."
+
+#. ID 1, Page 2, Line 14, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"まあ、適当に歩いてれば全部回れるだろうな！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"You would run in a circle eventually \n"
+"as you walk casually!"
+
+#. ID 1, Page 2, Line 23, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"Hey!!!オイラはひょっとこ仮面！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"\\S[4]\\C[4]But, do not stare my dance and\n"
+"the eye socket on my mask that much..."
+
+#. ID 1, Page 2, Line 32, Pos (11,6)
+msgid ""
+"\\>　　 ひょっとこ仮面\n"
+"\n"
+"オイラ達の仲間にも挨拶しておいてくれよーぅ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"So I'm not able to show you my face anymore."
+
+#. ID 1, Page 2, Line 35, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"\\S[4]\\C[4]ただし、見た目に突っ込んではならんぞ…。"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"But I won't show my face behind the mask..."
+
+#. ID 1, Page 2, Line 44, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"お面と顔面が一体化してしまったのさ！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"\\C[4]\\S[4]I can't forgive you, I WON\"T FORGIVE YOU...\\|\\^"
+
+#. ID 1, Page 2, Line 47, Pos (11,6)
+msgid ""
+"\\>　　 ひょっとこ仮面\n"
+"\n"
+"だから、もう見ることはできないんだな！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"My mask and face became as a whole!"
+
+#. ID 1, Page 2, Line 52, Pos (11,6)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　　どうする？"
+msgstr "\\>                    \\_Now what?"
+
+#. ID 1, Page 2, Line 53, Pos (11,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>納得する\n"
+"\\>驚く\n"
+"\\>突っ込む"
+msgstr ""
+"\\>Understood\n"
+"\\>Surprised\n"
+"\\>Look a person full in the face"
+
+#. ID 1, Page 2, Line 61, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"冗談冗談、そんなわけないだろー！"
+msgstr ""
+
+#. ID 1, Page 2, Line 64, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"だが、お面の下は絶対に見せないぜ…？"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"Ah, that was just a joke. That can't happen!"
+
+#. ID 1, Page 2, Line 74, Pos (11,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"\\C[4]\\S[4]許さぬ、断じて許さぬ…。\\|\\^"
+msgstr ""
+
+#. ID 2, Page 1, Line 16, Pos (7,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"見よ！\\.この激しい踊りを！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"Look! \\.This intense dance!"
+
+#. ID 2, Page 1, Line 23, Pos (7,6)
+msgid ""
+"\\> 　　ひょっとこ仮面\n"
+"\n"
+"\\S[3]と　て　も　つ　か　れ　る　！"
+msgstr ""
+"\\>      Hyottoko Man\n"
+"\n"
+"\\S[3]S O  T I R E D !"
+
+#. ID 7, Page 1, Line 3, Pos (14,6)
+#. ID 8, Page 1, Line 3, Pos (15,6)
+msgid ""
+"\\>  オキナゲート\n"
+"\n"
+"儂は\\C[2]\"オキナゲート\"\\C[0]じゃ…。"
+msgstr ""
+"\\>  \\_Okina Gate\n"
+"\n"
+"I am \\C[2]\"Okina Gate\"\\C[0]..."
+
+#. ID 7, Page 1, Line 6, Pos (14,6)
+#. ID 8, Page 1, Line 6, Pos (15,6)
+msgid ""
+"\\>  オキナゲート\n"
+"\n"
+"\\C[2]\"翁\"\\C[0]の力を示せぬ者は決して通さんぞい…。"
+msgstr ""
+"\\>  \\_Okina Gate\n"
+"\n"
+"I can't let you pass unless\n"
+"you show me a power of \\C[2]\"elder\"\\C[0]..."
+

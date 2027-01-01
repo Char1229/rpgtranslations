@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 3, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　カクゾンメオ・エメオ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                가인족일 면가  너?"
+
+#. ID 4, Page 1, Line 6, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　 カッテッシ・テックゾンメオ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>           가건 는있 고알  을족일 면가?"
+
+#. ID 4, Page 1, Line 9, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　   ゾイナレート・ツヤイナフウケ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>        다낸보여들못  석녀 는없 가\"귀희\"!"
+
+#. ID 4, Page 1, Line 12, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　ゾンサート・ノモルザタモフウケ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>   어없 수 낼보여들  너 한못 지지가 도\"귀희\"!"
+
+#. ID 4, Page 1, Line 15, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　ノーモセック・レエカトトット！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>         니으같 놈 한상수  라가아돌 른얼!"
+
+#. ID 4, Page 2, Line 3, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　オメエ・オメンゾクカ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                너  가면 일족인가?"
+
+#. ID 4, Page 2, Line 6, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　 オメンゾクッテ・シッテッカ？"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>           가면 일족을  알고 있는 건가?"
+
+#. ID 4, Page 2, Line 9, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　 ケウフナイヤツ・トーレナイゾ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>        \"희귀\"가 없는 녀석  못들여보낸다!"
+
+#. ID 4, Page 2, Line 12, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　ケウフモタザルモノ・トーサンゾ"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>   \"희귀\"도 가지지 못한 너  들여보낼 수 없어!"
+
+#. ID 4, Page 2, Line 15, Pos (20,20)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　トットトカエレ・クッセモノー！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>         얼른 돌아가라  수상한 놈 같으니!"
+

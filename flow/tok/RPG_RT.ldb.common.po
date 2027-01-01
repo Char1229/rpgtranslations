@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Line 1
+#. Choice (4 options)
+msgid ""
+"ふつう\n"
+"はやい\n"
+"はあやい\n"
+"神速"
+msgstr ""
+"meso\n"
+"pona\n"
+"pona mute\n"
+"epiku"
+

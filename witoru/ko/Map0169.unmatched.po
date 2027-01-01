@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 10, Pos (17,9)
+msgid ""
+"\\>     오징어\n"
+"\n"
+"자~ 그러니까 어서 드루와!"
+msgstr ""
+
+#. ID 6, Page 1, Line 13, Pos (27,9)
+msgid ""
+"\\>     오징어\n"
+"\n"
+"세계에서 제일 높은 건물이니까 들어와 들어와!"
+msgstr ""
+

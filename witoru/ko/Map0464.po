@@ -1,0 +1,1185 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 18, Page 1, Line 4, Pos (0,0)
+#. ID 18, Page 2, Line 13, Pos (0,0)
+#. ID 18, Page 3, Line 13, Pos (0,0)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"よく来たな…。火焔少年よ。"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"잘도 여기까지 왔구나... 화염소년이여."
+
+#. ID 18, Page 1, Line 7, Pos (0,0)
+#. ID 18, Page 2, Line 16, Pos (0,0)
+#. ID 18, Page 3, Line 16, Pos (0,0)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"覚えているか？"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"기억하고 있으려나?"
+
+#. ID 18, Page 1, Line 16, Pos (0,0)
+#. ID 18, Page 2, Line 25, Pos (0,0)
+#. ID 18, Page 3, Line 25, Pos (0,0)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"　　　　　わ　た　し　で　す"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"        그 게 바 로  접 니 다"
+
+#. ID 18, Page 1, Line 22, Pos (0,0)
+#. ID 18, Page 2, Line 31, Pos (0,0)
+#. ID 18, Page 3, Line 31, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"お…お前は…！！！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"너... 너는...!!"
+
+#. ID 18, Page 1, Line 26, Pos (0,0)
+#. ID 18, Page 2, Line 35, Pos (0,0)
+#. ID 18, Page 3, Line 35, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…さまよい日記で見たような…？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"...방랑일기에서 본 것 같은데...?"
+
+#. ID 18, Page 1, Line 32, Pos (0,0)
+#. ID 18, Page 2, Line 41, Pos (0,0)
+#. ID 18, Page 3, Line 41, Pos (0,0)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"人違いだと思うぞ。"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"착각하고 있나 보군."
+
+#. ID 18, Page 1, Line 38, Pos (0,0)
+#. ID 18, Page 2, Line 47, Pos (0,0)
+#. ID 18, Page 3, Line 47, Pos (0,0)
+msgid ""
+"\\>　　 ？？？\n"
+"\n"
+"　　　　　あ　ら　た　め　て"
+msgstr ""
+"\\>     ? ? ?\n"
+"\n"
+"        다 시 소 개  합 니 다"
+
+#. ID 18, Page 1, Line 43, Pos (0,0)
+#. ID 18, Page 2, Line 52, Pos (0,0)
+#. ID 18, Page 3, Line 52, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…一体誰だ？？？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"...대체 누구냐???"
+
+#. ID 18, Page 1, Line 51, Pos (0,0)
+#. ID 18, Page 2, Line 60, Pos (0,0)
+#. ID 18, Page 3, Line 60, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"　　　　う　ぃ　と　る　で　す"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"          위 토 루  입 니 다"
+
+#. ID 18, Page 1, Line 58, Pos (0,0)
+#. ID 18, Page 2, Line 67, Pos (0,0)
+#. ID 18, Page 3, Line 67, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ういとる？？？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"'우이'토루?"
+
+#. ID 18, Page 1, Line 61, Pos (0,0)
+#. ID 18, Page 2, Line 70, Pos (0,0)
+#. ID 18, Page 3, Line 70, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"うーん…そんな名前の\n"
+"知り合いはいませんねぇ…"
+msgstr ""
+"\\>      4호\n"
+"으음... 당신같이 그런 이름은 \n"
+"잘 모르겠지만 말이죠..."
+
+#. ID 18, Page 1, Line 67, Pos (0,0)
+#. ID 18, Page 2, Line 76, Pos (0,0)
+#. ID 18, Page 3, Line 76, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"なんだその反応は…わたしだぞ！？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"뭐야 그 반응은... 나라니까?!"
+
+#. ID 18, Page 1, Line 70, Pos (0,0)
+#. ID 18, Page 1, Line 90, Pos (0,0)
+#. ID 18, Page 2, Line 79, Pos (0,0)
+#. ID 18, Page 2, Line 99, Pos (0,0)
+#. ID 18, Page 3, Line 79, Pos (0,0)
+#. ID 18, Page 3, Line 99, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"というか、わたしはういとるではない！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그리고 말이지, \n"
+"난 '우이토루'가 아니야!"
+
+#. ID 18, Page 1, Line 73, Pos (0,0)
+#. ID 18, Page 1, Line 93, Pos (0,0)
+#. ID 18, Page 2, Line 82, Pos (0,0)
+#. ID 18, Page 2, Line 102, Pos (0,0)
+#. ID 18, Page 3, Line 82, Pos (0,0)
+#. ID 18, Page 3, Line 102, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"うぃとる(Witoru)だ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"위토루($U$V)다!"
+
+#. ID 18, Page 1, Line 78, Pos (0,0)
+#. ID 18, Page 2, Line 87, Pos (0,0)
+#. ID 18, Page 3, Line 87, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ういとる…？また変なのが出てきたぞ…。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"'우이'토루...?\n"
+"또 이상한 게 튀어나왔군..."
+
+#. ID 18, Page 1, Line 84, Pos (0,0)
+#. ID 18, Page 2, Line 93, Pos (0,0)
+#. ID 18, Page 3, Line 93, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"変なのとはなんだ！わたしだぞ！？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"\"이상한 거\"라니... 나라니까?!"
+
+#. ID 18, Page 1, Line 87, Pos (0,0)
+#. ID 18, Page 2, Line 96, Pos (0,0)
+#. ID 18, Page 3, Line 96, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"覚えてないのか！？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"기억나지 않는 건가?!"
+
+#. ID 18, Page 1, Line 101, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"あ…！もしかしてお前が例の悪霊か？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"아, 혹시 너가 바로 그 \"악령\"이냐?"
+
+#. ID 18, Page 1, Line 107, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"わたしは決して悪霊などではない！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"나는 결코 '악령'같은 게 아니야!"
+
+#. ID 18, Page 1, Line 110, Pos (0,0)
+#. ID 18, Page 2, Line 119, Pos (0,0)
+#. ID 18, Page 3, Line 119, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"レア・ドリーム・シミュレータだ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"레어 드림 시뮬레이터다!"
+
+#. ID 18, Page 1, Line 116, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"シュミレーター！？なんかかっこいい！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"슈미레터라고?! 뭔가 멋있는데!"
+
+#. ID 18, Page 1, Line 122, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"過去にお前は言っていた。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"아니 그런말 한 적 없는데."
+
+#. ID 18, Page 1, Line 125, Pos (0,0)
+#. ID 18, Page 2, Line 140, Pos (0,0)
+#. ID 18, Page 3, Line 140, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"わたしと戦う理由はゲームだからだと！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"예전에 너는 이렇게 말했었지."
+
+#. ID 18, Page 1, Line 131, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"いやそんな事言ってないだろ。"
+msgstr ""
+"\\>     위토루\n"
+"알고 있으려나? 그 때의 결전 이후로\n"
+"꼬박 7년이 지났다는 사실을."
+
+#. ID 18, Page 1, Line 137, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"知っているか？あのときの戦いから\n"
+"７年も経っているということを。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"7년 전...? 무슨 일이 있었던 거지...?"
+
+#. ID 18, Page 1, Line 143, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"７年前…？何のことだ…？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"우리, 서로 싸웠긴 헀나?"
+
+#. ID 18, Page 1, Line 146, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"けんかでもしたっけ？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"나도 그 이후로 다시 태어났다...!"
+
+#. ID 18, Page 1, Line 152, Pos (0,0)
+#. ID 18, Page 2, Line 161, Pos (0,0)
+#. ID 18, Page 3, Line 161, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"わたしもあの時から生まれ変わった…！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"진정한 힘을 보여주마!"
+
+#. ID 18, Page 1, Line 155, Pos (0,0)
+#. ID 18, Page 2, Line 164, Pos (0,0)
+#. ID 18, Page 3, Line 164, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"真の力ってのを見せてやろうじゃないか！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"나는 화염 일가 4대손! \n"
+"화염 4호다!"
+
+#. ID 18, Page 1, Line 161, Pos (0,0)
+#. ID 18, Page 2, Line 170, Pos (0,0)
+#. ID 18, Page 3, Line 170, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"なんだかよくわからないけど…仕方ない。"
+msgstr ""
+"\\>      4호\n"
+"무슨 일이 나에겐 닥치건, 괜찮아!\n"
+"마음속에 태양을 가지며 \n"
+"힘내면 되는 거지!"
+
+#. ID 18, Page 1, Line 164, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"とにかく、俺はお前を倒さなきゃ\n"
+"いけないようだな！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"뭔가 잘 모르겠는데... 어쩔 수 없지."
+
+#. ID 18, Page 1, Line 167, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…さて"
+msgstr ""
+"\\>      4호\n"
+"어찌되었건, 널 쓰러뜨리지 않으면\n"
+"안 되는 것 같군!"
+
+#. ID 18, Page 1, Line 172, Pos (0,0)
+#. ID 18, Page 2, Line 175, Pos (0,0)
+#. ID 18, Page 3, Line 175, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"俺は火焔少年四代目！火焔四号！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"자, 각오햇!"
+
+#. ID 18, Page 1, Line 175, Pos (0,0)
+#. ID 18, Page 2, Line 178, Pos (0,0)
+#. ID 18, Page 3, Line 178, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"俺は何をやっても大丈夫だ！\n"
+"心に太陽を持って頑張ろう！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"진... 것인가..."
+
+#. ID 18, Page 1, Line 181, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"やっと戦う気になったな！火焔少年よ！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"자, 그러면..."
+
+#. ID 18, Page 1, Line 184, Pos (0,0)
+#. ID 18, Page 2, Line 184, Pos (0,0)
+#. ID 18, Page 3, Line 184, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"やるならば本気でやるぞ！！"
+msgstr ""
+"\\>     위토루\n"
+"태어나고 10년이 지난 지금...\n"
+"드디어 끝나버린 것이란 말인가..."
+
+#. ID 18, Page 1, Line 187, Pos (0,0)
+#. ID 18, Page 2, Line 190, Pos (0,0)
+#. ID 18, Page 3, Line 190, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"いざ、覚悟ーッ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"너의 꿈에서 나가겠다고 약속하마."
+
+#. ID 18, Page 1, Line 198, Pos (0,0)
+#. Contains choice at line 3 (2 options)
+#. ID 18, Page 3, Line 201, Pos (0,0)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"最後の戦いが始まります。\n"
+"覚悟はよろしいですか？"
+msgstr ""
+"최종 전투가 시작됩니다.\n"
+"각오는 되셨습니까?"
+
+#. ID 18, Page 1, Line 200, Pos (0,0)
+#. Choice (2 options, embedded in a message)
+#. ID 18, Page 3, Line 203, Pos (0,0)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"スキップする"
+msgstr ""
+"네\n"
+"스킵한다"
+
+#. ID 18, Page 1, Line 229, Pos (0,0)
+#. ID 18, Page 2, Line 200, Pos (0,0)
+#. ID 18, Page 3, Line 231, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"負けた…のか…"
+msgstr ""
+"\\>     위토루\n"
+"화염 4호여, 졌다는 건...\n"
+"잘 알고 있겠지?"
+
+#. ID 18, Page 1, Line 232, Pos (0,0)
+#. ID 18, Page 2, Line 203, Pos (0,0)
+#. ID 18, Page 3, Line 234, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"誕生して１０年経った今…\n"
+"遂に終わってしまうというのか…"
+msgstr ""
+"\\>     위토루\n"
+"기껏해야 이 공허하면서 적적한 세계에서\n"
+"영원히 살아가리라!"
+
+#. ID 18, Page 1, Line 238, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"いやいやいや"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"아니아니아니"
+
+#. ID 18, Page 1, Line 241, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"俺も生まれてまだ十数年だぞ。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"\\C[3](그건 그렇고, 대체 왜 싸운 걸까?)"
+
+#. ID 18, Page 1, Line 244, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[3](ってか、そもそもなんで戦ってたんだ？)"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"생각해 보니, 이 세계는\n"
+"너가 만든 게 아니었나?"
+
+#. ID 18, Page 1, Line 250, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"負けたなら仕方ない…。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"나도 태어난 지 십여년 정도 지났다고."
+
+#. ID 18, Page 1, Line 253, Pos (0,0)
+#. ID 18, Page 2, Line 227, Pos (0,0)
+#. ID 18, Page 3, Line 258, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"お前の夢から出ていくことを約束しよう。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그러면, 작별이다!"
+
+#. ID 18, Page 1, Line 259, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"졌으면 어쩔 수 없지..."
+
+#. ID 18, Page 1, Line 262, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"そういやこの世界って\n"
+"お前が作ったんだっけ？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그건 그렇지."
+
+#. ID 18, Page 1, Line 268, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"そうだぞ。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"...?"
+
+#. ID 18, Page 1, Line 274, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"別に、俺は一度も悪いなんて\n"
+"思ったことないし"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"딱히 나는 이 꿈이 나쁘다고\n"
+"생각한 적도 없고"
+
+#. ID 18, Page 1, Line 277, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"この世界が終わるなんて\n"
+"勿体ないと思うぞ？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"이 세계가 끝나버린다고 생각하니\n"
+"좀 서운한데."
+
+#. ID 18, Page 1, Line 283, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"そうなのか？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그렇게 생각하는 건가?"
+
+#. ID 18, Page 1, Line 289, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"まだまだ俺は\n"
+"この世界を見尽くしてないだろうし"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"아직 나는 이 세계를 전부\n"
+"본 것은 아닐테고."
+
+#. ID 18, Page 1, Line 292, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"これからどうなっていくかも\n"
+"見てみたいし"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"앞으로 이 세계가 어떻게 되는지\n"
+"지켜보고 싶기도 하고."
+
+#. ID 18, Page 1, Line 298, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"じゃあ…ずっとここにいてもいいんだな？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그렇다면... \n"
+"계속 여기에 있어도 되는 건가?"
+
+#. ID 18, Page 1, Line 304, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"YES!"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"YES!"
+
+#. ID 18, Page 1, Line 307, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"これからもいっぱい、\n"
+"俺に楽しい夢を見せてくれよな！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"앞으로도 나에게 즐거운 꿈을\n"
+"많이 보여줘!"
+
+#. ID 18, Page 1, Line 327, Pos (0,0)
+#. ID 18, Page 2, Line 248, Pos (0,0)
+#. ID 18, Page 3, Line 282, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"火焔少年よ、負けたということは…\n"
+"わかっておるな？"
+msgstr ""
+
+#. ID 18, Page 1, Line 333, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"一体どうなるんだ？死ぬのか？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"그럼 대체 어떻게 되는 거지? 죽는 건가?"
+
+#. ID 18, Page 1, Line 339, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"いや、違う。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"아니, 그건 아니다."
+
+#. ID 18, Page 1, Line 342, Pos (0,0)
+#. ID 18, Page 2, Line 263, Pos (0,0)
+#. ID 18, Page 3, Line 297, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"お前はこれからずっと夢の中。"
+msgstr ""
+
+#. ID 18, Page 1, Line 345, Pos (0,0)
+#. ID 18, Page 2, Line 266, Pos (0,0)
+#. ID 18, Page 3, Line 300, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"つまり、バッドエンドというわけだ。"
+msgstr ""
+
+#. ID 18, Page 1, Line 351, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そう来たかあ…"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"너는 지금부터 계속 꿈 속에 있는 존재다."
+
+#. ID 18, Page 1, Line 357, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"\\C[3](危機感が全く感じられないぞ…)"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"즉, 배드 엔딩이라고 알면 된다."
+
+#. ID 18, Page 1, Line 360, Pos (0,0)
+#. ID 18, Page 2, Line 284, Pos (0,0)
+#. ID 18, Page 3, Line 318, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"せいぜいこの呑気な世界で\n"
+"永遠に生き続けるがよい！"
+msgstr ""
+
+#. ID 18, Page 1, Line 363, Pos (0,0)
+#. ID 18, Page 2, Line 287, Pos (0,0)
+#. ID 18, Page 3, Line 321, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"では、さらばだ！"
+msgstr ""
+
+#. ID 18, Page 1, Line 381, Pos (0,0)
+#. ID 18, Page 3, Line 339, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"くらえ！この世界の最強の技！"
+msgstr ""
+"\\>     위토루\n"
+"\"게임 진행 방식에 따르면,\n"
+"너를 쓰러뜨리지 않으면 진행할 수 \n"
+"없다고 하네!\"라고."
+
+#. ID 18, Page 1, Line 384, Pos (0,0)
+#. ID 18, Page 3, Line 342, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"\\C[4]　  『Factory Final Fire Flash!!』"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"드디어 싸울 마음이 생겼구나, \n"
+"화염 4호여!"
+
+#. ID 18, Page 1, Line 396, Pos (0,0)
+#. ID 18, Page 3, Line 354, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"…！？\\.\\."
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그렇다면, 전력을 다해주마!!"
+
+#. ID 18, Page 1, Line 403, Pos (0,0)
+#. ID 18, Page 3, Line 361, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"なっ…！？\\.\\.\\."
+msgstr ""
+"\\>      4호\n"
+"\n"
+"받아라, 이 세상에서 제일 강한 기술을!"
+
+#. ID 18, Page 1, Line 410, Pos (0,0)
+#. ID 18, Page 3, Line 368, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"…\\.\\.\\.\\."
+msgstr ""
+"\\>      4호\n"
+"\n"
+"\\C[4]    [Factory Final Fire Flash!!]"
+
+#. ID 18, Page 1, Line 424, Pos (0,0)
+#. ID 18, Page 3, Line 382, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"どうした？お前の力はその程度か？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"?!\\.\\."
+
+#. ID 18, Page 1, Line 427, Pos (0,0)
+#. ID 18, Page 3, Line 385, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"最強の技とかいう\\C[2]『Ｆ４』\\C[0]はどうした？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"뭣...?!\\.\\.\\."
+
+#. ID 18, Page 1, Line 430, Pos (0,0)
+#. ID 18, Page 3, Line 388, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"…まあいい、負けた今更もう遅いか。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"...\\.\\.\\.\\."
+
+#. ID 18, Page 2, Line 110, Pos (0,0)
+#. ID 18, Page 3, Line 110, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"あ…！もしかして例の失敗作か！？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"아...! 혹시 그 \"실패작\"이 너냐?!"
+
+#. ID 18, Page 2, Line 116, Pos (0,0)
+#. ID 18, Page 3, Line 116, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"わたしは決して失敗作などではない！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"나는 절대로 실패작같은 게 아니야!"
+
+#. ID 18, Page 2, Line 125, Pos (0,0)
+#. ID 18, Page 3, Line 125, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"ドリーム…\\.\\.つまり夢…"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"\\C[3](무슨 말을 해도 소용이 없을 듯하군...)"
+
+#. ID 18, Page 2, Line 128, Pos (0,0)
+#. ID 18, Page 3, Line 128, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"やっぱりＤ４の手紙にあった失敗作だ！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"드림... \\.\\.즉, 꿈..."
+
+#. ID 18, Page 2, Line 134, Pos (0,0)
+#. ID 18, Page 3, Line 134, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"\\C[3]（これは何を言っても無駄そうだな…）"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"널 쓰러뜨려야 한다고 말했었지!"
+
+#. ID 18, Page 2, Line 137, Pos (0,0)
+#. ID 18, Page 3, Line 137, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"…過去にお前は言っていた。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"호... 꽤나 강경하구나..."
+
+#. ID 18, Page 2, Line 146, Pos (0,0)
+#. ID 18, Page 3, Line 146, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"違う！\\.\\.俺は危険な夢を見せられている。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"재미있군. 뭐, 좋다."
+
+#. ID 18, Page 2, Line 149, Pos (0,0)
+#. ID 18, Page 3, Line 149, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"だからお前を倒さなきゃいけないのさ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"나도 그 때 이후 새롭게 태어났다...!"
+
+#. ID 18, Page 2, Line 155, Pos (0,0)
+#. ID 18, Page 3, Line 155, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"ほう…なかなか強気な事を言うんだな…。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"뭔가 잘 모르겠지만... 어쩔 수 없지."
+
+#. ID 18, Page 2, Line 158, Pos (0,0)
+#. ID 18, Page 3, Line 158, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"面白い、いいだろう。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"그래, 넌 실패작이라고\n"
+"내가 누누히 말했거늘."
+
+#. ID 18, Page 2, Line 187, Pos (0,0)
+#. ID 18, Page 3, Line 187, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"失敗作でないことを証明してやる！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"분하다... 너무 분해..."
+
+#. ID 18, Page 2, Line 209, Pos (0,0)
+#. ID 18, Page 3, Line 240, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そうだ、お前は失敗作らしいからな。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"그럼 어떻게 할래?\n"
+"내 꿈 속 안에서 나가기라도 할 거냐?"
+
+#. ID 18, Page 2, Line 215, Pos (0,0)
+#. ID 18, Page 3, Line 246, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"悔しいぞ…悔しすぎるぞ…"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"그런가. 잘해봐."
+
+#. ID 18, Page 2, Line 221, Pos (0,0)
+#. ID 18, Page 3, Line 252, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"で、どうする？俺の中から出ていくのか？"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"더 이상 햇빛을 볼 수 없게 되는 거야...?"
+
+#. ID 18, Page 2, Line 233, Pos (0,0)
+#. ID 18, Page 3, Line 264, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そうか、がんばれよ。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"바로 그렇다."
+
+#. ID 18, Page 2, Line 254, Pos (0,0)
+#. ID 18, Page 3, Line 288, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"二度と太陽の光でも拝めなくなるのか…？"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"너는 이제 계속 꿈 속에만 있는 존재다."
+
+#. ID 18, Page 2, Line 260, Pos (0,0)
+#. ID 18, Page 3, Line 294, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"そのとおりだ。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"즉, 배드 엔딩이라고 보면 된다."
+
+#. ID 18, Page 2, Line 272, Pos (0,0)
+#. ID 18, Page 3, Line 306, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"そうかあ…お前、失敗作だもんな。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"그런가... 너, 실패작이었지."
+
+#. ID 18, Page 2, Line 275, Pos (0,0)
+#. ID 18, Page 3, Line 309, Pos (0,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"これも不具合による運命なのかもな。"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"이것도 불량품으로 인한 운명이라고\n"
+"받아들이면 되는 걸까."
+
+#. ID 18, Page 2, Line 281, Pos (0,0)
+#. ID 18, Page 3, Line 315, Pos (0,0)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"\\C[3](な…なんてこというんだ…)"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"\\C[3](대... 대체 무슨 소리를 하는 거냐...)"
+
+#. ID 19, Page 2, Line 5, Pos (1,0)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"…さて！"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"...자 그럼!"
+
+#. ID 19, Page 2, Line 8, Pos (1,0)
+msgid ""
+"\\>　　　四号\n"
+"いい気分だし、\n"
+"起きたらごちそうでも食べるか！"
+msgstr ""
+"\\>      4호\n"
+"기분도 좋은데,\n"
+"일어나면 만찬을 즐겨볼까!"
+
+#. ID 20, Page 1, Line 26, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"ハッハッハ！なんて情けない負け方だ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"하하하! 이 얼마나 꼴사나운 패배인가!"
+
+#. ID 20, Page 1, Line 29, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"ついでに残りのアーツも没収だ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"드디어 모든 너의 변환기술은\n"
+"다 내 것이 되었다!"
+
+#. ID 20, Page 1, Line 35, Pos (0,1)
+#. ChangeHeroTitle (Actor 1)
+msgctxt "actors.title"
+msgid "　　少年"
+msgstr ""
+
+#. ID 20, Page 1, Line 40, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"わたしはお前からすべてを奪った。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"나는 너의 모든 것을 앗아갔다."
+
+#. ID 20, Page 1, Line 43, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"つまり、お前はもはやただの少年だ。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"다시 말해, 너는 그냥 소년이 된 것이다."
+
+#. ID 20, Page 1, Line 49, Pos (0,1)
+msgid ""
+"\\>　　　四号\n"
+"\n"
+"はい"
+msgstr ""
+"\\>      4호\n"
+"\n"
+"넵"
+
+#. ID 20, Page 1, Line 55, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"…だが、なにもないというのも可哀想だ。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"...그렇지만, 아무것도 없으면\n"
+"뭔가 불쌍하긴 하군."
+
+#. ID 20, Page 1, Line 58, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"わたしから最高のプレゼントを与えよう！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"나한테 받을 수 있는 \n"
+"최고의 선물을 주마!"
+
+#. ID 20, Page 1, Line 96, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"そう、これこそお前のすべてだ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"작별이다!"
+
+#. ID 20, Page 1, Line 99, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"それではこれからも頑張るんだぞ、少年。"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그래, 이것이야말로 너의 모든 것이다!"
+
+#. ID 20, Page 1, Line 102, Pos (0,1)
+msgid ""
+"\\>　　うぃとる\n"
+"\n"
+"…さらばだ！"
+msgstr ""
+"\\>     위토루\n"
+"\n"
+"그렇다면 앞으로도 \n"
+"수고해주길 바란다, 소년."
+

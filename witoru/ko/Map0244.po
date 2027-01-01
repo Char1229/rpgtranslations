@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 4, Page 1, Line 3, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"よ…四号…！？"
+msgstr ""
+"\\>     카게로\n"
+"\n"
+"사... 4호?"
+
+#. ID 4, Page 1, Line 6, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"僕、こんな遠い所に引っ越して来たのに\n"
+"どうしてこんなところまで…？"
+msgstr ""
+"\\>     카게로\n"
+"나, 또 이사왔는데,\n"
+"어째서 이런 곳까지 오게 된 걸까?"
+
+#. ID 4, Page 1, Line 9, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"あんな険しくて大変な道を…\n"
+"そこまでして僕に会いに来てくれたの…？"
+msgstr ""
+"\\>     카게로\n"
+"정말 힘든 길이었을텐데...\n"
+"어떻게든 여기까지 와줬구나!!"
+
+#. ID 4, Page 1, Line 12, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"…そうだよね！僕たち親友だもんね！\n"
+"来てくれて本当に嬉しいよ…！"
+msgstr ""
+"\\>     카게로\n"
+"그렇네! 우리들은 친구니까!\n"
+"와준 것만으로도 기뻐!"
+
+#. ID 4, Page 1, Line 15, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"……あっ、そうだ！\n"
+"渡さなきゃいけないものがあるんだ。"
+msgstr ""
+"\\>     카게로\n"
+"...아, 그렇지!\n"
+"꼭 줘야 하는 게 있어."
+
+#. ID 4, Page 1, Line 18, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"受け取ってね！"
+msgstr ""
+"\\>     카게로\n"
+"\n"
+"잘 간직해줘!"
+
+#. ID 4, Page 1, Line 47, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"僕の変化術だよ。これでもう一緒だね！"
+msgstr ""
+"\\>     카게로\n"
+"\n"
+"내 변환 기술이야! \n"
+"이걸로 우린 한 배를 탄 거야!"
+
+#. ID 4, Page 1, Line 50, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"もちろん、一緒についていくよ！四号！"
+msgstr ""
+"\\>     카게로\n"
+"\n"
+"물론, 나도 같이 갈게, 4호!"
+
+#. ID 4, Page 1, Line 57, Pos (9,8)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　 　\\<影朗が仲間になった！"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>            \\<카게로가 동료가 되었다!"
+
+#. ID 4, Page 1, Line 63, Pos (9,8)
+msgid ""
+"\\>　　  影朗\n"
+"\n"
+"\\S[2]またいっぱい、君の世界を見せてね。"
+msgstr ""
+"\\>     카게로\n"
+"\n"
+"\\S[2]다시 한번, 너의 세계를 많이 보여줘."
+

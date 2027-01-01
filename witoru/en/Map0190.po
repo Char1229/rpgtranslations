@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 5, Page 1, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"ひまだねー"
+msgstr ""
+
+#. ID 5, Page 1, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"たのしいこと　ないかなー"
+msgstr ""
+
+#. ID 5, Page 2, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"やっぱり　ひまだねー"
+msgstr ""
+
+#. ID 5, Page 2, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"もっとたのしいこと　ないかなー"
+msgstr ""
+
+#. ID 5, Page 3, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"これが　たたみしーるど…！！"
+msgstr ""
+"\\>  Bu Xiang Pei\n"
+"\n"
+"THIS, this is a Tatami Shield...!"
+
+#. ID 5, Page 3, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"かっこいい！！！"
+msgstr ""
+"\\>  Bu Xiang Pei\n"
+"\n"
+"It's so rad!!!"
+
+#. ID 5, Page 4, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"どうせきみには　おらをきれないだよ"
+msgstr ""
+"\\>  Bu Xiang Pei\n"
+"\n"
+"You are not able to slash me, anyway."
+
+#. ID 5, Page 5, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"おら　ぶーしゃんぺい"
+msgstr ""
+"\\>  Bu Xiang Pei\n"
+"\n"
+"I'm Bu Xiang Pei."
+
+#. ID 5, Page 5, Line 9, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"ゆるくいこうねー"
+msgstr ""
+"\\>  Bu Xiang Pei\n"
+"\n"
+"Just relax and laze around."
+
+#. ID 5, Page 6, Line 5, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"…ハァ～"
+msgstr ""
+
+#. ID 5, Page 6, Line 8, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"このいえ　なにもなさすぎだ"
+msgstr ""
+"\\>  Bu Xiang Pei\n"
+"\n"
+"There is too much space left on here."
+
+#. ID 5, Page 6, Line 12, Pos (13,6)
+msgid ""
+"\\>　　 不相配\n"
+"\n"
+"ハァ～…"
+msgstr ""
+

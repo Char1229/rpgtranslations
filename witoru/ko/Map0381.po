@@ -1,0 +1,248 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 3, Pos (9,6)
+#. ID 1, Page 2, Line 3, Pos (9,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"駅員のイカだよ。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"역무원인 오징어야."
+
+#. ID 1, Page 1, Line 6, Pos (9,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"切符を買ったら見せてね。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"표를 구매했으면 나에게 보여줘."
+
+#. ID 1, Page 1, Line 9, Pos (9,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"買わないと電車には乗らせないよ。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"표를 사지 않으면 열차에 태울 수 없어."
+
+#. ID 1, Page 2, Line 6, Pos (9,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"うむ、間違いなく確認した。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"음, 표는 확실히 확인했어."
+
+#. ID 1, Page 2, Line 9, Pos (9,6)
+#. ID 1, Page 3, Line 3, Pos (9,6)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"電車はもう来てるよ、いってらっしゃい！"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"전철은 이미 왔으니까, 잘 갔다와!"
+
+#. ID 1, Page 4, Line 3, Pos (9,6)
+#. ID 1, Page 5, Line 3, Pos (9,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"クロイカだ。一応だが駅員をやっとる。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"검은 오징어야. 일단 역무원 일을 하고 있지."
+
+#. ID 1, Page 4, Line 6, Pos (9,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"券売機で切符を買ったら見せてくれな。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"표 발급기에서 표를 받으면 보여줘."
+
+#. ID 1, Page 4, Line 9, Pos (9,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"じゃないと、電車にはのせてあげられねえんだ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"그렇지 않으면, 열차에는 태워줄 수 없으니."
+
+#. ID 1, Page 5, Line 6, Pos (9,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"ちゃんと切符を買ってくれたんだな！どうも！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"재대로 표를 구매했구나, 정말로!"
+
+#. ID 1, Page 5, Line 9, Pos (9,6)
+#. ID 1, Page 6, Line 3, Pos (9,6)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"電車も来てるみたいだ、気をつけて行って来いな！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"열차는 이미 왔으니까, 조심히 다녀오도록!"
+
+#. ID 4, Page 1, Line 381, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]火焔駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]화염역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 382, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 395, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 408, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 421, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 434, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 447, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 460, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 4, Page 1, Line 473, Pos (13,5)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 8, Pos (10,10)
+#. Choice (2 options, embedded in a message)
+#. ID 5, Page 1, Line 25, Pos (10,10)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 1, Line 8, Pos (9,10)
+#. Choice (2 options, embedded in a message)
+#. ID 6, Page 1, Line 25, Pos (9,10)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"\\>はい\n"
+"\\>いいえ"
+msgstr ""
+"\\>네\n"
+"\\>아니오"
+
+#. ID 4, Page 1, Line 394, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]テクノ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]테크노역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 407, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]新TYIシティ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]뉴 O.S.S. 시티역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 420, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]アサセ駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]여울역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 433, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]森駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]숲역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 446, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]商店街駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]상점가역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 459, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]研究所駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]연구소역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 472, Pos (13,5)
+#. Contains choice at line 2 (2 options)
+msgid "\\>\\$行き先は\\C[1]ドリームパーク駅\\C[0]です。よろしいですか？"
+msgstr "\\>\\$목적지는 \\C[1]드림파크역\\C[0]입니다. 맞습니까?"
+
+#. ID 4, Page 1, Line 504, Pos (13,5)
+msgid "\\$\\.\\.\\.\\^"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 4, Page 1, Line 515, Pos (13,5)
+msgid "所持金が足りません！"
+msgstr "돈이 모자릅니다!"
+
+#. ID 5, Page 1, Line 6, Pos (10,10)
+#. Contains choice at line 3 (2 options)
+#. ID 5, Page 1, Line 23, Pos (10,10)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 1, Line 6, Pos (9,10)
+#. Contains choice at line 3 (2 options)
+#. ID 6, Page 1, Line 23, Pos (9,10)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　　　　　　\\C[4]※※　注意　※※\\C[0]\n"
+"\\>駅から出ると切符が消滅します。よろしいですか？"
+msgstr ""
+"\\>                   \\C[4]** 주의 **\\C[0]\n"
+"\\>역에서 나가면 표가 사라집니다. 진행하시겠습니까?"
+
+#. ID 7, Page 1, Line 12, Pos (0,0)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"ご乗車ありがとね～"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"이용해줘서 고마워~"
+
+#. ID 7, Page 1, Line 15, Pos (0,0)
+msgid ""
+"\\>　　　イカ\n"
+"\n"
+"切符はいただくよ。"
+msgstr ""
+"\\>     오징어\n"
+"\n"
+"표는 잘 받을게."
+
+#. ID 7, Page 1, Line 20, Pos (0,0)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"ご乗車ありがとう！"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"이용해줘서 고마워!"
+
+#. ID 7, Page 1, Line 23, Pos (0,0)
+msgid ""
+"\\>　　クロイカ\n"
+"\n"
+"使用済みの切符は回収するぞ。"
+msgstr ""
+"\\>  검은 오징어\n"
+"\n"
+"사용하고 남은 표는 회수할게."
+

@@ -1,0 +1,418 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 4, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"どうも！ギャーです。"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"어서와. 갸야."
+
+#. ID 1, Page 1, Line 7, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"ここでは僕たちGIDA兄弟と遊べるよ！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"여기는 우리 GIDA형제와 함께하는 \n"
+"'닷지'!"
+
+#. ID 1, Page 1, Line 10, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"遊び方はかんたん！避けるだけ！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"하는 방법은 간단해!\n"
+"그냥 '피하기'만 하면 끝!"
+
+#. ID 1, Page 1, Line 13, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"ぜひためしてみてね！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"꼭 한번 해봐!"
+
+#. ID 1, Page 1, Line 16, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"ちなみに、速度が変化しない変化術なら\n"
+"持ち込みOKだよ！"
+msgstr ""
+"\\>       갸\n"
+"덧붙여서, 속도가 변하지 않는\n"
+"변환기술을 사용하거나 적용해도 오케이!"
+
+#. ID 1, Page 1, Line 19, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"でも、途中で変更はできないからね。"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"그렇지만, \n"
+"도중에는 바꿀 수 없으니 주의!"
+
+#. ID 1, Page 1, Line 22, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"さいごに\\.\n"
+"リタイアしたかったりやめたくなったら\n"
+"Xキーを押してみてね！"
+msgstr ""
+"\\>       갸\n"
+"마지막으로,\\.\n"
+"포기하고 싶을 땐 X키를 눌러줘!"
+
+#. ID 1, Page 1, Line 26, Pos (24,9)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"それじゃ、まってるよ！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"그럼, 저 너머에서 기다릴게!"
+
+#. ID 2, Page 1, Line 3, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"イン・スノッド・セクトだよ！"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"인 스녹스 섹트야!"
+
+#. ID 2, Page 1, Line 6, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"ステージ１はクリアしてくれたかな？"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"스테이지 1을 클리어 한 것이구나?"
+
+#. ID 2, Page 1, Line 9, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"まあ、してなくてもいいけどね。"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"아, 클리어하지 않았어도 괜찮아."
+
+#. ID 2, Page 1, Line 12, Pos (17,17)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　  スノッド\n"
+"レベル２、やってみる？"
+msgstr ""
+"\\>     스녹트\n"
+"레벨 2, 해보지 않을래?"
+
+#. ID 2, Page 1, Line 14, Pos (17,17)
+#. Choice (2 options, embedded in a message)
+#. ID 7, Page 1, Line 14, Pos (14,14)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"やる\n"
+"やらない"
+msgstr ""
+
+#. ID 2, Page 1, Line 16, Pos (17,17)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"リタイアはXキーだよ。がんばってね！"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"포기하려면 X키를 눌러! 힘내!"
+
+#. ID 3, Page 1, Line 3, Pos (14,20)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"俺かい？ドラ・ム・カーンさ…"
+msgstr ""
+"\\>       칸\n"
+"\n"
+"내가 누구냐고? 드럼 칸인데."
+
+#. ID 3, Page 1, Line 6, Pos (14,20)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"ここ？まだないよ。"
+msgstr ""
+"\\>       칸\n"
+"\n"
+"여긴 완성되었냐고? 아직이야."
+
+#. ID 3, Page 1, Line 9, Pos (14,20)
+msgid ""
+"\\>　   カーン\n"
+"\n"
+"眠いんだ、そっとしてくれ…"
+msgstr ""
+"\\>       칸\n"
+"\n"
+"졸리니까, 거기 가만히 있어 줄래."
+
+#. ID 4, Page 1, Line 3, Pos (11,17)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"よう、俺はア・イガンメだ。"
+msgstr ""
+"\\>     이간메\n"
+"\n"
+"어이, 난 아 이간메야."
+
+#. ID 4, Page 1, Line 6, Pos (11,17)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"残念だが、まだこの難易度は調整中だ。"
+msgstr ""
+"\\>     이간메\n"
+"\n"
+"유감이지만, 아직 이 구역의 난도는\n"
+"조정중이야."
+
+#. ID 4, Page 1, Line 9, Pos (11,17)
+msgid ""
+"\\>　  イガンメ\n"
+"\n"
+"だから、またいつか来てみてくれよ？"
+msgstr ""
+"\\>     이간메\n"
+"\n"
+"그러니까, 나중에 언젠가 다시 들러줘."
+
+#. ID 7, Page 1, Line 3, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"よこうそ！GIDAパークへ！"
+msgstr ""
+"\\>      갸?\n"
+"\n"
+"GIDA 파크에 어서와!"
+
+#. ID 7, Page 1, Line 6, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"僕達を避てけゴールを目指そう！"
+msgstr ""
+"\\>      갸?\n"
+"\n"
+"우리를 피해서 도착 지점까지 가는 게\n"
+"목표야!"
+
+#. ID 7, Page 1, Line 9, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"クリアるすとちょっしとたご褒美も！"
+msgstr ""
+"\\>      갸?\n"
+"\n"
+"클리어하면 약간의 보상도 주어지지!"
+
+#. ID 7, Page 1, Line 12, Pos (14,14)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　  ギャー？\n"
+"さあさあ！やってるみかい？"
+msgstr ""
+"\\>      갸?\n"
+"자자, 한 번 해볼래?"
+
+#. ID 7, Page 1, Line 16, Pos (14,14)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"リイタアはXキー！がんばっねて！"
+msgstr ""
+"\\>      갸?\n"
+"\n"
+"포기하려면 X키를 눌러! 그럼 힘내!"
+
+#. ID 8, Page 2, Line 5, Pos (12,9)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"クリアおでめとう！すきてな景品だよ！"
+msgstr ""
+"\\>      갸?\n"
+"\n"
+"클리어 축가해! 여기 조아하는 보상이야!"
+
+#. ID 8, Page 2, Line 14, Pos (12,9)
+msgid ""
+"\\>　　　～　ミニゲーム\\C[2]\"NIFU\"\\C[0]の隠しコマンド　～\n"
+"\\>　　　　　　　　 タイトル画面で\n"
+"\\>　↑　↑　↓　↓　Shift　Shift　Shift　Shift　Ｚ\n"
+"\\>　　\\C[3]（※ミニゲーム選択画面からも確認できます）"
+msgstr ""
+"\\>        ~~미니게임 \\C[2]\"NIFU\"\\C[0]의 숨겨진 커맨드~~\n"
+"\\>                  타이틀 화면에서\n"
+"\\>    위 위 아래 아래 Shift Shift Shift Shift Z\n"
+"\\>\\C[3] (*미니게임 선택 화면에서도 확인 할 수 있습니다.)"
+
+#. ID 8, Page 2, Line 25, Pos (12,9)
+msgid ""
+"\\>\n"
+"\\>　　　　　　　　500円手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>                 500불을 얻었다!"
+
+#. ID 8, Page 2, Line 33, Pos (12,9)
+msgid ""
+"\\>\n"
+"\\>　　　　　　　　100円手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>                 100불을 얻었다!"
+
+#. ID 8, Page 2, Line 42, Pos (12,9)
+msgid ""
+"\\>　  ギャー？\n"
+"\n"
+"またあそびにてきね！"
+msgstr ""
+"\\>      갸?\n"
+"\n"
+"나중에 또 놀러와 줘!"
+
+#. ID 8, Page 3, Line 5, Pos (12,9)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"クリアおめでとう！素敵な商品だよ！"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"클리어 축하해! 여기 좋아하는 경품이야!"
+
+#. ID 8, Page 3, Line 14, Pos (12,9)
+msgid ""
+"\\>\\$\n"
+"\\>　　　　　　　　200円手に入れた！"
+msgstr ""
+"\\>\n"
+"\\>                 200불을 얻었다!"
+
+#. ID 8, Page 3, Line 23, Pos (12,9)
+msgid ""
+"\\>\\$\n"
+"\\>　　　　　　　　5000円手に入れた!"
+msgstr ""
+"\\>\\$\n"
+"\\>                5000불을 얻었다!"
+
+#. ID 8, Page 3, Line 31, Pos (12,9)
+msgid ""
+"\\>\\$\n"
+"\\>　　　　　　　　1000円手に入れた!"
+msgstr ""
+"\\>\\$\n"
+"\\>                1000불을 얻었다!"
+
+#. ID 8, Page 3, Line 41, Pos (12,9)
+msgid ""
+"\\>　  スノッド\n"
+"ちなみに、アーツを使わずクリアすると\n"
+"景品が豪華になるよ！"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"참고로, 변환기술 사용 없이 클리어하면\n"
+"경품이 더 호화로워져!"
+
+#. ID 8, Page 3, Line 46, Pos (12,9)
+msgid ""
+"\\>　  スノッド\n"
+"\n"
+"またやってね！"
+msgstr ""
+"\\>     스녹트\n"
+"\n"
+"또 와 줘!"
+
+#. ID 9, Page 1, Line 8, Pos (1,0)
+#. ID 9, Page 2, Line 8, Pos (1,0)
+#. ID 9, Page 3, Line 8, Pos (1,0)
+#. ID 9, Page 4, Line 8, Pos (1,0)
+#. ID 9, Page 5, Line 8, Pos (1,0)
+#. ID 9, Page 6, Line 8, Pos (1,0)
+#. ID 9, Page 7, Line 8, Pos (1,0)
+#. ID 9, Page 8, Line 8, Pos (1,0)
+#. ID 10, Page 2, Line 7, Pos (0,1)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"速度が変わる変化術は解除してね！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"속도가 변하는 변환기술은 해제해줘!"
+
+#. ID 10, Page 3, Line 7, Pos (0,1)
+#. ID 11, Page 1, Line 7, Pos (2,0)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"武器は危ないからしまってね！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"무기는 위험하니까 버려줘!"
+
+#. ID 10, Page 4, Line 7, Pos (0,1)
+#. ID 14, Page 1, Line 7, Pos (3,0)
+#. ID 14, Page 2, Line 7, Pos (3,0)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"わけわからない行動はやめてね！"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"뭔지 알 수 없는 행동은 그만 둬!"
+
+#. ID 10, Page 5, Line 7, Pos (0,1)
+#. ID 13, Page 1, Line 7, Pos (4,0)
+msgid ""
+"\\>　 　ギャー\n"
+"\n"
+"無駄な抵抗はやめてね"
+msgstr ""
+"\\>       갸\n"
+"\n"
+"쓸데 없는 저항은 그만 둬."
+

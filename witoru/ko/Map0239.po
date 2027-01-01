@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 80, Page 1, Line 3, Pos (1,10)
+msgid ""
+"\\>　 　名言草\n"
+"心にウォーターを持て！\\!\n"
+"のどが乾いたらこれが\\!\n"
+"うるおしてくれる！"
+msgstr ""
+"\\>     명언초\n"
+"마음속에 워터를 가져라!\\!\n"
+"목이 마르면 이것이\\!\n"
+"갈증을 풀어줄 것이다!"
+

@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 3, Pos (3,3)
+msgid ""
+"　　 　　　　デジタル君(α)　\\C[2]試作版\n"
+"\\C[0]　感情は無く、自然なしゃべり方はまだできていない。\n"
+"　 全てにおいてのプロジェクトの始まりに作られた。\\!\n"
+"　　　　　　　　　\\C[4] 時々自爆する。"
+msgstr ""
+"         디지털군(Alpha) \\C[2]프로토타입 버전\n"
+"\\C[0]감정이 없으며, 아직 말을 자유롭게 구사하지 못한다.\n"
+"     이것을 만든 것이 모든 프로젝트의 시작이다.\\!\n"
+"                 \\C[4] 가끔 자폭한다."
+
+#. ID 1, Page 1, Line 10, Pos (3,3)
+msgid ""
+"\\>デジタル君\n"
+"\\S[5]フユウ\\.　デキルノ\\!\n"
+"ナンダ\\.　デキナイ\\.　ノカ"
+msgstr ""
+"\\>    디지털군\n"
+"\\S[5]떠다니는 것 \\.가능한가\\!\n"
+"뭐야 \\.불가능한 \\.건가"
+
+#. ID 2, Page 1, Line 3, Pos (6,3)
+msgid ""
+"　　 　　　　デジタル君(β)　試用版\n"
+"　　　α版からもう少ししゃべり方を改良した物。"
+msgstr ""
+"            디지털군(Beta) 테스트 버전\n"
+"        알파판에서 말투를 조금 개선한 버전."
+
+#. ID 2, Page 1, Line 8, Pos (6,3)
+msgid ""
+"\\>デジタル君\n"
+"\\S[5]フユウ\\.　デキルノ？\\!\n"
+"ナンダ\\.　デキナイ\\.　ノカ…"
+msgstr ""
+"\\>    디지털군\n"
+"\\S[5]떠다니는 것 \\.가능해?\\!\n"
+"뭐야, \\.못하는 \\.건가..."
+

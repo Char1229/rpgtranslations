@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 1, Page 1, Line 3, Pos (3,3)
+msgid ""
+"　　 　　　　デジタル君(α)　\\C[2]試作版\n"
+"\\C[0]　感情は無く、自然なしゃべり方はまだできていない。\n"
+"　 全てにおいてのプロジェクトの始まりに作られた。\\!\n"
+"　　　　　　　　　\\C[4] 時々自爆する。"
+msgstr ""
+"      Digitalian(Alpha) \\C[2]Prototype Version\n"
+"   \\C[0]It has no emotion and cannot speak fluently.\n"
+" Designing it is at ground zero of other projects. \\!\n"
+"          \\C[4] Sometimes, it self-destructs."
+
+#. ID 1, Page 1, Line 10, Pos (3,3)
+msgid ""
+"\\>デジタル君\n"
+"\\S[5]フユウ\\.　デキルノ\\!\n"
+"ナンダ\\.　デキナイ\\.　ノカ"
+msgstr ""
+"\\>   Digitalian\n"
+"\\S[5]BE ABLE \\.TO FLOAT\\!\n"
+"WHAT \\.YOU \\.NOT BE ABLE"
+
+#. ID 2, Page 1, Line 3, Pos (6,3)
+msgid ""
+"　　 　　　　デジタル君(β)　試用版\n"
+"　　　α版からもう少ししゃべり方を改良した物。"
+msgstr ""
+"           Digitalian(Beta) Test Version\n"
+"\n"
+"Modified its way of speaking comparing Ver. Alpha."
+
+#. ID 2, Page 1, Line 8, Pos (6,3)
+msgid ""
+"\\>デジタル君\n"
+"\\S[5]フユウ\\.　デキルノ？\\!\n"
+"ナンダ\\.　デキナイ\\.　ノカ…"
+msgstr ""
+"\\>   Digitalian\n"
+"\\S[5]Can you \\.levitate?\\!\n"
+"Aw, what? \\.You can't, \\.can you..."
+

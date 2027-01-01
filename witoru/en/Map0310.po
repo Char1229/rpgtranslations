@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 8, Page 1, Line 6, Pos (46,48)
+#. ID 8, Page 2, Line 5, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"街の最北端、北城路(ホウジョウロ)へようこそ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Welcome to the northernmost street,\n"
+"Bak Sing Lou(Hoh Joh Road) of DarQowloon! "
+
+#. ID 8, Page 1, Line 9, Pos (46,48)
+#. ID 8, Page 2, Line 8, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"とはいっても、今じゃここはトタン街だ。"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Even so, this street was made with \n"
+"galvanized steel sheet."
+
+#. ID 8, Page 1, Line 12, Pos (46,48)
+#. ID 8, Page 2, Line 11, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"またの名を敗\\C[2]\"北\"\\C[0]街ってな！ハハハ！"
+msgstr ""
+
+#. ID 8, Page 1, Line 15, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"でもネオンサインは光ったままだ！最高だぜ！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Another name of this street is called\n"
+"Bai BaQ(\\C[2]\"$a$b\"\\C[0]) Street! Hahaha!"
+
+#. ID 8, Page 1, Line 18, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"まあ、奥の階段の先のほうが活気付いてるかもな？"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Despite that, those neon signs\n"
+"remain sparqling! Nice!"
+
+#. ID 8, Page 2, Line 14, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"って、ああ！！白いイカ！！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Another name of this street is called\n"
+"Bai Bak(\\C[2]\"$a$b\"\\C[0]) Street! Hahaha!"
+
+#. ID 8, Page 2, Line 17, Pos (46,48)
+msgid ""
+"\\>　 クラーケン\n"
+"\n"
+"俺たちは…！敗北者にはならないぞ…！"
+msgstr ""
+"\\>     Qraqen\n"
+"\n"
+"Ah!! You are a white Squid!!"
+
+#. ID 9, Page 1, Line 4, Pos (40,14)
+msgid ""
+"\\>　  クロイカ\n"
+"\n"
+"階段の先は陀Ｑ市街(ダーＱシティ)だ。気をつけろよ。"
+msgstr ""
+"\\>     P!nbs\n"
+"\n"
+"TaQ Cheng(DarQ City) is in front of\n"
+"that stairqase. Be aware."
+

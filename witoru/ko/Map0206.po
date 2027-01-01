@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 9, Page 3, Line 4, Pos (9,8)
+msgid ""
+"\\>　　　　　　　　　　南の影ノ山　　　　\n"
+"　　　　\n"
+"\\>　現実の音楽プレイヤーで聴く事ができる音楽データ。"
+msgstr ""
+"\\>                남쪽의 그림자 산\n"
+"        \n"
+"\\> 현실의 음악 플레이어로 들을 수 있는 음악 데이터."
+
+#. ID 11, Page 1, Line 2, Pos (7,9)
+msgid ""
+"\\> 　　　　　　　　 \n"
+"\\> 　 　　　　　僕はまた引っ越しました。\n"
+"\\> 　　 　　　今は影界という場所にいます。"
+msgstr ""
+

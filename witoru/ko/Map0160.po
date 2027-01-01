@@ -1,0 +1,261 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 35, Page 1, Line 5, Pos (8,13)
+msgid ""
+"\\> 　カラスマン\n"
+"\n"
+"カッ…"
+msgstr ""
+"\\>      크로맨\n"
+"\n"
+"깍..."
+
+#. ID 38, Page 1, Line 4, Pos (44,7)
+msgid ""
+"\\>　 　名言草\n"
+"犬も歩けば家ではしゃぐ！\\!\n"
+"猫はいろりを飛び回る！\\!\n"
+"ええじゃないか！"
+msgstr ""
+"\\>     명언초\n"
+"개도 걸으면 집에서 짖어대!\\!\n"
+"고양이는 노에서 방방 뛰어다녀!\\!\n"
+"에엥이라고 하지마!"
+
+#. ID 40, Page 1, Line 32, Pos (19,6)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　　　　　$p　メニュータイプチェンジ　$p"
+msgstr "\\>              $p메뉴 타입 체인지$p"
+
+#. ID 40, Page 1, Line 33, Pos (19,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>チェンジする\n"
+"\\>説明\n"
+"\\>チェンジしない"
+msgstr ""
+"\\>바꾼다\n"
+"\\>설명\n"
+"\\>안 바꿀래."
+
+#. ID 40, Page 1, Line 38, Pos (19,6)
+#. Contains choice at line 2 (3 options)
+msgid "\\>　　　　 　$p　ジャンルを選んでね！　$p"
+msgstr "\\>            $p바꾸고 싶은 걸 골라봐!$p"
+
+#. ID 40, Page 1, Line 39, Pos (19,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"\\>メニュー画面\n"
+"\\>効果音\n"
+"\\>やっぱりやめる"
+msgstr ""
+"\\>메뉴 그래픽\n"
+"\\>효과음\n"
+"\\>역시 그만둘래."
+
+#. ID 40, Page 1, Line 44, Pos (19,6)
+#. Choice (4 options)
+msgid ""
+"\\>デジタルブラック(デフォルト)\n"
+"\\>メタリックグレー\n"
+"\\>サイバーホワイト\n"
+"\\>次へ"
+msgstr ""
+"\\>디지털 그래픽(기본 설정)\n"
+"\\>메탈릭 그레이\n"
+"\\>사이버 화이트\n"
+"\\>(다음 목록으로)"
+
+#. ID 40, Page 1, Line 51, Pos (19,6)
+#. ID 40, Page 1, Line 61, Pos (19,6)
+#. ID 40, Page 1, Line 71, Pos (19,6)
+#. ID 40, Page 1, Line 83, Pos (19,6)
+#. ID 40, Page 1, Line 93, Pos (19,6)
+#. ID 40, Page 1, Line 103, Pos (19,6)
+msgid ""
+"\\>\n"
+"\\>　　　　 　　　\\<$p　こんなかんじ　$p　　"
+msgstr ""
+"\\>\n"
+"\\>                \\<$p  이런 스타일  $p"
+
+#. ID 40, Page 1, Line 76, Pos (19,6)
+#. Choice (4 options)
+msgid ""
+"\\>オブシディアン\n"
+"\\>ファミリィゲーム\n"
+"\\>ファクトリー\n"
+"\\>前へ"
+msgstr ""
+"\\>옵시디언\n"
+"\\>패밀리 게임\n"
+"\\>팩토리\n"
+"\\>(이전으로)"
+
+#. ID 40, Page 1, Line 125, Pos (19,6)
+#. Choice (4 options)
+msgid ""
+"\\>モダン(デフォルト)\n"
+"\\>レトロフューチャー\n"
+"\\>レトロ\n"
+"\\>オリジン"
+msgstr ""
+"\\>모던(기본 설정)\n"
+"\\>레트로 퓨처\n"
+"\\>레트로\n"
+"\\>오리진"
+
+#. ID 40, Page 1, Line 130, Pos (19,6)
+#. ID 40, Page 1, Line 134, Pos (19,6)
+#. ID 40, Page 1, Line 138, Pos (19,6)
+#. ID 40, Page 1, Line 142, Pos (19,6)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　　　　♪再生中\\<\\.\\.\\.\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                    $A재생중\\<\\.\\.\\.\\^"
+
+#. ID 40, Page 1, Line 146, Pos (19,6)
+#. Contains choice at line 2 (3 options)
+msgid "この効果音でよろしいですか？"
+msgstr "이 효과음을 적용해도 되겠습니까?"
+
+#. ID 40, Page 1, Line 147, Pos (19,6)
+#. Choice (3 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ\n"
+"もう一度聴く"
+msgstr ""
+"오케이\n"
+"다른 걸로\n"
+"한 번 더 듣자"
+
+#. ID 40, Page 1, Line 160, Pos (19,6)
+msgid ""
+"\\>\n"
+"\\>\n"
+"\\>　　　　　　　　　　適応中…\\<\\.\\^"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"\\>                변경 사항 적용중...\\<\\.\\.\\.\\^"
+
+#. ID 40, Page 1, Line 215, Pos (19,6)
+msgid ""
+"\\>\n"
+"\\>\n"
+"ここでは、メニュー画面のデザインを変更できます。"
+msgstr ""
+"\\>\n"
+"\\>\n"
+"여기서 메뉴 디자인을 변경할 수 있습니다."
+
+#. ID 40, Page 1, Line 218, Pos (19,6)
+msgid ""
+"\\>\n"
+"だたし、ただいま表示されているような\n"
+"メッセージウィンドウは、現在のバージョンでは\n"
+"まだデザインが変わりませんのでご了承ください。"
+msgstr ""
+"\\>\n"
+"하지만, 여기서 표시되는 메세지창 같은\n"
+"그래픽은 현재 버전에선 메뉴 디자인이 달라도\n"
+"변경되지 않으니, 양해 바랍니다."
+
+#. ID 40, Page 4, Line 239, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　デジタルブラック\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>     디지털 그래픽\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+
+#. ID 40, Page 4, Line 241, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 4, Line 261, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 4, Line 281, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 4, Line 301, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 4, Line 335, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 4, Line 387, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+#. ID 40, Page 4, Line 408, Pos (19,6)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"네\n"
+"아니오"
+
+#. ID 40, Page 4, Line 259, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　メタリックグレー\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>     메탈릭 그레이\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+
+#. ID 40, Page 4, Line 279, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　サイバーホワイト\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>     사이버 화이트\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+
+#. ID 40, Page 4, Line 299, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　 オブシディアン\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>        옵시디언\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+
+#. ID 40, Page 4, Line 333, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　ファミリィゲーム\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>       패밀리 게임\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+
+#. ID 40, Page 4, Line 385, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　ファクトリー\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>         팩토리\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+
+#. ID 40, Page 4, Line 406, Pos (19,6)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\>　　　ザ・ワンダー\n"
+"\\>このメニュータイプでよろしいですか？"
+msgstr ""
+"\\>       더 원더러\n"
+"\\>이 메뉴타입으로 변경해도 되겠습니까?"
+

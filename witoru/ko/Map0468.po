@@ -1,0 +1,397 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 3, Page 1, Line 8, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"リタイアかい？じゃあ結果発表だ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"포기하는 건가? 자, 그럼 결과를 알려주지."
+
+#. ID 3, Page 1, Line 14, Pos (1,0)
+#. ID 3, Page 2, Line 11, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"私を防いだ回数は…"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"나를 막은 횟수는..."
+
+#. ID 3, Page 1, Line 19, Pos (1,0)
+#. ID 3, Page 1, Line 29, Pos (1,0)
+#. ID 3, Page 2, Line 16, Pos (1,0)
+#. ID 3, Page 2, Line 26, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]オーノー！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 이런!"
+
+#. ID 3, Page 1, Line 22, Pos (1,0)
+#. ID 3, Page 2, Line 19, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"またがんばれよ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"좀 더 분발하게나."
+
+#. ID 3, Page 1, Line 32, Pos (1,0)
+#. ID 3, Page 1, Line 42, Pos (1,0)
+#. ID 3, Page 1, Line 52, Pos (1,0)
+#. ID 3, Page 2, Line 29, Pos (1,0)
+#. ID 3, Page 2, Line 39, Pos (1,0)
+#. ID 3, Page 2, Line 49, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"賞金は\\C[5]\\V[148]焔\\C[0]だ。がんばれよ。"
+msgstr ""
+
+#. ID 3, Page 1, Line 39, Pos (1,0)
+#. ID 3, Page 2, Line 36, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]まずまずだな。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 아직 멀었구만."
+
+#. ID 3, Page 1, Line 49, Pos (1,0)
+#. ID 3, Page 2, Line 46, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]なかなかだな。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"상금은 \\C[5]\\V[148]불\\C[0]일세. 힘내게."
+
+#. ID 3, Page 1, Line 59, Pos (1,0)
+#. ID 3, Page 2, Line 56, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]すばらしい…！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]!\n"
+"앞으로 100회가 머지 않았군!"
+
+#. ID 3, Page 1, Line 62, Pos (1,0)
+#. ID 3, Page 1, Line 72, Pos (1,0)
+#. ID 3, Page 1, Line 82, Pos (1,0)
+#. ID 3, Page 1, Line 92, Pos (1,0)
+#. ID 3, Page 1, Line 103, Pos (1,0)
+#. ID 3, Page 1, Line 114, Pos (1,0)
+#. ID 3, Page 1, Line 125, Pos (1,0)
+#. ID 3, Page 1, Line 136, Pos (1,0)
+#. ID 3, Page 2, Line 59, Pos (1,0)
+#. ID 3, Page 2, Line 69, Pos (1,0)
+#. ID 3, Page 2, Line 79, Pos (1,0)
+#. ID 3, Page 2, Line 89, Pos (1,0)
+#. ID 3, Page 2, Line 100, Pos (1,0)
+#. ID 3, Page 2, Line 111, Pos (1,0)
+#. ID 3, Page 2, Line 122, Pos (1,0)
+#. ID 3, Page 2, Line 133, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"賞金は\\C[5]\\V[148]焔\\C[0]だ。お疲れ様。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"상금은 \\C[5]\\V[148]불\\C[0]일세. 수고했네."
+
+#. ID 3, Page 1, Line 69, Pos (1,0)
+#. ID 3, Page 2, Line 66, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]なんてことだ！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 이 어찌 된 일인가!"
+
+#. ID 3, Page 1, Line 79, Pos (1,0)
+#. ID 3, Page 2, Line 76, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]素晴らしい盾さばきだ！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]!\n"
+"방패 다루는 솜씨가 예술이구나!"
+
+#. ID 3, Page 1, Line 89, Pos (1,0)
+#. ID 3, Page 2, Line 86, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]あと少しで100回だ！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 오... 마이... 갓!"
+
+#. ID 3, Page 1, Line 100, Pos (1,0)
+#. ID 3, Page 2, Line 97, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]オー…マイ…ガー！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 방패의 달인이군."
+
+#. ID 3, Page 1, Line 111, Pos (1,0)
+#. ID 3, Page 2, Line 108, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]盾のプロだな。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 오오, 방패의 신인가...!"
+
+#. ID 3, Page 1, Line 122, Pos (1,0)
+#. ID 3, Page 2, Line 119, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]おお…盾の神か…！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"\\C[2]\\V[122]회\\C[0]! 뭐라 할 말이 없군...!"
+
+#. ID 3, Page 1, Line 133, Pos (1,0)
+#. ID 3, Page 2, Line 130, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"\\C[2]\\V[122]回！\\C[0]もう言葉が出ないぜ…！"
+msgstr "\\$\\.\\.\\.\\^"
+
+#. ID 3, Page 1, Line 149, Pos (1,0)
+#. ID 3, Page 2, Line 146, Pos (1,0)
+msgid "\\$\\.\\.\\.\\^"
+msgstr ""
+
+#. ID 3, Page 2, Line 7, Pos (1,0)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"それじゃあ結果発表だ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"그러면, 결과를 알려주겠네."
+
+#. ID 4, Page 2, Line 4, Pos (12,7)
+#. ID 4, Page 6, Line 8, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"わたしはジャグおじさん。\\!\n"
+"尖っているからジャグおじさん。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"나는 재그 아저씨.\\!\n"
+"뾰족하니까 재그(Jag) 아저씨지."
+
+#. ID 4, Page 2, Line 8, Pos (12,7)
+#. ID 4, Page 6, Line 12, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"見ての通り、とても刺さりやすい。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"모습을 보면 알겠지만, \n"
+"난 어떤 물건에 박히기 아주 쉽다네."
+
+#. ID 4, Page 2, Line 12, Pos (12,7)
+#. ID 4, Page 6, Line 16, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"だから、\\.防げそうな物を持ってきたら\n"
+"ちょっとしたゲームで遊べるぞ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"그러니까, \\.박힐 것 같지 않은 \n"
+"물건이 있으면 내가 직접 시험해주지."
+
+#. ID 4, Page 2, Line 16, Pos (12,7)
+#. ID 4, Page 6, Line 20, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"しかも、景品はお金なんだ。最高だろう？"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"그래도, 경품은 돈이니까 최고 아닌가?"
+
+#. ID 4, Page 2, Line 20, Pos (12,7)
+#. ID 4, Page 6, Line 24, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"それじゃあ、待ってるぞ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"그럼, 기다리고 있겠네."
+
+#. ID 4, Page 3, Line 4, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"やあ、待ってたよ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"기다리고 있었다네."
+
+#. ID 4, Page 3, Line 8, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"畳シール道場へようこそ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"다다미 실드 도장에 온 걸 환영하네."
+
+#. ID 4, Page 3, Line 11, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"ミニゲームのルールは非常にシンプル！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"이 미니게임의 룰은 비정상적으로 간단!"
+
+#. ID 4, Page 3, Line 15, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"その盾で私を防ぎ続けるだけさ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"그 방패로 나를 막으면 될 뿐이지."
+
+#. ID 4, Page 3, Line 19, Pos (12,7)
+#. Contains choice at line 3 (2 options)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"それじゃあミニゲーム、やっていくかい？"
+msgstr ""
+"\\>      재그 아저씨\n"
+"이 미니게임, 해보지 않겠나?"
+
+#. ID 4, Page 3, Line 21, Pos (12,7)
+#. Choice (2 options, embedded in a message)
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"네\n"
+"아니오"
+
+#. ID 4, Page 3, Line 24, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"じゃあ、始めようか！\\!\n"
+"私は刺さりにいく、その盾で防ぐのだ！\\.\n"
+"リタイアするなら出口に向かうといい。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"그럼 시작해볼까!\\!\n"
+"나는 찌르러 갈테니, 그 방패로 막아 보게!\\.\n"
+"포기하려면 출구로 가면 돼."
+
+#. ID 4, Page 3, Line 42, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"ああ、いいさ。またおいでよ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"아, 그렇군. 나중에 오게나."
+
+#. ID 4, Page 4, Line 29, Pos (12,7)
+#. ID 4, Page 4, Line 74, Pos (12,7)
+#. ID 4, Page 4, Line 119, Pos (12,7)
+#. ID 4, Page 4, Line 164, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"はい、ゲームオーバー。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"네, 게임 오버."
+
+#. ID 4, Page 6, Line 5, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"やあ、よく見つけたね。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"이봐, 잘 찾아냈구만."
+
+#. ID 4, Page 7, Line 4, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"うーん…\\.今日もわたしはハンサムだ。"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"으음... \\.오늘도 나는 멋있구먼."
+
+#. ID 4, Page 7, Line 8, Pos (12,7)
+msgid ""
+"\\> 　　ジャグおじさん\n"
+"\n"
+"ハッハッハ！"
+msgstr ""
+"\\>      재그 아저씨\n"
+"\n"
+"하하핫!"
+

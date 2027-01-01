@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME 1.0\n"
+"Language-Team: YOUR NAME <mail@your.address>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-CreatedBy: LcfTrans"
+
+#. ID 10, Page 1, Line 4, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　　　\\<――ここは\\.\\.\\C[1]\"アルゴンのひらめき\"\\C[0]…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>          \\<----여기는 \\.\\.\\C[1]\"아르곤의 영감\"\\C[0]..."
+
+#. ID 10, Page 1, Line 6, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　　　　　 \\<進み方は至って簡単…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>     \\<앞으로 나아가는 방법은 아주 간단합니다..."
+
+#. ID 10, Page 1, Line 8, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　　 　  \\<常に\\C[6]\"中央\"\\C[0]を開くのです…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>          \\<반드시 \\C[6]\"중앙\"\\C[0]의 입구만 여세요..."
+
+#. ID 10, Page 1, Line 10, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　　 　 　 \\<\\C[6]\"中央\"以\\C[2]外\\C[6]はハズレ…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>        \\<\\C[6]\"중앙\"\\C[0]이 \\C[2]아닌 모든 곳은 \\C[6]안 됩니다..."
+
+#. ID 10, Page 1, Line 12, Pos (0,0)
+msgid ""
+"\\>\\S[5]\n"
+"\\>　　　 　　 \\<それでは、\\.\\.健闘を祈ります…"
+msgstr ""
+"\\>\\S[5]\n"
+"\\>           \\<그렇다면, \\.\\.건투를 빌겠습니다..."
+
