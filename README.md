@@ -1,0 +1,22 @@
+# Translation Ports
+This repository contains old translations of RPGMaker games that have been converted to the format used by EasyRPG Player 0.8.0.
+
+# Usage
+Each of the translations requires the latest version of [EasyRPG Player](https://easyrpg.org/player/downloads/) and the [Run Time Packages for RPGMaker 2000/2003](https://www.rpgmakerweb.com/run-time-package).
+* [.flow](https://yume.wiki/.flow) requires version 0.194 in Japanese.
+* [RepresaL](https://yume.wiki/RepresaL) requires version 0.oWoREMAKE in English.
+* [Witoru](https://yume.wiki/Witoru) requires version β++ in Japanese. (These may be somewhat broken; I apologize in advance.)
+* [Yume Nikki](https://yume.wiki/yume/Yume_Nikki) requires version 0.10a in English.
+
+# Credits
+None of the assets here belong to me, I have not been authorized to redistribute these files, and I have no affiliation with the original developers or translators. No original game files are intentionally included besides the translation patches. I am willing to take down any of the files in this repository if asked; I am able to be contacted under the handle @UoirLocer on most platforms.
+* .flow is lolrust's; the Toki Pona translation was made by takne77.
+* RepresaL is Mnn988's, who made both the Chinese and English versions.
+* Witoru is Atteiu's; the English and Korean translations were made by Nulsdodage.
+* Yume Nikki is Kikiyama's; the Polish translation was made by Studio Kiełkun, and the Ukrainian translation was made by Roavello.
+
+# Installation
+1. Download the game of your choosing.
+2. Download the folder in this repository named after the game of your choosing.
+3. Put the folder downloaded from this repository in the game directory (make sure it's the folder with the MapXXXX.lmu files) and rename it to "Language".
+4. Launch the game using EasyRPG Player.
