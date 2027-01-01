@@ -9,11 +9,11 @@ Each of the translations requires the latest version of [EasyRPG Player](https:/
 * [Yume Nikki](https://yume.wiki/yume/Yume_Nikki) requires version 0.10a in English.
 
 # Credits
-None of the assets here belong to me, I have not been authorized to redistribute these files, and I have no affiliation with the original developers or translators. No original game files are intentionally included besides the translation patches. I am willing to take down any of the files in this repository if asked; I am able to be contacted under the handle @UoirLocer on most platforms.
-* .flow is lolrust's; the Toki Pona translation was made by takne77.
+None of the text, image or audio assets here belong to me, I have not been authorized to redistribute them, and I have no affiliation with the original developers or translators. No original game files are intentionally included besides the translation patches. If you are a rights holder or contributor with any concerns about the content of this repository, please contact me; I can be found on most platforms at @UoirLocer.
+* .flow is lolrust's; the Toki Pona translation was made by takne77, and the default/meta.ini file was made by Mimigris.
 * RepresaL is Mnn988's, who made both the Chinese and English versions.
 * Witoru is Atteiu's; the English and Korean translations were made by Nulsdodage.
-* Yume Nikki is Kikiyama's; the Polish translation was made by Studio Kiełkun, and the Ukrainian translation was made by Roavello.
+* Yume Nikki is Kikiyama's; the Polish translation was made by Studio Kiełkun, the Ukrainian translation was made by Roavello, the default/meta.ini file was made by Mimigris.
 
 # Installation
 1. Download the game of your choosing.
